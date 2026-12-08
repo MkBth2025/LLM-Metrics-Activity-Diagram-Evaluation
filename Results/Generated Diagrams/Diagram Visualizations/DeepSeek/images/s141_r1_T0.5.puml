@@ -1,0 +1,31 @@
+@startuml
+start
+:Training Coordinator navigates to Admin Tracking View;
+:System presents list of attendee registrations;
+if (Filter by event?) then (yes)
+  :Select event filter;
+  :System filters list;
+else (no)
+endif
+:View filtered registrations with statuses
+(Registered, Attended, No-Show, Refunded);
+repeat
+  :Coordinator selects an attendee from list;
+  :System displays registration details and current status;
+  if (Update status needed?) then (yes)
+    if (Select action) then (Mark as Attended)
+      :Update status to "Attended";
+    elseif (Mark as No-Show) then
+      :Update status to "No-Show";
+    elseif (Process Refund) then
+      :Issue refund and mark as "Refunded";
+    else (Cancel)
+    endif
+    :System saves change and refreshes view;
+  else (no)
+    :View details only;
+  endif
+repeat while (Continue monitoring?) is (yes)
+:Coordinator exits admin view;
+stop
+@enduml

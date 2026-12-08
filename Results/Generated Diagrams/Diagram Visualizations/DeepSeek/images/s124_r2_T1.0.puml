@@ -1,0 +1,17 @@
+@startuml
+start
+:Player opens graphics settings;
+:Player modifies settings;
+if (Settings exceed hardware capabilities?) then (yes)
+  :Display warning message;
+  :Player decides action;
+  if (Player chooses to keep settings?) then (yes)
+    :Apply settings;
+  else (no)
+    :Revert to previous settings;
+  endif
+else (no)
+  :Apply settings;
+endif
+stop
+@enduml

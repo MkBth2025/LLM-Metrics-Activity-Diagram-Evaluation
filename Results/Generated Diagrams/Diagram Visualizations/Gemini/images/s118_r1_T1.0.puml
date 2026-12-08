@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate D File generation process;
+:Extract FABS data;
+:Extract FPDS data;
+:Compile FABS and FPDS data into D File;
+:Run validation checks on D File;
+if (Is data accurate and consistent?) then (yes)
+  :Approve finalized D File;
+else (no)
+  :Identify data anomalies;
+  :Correct errors and regenerate;
+endif
+stop
+@enduml

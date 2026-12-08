@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Access Performance Analytics;
+:Request trainer and class performance data;
+:System retrieves individual trainer results;
+:System calculates class averages;
+:Display performance metrics for each trainer;
+:Display class average metrics;
+
+if (Outliers or issues detected?) then (yes)
+  :Highlight outliers;
+  :Identify and review issues;
+else (no)
+  :All results within normal range;
+endif
+
+:Export or save analysis;
+stop
+
+@enduml
+```

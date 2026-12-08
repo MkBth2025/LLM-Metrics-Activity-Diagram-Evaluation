@@ -1,0 +1,23 @@
+@startuml
+start
+:Collect potential workflows
+from multiple sources (e.g., user feedback,
+analytics, stakeholder interviews);
+:Calculate importance score
+for each workflow based on impact,
+frequency, and business value;
+:Sort workflows by score descending;
+:Create initial prioritized list;
+if (Any critical area missing?) then (yes)
+  :Identify missing areas;
+  :Gather additional candidates
+  for those areas;
+  :Recalculate scores
+  for all candidates;
+  :Update sorted list;
+else (no)
+endif
+:Present final prioritized list
+to user researcher;
+stop
+@enduml

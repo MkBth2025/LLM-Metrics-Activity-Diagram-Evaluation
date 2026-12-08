@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User completes or views a course;
+:System analyzes course content and category;
+:System retrieves user learning history;
+:System identifies user interests and preferences;
+
+if (User has learning history?) then (yes)
+  :System applies collaborative filtering;
+  :System generates personalized recommendations;
+else (no)
+  :System applies content-based filtering;
+  :System generates general recommendations based on course category;
+endif
+
+if (Related courses found?) then (yes)
+  :System ranks recommended courses by relevance;
+  if (User has completed some recommended courses?) then (yes)
+    :System filters out already completed courses;
+  else (no)
+    :Keep full list of recommendations;
+  endif
+  :System displays recommended courses to user;
+  if (User selects a recommended course?) then (yes)
+    :System enrolls or previews selected course;
+    :User begins learning new course;
+  else (no)
+    :User dismisses recommendations;
+  endif
+else (no)
+  :System notifies user no related courses are available;
+  :System suggests exploring other categories;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects a book;
+if (Is book unavailable?) then (yes)
+  :Access waiting list for the book;
+  if (Maintenance action?) then (Add to list)
+    :Input patron details;
+    :Add patron to waiting list;
+  else (Remove from list)
+    :Select patron;
+    :Remove patron from waiting list;
+  endif
+  :Save waiting list updates;
+  :Review demand for the book;
+else (no)
+  :Display "Book is available, no waiting list needed";
+endif
+stop
+@enduml

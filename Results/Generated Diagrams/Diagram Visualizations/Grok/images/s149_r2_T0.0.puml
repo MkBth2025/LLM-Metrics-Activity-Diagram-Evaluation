@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Select news video;
+:Load video segments;
+if (Segments exist?) then (yes)
+else (no)
+  :Create segments from video;
+endif
+repeat
+  :Select a segment;
+  :Annotate the segment;
+  :Assign topics;
+repeat while (More segments to process?) is (yes)
+:Save annotations and topics;
+stop
+@enduml
+```

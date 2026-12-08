@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Player chooses to save the game;
+
+if (Is saving allowed now?) then (yes)
+  :Capture current game state;
+  :Write save data to storage;
+  if (Save successful?) then (yes)
+    :Confirm game saved;
+  else (no)
+    :Show save error message;
+  endif
+else (no)
+  :Show cannot save now message;
+endif
+
+stop
+@enduml

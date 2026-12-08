@@ -1,0 +1,27 @@
+@startuml
+start
+repeat
+  :ALFRED listens for user command;
+  :User says: "I want to learn about art exhibitions or museums";
+  :ALFRED processes speech to text;
+  if (Request contains "exhibition"?) then (yes)
+    :Fetch upcoming art exhibitions\nfrom calendar/web;
+  elseif (Request contains "museum"?) then (yes)
+    :Fetch museum details\nfrom database/web;
+  else (no)
+    :ALFRED: "Did you mean exhibitions or museums? Please specify.";
+    :User clarifies;
+    :Re-evaluate request;
+  endif
+  :ALFRED displays/announces results\n(including large text and audio option);
+  :User browses/listens to information;
+  if (User wants more details?) then (yes)
+    :ALFRED reads detailed description\nor shows images;
+  else (no)
+    :ALFRED: "Anything else?";
+  endif
+repeat while (User wants to explore more?) is (yes)
+->no;
+stop
+@enduml
+```

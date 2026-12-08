@@ -1,0 +1,29 @@
+@startuml
+|Player|
+start
+:Selects "Save Game" option;
+|System|
+if (Can save now?) then (yes)
+  if (Existing save file?) then (yes)
+    |Player|
+    :Prompted to confirm overwrite;
+    if (Confirms?) then (yes)
+      |System|
+      :Overwrite save file;
+      :Show "Game Saved" message;
+      stop
+    else (no)
+      :Cancel save;
+      stop
+    endif
+  else (no)
+    |System|
+    :Create new save file;
+    :Show "Game Saved" message;
+    stop
+  endif
+else (no)
+  :Show "Cannot save at this time" message;
+  stop
+endif
+@enduml

@@ -1,0 +1,70 @@
+```plantuml
+@startuml
+start
+
+:Developer initiates D File generation process;
+
+:Select data source (FABS or FPDS);
+
+if (Data source is FABS?) then (yes)
+  :Retrieve FABS financial assistance data;
+  :Extract award and transaction records from FABS;
+else (no)
+  :Retrieve FPDS procurement data;
+  :Extract contract and award records from FPDS;
+endif
+
+:Aggregate and compile raw data records;
+
+:Apply agency-specific filters and parameters;
+
+if (Agency filters applied successfully?) then (yes)
+  :Format data according to D File schema;
+else (no)
+  :Log filter error;
+  :Notify developer of configuration issue;
+  stop
+endif
+
+:Generate D File (D1 or D2) output;
+
+:Run automated validation checks on D File;
+
+if (Validation checks pass?) then (yes)
+  :Mark D File as valid;
+else (no)
+  :Identify validation errors;
+  :Generate error report;
+  if (Errors are correctable?) then (yes)
+    :Apply corrections to data records;
+    :Re-run validation checks;
+    if (Re-validation passes?) then (yes)
+      :Mark D File as valid;
+    else (no)
+      :Escalate errors to agency data team;
+      stop
+    endif
+  else (no)
+    :Reject D File generation;
+    :Notify agency of data inconsistencies;
+    stop
+  endif
+endif
+
+:Submit validated D File to USASpending system;
+
+:Confirm D File submission and receipt;
+
+if (Submission confirmed?) then (yes)
+  :Log successful D File generation and submission;
+  :Update data accuracy and consistency records;
+else (no)
+  :Log submission failure;
+  :Retry submission process;
+endif
+
+:Developer reviews data accuracy and consistency metrics;
+
+stop
+@enduml
+```

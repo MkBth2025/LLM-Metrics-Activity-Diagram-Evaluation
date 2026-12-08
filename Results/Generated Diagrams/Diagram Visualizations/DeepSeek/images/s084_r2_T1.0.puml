@@ -1,0 +1,13 @@
+@startuml
+start
+:ALFRED detects user is leaving the house;
+:Retrieve list of essential items
+based on calendar, weather, to-do list;
+if (List contains needed items?) then (yes)
+  :Send reminder to user
+  (speaker announcement, phone notification);
+else (no)
+  :No reminder is necessary;
+endif
+stop
+@enduml

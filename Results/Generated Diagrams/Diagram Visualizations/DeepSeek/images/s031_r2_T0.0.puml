@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin initiates return deadline notification;
+:System queries users with books due within notification window;
+if (Users found?) then (no)
+  :Inform admin: no users to notify;
+  stop
+else (yes)
+  repeat
+    :Send reminder notification to next user;
+  repeat while (More users in list?)
+  :All notifications sent;
+  stop
+@enduml

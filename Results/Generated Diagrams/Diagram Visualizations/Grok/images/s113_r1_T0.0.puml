@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+:Access student portal;
+if (Authenticated?) then (yes)
+  :Navigate to Grades section;
+else (no)
+  :Enter login credentials;
+  if (Login successful?) then (yes)
+    :Navigate to Grades section;
+  else (no)
+    :Show login error;
+    stop
+  endif
+endif
+:Request previous grades;
+:System retrieves grades;
+if (Previous grades found?) then (yes)
+  :Display grades and performance;
+  :Monitor academic performance;
+else (no)
+  :Display "No previous grades";
+endif
+stop
+@enduml
+```

@@ -1,0 +1,261 @@
+model,temperature,metric,n,mean,ci_low,ci_high
+GPT,T 0.0,any_defect,300,0.0,0.0,0.0
+GPT,T 0.5,any_defect,300,0.0,0.0,0.0
+GPT,T 1.0,any_defect,300,0.0,0.0,0.0
+Claude,T 0.0,any_defect,300,0.0,0.0,0.0
+Claude,T 0.5,any_defect,300,0.0,0.0,0.0
+Claude,T 1.0,any_defect,300,0.0,0.0,0.0
+DeepSeek,T 0.0,any_defect,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 0.5,any_defect,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,any_defect,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,any_defect,300,0.0,0.0,0.0
+Gemini,T 0.5,any_defect,300,0.0,0.0,0.0
+Gemini,T 1.0,any_defect,300,0.0,0.0,0.0
+Grok,T 0.0,any_defect,300,0.0,0.0,0.0
+Grok,T 0.5,any_defect,300,0.0,0.0,0.0
+Grok,T 1.0,any_defect,300,0.0,0.0,0.0
+GPT,T 0.0,fr_defect,300,0.0,0.0,0.0
+GPT,T 0.5,fr_defect,300,0.0,0.0,0.0
+GPT,T 1.0,fr_defect,300,0.0,0.0,0.0
+Claude,T 0.0,fr_defect,300,0.0,0.0,0.0
+Claude,T 0.5,fr_defect,300,0.0,0.0,0.0
+Claude,T 1.0,fr_defect,300,0.0,0.0,0.0
+DeepSeek,T 0.0,fr_defect,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,fr_defect,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,fr_defect,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,fr_defect,300,0.0,0.0,0.0
+Gemini,T 0.5,fr_defect,300,0.0,0.0,0.0
+Gemini,T 1.0,fr_defect,300,0.0,0.0,0.0
+Grok,T 0.0,fr_defect,300,0.0,0.0,0.0
+Grok,T 0.5,fr_defect,300,0.0,0.0,0.0
+Grok,T 1.0,fr_defect,300,0.0,0.0,0.0
+GPT,T 0.0,br_defect,300,0.0,0.0,0.0
+GPT,T 0.5,br_defect,300,0.0,0.0,0.0
+GPT,T 1.0,br_defect,300,0.0,0.0,0.0
+Claude,T 0.0,br_defect,300,0.0,0.0,0.0
+Claude,T 0.5,br_defect,300,0.0,0.0,0.0
+Claude,T 1.0,br_defect,300,0.0,0.0,0.0
+DeepSeek,T 0.0,br_defect,299,0.0,0.0,0.0
+DeepSeek,T 0.5,br_defect,300,0.0,0.0,0.0
+DeepSeek,T 1.0,br_defect,300,0.0,0.0,0.0
+Gemini,T 0.0,br_defect,300,0.0,0.0,0.0
+Gemini,T 0.5,br_defect,300,0.0,0.0,0.0
+Gemini,T 1.0,br_defect,300,0.0,0.0,0.0
+Grok,T 0.0,br_defect,300,0.0,0.0,0.0
+Grok,T 0.5,br_defect,300,0.0,0.0,0.0
+Grok,T 1.0,br_defect,300,0.0,0.0,0.0
+GPT,T 0.0,implicit_end,300,0.0,0.0,0.0
+GPT,T 0.5,implicit_end,300,0.0,0.0,0.0
+GPT,T 1.0,implicit_end,300,0.0,0.0,0.0
+Claude,T 0.0,implicit_end,300,0.0,0.0,0.0
+Claude,T 0.5,implicit_end,300,0.0,0.0,0.0
+Claude,T 1.0,implicit_end,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 0.0,implicit_end,299,0.12709030100334448,0.08389261744966443,0.1705685618729097
+DeepSeek,T 0.5,implicit_end,300,0.13,0.09,0.17333333333333334
+DeepSeek,T 1.0,implicit_end,300,0.12666666666666668,0.08333333333333333,0.17
+Gemini,T 0.0,implicit_end,300,0.0,0.0,0.0
+Gemini,T 0.5,implicit_end,300,0.0,0.0,0.0
+Gemini,T 1.0,implicit_end,300,0.0,0.0,0.0
+Grok,T 0.0,implicit_end,300,0.0033333333333333335,0.0,0.01
+Grok,T 0.5,implicit_end,300,0.0,0.0,0.0
+Grok,T 1.0,implicit_end,300,0.006666666666666667,0.0,0.016666666666666666
+GPT,T 0.0,br_strict_defect,300,0.0,0.0,0.0
+GPT,T 0.5,br_strict_defect,300,0.0,0.0,0.0
+GPT,T 1.0,br_strict_defect,300,0.0,0.0,0.0
+Claude,T 0.0,br_strict_defect,300,0.013333333333333334,0.0,0.03333333333333333
+Claude,T 0.5,br_strict_defect,300,0.006666666666666667,0.0,0.016666666666666666
+Claude,T 1.0,br_strict_defect,300,0.02,0.006666666666666667,0.04
+DeepSeek,T 0.0,br_strict_defect,299,0.10033444816053512,0.06333333333333334,0.14046822742474915
+DeepSeek,T 0.5,br_strict_defect,300,0.09333333333333334,0.06,0.13
+DeepSeek,T 1.0,br_strict_defect,300,0.09,0.056666666666666664,0.12666666666666668
+Gemini,T 0.0,br_strict_defect,300,0.0,0.0,0.0
+Gemini,T 0.5,br_strict_defect,300,0.0,0.0,0.0
+Gemini,T 1.0,br_strict_defect,300,0.0,0.0,0.0
+Grok,T 0.0,br_strict_defect,300,0.01,0.0,0.023333333333333334
+Grok,T 0.5,br_strict_defect,300,0.016666666666666666,0.0033333333333333335,0.03333333333333333
+Grok,T 1.0,br_strict_defect,300,0.006666666666666667,0.0,0.016666666666666666
+GPT,T 0.0,any_or_repaired,300,0.0,0.0,0.0
+GPT,T 0.5,any_or_repaired,300,0.0,0.0,0.0
+GPT,T 1.0,any_or_repaired,300,0.0,0.0,0.0
+Claude,T 0.0,any_or_repaired,300,0.013333333333333334,0.0,0.03
+Claude,T 0.5,any_or_repaired,300,0.0033333333333333335,0.0,0.01
+Claude,T 1.0,any_or_repaired,300,0.006666666666666667,0.0,0.016666666666666666
+DeepSeek,T 0.0,any_or_repaired,300,0.043333333333333335,0.02,0.07
+DeepSeek,T 0.5,any_or_repaired,300,0.03,0.01,0.05333333333333334
+DeepSeek,T 1.0,any_or_repaired,300,0.03666666666666667,0.016666666666666666,0.06
+Gemini,T 0.0,any_or_repaired,300,0.0,0.0,0.0
+Gemini,T 0.5,any_or_repaired,300,0.0,0.0,0.0
+Gemini,T 1.0,any_or_repaired,300,0.0,0.0,0.0
+Grok,T 0.0,any_or_repaired,300,0.0033333333333333335,0.0,0.01
+Grok,T 0.5,any_or_repaired,300,0.01,0.0,0.023333333333333334
+Grok,T 1.0,any_or_repaired,300,0.0,0.0,0.0
+GPT,T 0.0,any_defect_sens,300,0.0,0.0,0.0
+GPT,T 0.5,any_defect_sens,300,0.0,0.0,0.0
+GPT,T 1.0,any_defect_sens,300,0.0,0.0,0.0
+Claude,T 0.0,any_defect_sens,300,0.0,0.0,0.0
+Claude,T 0.5,any_defect_sens,300,0.0,0.0,0.0
+Claude,T 1.0,any_defect_sens,300,0.0,0.0,0.0
+DeepSeek,T 0.0,any_defect_sens,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,any_defect_sens,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,any_defect_sens,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,any_defect_sens,300,0.0,0.0,0.0
+Gemini,T 0.5,any_defect_sens,300,0.0,0.0,0.0
+Gemini,T 1.0,any_defect_sens,300,0.0,0.0,0.0
+Grok,T 0.0,any_defect_sens,300,0.0,0.0,0.0
+Grok,T 0.5,any_defect_sens,300,0.0,0.0,0.0
+Grok,T 1.0,any_defect_sens,300,0.0,0.0,0.0
+GPT,T 0.0,any_defect_unrepaired,300,0.0,0.0,0.0
+GPT,T 0.5,any_defect_unrepaired,300,0.0,0.0,0.0
+GPT,T 1.0,any_defect_unrepaired,300,0.0,0.0,0.0
+Claude,T 0.0,any_defect_unrepaired,296,0.0,0.0,0.0
+Claude,T 0.5,any_defect_unrepaired,299,0.0,0.0,0.0
+Claude,T 1.0,any_defect_unrepaired,298,0.0,0.0,0.0
+DeepSeek,T 0.0,any_defect_unrepaired,287,0.0,0.0,0.0
+DeepSeek,T 0.5,any_defect_unrepaired,291,0.0,0.0,0.0
+DeepSeek,T 1.0,any_defect_unrepaired,291,0.006872852233676976,0.0,0.01730103806228374
+Gemini,T 0.0,any_defect_unrepaired,300,0.0,0.0,0.0
+Gemini,T 0.5,any_defect_unrepaired,300,0.0,0.0,0.0
+Gemini,T 1.0,any_defect_unrepaired,300,0.0,0.0,0.0
+Grok,T 0.0,any_defect_unrepaired,299,0.0,0.0,0.0
+Grok,T 0.5,any_defect_unrepaired,297,0.0,0.0,0.0
+Grok,T 1.0,any_defect_unrepaired,300,0.0,0.0,0.0
+GPT,T 0.0,fr_prop,300,1.0,1.0,1.0
+GPT,T 0.5,fr_prop,300,1.0,1.0,1.0
+GPT,T 1.0,fr_prop,300,1.0,1.0,1.0
+Claude,T 0.0,fr_prop,300,1.0,1.0,1.0
+Claude,T 0.5,fr_prop,300,1.0,1.0,1.0
+Claude,T 1.0,fr_prop,300,1.0,1.0,1.0
+DeepSeek,T 0.0,fr_prop,300,0.9937878787878788,0.9842424242424241,1.0
+DeepSeek,T 0.5,fr_prop,300,0.9988608776844071,0.9971335200746967,1.0
+DeepSeek,T 1.0,fr_prop,300,0.9994731481481481,0.9987842592592593,1.0
+Gemini,T 0.0,fr_prop,300,1.0,1.0,1.0
+Gemini,T 0.5,fr_prop,300,1.0,1.0,1.0
+Gemini,T 1.0,fr_prop,300,1.0,1.0,1.0
+Grok,T 0.0,fr_prop,300,1.0,1.0,1.0
+Grok,T 0.5,fr_prop,300,1.0,1.0,1.0
+Grok,T 1.0,fr_prop,300,1.0,1.0,1.0
+GPT,T 0.0,br_prop,300,1.0,1.0,1.0
+GPT,T 0.5,br_prop,300,1.0,1.0,1.0
+GPT,T 1.0,br_prop,300,1.0,1.0,1.0
+Claude,T 0.0,br_prop,300,1.0,1.0,1.0
+Claude,T 0.5,br_prop,300,1.0,1.0,1.0
+Claude,T 1.0,br_prop,300,1.0,1.0,1.0
+DeepSeek,T 0.0,br_prop,300,0.9966666666666667,0.99,1.0
+DeepSeek,T 0.5,br_prop,300,1.0,1.0,1.0
+DeepSeek,T 1.0,br_prop,300,1.0,1.0,1.0
+Gemini,T 0.0,br_prop,300,1.0,1.0,1.0
+Gemini,T 0.5,br_prop,300,1.0,1.0,1.0
+Gemini,T 1.0,br_prop,300,1.0,1.0,1.0
+Grok,T 0.0,br_prop,300,1.0,1.0,1.0
+Grok,T 0.5,br_prop,300,1.0,1.0,1.0
+Grok,T 1.0,br_prop,300,1.0,1.0,1.0
+GPT,T 0.0,live_prop,300,1.0,1.0,1.0
+GPT,T 0.5,live_prop,300,1.0,1.0,1.0
+GPT,T 1.0,live_prop,300,1.0,1.0,1.0
+Claude,T 0.0,live_prop,300,1.0,1.0,1.0
+Claude,T 0.5,live_prop,300,1.0,1.0,1.0
+Claude,T 1.0,live_prop,300,1.0,1.0,1.0
+DeepSeek,T 0.0,live_prop,300,0.9937878787878788,0.9842424242424241,1.0
+DeepSeek,T 0.5,live_prop,300,0.9988608776844071,0.9971335200746967,1.0
+DeepSeek,T 1.0,live_prop,300,0.9994731481481481,0.9987842592592593,1.0
+Gemini,T 0.0,live_prop,300,1.0,1.0,1.0
+Gemini,T 0.5,live_prop,300,1.0,1.0,1.0
+Gemini,T 1.0,live_prop,300,1.0,1.0,1.0
+Grok,T 0.0,live_prop,300,1.0,1.0,1.0
+Grok,T 0.5,live_prop,300,1.0,1.0,1.0
+Grok,T 1.0,live_prop,300,1.0,1.0,1.0
+GPT,T 0.0,n_unreachable,300,0.0,0.0,0.0
+GPT,T 0.5,n_unreachable,300,0.0,0.0,0.0
+GPT,T 1.0,n_unreachable,300,0.0,0.0,0.0
+Claude,T 0.0,n_unreachable,300,0.0,0.0,0.0
+Claude,T 0.5,n_unreachable,300,0.0,0.0,0.0
+Claude,T 1.0,n_unreachable,300,0.0,0.0,0.0
+DeepSeek,T 0.0,n_unreachable,299,0.12374581939799331,0.0,0.36789297658862874
+DeepSeek,T 0.5,n_unreachable,300,0.02,0.0,0.05
+DeepSeek,T 1.0,n_unreachable,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,n_unreachable,300,0.0,0.0,0.0
+Gemini,T 0.5,n_unreachable,300,0.0,0.0,0.0
+Gemini,T 1.0,n_unreachable,300,0.0,0.0,0.0
+Grok,T 0.0,n_unreachable,300,0.0,0.0,0.0
+Grok,T 0.5,n_unreachable,300,0.0,0.0,0.0
+Grok,T 1.0,n_unreachable,300,0.0,0.0,0.0
+GPT,T 0.0,n_trap,300,0.0,0.0,0.0
+GPT,T 0.5,n_trap,300,0.0,0.0,0.0
+GPT,T 1.0,n_trap,300,0.0,0.0,0.0
+Claude,T 0.0,n_trap,300,0.0,0.0,0.0
+Claude,T 0.5,n_trap,300,0.0,0.0,0.0
+Claude,T 1.0,n_trap,300,0.0,0.0,0.0
+DeepSeek,T 0.0,n_trap,299,0.0,0.0,0.0
+DeepSeek,T 0.5,n_trap,300,0.0,0.0,0.0
+DeepSeek,T 1.0,n_trap,300,0.0,0.0,0.0
+Gemini,T 0.0,n_trap,300,0.0,0.0,0.0
+Gemini,T 0.5,n_trap,300,0.0,0.0,0.0
+Gemini,T 1.0,n_trap,300,0.0,0.0,0.0
+Grok,T 0.0,n_trap,300,0.0,0.0,0.0
+Grok,T 0.5,n_trap,300,0.0,0.0,0.0
+Grok,T 1.0,n_trap,300,0.0,0.0,0.0
+GPT,all,any_defect,900,0.0,0.0,0.0
+Claude,all,any_defect,900,0.0,0.0,0.0
+DeepSeek,all,any_defect,900,0.01,0.0044444444444444444,0.016666666666666666
+Gemini,all,any_defect,900,0.0,0.0,0.0
+Grok,all,any_defect,900,0.0,0.0,0.0
+GPT,all,fr_defect,900,0.0,0.0,0.0
+Claude,all,fr_defect,900,0.0,0.0,0.0
+DeepSeek,all,fr_defect,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,fr_defect,900,0.0,0.0,0.0
+Grok,all,fr_defect,900,0.0,0.0,0.0
+GPT,all,br_defect,900,0.0,0.0,0.0
+Claude,all,br_defect,900,0.0,0.0,0.0
+DeepSeek,all,br_defect,899,0.0,0.0,0.0
+Gemini,all,br_defect,900,0.0,0.0,0.0
+Grok,all,br_defect,900,0.0,0.0,0.0
+GPT,all,implicit_end,900,0.0,0.0,0.0
+Claude,all,implicit_end,900,0.0033333333333333335,0.0,0.0077777777777777776
+DeepSeek,all,implicit_end,899,0.12791991101223582,0.09910913140311804,0.15906562847608455
+Gemini,all,implicit_end,900,0.0,0.0,0.0
+Grok,all,implicit_end,900,0.0033333333333333335,0.0,0.006666666666666667
+GPT,all,br_strict_defect,900,0.0,0.0,0.0
+Claude,all,br_strict_defect,900,0.013333333333333334,0.0022222222222222222,0.03
+DeepSeek,all,br_strict_defect,899,0.09454949944382647,0.07015590200445435,0.12111111111111111
+Gemini,all,br_strict_defect,900,0.0,0.0,0.0
+Grok,all,br_strict_defect,900,0.011111111111111112,0.0044444444444444444,0.02
+GPT,all,any_or_repaired,900,0.0,0.0,0.0
+Claude,all,any_or_repaired,900,0.0077777777777777776,0.0011111111111111111,0.015555555555555555
+DeepSeek,all,any_or_repaired,900,0.03666666666666667,0.024444444444444446,0.051111111111111114
+Gemini,all,any_or_repaired,900,0.0,0.0,0.0
+Grok,all,any_or_repaired,900,0.0044444444444444444,0.0011111111111111111,0.008888888888888889
+GPT,all,any_defect_sens,900,0.0,0.0,0.0
+Claude,all,any_defect_sens,900,0.0,0.0,0.0
+DeepSeek,all,any_defect_sens,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,any_defect_sens,900,0.0,0.0,0.0
+Grok,all,any_defect_sens,900,0.0,0.0,0.0
+GPT,all,any_defect_unrepaired,900,0.0,0.0,0.0
+Claude,all,any_defect_unrepaired,893,0.0,0.0,0.0
+DeepSeek,all,any_defect_unrepaired,869,0.0023014959723820483,0.0,0.005780346820809248
+Gemini,all,any_defect_unrepaired,900,0.0,0.0,0.0
+Grok,all,any_defect_unrepaired,896,0.0,0.0,0.0
+GPT,all,fr_prop,900,1.0,1.0,1.0
+Claude,all,fr_prop,900,1.0,1.0,1.0
+DeepSeek,all,fr_prop,900,0.9973739682068113,0.994120157580709,0.9996010294648161
+Gemini,all,fr_prop,900,1.0,1.0,1.0
+Grok,all,fr_prop,900,1.0,1.0,1.0
+GPT,all,br_prop,900,1.0,1.0,1.0
+Claude,all,br_prop,900,1.0,1.0,1.0
+DeepSeek,all,br_prop,900,0.9988888888888889,0.9966666666666667,1.0
+Gemini,all,br_prop,900,1.0,1.0,1.0
+Grok,all,br_prop,900,1.0,1.0,1.0
+GPT,all,live_prop,900,1.0,1.0,1.0
+Claude,all,live_prop,900,1.0,1.0,1.0
+DeepSeek,all,live_prop,900,0.9973739682068113,0.994120157580709,0.9996010294648161
+Gemini,all,live_prop,900,1.0,1.0,1.0
+Grok,all,live_prop,900,1.0,1.0,1.0
+GPT,all,n_unreachable,900,0.0,0.0,0.0
+Claude,all,n_unreachable,900,0.0,0.0,0.0
+DeepSeek,all,n_unreachable,899,0.05116796440489433,0.005555555555555556,0.13555555555555557
+Gemini,all,n_unreachable,900,0.0,0.0,0.0
+Grok,all,n_unreachable,900,0.0,0.0,0.0
+GPT,all,n_trap,900,0.0,0.0,0.0
+Claude,all,n_trap,900,0.0,0.0,0.0
+DeepSeek,all,n_trap,899,0.0,0.0,0.0
+Gemini,all,n_trap,900,0.0,0.0,0.0
+Grok,all,n_trap,900,0.0,0.0,0.0

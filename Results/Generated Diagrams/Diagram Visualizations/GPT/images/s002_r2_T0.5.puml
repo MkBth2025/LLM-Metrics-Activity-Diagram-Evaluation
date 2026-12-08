@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Open book catalog;
+:View list of categories;
+:Select a category;
+:System retrieves books for selected category;
+
+if (Books found?) then (yes)
+  :Display books in selected category;
+else (no)
+  :Display "No books available in this category";
+endif
+
+stop
+@enduml

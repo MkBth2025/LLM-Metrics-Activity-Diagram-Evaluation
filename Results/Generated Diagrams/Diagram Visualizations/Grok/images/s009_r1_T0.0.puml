@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Trigger weekly report generation;
+:Retrieve user's workout data for past 7 days;
+
+if (Workouts found?) then (yes)
+  :Calculate metrics\n(duration, calories, progress);
+  :Generate performance report\n(with charts and insights);
+else (no)
+  :Prepare summary\n(No workouts this week);
+endif
+
+:Send report via preferred channel\n(email or in-app notification);
+:Log report delivery;
+
+stop
+@enduml
+```

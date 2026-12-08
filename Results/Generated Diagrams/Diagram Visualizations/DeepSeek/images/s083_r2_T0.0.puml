@@ -1,0 +1,16 @@
+@startuml
+start
+:User opens Neurohub file browser;
+:User selects multiple files;
+:User initiates 'Move' operation;
+if (Any selected file locked/processing?) then (yes)
+    :Show error: Cannot move files currently being processed;
+    stop
+else (no)
+    :Prompt for destination directory;
+    :User selects destination;
+    :Move files to destination;
+    :Show success message;
+    stop
+endif
+@enduml

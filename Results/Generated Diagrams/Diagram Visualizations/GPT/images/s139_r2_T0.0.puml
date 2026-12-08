@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Identify redundant copies to monitor;
+:Continuously monitor redundant copies for changes;
+
+if (Change detected?) then (yes)
+  :Analyze detected change;
+  if (Issue found?) then (yes)
+    :Detect issue;
+    :Locate original data;
+    :Restore original data;
+    :Verify restoration;
+  else (no)
+    :Log valid change;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+@enduml

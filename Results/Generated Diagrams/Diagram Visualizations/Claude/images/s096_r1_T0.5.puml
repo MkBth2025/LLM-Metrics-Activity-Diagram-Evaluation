@@ -1,0 +1,60 @@
+```plantuml
+@startuml
+start
+
+:Library staff member identifies researcher;
+:Prepare information about Cornell's repository system;
+:Contact researcher to schedule consultation;
+
+if (Researcher responds?) then (yes)
+  :Meet with researcher;
+  :Explain Cornell's repository system;
+  :Discuss funder requirements and compliance;
+  
+  if (Researcher has existing research to archive?) then (yes)
+    :Review research materials with researcher;
+    :Identify applicable funder requirements;
+    
+    if (Research meets funder compliance requirements?) then (yes)
+      :Guide researcher through submission process;
+      :Assist with uploading research to repository;
+      :Confirm research is archived successfully;
+      :Provide researcher with repository link for sharing;
+    else (no)
+      :Identify compliance gaps;
+      :Advise researcher on how to meet requirements;
+      :Schedule follow-up session;
+      :Researcher updates research materials;
+      :Re-evaluate compliance;
+      :Guide researcher through submission process;
+      :Assist with uploading research to repository;
+      :Confirm research is archived successfully;
+      :Provide researcher with repository link for sharing;
+    endif
+    
+  else (no)
+    :Provide resources and documentation for future use;
+    :Explain how to submit future research;
+  endif
+  
+  :Send follow-up email with repository information;
+  :Offer ongoing support for future archiving needs;
+  
+else (no)
+  :Send informational materials via email;
+  :Log outreach attempt;
+  
+  if (Researcher responds later?) then (yes)
+    :Schedule consultation;
+    :Meet with researcher;
+    :Explain Cornell's repository system;
+  else (no)
+    :Archive outreach record;
+    :Mark for future follow-up;
+  endif
+endif
+
+:Update outreach records;
+stop
+@enduml
+```

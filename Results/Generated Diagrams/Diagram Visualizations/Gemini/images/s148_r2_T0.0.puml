@@ -1,0 +1,22 @@
+@startuml
+start
+:Initiate taxi booking request;
+:Provide destination and desired arrival time;
+:Calculate required pickup time;
+:Check taxi availability;
+if (Taxi available?) then (yes)
+  :Book taxi;
+  :Send confirmation;
+  :Schedule timely reminder;
+else (no)
+  :Suggest alternative time;
+  if (Accept alternative?) then (yes)
+    :Book taxi;
+    :Send confirmation;
+    :Schedule timely reminder;
+  else (no)
+    :Cancel booking;
+  endif
+endif
+stop
+@enduml

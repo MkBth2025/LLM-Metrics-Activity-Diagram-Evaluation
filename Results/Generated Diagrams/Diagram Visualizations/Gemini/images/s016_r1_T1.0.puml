@@ -1,0 +1,13 @@
+@startuml
+start
+:Define profile of similar organizations;
+:Research content management practices of identified organizations;
+if (Effective practices found?) then (yes)
+  :Document effective practices;
+  :Apply insights to make informed decisions for the site;
+else (no)
+  :Refine search criteria;
+  :Seek alternative organizations for comparison;
+endif
+stop
+@enduml

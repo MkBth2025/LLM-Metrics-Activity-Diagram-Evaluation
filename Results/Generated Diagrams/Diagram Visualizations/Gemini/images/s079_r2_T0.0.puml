@@ -1,0 +1,14 @@
+@startuml
+start
+:Access web interface;
+:Enter search criteria;
+:Submit search request;
+:Search archive database;
+if (Relevant data found?) then (yes)
+  :Display search results;
+  :Review relevant data;
+else (no)
+  :Display "No results found" message;
+endif
+stop
+@enduml

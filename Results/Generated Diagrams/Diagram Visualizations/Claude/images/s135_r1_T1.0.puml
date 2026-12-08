@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Moderator initiates invitation process;
+:Moderator opens team management panel;
+:Moderator enters estimator details;
+
+:Check current number of estimators in session;
+
+if (Current estimator count < 15?) then (yes)
+  :Calculate remaining slots (15 - current count);
+  if (Number of invitations <= remaining slots?) then (yes)
+    :Send invitations to estimators;
+    :System records invited estimators;
+    :Estimators receive invitation notifications;
+    if (Estimator accepts invitation?) then (yes)
+      :Estimator joins session;
+      :Update estimator count in session;
+      :Notify moderator of successful join;
+    else (no)
+      :Invitation declined or expired;
+      :Notify moderator of declined invitation;
+    endif
+    :Collaboration session continues;
+  else (no)
+    :Display error - exceeds maximum limit of 15;
+    :Prompt moderator to reduce number of invitations;
+    :Moderator adjusts invitation count;
+  endif
+else (no)
+  :Display error - team already at maximum capacity (15);
+  :Notify moderator no more estimators can be added;
+endif
+
+stop
+@enduml
+```

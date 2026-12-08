@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Monitor user progress toward milestones;
+:Evaluate current progress against expected progress;
+
+if (Progressing toward milestones?) then (yes)
+  :Continue tracking progress;
+else (no)
+  :Generate reminder;
+  :Send reminder to user;
+  :User reviews reminder;
+  :User adjusts efforts;
+endif
+
+stop
+@enduml

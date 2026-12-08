@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Initiate new metadata entry;
+if (Use pre-populated template?) then (yes)
+  :Browse available templates;
+  :Select desired template;
+  :Load template with common metadata;
+else (no)
+  :Start with blank fields;
+endif
+:Enter or modify specific information;
+:Review completed metadata;
+:Save entry;
+stop
+@enduml
+```

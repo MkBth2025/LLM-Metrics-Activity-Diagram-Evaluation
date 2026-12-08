@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access diet planning feature;
+:Input personal data\n(age, weight, height, gender);
+:Input health goals and\nactivity level;
+:Input dietary preferences\nand restrictions;
+:Submit data;
+if (Is data valid and complete?) then (yes)
+  :Analyze user data;
+  :Generate personalized diet plan;
+  :Deliver plan to user;
+  :Receive and review diet plan;
+  stop
+else (no)
+  :Display validation errors;
+  :Prompt for missing or corrected data;
+  stop
+endif
+@enduml
+```

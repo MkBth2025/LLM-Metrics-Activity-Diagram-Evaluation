@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Customer uses the app;
+if (Wants to give feedback?) then (yes)
+  :Open in-app feedback form;
+  :Enter rating and comments;
+  :Submit feedback;
+  :Store feedback in database;
+else (no)
+endif
+
+:Developer opens feedback dashboard;
+:View aggregated ratings and reports;
+:Review recent user comments;
+
+if (Actionable improvements identified?) then (yes)
+  :Analyze feedback details;
+  :Plan app changes;
+  :Implement improvements;
+  :Test and release update;
+else (no)
+  :Log feedback for future reference;
+endif
+
+stop
+@enduml
+```

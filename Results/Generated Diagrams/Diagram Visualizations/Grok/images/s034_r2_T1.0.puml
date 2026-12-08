@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Admin;
+:Search for Student;
+:Review Performance Data;
+if (Meets high-performance criteria?) then (yes)
+  :Grant exception to exceed credit limit;
+  :Set custom max credits;
+  :Update student profile;
+  :Notify student of reward;
+else (no)
+  :Enforce standard credit limit;
+  :Notify student;
+endif
+:Log the decision;
+stop
+@enduml
+```

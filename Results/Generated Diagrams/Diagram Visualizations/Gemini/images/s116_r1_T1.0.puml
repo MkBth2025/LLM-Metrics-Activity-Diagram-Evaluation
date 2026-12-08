@@ -1,0 +1,21 @@
+@startuml
+start
+:Anonymous User browses class catalog;
+:Anonymous User selects a specific class;
+:System loads dedicated class page;
+:System displays Title, Trainers, Location, Schedule, and Skill Level;
+if (Is class available?) then (yes)
+  :System displays Availability as Open;
+  :System provides Registration Link;
+else (no)
+  :System displays Availability as Full;
+  :System hides Registration Link;
+endif
+:Anonymous User evaluates class details;
+if (Is this the right class?) then (yes)
+  :Anonymous User clicks Registration Link;
+else (no)
+  :Anonymous User navigates back to catalog;
+endif
+stop
+@enduml

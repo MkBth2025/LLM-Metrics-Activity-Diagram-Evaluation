@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin logs in;
+:Admin selects user;
+:System retrieves late return count;
+if (Is count above threshold?) then (yes)
+  :Admin clicks "Block User";
+  :System blocks user;
+  :Admin receives confirmation;
+else (no)
+  :Admin takes no action;
+endif
+stop
+@enduml

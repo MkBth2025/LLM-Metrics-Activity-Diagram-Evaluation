@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Authenticate as IT Service Provider;
+:Access Data Export Module;
+:Select "Export All Data";
+
+:Choose target systems;
+:Select export format;
+
+if (Is data ready for export?) then (yes)
+  :Retrieve all university data;
+else (no)
+  :Gather data from all modules\n(students, courses, staff, etc.);
+  :Retrieve all university data;
+endif
+
+:Transform data to selected format;
+:Establish connection to target system(s);
+
+if (Connection successful?) then (yes)
+  :Transfer data to target system(s);
+  if (Transfer completed without errors?) then (yes)
+    :Log successful export;
+    :Notify administrator of completion;
+  else (no)
+    :Log transfer errors;
+    :Notify administrator of partial failure;
+  endif
+else (no)
+  :Log connection failure;
+  :Notify administrator of failure;
+endif
+
+stop
+@enduml
+```

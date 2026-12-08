@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Identify researchers with funded projects;
+:Prepare materials on Cornell repository system;
+:Contact researcher (email/meeting);
+:Explain repository for archiving/sharing;
+if (Funder requirements apply?) then (yes)
+  :Highlight compliance features\nand mandates;
+else (no)
+  :Describe general benefits;
+endif
+:Provide usage guidance\nand support offer;
+:Follow up on archiving progress;
+stop
+@enduml
+```

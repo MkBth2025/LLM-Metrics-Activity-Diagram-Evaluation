@@ -1,0 +1,19 @@
+@startuml
+start
+:View list of upcoming courses;
+if (Apply filters or sorting?) then (yes)
+  :Apply filter/sort criteria;
+  :Display filtered/sorted list;
+else (no)
+endif
+:Browse list of courses;
+:Select a course to view details;
+:View course detailed information;
+if (Is this course suitable?) then (yes)
+  :Choose course (ready to enroll);
+  stop
+else (no)
+  :Return to browsing;
+  -> "View list of upcoming courses";
+endif
+@enduml

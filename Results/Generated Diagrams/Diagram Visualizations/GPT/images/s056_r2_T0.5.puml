@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Customer uses the app;
+:Customer provides feedback on the app;
+
+if (Feedback submitted successfully?) then (yes)
+  :Store feedback;
+  :Notify developer of new feedback;
+  :Developer monitors feedback;
+  :Developer reviews user input;
+  if (Improvement needed?) then (yes)
+    :Plan app improvements;
+    :Implement changes to the app;
+    :Release updated app;
+  else (no)
+    :Keep current app version;
+  endif
+else (no)
+  :Prompt customer to retry feedback submission;
+endif
+
+stop
+@enduml

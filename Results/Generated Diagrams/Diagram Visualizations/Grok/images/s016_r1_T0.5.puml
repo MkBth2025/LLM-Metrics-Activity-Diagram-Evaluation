@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Log in as Site Administrator;
+:Access organization comparison tools;
+:Define criteria for similar organizations;
+:Search and select similar organizations;
+
+if (Data available?) then (yes)
+  :Retrieve content management practices;
+  :Analyze approaches and metrics;
+  :Compare with current practices;
+  :Identify effective practices;
+else (no)
+  :Request additional data sources;
+  :Consult external benchmarks;
+endif
+
+:Document insights;
+:Make informed decisions on practices;
+stop
+@enduml
+```

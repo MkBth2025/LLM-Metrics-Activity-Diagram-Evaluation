@@ -1,0 +1,26 @@
+@startuml
+start
+:Admin requests access to all courses and instructors;
+fork
+    :Retrieve all courses;
+    :Display courses;
+fork again
+    :Retrieve all instructors;
+    :Display instructors;
+end fork
+:Admin reviews academic data;
+repeat
+    :Admin chooses management action;
+    if (Action type?) then (courses)
+        :Edit course information;
+    elseif (instructors) then
+        :Edit instructor information;
+    else (exit)
+        break
+    endif
+    :Update database;
+    :Refresh data display;
+repeat while (Manage more?) is (yes)
+-> :Admin chooses management action;
+stop
+@enduml

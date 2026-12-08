@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Navigate to book catalog;
+:Select a category;
+:Retrieve books for the selected category;
+if (Books found?) then (yes)
+  :Display list of books in category;
+  :User views the books;
+else (no)
+  :Display "No books available" message;
+endif
+stop
+@enduml
+```

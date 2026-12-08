@@ -1,0 +1,27 @@
+@startuml
+start
+:Retrieve item from repository;
+
+if (Financial responsibility already assigned?) then (yes)
+  :Display current financial responsibility
+  and contact details;
+  :Ask user to update?;
+  if (User wants to update?) then (yes)
+    :Enter new financial responsibility
+    and contact details;
+    while (Contact details are incomplete?) is (yes)
+      :Prompt for missing contact details;
+    endwhile (no)
+  else (no)
+  endif
+else (no)
+  :Enter new financial responsibility
+  and contact details;
+  while (Contact details are incomplete?) is (yes)
+    :Prompt for missing contact details;
+  endwhile (no)
+endif
+
+:Save the updated financial responsibility record;
+stop
+@enduml

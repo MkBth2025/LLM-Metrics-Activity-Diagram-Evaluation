@@ -1,0 +1,17 @@
+@startuml
+title Rate Instructor's Answer
+
+start
+:View Instructor's Answer;
+:Select Rating (1-5 stars);
+if (Rating selected?) then (yes)
+  :Optionally provide additional comments;
+  :Submit Feedback;
+  :System saves rating and feedback;
+  :Display confirmation;
+  stop
+else (no)
+  :Display error: "Please select a rating";
+  :Select Rating (1-5 stars);
+endif
+@enduml

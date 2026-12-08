@@ -1,0 +1,18 @@
+@startuml
+start
+:Access web archive search;
+repeat
+  :Enter search keywords;
+  :Submit search query;
+  :Archive search execution;
+  if (Relevant data found?) then (yes)
+    :Display search results;
+    :User views data;
+    stop
+  else (no)
+    :Display "No results" message;
+  endif
+repeat while (User wants to refine search?) is (yes)
+-> no;
+stop
+@enduml

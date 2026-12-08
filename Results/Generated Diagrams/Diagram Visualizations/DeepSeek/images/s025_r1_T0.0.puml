@@ -1,0 +1,12 @@
+@startuml
+start
+:Submit help-wanted advertisement;
+:Admin reviews advertisement;
+if (Approve?) then (yes)
+  :Publish advertisement;
+else (no)
+  :Reject advertisement;
+  :Notify submitter of rejection;
+endif
+stop
+@enduml

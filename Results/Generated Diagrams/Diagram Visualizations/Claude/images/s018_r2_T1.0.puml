@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:User sets milestone with target date;
+:System tracks user progress;
+
+repeat
+  :System checks progress toward milestone;
+  
+  if (Is user progressing adequately?) then (yes)
+    :No reminder needed;
+    :Continue monitoring;
+  else (no)
+    :System detects lack of progress;
+    :System generates reminder notification;
+    :User receives reminder;
+    
+    if (Does user acknowledge reminder?) then (yes)
+      :User reviews milestone details;
+      
+      if (Does user adjust efforts?) then (yes)
+        :User updates activities and pace;
+        :System records new progress data;
+      else (no)
+        :System schedules follow-up reminder;
+      endif
+      
+    else (no)
+      :System schedules follow-up reminder;
+    endif
+  endif
+
+repeat while (Is milestone completed or deadline passed?) is (no)
+->yes;
+
+if (Was milestone achieved?) then (yes)
+  :System notifies user of milestone completion;
+  :User celebrates achievement;
+else (no)
+  :System notifies user of missed milestone;
+  :User reviews and resets milestone;
+endif
+
+stop
+@enduml
+```

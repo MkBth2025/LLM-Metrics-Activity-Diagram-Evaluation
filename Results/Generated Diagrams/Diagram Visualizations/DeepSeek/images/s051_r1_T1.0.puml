@@ -1,0 +1,11 @@
+@startuml
+start
+:User requests to view weekly workout plan;
+if (Plan available?) then (yes)
+  :Load and display weekly plan;
+else (no)
+  :Inform user that no plan exists;
+  :Offer option to create a new plan;
+endif
+stop
+@enduml

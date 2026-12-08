@@ -1,0 +1,16 @@
+@startuml
+start
+:User navigates to web search;
+:Enter search criteria;
+:System queries archive;
+if (Results found?) then (yes)
+  :Display search results;
+  :User selects a data item;
+  :Display detailed information;
+  stop
+else (no)
+  :Display "No results found" message;
+  :User refines search criteria;
+  -> Enter search criteria;
+endif
+@enduml

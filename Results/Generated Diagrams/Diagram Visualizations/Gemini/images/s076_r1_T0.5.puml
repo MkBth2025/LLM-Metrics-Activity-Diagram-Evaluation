@@ -1,0 +1,19 @@
+@startuml
+start
+:Log in as Repository Manager;
+:Navigate to System Settings;
+:Select "Schedule System-Wide Message";
+:Enter event notification content (e.g., downtime);
+:Specify display start time;
+:Specify display end time;
+:Submit scheduled message;
+if (Are time period and content valid?) then (yes)
+  :Save message to database;
+  :Schedule display job for specified period;
+  :Display success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to correct inputs;
+endif
+stop
+@enduml

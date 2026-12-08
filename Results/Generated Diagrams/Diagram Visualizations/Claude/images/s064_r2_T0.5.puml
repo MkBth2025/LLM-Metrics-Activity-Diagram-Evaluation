@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Developer starts game session;
+:Player receives task assignment;
+:Player attempts to complete task;
+
+if (Task completed successfully?) then (yes)
+  :System verifies task completion;
+  if (Verification successful?) then (yes)
+    :System checks unlockable items for task;
+    if (Unlockable items available?) then (yes)
+      :System unlocks in-game items;
+      :Player receives unlock notification;
+      :Display unlocked items to player;
+      if (Player wants to view unlocked items?) then (yes)
+        :Open inventory/items screen;
+        :Player views newly unlocked items;
+      else (no)
+        :Continue gameplay;
+      endif
+      :Update player progression record;
+      :Award progression rewards;
+    else (no)
+      :Notify player no new items to unlock;
+      :Update task completion record;
+    endif
+  else (no)
+    :Log verification error;
+    :Notify player of verification failure;
+    :Prompt player to retry task;
+  endif
+else (no)
+  :Task remains incomplete;
+  if (Player wants to retry?) then (yes)
+    :Player reattempts task;
+  else (no)
+    :Player exits task;
+    :Save current progress;
+  endif
+endif
+
+:Return to main game loop;
+
+stop
+@enduml
+```

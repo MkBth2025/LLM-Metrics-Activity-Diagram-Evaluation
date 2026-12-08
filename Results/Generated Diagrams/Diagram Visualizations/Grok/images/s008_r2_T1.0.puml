@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Open fitness application;
+:Navigate to Weight Tracking;
+:Select "View Changes Over Time";
+if (Weight history exists?) then (yes)
+  :Retrieve user's weight logs;
+  :Calculate changes and trends;
+  :Generate visualization (chart);
+  :Display weight changes over time;
+  :User reviews progress;
+else (no)
+  :Show "No data yet - log weights to track progress";
+endif
+stop
+@enduml
+```

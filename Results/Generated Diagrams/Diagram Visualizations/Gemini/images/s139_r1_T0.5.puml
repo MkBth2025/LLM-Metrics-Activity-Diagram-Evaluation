@@ -1,0 +1,13 @@
+@startuml
+start
+while (Continuous monitoring active?) is (yes)
+  :Monitor redundant copies for changes;
+  if (Issue detected?) then (yes)
+    :Log and alert issue;
+    :Restore original data;
+  else (no)
+    :Wait for next check cycle;
+  endif
+endwhile (no)
+stop
+@enduml

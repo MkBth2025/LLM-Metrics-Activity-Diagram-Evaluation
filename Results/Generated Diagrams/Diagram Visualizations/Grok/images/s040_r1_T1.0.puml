@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Launch UI SME Interface;
+:Navigate to Schedule Designer;
+:Add UI improvement tasks;
+:Assign durations and dependencies;
+:Generate projected schedule;
+if (Is timeline acceptable?) then (yes)
+  :Review and analyze expected timeline;
+  :Save the schedule;
+else (no)
+  :Revise tasks, durations or dependencies;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:User initiates "Add Dataset";
+:System creates a new dataset
+with status "hidden";
+:User works on dataset
+(e.g., adds metadata, uploads data);
+if (Is the dataset ready for public discovery?) then (yes)
+  :System changes dataset status to "public";
+  :Dataset is now publicly discoverable;
+else (no)
+  :Dataset remains in hidden state;
+endif
+stop
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Initialize continuous monitoring of redundant copies;
+
+repeat
+  :Monitor redundant copies for changes;
+  if (Issues detected?) then (yes)
+    :Detect and assess issues;
+    if (Restoration needed?) then (yes)
+      :Restore original data;
+      :Verify integrity;
+    endif
+  else (no)
+    :Log normal status;
+  endif
+repeat while (Monitoring continues?) is (yes)
+
+stop
+@enduml
+```

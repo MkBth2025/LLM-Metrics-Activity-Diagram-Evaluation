@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:Login screen is displayed;
+:User enters PIN;
+
+if (PIN is correct?) then (yes)
+  :Authenticate user;
+  :Retrieve account data;
+  if (Data retrieval successful?) then (yes)
+    :Calculate total balance;
+    :Display total balance on login screen;
+    :User views total balance;
+  else (no)
+    :Display error message - Unable to retrieve data;
+  endif
+else (no)
+  :Increment failed attempt counter;
+  if (Max attempts reached?) then (yes)
+    :Lock account temporarily;
+    :Display account locked message;
+  else (no)
+    :Display incorrect PIN message;
+    :Prompt user to re-enter PIN;
+  endif
+endif
+
+stop
+@enduml
+```

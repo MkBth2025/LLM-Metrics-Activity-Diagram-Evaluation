@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Admin logs into system;
+:Navigate to reports section;
+:Select "Identify Top Performers";
+:Choose course or "All Courses";
+:Retrieve enrolled students and grades;
+if (Data available?) then (yes)
+  :Calculate performance scores;
+  :Rank students by score;
+  :Identify top performers\n(e.g. top 10% or top 5);
+  :Generate achievement report;
+  :Present report to instructors;
+else (no)
+  :Display "No students enrolled";
+endif
+:Log report generation;
+stop
+@enduml
+```

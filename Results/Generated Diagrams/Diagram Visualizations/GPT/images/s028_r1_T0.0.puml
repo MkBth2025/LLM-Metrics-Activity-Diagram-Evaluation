@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Admin opens teacher performance ranking view;
+:System retrieves teachers and student ratings data;
+
+if (Ratings data available?) then (yes)
+  :Calculate average rating for each teacher;
+  :Rank teachers by rating;
+  :Display ranked list of teachers to admin;
+else (no)
+  :Display message "No rating data available";
+endif
+
+stop
+@enduml

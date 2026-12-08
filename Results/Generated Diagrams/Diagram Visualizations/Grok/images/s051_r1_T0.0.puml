@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Open fitness application;
+:Navigate to Weekly Workout Plan;
+if (User authenticated?) then (yes)
+  :Retrieve user's weekly workout plan;
+  if (Plan available?) then (yes)
+    :Display weekly schedule;
+    :User views plan to track routine;
+  else (no)
+    :Show "No plan available" message;
+  endif
+else (no)
+  :Redirect to login;
+endif
+stop
+@enduml
+```

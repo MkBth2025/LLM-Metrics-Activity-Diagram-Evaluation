@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open profile;
+:Navigate to "Request New Book";
+:Enter book request details;
+:Submit request;
+
+if (Are request details valid?) then (yes)
+  :Create book request;
+  :Notify user that request was submitted successfully;
+else (no)
+  :Show validation errors;
+  :Prompt user to correct request details;
+endif
+
+stop
+@enduml

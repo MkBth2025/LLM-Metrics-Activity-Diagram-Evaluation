@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Teacher accesses student assignment tracking system;
+:System retrieves all student assignment records;
+:Teacher sets threshold for excessive missing assignments;
+
+:System analyzes assignment completion data;
+
+partition "For Each Student" {
+  :Retrieve student missing assignment count;
+  
+  if (Missing assignments exceed threshold?) then (yes)
+    :Flag student as having excessive missing assignments;
+    :Add student to intervention list;
+    :Generate notification for flagged student;
+  else (no)
+    :Mark student as meeting assignment standards;
+  endif
+}
+
+if (Flagged students exist in intervention list?) then (yes)
+  :Generate report of students with excessive missing assignments;
+  :Review flagged students and their missing assignments;
+  
+  if (Immediate action required?) then (yes)
+    :Contact students and/or parents/guardians;
+    :Schedule meeting or intervention session;
+    :Document intervention plan for each student;
+  else (no)
+    :Monitor students in next assessment period;
+  endif
+  
+  :Update student academic records with intervention notes;
+  :Send summary report to academic department;
+else (no)
+  :Log that all students meet assignment standards;
+  :No further action required;
+endif
+
+:Save and archive generated reports;
+
+stop
+@enduml
+```

@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+:Apply policy to object/component;
+:Record expiration date;
+:Schedule periodic monitoring;
+
+repeat
+  :Check policies for upcoming expirations;
+  if (Policy due to expire soon?) then (yes)
+    :Generate expiration alert;
+    :Notify DAMS manager with details;
+    :Manager reviews policy and object/component;
+    if (Action required?) then (yes)
+      :Perform appropriate action\n(renew/update/remove policy);
+    else (no)
+      :Acknowledge notification;
+    endif
+    break
+  else (no)
+    :Wait for next monitoring cycle;
+  endif
+repeat while (Monitoring active?) is (yes)
+
+stop
+@enduml
+```

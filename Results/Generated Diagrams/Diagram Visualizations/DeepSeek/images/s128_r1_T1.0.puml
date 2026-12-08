@@ -1,0 +1,56 @@
+@startuml
+start
+
+:User views course progress;
+
+if (Course progress available?) then (No)
+  :Display "No progress to share" message;
+  stop
+else (Yes)
+  :Display course progress summary;
+endif
+
+:User clicks "Share Progress" button;
+
+if (Select sharing method) then (Social Media)
+  :System presents social media options;
+  if (Choose platform) then (Twitter)
+    :Generate Twitter share card
+    with progress stats;
+  elseif (LinkedIn)
+    :Generate LinkedIn post
+    with achievement badge;
+  elseif (Facebook)
+    :Generate Facebook post
+    with progress highlight;
+  else (Other)
+    :Generate generic social post;
+  endif
+elseif (Copy Link)
+  :Generate unique shareable link;
+  :Copy link to clipboard;
+elseif (Email)
+  :Open email composer
+  with pre-filled progress summary;
+else (Download)
+  :Generate progress certificate/image;
+  :Download to device;
+endif
+
+:User confirms sharing action;
+
+if (Share successful?) then (Yes)
+  :Display success confirmation;
+  :Track share event for motivation metrics;
+  stop
+else (No)
+  :Display error message;
+  :Offer retry option;
+  if (User wants to retry?) then (Yes)
+    :Return to sharing method selection;
+  else (No)
+    stop
+  endif
+endif
+
+@enduml

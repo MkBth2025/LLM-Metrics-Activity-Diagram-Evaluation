@@ -1,0 +1,12 @@
+@startuml
+start
+:Review statute and repository object;
+if (Does statute apply to a specific component?) then (yes)
+  :Select the specific component;
+  :Indicate statute applies to the component;
+else (no)
+  :Indicate statute applies to the object as a whole;
+endif
+:Save statute indication;
+stop
+@enduml

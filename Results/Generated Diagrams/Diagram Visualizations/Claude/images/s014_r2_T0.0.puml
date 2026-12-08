@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates data assessment;
+:Identify the dataset to be evaluated;
+:Analyze data generation process;
+:Evaluate reproduction complexity;
+
+if (Can data be reproduced?) then (yes)
+  :Assess reproduction cost and time;
+  if (Is reproduction efficient?) then (yes)
+    :Mark data as efficiently reproducible;
+    :Consider not storing or storing temporarily;
+    if (Is storage still beneficial?) then (yes)
+      :Store data with lower priority;
+      :Apply cost-effective storage solution;
+    else (no)
+      :Do not store data permanently;
+      :Document reproduction process;
+    endif
+  else (no)
+    :Mark data as not efficiently reproducible;
+    :Prioritize permanent storage;
+    :Apply appropriate storage strategy;
+  endif
+else (no)
+  :Mark data as irreproducible;
+  :Assign highest storage priority;
+  :Apply secure and redundant storage;
+endif
+
+:Document storage decision;
+:Update data management policy;
+
+stop
+@enduml
+```

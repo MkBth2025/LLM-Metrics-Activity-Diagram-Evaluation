@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Repository manager identifies an item;
+:Record financial responsibility for the item;
+
+if (Responsible party already exists?) then (yes)
+  :Select existing responsible party;
+else (no)
+  :Create responsible party record;
+  :Enter responsible party details;
+endif
+
+:Enter contact details;
+:Link responsible party and contact details to the item;
+:Validate completeness of financial responsibility information;
+
+if (Information complete and valid?) then (yes)
+  :Save financial responsibility record;
+  :Accountability for the item is clearly defined;
+else (no)
+  :Prompt to correct or complete missing information;
+  :Update financial responsibility and contact details;
+  :Save financial responsibility record;
+endif
+
+stop
+@enduml

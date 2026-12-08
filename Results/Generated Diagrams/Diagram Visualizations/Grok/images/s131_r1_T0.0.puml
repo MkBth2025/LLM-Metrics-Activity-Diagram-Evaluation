@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Choose operation (Create/Update/Delete);
+
+if (Operation) then (Create)
+  :Enter archival description details;
+  if (Valid?) then (yes)
+    :Save to repository;
+  else (no)
+    :Show validation error;
+    stop
+  endif
+elseif (Operation) then (Update)
+  :Select existing description;
+  :Modify details;
+  if (Valid?) then (yes)
+    :Save updates;
+  else (no)
+    :Show validation error;
+    stop
+  endif
+else (Delete)
+  :Select description;
+  :Confirm deletion;
+  if (Confirmed?) then (yes)
+    :Delete from repository;
+  else (no)
+    :Cancel;
+    stop
+  endif
+endif
+
+:Notify success;
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:Select Master File(s);
+:Specify Checksum Method;
+:Compute Checksum;
+if (Computation successful?) then (yes)
+  :Record checksum and method in DAMS;
+  stop
+else (no)
+  :Log error;
+  stop
+endif
+@enduml

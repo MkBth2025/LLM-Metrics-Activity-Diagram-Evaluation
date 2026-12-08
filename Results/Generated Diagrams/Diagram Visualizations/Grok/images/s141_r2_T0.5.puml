@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Access Admin View\n(as Training Coordinator);
+:Select Training Event/Session;
+:Load Attendee List\nwith Registration Data;
+:Display Status Overview\n(Registered, Attended, Refunded, No-Show);
+
+if (Event completed?) then (yes)
+  :Review Attendance;
+  if (Refund requested?) then (yes)
+    :Process Refund;
+    :Update Status to Refunded;
+  else (no)
+    :Mark No-Shows;
+    :Update Status to Attended/No-Show;
+  endif
+else (no)
+  :Monitor Pending Registrations;
+endif
+
+:Generate Monitoring Report;
+stop
+@enduml
+```

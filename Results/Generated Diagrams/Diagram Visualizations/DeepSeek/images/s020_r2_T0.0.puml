@@ -1,0 +1,22 @@
+@startuml
+start
+:Select class or course;
+:Retrieve list of students
+and their assignment statuses;
+:Initialize list "excessiveMissingStudents";
+repeat
+  :Count missing assignments
+  for current student;
+  if (Missing count > threshold?) then (yes)
+    :Add student to
+    "excessiveMissingStudents";
+  else (no)
+  endif
+repeat while (More students to check?) is (yes)
+->no;
+:Display list of students
+with excessive missing assignments;
+:Optionally notify teacher
+or generate report;
+stop
+@enduml

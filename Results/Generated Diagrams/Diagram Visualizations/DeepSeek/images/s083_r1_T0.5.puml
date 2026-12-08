@@ -1,0 +1,21 @@
+@startuml
+start
+:Processing session is running;
+:User opens file browser;
+:User selects multiple files;
+:User invokes move command;
+:System displays destination prompt;
+:User selects destination folder;
+if (Destination is valid?) then (true)
+  :System initiates file move;
+  if (Move successful?) then (true)
+    :Files are moved and rearranged;
+    :File browser reflects changes;
+  else (false)
+    :Display move failure error;
+  endif
+else (false)
+  :Display invalid destination error;
+endif
+stop
+@enduml

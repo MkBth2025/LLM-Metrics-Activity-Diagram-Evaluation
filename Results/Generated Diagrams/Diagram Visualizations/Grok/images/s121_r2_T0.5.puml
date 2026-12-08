@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Pipeline Designer submits\npipeline creation request;
+:Validate dataset schemas\nand configurations;
+if (Datasets compatible?) then (yes)
+  :Create pipeline;
+  :Pipeline created successfully;
+else (no)
+  :Generate meaningful error message;
+  :Include specific details on\nschema mismatches or\nconfiguration issues;
+  :Display error to Pipeline Designer;
+  :Pipeline Designer reviews error\nand fixes issues;
+endif
+stop
+@enduml
+```

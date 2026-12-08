@@ -1,0 +1,21 @@
+@startuml
+start
+:Key moment occurs
+(e.g., checkpoint reached, boss defeated, level complete);
+if (Autosave enabled?) then (yes)
+  :Display saving indicator;
+  :Create save data;
+  :Write data to storage;
+  if (Save successful?) then (yes)
+    :Hide saving indicator;
+    :Notify player (optional);
+  else (no)
+    :Display save error;
+    :Hide saving indicator;
+  endif
+else (no)
+  :No autosave;
+endif
+:Continue gameplay;
+stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:Log in as Camp Administrator;
+:Navigate to Schedule Dashboard;
+:Select Scheduled Task or Event;
+:Modify Task/Event Details;
+:Submit Modifications;
+if (Are modifications valid?) then (yes)
+  if (Is there a scheduling conflict?) then (yes)
+    :Display schedule conflict warning;
+    :Prompt to select alternative time or resource;
+  else (no)
+    :Update schedule in database;
+    :Notify affected staff and campers;
+    :Display success confirmation;
+  endif
+else (no)
+  :Display invalid data error message;
+endif
+stop
+@enduml

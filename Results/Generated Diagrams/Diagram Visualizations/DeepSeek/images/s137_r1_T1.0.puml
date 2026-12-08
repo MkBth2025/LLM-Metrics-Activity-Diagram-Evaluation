@@ -1,0 +1,18 @@
+@startuml
+start
+:Retrieve list of all courses;
+repeat
+  :Select next course;
+  if (Course has enrolled students?) then (yes)
+    :Calculate performance metric for each student\n(e.g., final grade, average score);
+    :Sort students by metric descending;
+    :Identify top-performing students\n(e.g., top 10% or highest achievers);
+    :Add to results list for this course;
+  else (no)
+  endif
+repeat while (More courses remain?) is (yes)
+-> [out]
+:Compile list of top-performing students per course;
+:Provide list to instructors for recognition;
+stop
+@enduml

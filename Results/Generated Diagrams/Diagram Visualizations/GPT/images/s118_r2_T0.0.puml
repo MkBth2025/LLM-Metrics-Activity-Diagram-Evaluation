@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Identify source data inputs;
+:Collect FABS data;
+:Collect FPDS data;
+
+:Generate D Files from source data;
+
+:Validate D Files against business rules;
+if (Validation errors found?) then (yes)
+  :Analyze validation errors;
+  :Trace errors to FABS or FPDS source data;
+  :Correct source data or D File generation logic;
+  :Regenerate D Files;
+  :Revalidate D Files;
+  if (Errors resolved?) then (yes)
+    :Confirm data accuracy and consistency;
+  else (no)
+    :Escalate unresolved issues for further review;
+  endif
+else (no)
+  :Confirm data accuracy and consistency;
+endif
+
+:Document generation and validation process;
+stop
+@enduml

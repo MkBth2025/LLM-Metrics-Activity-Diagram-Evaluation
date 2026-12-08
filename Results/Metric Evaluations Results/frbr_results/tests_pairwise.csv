@@ -1,0 +1,166 @@
+family,metric,context,comparison,n_stories,mean_a,mean_b,mean_diff,median_diff,rank_biserial,p,p_holm
+models_pooled_over_temperature,any_defect,all,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,any_defect,all,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0026997960632601866,0.026997960632601865
+models_pooled_over_temperature,any_defect,all,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,any_defect,all,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,any_defect,all,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0026997960632601866,0.026997960632601865
+models_pooled_over_temperature,any_defect,all,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,any_defect,all,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,any_defect,all,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0026997960632601866,0.026997960632601865
+models_pooled_over_temperature,any_defect,all,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0026997960632601866,0.026997960632601865
+models_pooled_over_temperature,any_defect,all,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.0,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.0,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.0,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.0,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.5,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.5,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 0.5,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.5,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 0.5,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 1.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 1.0,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,any_defect,T 1.0,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 1.0,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,any_defect,T 1.0,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,GPT,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,GPT,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,GPT,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Claude,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Claude,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Claude,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,DeepSeek,T 0.0 vs T 0.5,150,0.01,0.01,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,DeepSeek,T 0.0 vs T 1.0,150,0.01,0.01,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,DeepSeek,T 0.5 vs T 1.0,150,0.01,0.01,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Gemini,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Gemini,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Gemini,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Grok,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Grok,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,any_defect,Grok,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,GPT vs DeepSeek,150,0.0,0.008888888888888889,-0.008888888888888889,0.0,-1.0,0.0046777349810472576,0.046777349810472574
+models_pooled_over_temperature,fr_defect,all,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,Claude vs DeepSeek,150,0.0,0.008888888888888889,-0.008888888888888889,0.0,-1.0,0.0046777349810472576,0.046777349810472574
+models_pooled_over_temperature,fr_defect,all,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,fr_defect,all,DeepSeek vs Gemini,150,0.008888888888888889,0.0,0.008888888888888889,0.0,1.0,0.0046777349810472576,0.046777349810472574
+models_pooled_over_temperature,fr_defect,all,DeepSeek vs Grok,150,0.008888888888888889,0.0,0.008888888888888889,0.0,1.0,0.0046777349810472576,0.046777349810472574
+models_pooled_over_temperature,fr_defect,all,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,GPT vs DeepSeek,150,0.0,0.006666666666666667,-0.006666666666666667,0.0,-1.0,0.15729920705028502,1.0
+models_within_temperature,fr_defect,T 0.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,Claude vs DeepSeek,150,0.0,0.006666666666666667,-0.006666666666666667,0.0,-1.0,0.15729920705028502,1.0
+models_within_temperature,fr_defect,T 0.0,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.0,DeepSeek vs Gemini,150,0.006666666666666667,0.0,0.006666666666666667,0.0,1.0,0.15729920705028502,1.0
+models_within_temperature,fr_defect,T 0.0,DeepSeek vs Grok,150,0.006666666666666667,0.0,0.006666666666666667,0.0,1.0,0.15729920705028502,1.0
+models_within_temperature,fr_defect,T 0.0,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 0.5,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 0.5,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 0.5,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 0.5,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 0.5,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,GPT vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 1.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,Claude vs DeepSeek,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 1.0,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,fr_defect,T 1.0,DeepSeek vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 1.0,DeepSeek vs Grok,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,fr_defect,T 1.0,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,GPT,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,GPT,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,GPT,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Claude,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Claude,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Claude,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,DeepSeek,T 0.0 vs T 0.5,150,0.006666666666666667,0.01,-0.0033333333333333335,0.0,-0.2,0.6547208460185769,1.0
+temperatures_within_model,fr_defect,DeepSeek,T 0.0 vs T 1.0,150,0.006666666666666667,0.01,-0.0033333333333333335,0.0,-0.2,0.6547208460185769,1.0
+temperatures_within_model,fr_defect,DeepSeek,T 0.5 vs T 1.0,150,0.01,0.01,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Gemini,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Gemini,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Gemini,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Grok,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Grok,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,fr_defect,Grok,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,implicit_end,all,GPT vs Claude,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.0832645166635504,0.49958709998130246
+models_pooled_over_temperature,implicit_end,all,GPT vs DeepSeek,150,0.0,0.12822222222222224,-0.12822222222222224,0.0,-1.0,1.0099177248026204e-14,1.0099177248026204e-13
+models_pooled_over_temperature,implicit_end,all,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,implicit_end,all,GPT vs Grok,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.0832645166635504,0.49958709998130246
+models_pooled_over_temperature,implicit_end,all,Claude vs DeepSeek,150,0.0033333333333333335,0.12822222222222224,-0.1248888888888889,0.0,-1.0,4.2619479601265634e-14,3.4095583681012507e-13
+models_pooled_over_temperature,implicit_end,all,Claude vs Gemini,150,0.0033333333333333335,0.0,0.0033333333333333335,0.0,1.0,0.0832645166635504,0.49958709998130246
+models_pooled_over_temperature,implicit_end,all,Claude vs Grok,150,0.0033333333333333335,0.0033333333333333335,0.0,0.0,0.0,1.0,1.0
+models_pooled_over_temperature,implicit_end,all,DeepSeek vs Gemini,150,0.12822222222222224,0.0,0.12822222222222224,0.0,1.0,1.0099177248026204e-14,1.0099177248026204e-13
+models_pooled_over_temperature,implicit_end,all,DeepSeek vs Grok,150,0.12822222222222224,0.0033333333333333335,0.1248888888888889,0.0,0.9682539682539683,1.1092734874006081e-13,7.764914411804256e-13
+models_pooled_over_temperature,implicit_end,all,Gemini vs Grok,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.0832645166635504,0.49958709998130246
+models_within_temperature,implicit_end,T 0.0,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.0,GPT vs DeepSeek,150,0.0,0.12666666666666668,-0.12666666666666668,0.0,-1.0,4.483265091525197e-08,1.1656489237965513e-06
+models_within_temperature,implicit_end,T 0.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.0,GPT vs Grok,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.31731050786291415,1.0
+models_within_temperature,implicit_end,T 0.0,Claude vs DeepSeek,150,0.0,0.12666666666666668,-0.12666666666666668,0.0,-1.0,4.483265091525197e-08,1.1656489237965513e-06
+models_within_temperature,implicit_end,T 0.0,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.0,Claude vs Grok,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.31731050786291415,1.0
+models_within_temperature,implicit_end,T 0.0,DeepSeek vs Gemini,150,0.12666666666666668,0.0,0.12666666666666668,0.0,1.0,4.483265091525197e-08,1.1656489237965513e-06
+models_within_temperature,implicit_end,T 0.0,DeepSeek vs Grok,150,0.12666666666666668,0.0033333333333333335,0.12333333333333334,0.0,0.9516129032258065,1.8618919902127983e-07,3.909973179446877e-06
+models_within_temperature,implicit_end,T 0.0,Gemini vs Grok,150,0.0,0.0033333333333333335,-0.0033333333333333335,0.0,-1.0,0.31731050786291415,1.0
+models_within_temperature,implicit_end,T 0.5,GPT vs Claude,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.5,GPT vs DeepSeek,150,0.0,0.13,-0.13,0.0,-1.0,1.6042331039545274e-08,4.812699311863582e-07
+models_within_temperature,implicit_end,T 0.5,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.5,GPT vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.5,Claude vs DeepSeek,150,0.0,0.13,-0.13,0.0,-1.0,1.6042331039545274e-08,4.812699311863582e-07
+models_within_temperature,implicit_end,T 0.5,Claude vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.5,Claude vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 0.5,DeepSeek vs Gemini,150,0.13,0.0,0.13,0.0,1.0,1.6042331039545274e-08,4.812699311863582e-07
+models_within_temperature,implicit_end,T 0.5,DeepSeek vs Grok,150,0.13,0.0,0.13,0.0,1.0,1.6042331039545274e-08,4.812699311863582e-07
+models_within_temperature,implicit_end,T 0.5,Gemini vs Grok,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 1.0,GPT vs Claude,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+models_within_temperature,implicit_end,T 1.0,GPT vs DeepSeek,150,0.0,0.12666666666666668,-0.12666666666666668,0.0,-1.0,4.483265091525197e-08,1.1656489237965513e-06
+models_within_temperature,implicit_end,T 1.0,GPT vs Gemini,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+models_within_temperature,implicit_end,T 1.0,GPT vs Grok,150,0.0,0.006666666666666667,-0.006666666666666667,0.0,-1.0,0.15729920705028502,1.0
+models_within_temperature,implicit_end,T 1.0,Claude vs DeepSeek,150,0.01,0.12666666666666668,-0.11666666666666667,0.0,-0.8609625668449198,2.304539430740154e-06,4.378624918406293e-05
+models_within_temperature,implicit_end,T 1.0,Claude vs Gemini,150,0.01,0.0,0.01,0.0,1.0,0.0832645166635504,1.0
+models_within_temperature,implicit_end,T 1.0,Claude vs Grok,150,0.01,0.006666666666666667,0.0033333333333333335,0.0,0.2,0.6547208460185769,1.0
+models_within_temperature,implicit_end,T 1.0,DeepSeek vs Gemini,150,0.12666666666666668,0.0,0.12666666666666668,0.0,1.0,4.483265091525197e-08,1.1656489237965513e-06
+models_within_temperature,implicit_end,T 1.0,DeepSeek vs Grok,150,0.12666666666666668,0.006666666666666667,0.12,0.0,0.9053030303030303,6.898656063119542e-07,1.3797312126239084e-05
+models_within_temperature,implicit_end,T 1.0,Gemini vs Grok,150,0.0,0.006666666666666667,-0.006666666666666667,0.0,-1.0,0.15729920705028502,1.0
+temperatures_within_model,implicit_end,GPT,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,GPT,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,GPT,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,Claude,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,Claude,T 0.0 vs T 1.0,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+temperatures_within_model,implicit_end,Claude,T 0.5 vs T 1.0,150,0.0,0.01,-0.01,0.0,-1.0,0.0832645166635504,1.0
+temperatures_within_model,implicit_end,DeepSeek,T 0.0 vs T 0.5,150,0.12666666666666668,0.13,-0.0033333333333333335,0.0,-0.008130081300813009,0.6889137920151769,1.0
+temperatures_within_model,implicit_end,DeepSeek,T 0.0 vs T 1.0,150,0.12666666666666668,0.12666666666666668,0.0,0.0,-0.010510510510510511,0.7813615618858635,1.0
+temperatures_within_model,implicit_end,DeepSeek,T 0.5 vs T 1.0,150,0.13,0.12666666666666668,0.0033333333333333335,0.0,0.019027484143763214,0.8827688598521939,1.0
+temperatures_within_model,implicit_end,Gemini,T 0.0 vs T 0.5,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,Gemini,T 0.0 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,Gemini,T 0.5 vs T 1.0,150,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+temperatures_within_model,implicit_end,Grok,T 0.0 vs T 0.5,150,0.0033333333333333335,0.0,0.0033333333333333335,0.0,1.0,0.31731050786291415,1.0
+temperatures_within_model,implicit_end,Grok,T 0.0 vs T 1.0,150,0.0033333333333333335,0.006666666666666667,-0.0033333333333333335,0.0,-0.3333333333333333,0.5637028616507731,1.0
+temperatures_within_model,implicit_end,Grok,T 0.5 vs T 1.0,150,0.0,0.006666666666666667,-0.006666666666666667,0.0,-1.0,0.15729920705028502,1.0

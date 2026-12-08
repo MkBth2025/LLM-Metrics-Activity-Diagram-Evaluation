@@ -1,0 +1,28 @@
+@startuml
+start
+:System Administrator initiates backup;
+if (Backup type?) then (Full)
+  :Configure full backup;
+else (Incremental)
+  :Configure incremental backup;
+endif
+:Validate source data;
+:Initialize retry count = 0;
+#backup_exec: Execute backup to storage;
+:Verify backup integrity (checksum);
+if (Verification successful?) then (yes)
+  :Update backup catalog;
+  :Log success;
+  :Notify administrator (success);
+  stop
+else (no)
+  :Increment retry count;
+  if (Retry count < max retries?) then (yes)
+    ->backup_exec;
+  else (no)
+    :Log failure;
+    :Notify administrator (failure);
+    stop
+  endif
+endif
+@enduml

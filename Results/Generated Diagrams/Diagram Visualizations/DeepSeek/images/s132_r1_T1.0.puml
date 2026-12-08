@@ -1,0 +1,18 @@
+@startuml
+start
+:Start game;
+while (Player is in game) is (true)
+  if (Inactivity timeout reached?) then (yes)
+    :Return to main menu;
+    break
+  else (no)
+    :Monitor user activity;
+    if (User interaction detected?) then (yes)
+      :Reset inactivity timer;
+    else (no)
+      :Increment timer;
+    endif
+  endif
+endwhile (returns to main menu)
+stop
+@enduml

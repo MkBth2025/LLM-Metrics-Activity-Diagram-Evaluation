@@ -1,0 +1,12 @@
+@startuml
+start
+:User selects "View Weight History";
+:Retrieve weight data from storage;
+if (Any weight data available?) then (yes)
+  :Generate weight changes chart;
+  :Display chart to user;
+else (no)
+  :Show "No weight data available" message;
+endif
+stop
+@enduml

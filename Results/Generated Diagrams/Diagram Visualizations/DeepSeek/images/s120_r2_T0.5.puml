@@ -1,0 +1,22 @@
+@startuml
+start
+if (Authentication required?) then (yes)
+  :Perform authentication;
+  :Receive token;
+else (no)
+endif
+:Define list of dataset identifiers;
+:Initialize results container;
+while (More datasets?) is (yes)
+  :Request dataset from API;
+  if (Request successful?) then (yes)
+    :Extract data;
+    :Store data in container;
+  else (no)
+    :Log error and skip dataset;
+  endif
+endwhile (no)
+:Combine data from container;
+:Return combined dataset;
+stop
+@enduml

@@ -1,0 +1,75 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager initiates item tracking;
+:Select item from repository;
+
+if (Item exists in system?) then (yes)
+  :Open item record;
+else (no)
+  :Create new item record;
+  :Enter item details;
+end if
+
+:Navigate to Financial Responsibility section;
+
+if (Financial responsibility already assigned?) then (yes)
+  :View existing financial responsibility details;
+  if (Update required?) then (yes)
+    :Edit financial responsibility information;
+  else (no)
+    :Confirm existing details are accurate;
+  end if
+else (no)
+  :Assign financial responsibility;
+end if
+
+:Enter responsible party name;
+:Enter contact details;
+note right
+  - Email address
+  - Phone number
+  - Department/Organization
+end note
+
+if (Contact details complete?) then (yes)
+  :Validate contact information;
+  if (Contact information valid?) then (yes)
+    :Save financial responsibility record;
+  else (no)
+    :Display validation error;
+    :Correct contact information;
+    :Validate contact information;
+    :Save financial responsibility record;
+  end if
+else (no)
+  :Prompt to complete required fields;
+  :Enter missing contact details;
+  :Validate contact information;
+  :Save financial responsibility record;
+end if
+
+:Link financial responsibility to item;
+:Generate accountability record;
+
+if (Notification required?) then (yes)
+  :Send notification to responsible party;
+  :Confirm notification sent;
+else (no)
+  :Skip notification;
+end if
+
+:Update item record with financial accountability;
+:Log changes in audit trail;
+
+if (Report needed?) then (yes)
+  :Generate financial responsibility report;
+  :Export or share report;
+else (no)
+  :Close item record;
+end if
+
+stop
+@enduml
+```

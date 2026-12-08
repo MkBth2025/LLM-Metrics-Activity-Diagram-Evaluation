@@ -1,0 +1,9 @@
+@startuml
+start
+if (Can data be reproduced efficiently?) then (yes)
+  :Store as derived or temporary data;
+else (no)
+  :Store raw data for long-term retention;
+endif
+stop
+@enduml

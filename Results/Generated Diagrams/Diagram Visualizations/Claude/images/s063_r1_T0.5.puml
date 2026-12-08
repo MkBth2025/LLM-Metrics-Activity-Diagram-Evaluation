@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Access Application Portal;
+:Fill in Personal Information;
+:Fill in Required Details;
+
+if (All required fields completed?) then (yes)
+  :Attach Required Documents;
+  if (All required documents uploaded?) then (yes)
+    :Review Application Summary;
+    if (Information is correct?) then (yes)
+      :Submit Application;
+      :Receive Confirmation Notification;
+      :Application Assigned a Tracking Number;
+      stop
+    else (no)
+      :Edit Application Information;
+      :Review Application Summary;
+    endif
+  else (no)
+    :Upload Missing Documents;
+  endif
+else (no)
+  :Complete Missing Required Fields;
+endif
+
+stop
+@enduml
+```

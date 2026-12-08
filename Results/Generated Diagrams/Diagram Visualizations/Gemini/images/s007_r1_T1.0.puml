@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to Progress Dashboard;
+:Retrieve user's enrolled courses;
+if (Are courses found?) then (yes)
+  :Fetch completion data for each course;
+  :Calculate progress metrics;
+  :Display course progress list;
+  :User reviews advancement;
+else (no)
+  :Display "Not enrolled in any courses" message;
+endif
+stop
+@enduml

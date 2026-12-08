@@ -1,0 +1,26 @@
+@startuml
+start
+:User submits login credentials;
+if (Account locked?) then (yes)
+  :Display "Account locked" message;
+  stop
+else (no)
+  :Validate credentials;
+  if (Credentials valid?) then (yes)
+    :Reset failed attempts counter;
+    :Login successful;
+    stop
+  else (no)
+    :Increment failed attempts counter;
+    if (Failed attempts >= limit?) then (yes)
+      :Lock account;
+      :Display "Account locked" message;
+      stop
+    else (no)
+      :Display "Invalid credentials" error;
+      :Allow retry;
+      goto User submits login credentials
+    endif
+  endif
+endif
+@enduml

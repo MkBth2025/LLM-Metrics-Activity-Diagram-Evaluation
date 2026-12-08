@@ -1,0 +1,11 @@
+@startuml
+start
+:Student requests enrollment;
+if (Class capacity reached?) then (yes)
+  :Deny enrollment;
+else (no)
+  :Enroll student;
+  :Decrement available capacity;
+endif
+stop
+@enduml

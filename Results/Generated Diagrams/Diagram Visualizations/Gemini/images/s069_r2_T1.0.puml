@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Leaderboard;
+:Retrieve user progress;
+:Retrieve competitors' progress;
+:Sort and generate rankings;
+if (User has recorded progress?) then (yes)
+  :Highlight user's rank and score;
+else (no)
+  :Display user as unranked;
+endif
+:Render Leaderboard;
+:Compare progress with others;
+:Evaluate performance;
+stop
+@enduml

@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Monitor shop inventory;
+if (New items available?) then (yes)
+  :Prepare notification;
+  :Send notification to player;
+  :Player receives update;
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

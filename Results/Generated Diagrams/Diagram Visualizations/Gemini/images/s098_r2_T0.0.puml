@@ -1,0 +1,16 @@
+@startuml
+start
+:Initiate new record creation;
+if (Use pre-populated template?) then (yes)
+  :Select metadata template;
+  :System loads template;
+  :System pre-populates common metadata;
+else (no)
+  :Select blank record;
+  :Manually enter common metadata;
+endif
+:Review metadata;
+:Enter remaining specific metadata;
+:Save record;
+stop
+@enduml

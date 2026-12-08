@@ -1,0 +1,17 @@
+@startuml
+start
+:Student enters login credentials;
+if (Are credentials valid?) then (yes)
+  :Student selects "View Grades" option;
+  :System queries database for previous grades;
+  if (Are grades found?) then (yes)
+    :System displays previous grades;
+    :Student reviews academic performance;
+  else (no)
+    :System displays "No grades available";
+  endif
+else (no)
+  :System displays login error;
+endif
+stop
+@enduml

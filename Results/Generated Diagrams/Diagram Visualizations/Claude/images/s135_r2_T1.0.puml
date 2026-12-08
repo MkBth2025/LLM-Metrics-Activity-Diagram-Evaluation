@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Moderator initiates session;
+:Moderator accesses invite estimators feature;
+:Moderator enters estimator details;
+
+if (Number of current estimators < 15?) then (yes)
+  :Add estimator to the session;
+  :Send invitation to estimator;
+  if (Estimator accepts invitation?) then (yes)
+    :Estimator joins the session;
+    :Update estimator count;
+    if (Team size reached 15?) then (yes)
+      :Notify moderator that maximum limit reached;
+      :Disable further invitations;
+    else (no)
+      :Allow moderator to invite more estimators;
+    endif
+  else (no)
+    :Notify moderator that invitation was declined;
+    :Allow moderator to invite another estimator;
+  endif
+else (no)
+  :Display error message - Maximum 15 estimators reached;
+  :Prevent adding more estimators;
+endif
+
+:Collaboration session proceeds with current team;
+
+stop
+@enduml
+```

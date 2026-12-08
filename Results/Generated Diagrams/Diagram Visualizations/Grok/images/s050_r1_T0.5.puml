@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Check for upcoming appointments;
+if (Reminder needed?) then (yes)
+  :Generate reminder notification;
+  :Send reminder to user;
+  :Older person receives reminder;
+else (no)
+  :Continue monitoring schedule;
+endif
+stop
+@enduml
+```

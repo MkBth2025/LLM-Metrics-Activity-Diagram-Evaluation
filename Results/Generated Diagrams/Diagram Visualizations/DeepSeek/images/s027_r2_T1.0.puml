@@ -1,0 +1,21 @@
+@startuml
+start
+:Publisher triggers restore of deleted data package;
+:System requests package identifier;
+:Publisher provides package ID;
+:System retrieves package;
+if (Package exists?) then (no)
+  :Display error: Package not found;
+  stop
+else (yes)
+  if (Package is in deleted state?) then (yes)
+    :Restore the data package
+    (set status to published);
+    :Package visibility restored;
+    stop
+  else (no)
+    :Display error: Package is not deleted;
+    stop
+  endif
+endif
+@enduml

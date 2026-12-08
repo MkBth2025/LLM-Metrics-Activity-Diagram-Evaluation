@@ -1,0 +1,18 @@
+@startuml
+start
+:Load new data items;
+while (More data items to process?) is (yes)
+  :Extract affiliation information;
+  if (Affiliation matches our organization?) then (yes)
+    :Attribution confirmed;
+  else (no)
+    if (Can be automatically mapped to our affiliation?) then (yes)
+      :Apply auto‑mapping and attribute;
+    else (no)
+      :Flag item for manual review;
+    endif
+  endif
+endwhile (no)
+:Recalculate citation metrics with attributed data;
+stop
+@enduml

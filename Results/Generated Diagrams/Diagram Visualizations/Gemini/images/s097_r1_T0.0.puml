@@ -1,0 +1,20 @@
+@startuml
+start
+:Navigate to source collection;
+:Select item to map;
+:Initiate mapping action;
+:Search and select target collection;
+if (Is item already in target collection?) then (yes)
+  :Show "Already mapped" message;
+else (no)
+  if (Does user have permission for target collection?) then (yes)
+    :Create mapping link to target collection;
+    :Update repository index;
+    :Make item visible in both collections;
+    :Show success message;
+  else (no)
+    :Show permission denied error;
+  endif
+endif
+stop
+@enduml

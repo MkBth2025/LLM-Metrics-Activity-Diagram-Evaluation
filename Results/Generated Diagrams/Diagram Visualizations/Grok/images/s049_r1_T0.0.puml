@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Monitor player performance;
+:Calculate skill score;
+if (Skill > high threshold?) then (yes)
+  :Increase difficulty;
+elseif (Skill < low threshold?) then (yes)
+  :Decrease difficulty;
+else (balanced)
+  :Maintain current difficulty;
+endif
+:Apply new difficulty settings;
+:Update game parameters;
+stop
+@enduml
+```

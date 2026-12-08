@@ -1,0 +1,13 @@
+@startuml
+start
+:Researcher requests metadata;
+:System checks if standardized metadata is available;
+if (Standardized metadata available?) then (yes)
+  :System retrieves standardized metadata;
+else (no)
+  :System generates standardized metadata;
+endif
+:System provides metadata to researcher;
+:Researcher uses metadata to understand and share data;
+stop
+@enduml

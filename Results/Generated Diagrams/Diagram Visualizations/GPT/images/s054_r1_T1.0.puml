@@ -1,0 +1,19 @@
+@startuml
+start
+
+:User opens a visualization;
+:System loads available data years;
+
+if (Multiple years exist?) then (yes)
+  :Determine the most recent year;
+  :Set the most recent year as default selection;
+  :Render visualization\n(treemap, bubble chart, map, pivot table)\nwith the most recent year;
+else (no)
+  :Use the only available year;
+  :Render visualization\n(treemap, bubble chart, map, pivot table);
+endif
+
+:Display visualization to user;
+stop
+
+@enduml

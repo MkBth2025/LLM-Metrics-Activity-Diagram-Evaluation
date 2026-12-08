@@ -1,0 +1,13 @@
+@startuml
+start
+:Process returned book;
+:Check return due date;
+if (Is the book returned late?) then (yes)
+  :Identify user;
+  :Generate violation notification;
+  :Send late notification to user;
+else (no)
+  :Complete normal return process;
+endif
+stop
+@enduml

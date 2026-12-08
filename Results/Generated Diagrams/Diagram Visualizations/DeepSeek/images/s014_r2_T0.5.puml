@@ -1,0 +1,13 @@
+@startuml
+start
+:Evaluate data reproduction efficiency;
+:Determine if reproduction is cost-effective and timely;
+if (Data can be reproduced efficiently?) then (yes)
+  :Decide to store data minimally
+  (e.g., parameters, metadata, source);
+else (no)
+  :Decide to store full dataset persistently;
+endif
+:Implement chosen storage strategy;
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Admin identifies technical issue;
+:Open notification management;
+:Compose notification message;
+
+if (Message valid?) then (yes)
+  :Select all users as recipients;
+  :Send notification to all users;
+  :Log notification delivery;
+else (no)
+  :Revise notification message;
+endif
+
+stop
+@enduml

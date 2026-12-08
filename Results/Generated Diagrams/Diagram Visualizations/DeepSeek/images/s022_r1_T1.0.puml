@@ -1,0 +1,15 @@
+@startuml
+start
+:Moderator selects "Forgot Password";
+:System prompts for email address;
+:Moderator enters email;
+:System validates email;
+if (Email exists?) then (yes)
+  :Send password reminder email;
+  :Display confirmation message;
+  stop
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Request access to multiple datasets;
+if (Is API User Authorized?) then (yes)
+  :Initialize combined data structure;
+  while (More datasets to fetch?) is (yes)
+    :Query dataset;
+    :Extract data;
+    :Merge into combined data structure;
+  endwhile (no)
+  :Return combined data;
+  :Utilize combined data in application;
+  :Deliver richer user experience;
+else (no)
+  :Return authorization error;
+endif
+stop
+@enduml

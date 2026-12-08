@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to Coursework Management;
+:Select "Create Exercise";
+:Input exercise details;
+:Set deadline date and time;
+if (Assign to whole class?) then (yes)
+  :Apply to all enrolled students;
+else (no)
+  :Select specific students;
+endif
+:Confirm and assign exercise;
+:System saves exercise with deadline;
+stop
+@enduml

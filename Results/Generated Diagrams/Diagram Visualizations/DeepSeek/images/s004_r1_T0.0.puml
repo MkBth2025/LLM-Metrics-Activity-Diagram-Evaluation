@@ -1,0 +1,18 @@
+@startuml
+start
+:Select a course;
+:Go to Q&A section;
+repeat
+  :Type question details;
+  :Press "Submit";
+  if (Is question valid?) then (yes)
+  else (no)
+    :Display error message;
+    :Edit question;
+  endif
+repeat while (Validation failed?) is (yes)
+-> :Post question to course forum;
+:Notify instructor;
+:Show confirmation to user;
+stop
+@enduml

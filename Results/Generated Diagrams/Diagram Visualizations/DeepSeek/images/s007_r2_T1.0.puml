@@ -1,0 +1,18 @@
+@startuml
+start
+:User selects "View Progress";
+if (User authenticated?) then (no)
+  :Redirect to login page;
+  stop
+else (yes)
+  :System retrieves enrolled courses;
+  if (Enrolled in any courses?) then (no)
+    :Display message "No courses enrolled.";
+    stop
+  else (yes)
+    :System fetches progress for each course;
+    :System displays progress overview;
+    stop
+  endif
+endif
+@enduml

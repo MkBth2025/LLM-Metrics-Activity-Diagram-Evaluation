@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Load user's appointments;
+:Monitor current time;
+if (Appointment approaching?) then (yes)
+  :Generate reminder notification;
+  :Send reminder (app/push/sound);
+  :Older person receives reminder;
+  :Acknowledge reminder;
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

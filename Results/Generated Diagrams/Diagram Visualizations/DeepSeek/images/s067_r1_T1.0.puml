@@ -1,0 +1,12 @@
+@startuml
+start
+:User requests account reactivation;
+if (Profile is blocked?) then (yes)
+  :Process reactivation request;
+  :Notify user / Reactivate account;
+  stop
+else (no)
+  :Display "Account is not blocked";
+  stop
+endif
+@enduml

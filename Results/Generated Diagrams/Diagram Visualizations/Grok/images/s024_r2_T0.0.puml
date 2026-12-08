@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Review list of overdue borrowings;
+:Select a late return record;
+:Calculate fine amount\n(based on days late and policy);
+if (Is fine applicable?) then (yes)
+  :Apply fine to user's account;
+  :Update borrowing record\nwith fine details;
+  :Notify user of fine;
+else (no)
+  :Log waiver reason;
+endif
+:Mark process as complete;
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:Track player performance metrics;
+:Calculate player skill level;
+if (Skill level exceeds upper threshold?) then (yes)
+  :Increase game difficulty;
+elseif (Skill level falls below lower threshold?) then (yes)
+  :Decrease game difficulty;
+else (no)
+  :Maintain current difficulty;
+endif
+:Apply difficulty settings to gameplay;
+stop
+@enduml

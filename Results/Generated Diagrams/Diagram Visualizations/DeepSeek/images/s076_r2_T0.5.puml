@@ -1,0 +1,30 @@
+@startuml
+|Repository Manager|
+start
+:Request to schedule\nsystem-wide message;
+|System|
+:Display message scheduling form;
+|Repository Manager|
+(A) :Enter message details\n(text, start time, end time);
+:Submit;
+|System|
+:Validate input;
+if (Input valid?) then (yes)
+  :Save message to database;
+  fork
+    :Show success message;
+    |Repository Manager|
+    stop
+  fork again
+    :Wait until start time;
+    :Display message\nto all users;
+    :Wait until end time;
+    :Stop displaying message;
+    stop
+else (no)
+  :Show error message;
+  |Repository Manager|
+  :Correct details;
+  -> A
+endif
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Developer initiates data update in repository;
+:Repository sends update event to third-party online service;
+:Online service receives data;
+:Online service performs validation;
+if (Is data valid?) then (yes)
+  :Return validation success;
+  :Repository commits data update;
+else (no)
+  :Return validation errors;
+  :Repository rejects data update;
+  :Notify developer of validation failure;
+endif
+stop
+@enduml

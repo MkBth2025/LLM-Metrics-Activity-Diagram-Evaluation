@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Complete current level;
+:Calculate score and performance metrics;
+if (New high score?) then (yes)
+  :Update global leaderboard;
+else (no)
+  :Record progress for tracking;
+endif
+:Retrieve latest leaderboard data;
+:Display leaderboard with player's rank and progress highlighted;
+:Player views and tracks performance;
+stop
+@enduml
+```

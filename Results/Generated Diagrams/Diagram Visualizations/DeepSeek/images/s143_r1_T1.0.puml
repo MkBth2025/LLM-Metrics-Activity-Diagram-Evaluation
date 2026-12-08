@@ -1,0 +1,15 @@
+@startuml
+start
+:Set objective;
+:Calculate optimal path;
+:Display path to player;
+repeat
+  :Player moves toward objective;
+  if (Path conditions changed?) then (yes)
+    :Recalculate optimal path;
+    :Update displayed path;
+  else (no)
+  endif
+repeat while (Objective not reached?)
+stop
+@enduml

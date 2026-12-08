@@ -1,0 +1,61 @@
+```plantuml
+@startuml
+start
+
+:Site admin logs into admin dashboard;
+:Navigate to Performance Results section;
+:System fetches trainer performance data;
+:System fetches class average data;
+
+if (Data available?) then (yes)
+  :Display list of trainers with performance metrics;
+  :Display class averages for each class;
+  
+  if (Admin selects a specific trainer?) then (yes)
+    :Display detailed performance results for selected trainer;
+    :Compare trainer results against class averages;
+    
+    if (Trainer performance is an outlier?) then (yes)
+      :Highlight outlier or issue in the report;
+      :Flag trainer for review or action;
+      
+      if (Admin wants to take action?) then (yes)
+        :Admin initiates corrective action or notification;
+      else (no)
+        :Admin notes the outlier for future monitoring;
+      endif
+      
+    else (no)
+      :Display normal performance status;
+    endif
+    
+  else (no)
+    :Display overall performance summary for all trainers;
+    :Identify classes with performance issues;
+    
+    if (Any class average below threshold?) then (yes)
+      :Highlight underperforming classes;
+      :Generate issue report;
+    else (no)
+      :Display all classes as performing within acceptable range;
+    endif
+    
+  endif
+  
+  if (Admin wants to export report?) then (yes)
+    :Export performance report to file;
+    :Download or email report to admin;
+  else (no)
+    :Admin reviews results on screen;
+  endif
+  
+else (no)
+  :Display error message - No data available;
+  :Prompt admin to check data sources or filters;
+endif
+
+:Admin logs out or navigates away;
+
+stop
+@enduml
+```

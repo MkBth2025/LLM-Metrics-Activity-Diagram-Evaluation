@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open application;
+:Navigate to cryptocurrency trends section;
+:Select cryptocurrency;
+:Retrieve historical price data;
+:Display growth trend chart;
+
+if (Adjust filters or time range?) then (yes)
+  :Select filters/time range;
+  :Update historical price data;
+  :Refresh growth trend chart;
+endif
+
+if (Compare with another cryptocurrency?) then (yes)
+  :Select additional cryptocurrency;
+  :Retrieve comparison data;
+  :Display comparative growth trends;
+endif
+
+:Review trends;
+:Make informed investment decision;
+
+stop
+@enduml

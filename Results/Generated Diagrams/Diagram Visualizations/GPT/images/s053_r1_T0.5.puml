@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Library staff member searches within the system;
+:System receives search query;
+:System sends query to external trusted systems;
+:External trusted systems process query;
+:System retrieves digital item results;
+if (Results found?) then (yes)
+  :Aggregate and normalize results;
+  :Display searchable digital items within the system;
+  :Library staff member accesses seamless cross-collection results;
+else (no)
+  :Display no matching digital items found;
+endif
+
+stop
+@enduml

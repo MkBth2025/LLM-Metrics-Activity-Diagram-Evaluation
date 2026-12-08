@@ -1,0 +1,12 @@
+@startuml
+start
+:Researcher requests data or metadata;
+if (Standardized metadata exists?) then (yes)
+  :Retrieve standardized metadata;
+else (no)
+  :Generate standardized metadata;
+  :Store new metadata;
+endif
+:Provide metadata to researcher;
+stop
+@enduml

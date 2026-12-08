@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Receive or identify archival material for educational visit;
+:Create scan of archival material;
+:Enter scan metadata;
+:Store scan in archive repository;
+
+if (Need to find a scan for future visit?) then (yes)
+  :Search scans by metadata or material details;
+  if (Matching scan found?) then (yes)
+    :Retrieve scan;
+    :Review scan for reuse;
+    if (Suitable for reuse?) then (yes)
+      :Reuse scan for educational visit;
+    else (no)
+      :Create new scan;
+      :Enter metadata for new scan;
+      :Store new scan in repository;
+    endif
+  else (no)
+    :Create new scan;
+    :Enter metadata for new scan;
+    :Store new scan in repository;
+  endif
+else (no)
+  :Maintain scan collection for future use;
+endif
+
+stop
+@enduml

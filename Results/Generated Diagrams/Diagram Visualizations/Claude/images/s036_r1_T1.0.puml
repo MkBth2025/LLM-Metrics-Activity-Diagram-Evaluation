@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:Admin configures class capacity limit;
+:Student requests enrollment in class;
+:System retrieves current enrollment count;
+:System checks class capacity;
+
+if (Is class at full capacity?) then (yes)
+  :System blocks enrollment request;
+  :System notifies student that class is full;
+  :Enrollment denied;
+else (no)
+  :System allows enrollment;
+  :System increments enrollment count;
+  :System confirms enrollment to student;
+  :Enrollment successful;
+endif
+
+if (Does admin want to review enrollment status?) then (yes)
+  :Admin views current enrollment count;
+  :System displays capacity and enrolled students;
+  if (Does admin want to override capacity limit?) then (yes)
+    :Admin manually adds student to class;
+    :System updates enrollment count;
+    :Override enrollment recorded;
+  else (no)
+    :Capacity limit remains enforced;
+  endif
+else (no)
+  :Process ends;
+endif
+
+stop
+@enduml
+```

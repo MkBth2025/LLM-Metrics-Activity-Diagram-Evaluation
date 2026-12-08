@@ -1,0 +1,14 @@
+@startuml
+start
+:Collect acquisition updates;
+:Update roadmap;
+:Request review;
+while (Approved?) is (No)
+  :Incorporate feedback;
+  :Update roadmap;
+  :Request review;
+endwhile (Yes)
+:Publish roadmap;
+:Notify team members;
+stop
+@enduml

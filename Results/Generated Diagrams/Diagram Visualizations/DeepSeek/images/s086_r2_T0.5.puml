@@ -1,0 +1,29 @@
+@startuml
+start
+:Admin logs into system;
+:System displays dashboard;
+:Admin selects "View Performance Results";
+:System shows options:\n[Trainer Performance] [Class Averages];
+if (Selected Option?) then (Trainer Performance)
+  :System retrieves list of trainers;
+  :Admin selects a specific trainer;
+  :System loads trainer's performance data (e.g., score, attendance);
+  :Display trainer performance metrics;
+  :Calculate deviation from overall average;
+  if (Deviation exceeds threshold?) then (Yes)
+    :Highlight trainer as performance outlier;
+  else (No)
+    :Mark as normal;
+  endif
+else (Class Averages)
+  :System calculates class averages across all classes;
+  :Display class average results;
+  :Compare each class average to global average;
+  if (Class average deviates significantly?) then (Yes)
+    :Flag that class as potential issue;
+  else (No)
+    :No flags;
+  endif
+endif
+stop
+@enduml

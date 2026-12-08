@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Older person launches ALFRED;
+:Requests information about art\nexhibitions or museums;
+:ALFRED searches database;
+if (Content found?) then (yes)
+  :Presents simplified summary\n(voice or large text);
+  :User browses and explores details;
+else (no)
+  :Informs user no current events;
+  :Suggests nearby museums or\nalternative cultural topics;
+endif
+:User gains cultural knowledge;
+stop
+@enduml
+```

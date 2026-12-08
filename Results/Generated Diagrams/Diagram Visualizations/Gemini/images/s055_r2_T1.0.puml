@@ -1,0 +1,21 @@
+@startuml
+start
+:Log in as Site Admin;
+:Navigate to Pending Classes dashboard;
+:Retrieve all classes in pending state;
+if (Are there pending classes?) then (yes)
+  :View list of pending classes;
+  :Select a pending class;
+  :Review class details;
+  if (Does class meet approval criteria?) then (yes)
+    :Approve class;
+    :Update class state to Approved;
+  else (no)
+    :Reject class;
+    :Update class state to Rejected;
+  endif
+else (no)
+  :Display empty list message;
+endif
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Trigger reload (manual or upon death/stuck);
+if (Last safe checkpoint exists?) then (yes)
+  :Load checkpoint data;
+  :Reset game state to checkpoint;
+  :Game resumes from checkpoint;
+  stop
+else (no)
+  :Display "No safe checkpoint available" message;
+  stop
+endif
+@enduml

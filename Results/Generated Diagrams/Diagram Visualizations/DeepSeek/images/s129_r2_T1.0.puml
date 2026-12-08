@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify data to reuse;
+:Determine reuse purpose;
+:Retrieve data reuse requirements\n(metadata, provenance, licensing, etc.);
+:Check available information for data;
+if (Is all required information present?) then (yes)
+  :Data is ready for reuse;
+  stop
+else (no)
+  :Identify missing information;
+  :Report missing details to data manager;
+  stop
+endif
+@enduml

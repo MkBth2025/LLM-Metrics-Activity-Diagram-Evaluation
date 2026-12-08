@@ -1,0 +1,60 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:System detects user location;
+
+if (Location access granted?) then (yes)
+  :Fetch local news events from news API;
+  if (Local news events available?) then (yes)
+    :Analyze news events for relevant topics;
+    :Match topics to available content library;
+    if (Matching content found?) then (yes)
+      :Rank content by relevance and recency;
+      :Generate personalized recommendations list;
+      :Display content recommendations to user;
+      if (User selects a recommendation?) then (yes)
+        :Open selected content;
+        :Track user engagement;
+        :Update recommendation algorithm;
+      else (no)
+        :Log recommendation impression;
+      endif
+    else (no)
+      :Display general trending content;
+      :Notify user no local matches found;
+    endif
+  else (no)
+    :Display message: No local news available;
+    :Suggest expanding search radius;
+    if (User agrees to expand radius?) then (yes)
+      :Fetch regional news events;
+      :Generate regional recommendations;
+      :Display regional content recommendations;
+    else (no)
+      :Display general popular content;
+    endif
+  endif
+else (no)
+  :Request location permission from user;
+  if (User grants permission?) then (yes)
+    :Retry location detection;
+    :Fetch local news events from news API;
+    :Analyze and display recommendations;
+  else (no)
+    :Prompt user to manually enter location;
+    if (User enters location?) then (yes)
+      :Use manually entered location;
+      :Fetch local news events from news API;
+      :Analyze and display recommendations;
+    else (no)
+      :Display generic content recommendations;
+      :Inform user recommendations are not personalized;
+    endif
+  endif
+endif
+
+stop
+@enduml
+```

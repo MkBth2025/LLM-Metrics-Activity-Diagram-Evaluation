@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Start game session;
+:Monitor player performance;
+:Collect skill indicators
+(score, accuracy, reaction time, success rate);
+
+:Evaluate player skill level;
+
+if (Player performing above target?) then (yes)
+  :Increase difficulty;
+  :Adjust game parameters
+(enemy strength, speed, puzzle complexity, spawn rate);
+elseif (Player performing below target?) then (yes)
+  :Decrease difficulty;
+  :Adjust game parameters
+(enemy strength, speed, puzzle complexity, spawn rate);
+else (no)
+  :Maintain current difficulty;
+endif
+
+:Apply updated difficulty settings;
+:Continue gameplay;
+:Repeat performance monitoring;
+
+stop
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+start
+:Select specific file;
+
+if (File is valid and accessible?) then (no)
+  :Display error message;
+  stop
+else (yes)
+endif
+
+repeat
+  :Pose question about the file;
+  
+  if (Question is clear?) then (no)
+    :Request clarification from researcher;
+    :Researcher refines question;
+  else (yes)
+  endif
+  
+  :System processes question
+  against file contents;
+  :Generate answer with insights;
+  :Present answer to researcher;
+  
+repeat while (Ask another question?) is (yes)
+-> no;
+
+:End research session;
+stop
+@enduml

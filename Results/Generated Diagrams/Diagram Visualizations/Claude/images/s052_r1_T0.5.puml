@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Open Application;
+:Access Image Input Feature;
+
+if (Choose Input Method?) then (Take Picture)
+  :Open Camera;
+  :Capture Photo;
+else (Upload Image)
+  :Open File Browser;
+  :Select Image from Device;
+endif
+
+if (Image Valid?) then (Yes)
+  :Process and Analyze Image;
+  :Extract Image Features;
+  :Send Image Data to Recommendation Engine;
+  :Retrieve Related Video Recommendations;
+  if (Recommendations Found?) then (Yes)
+    :Display Video Recommendations to User;
+    if (User Selects a Video?) then (Yes)
+      :Play Selected Video;
+    else (No)
+      :Return to Recommendations List;
+    endif
+  else (No)
+    :Display No Recommendations Found Message;
+  endif
+else (No)
+  :Display Error Message;
+  :Prompt User to Try Again;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Navigate to article management;
+:Select an article;
+:Open visibility settings;
+if (Set visibility to?) then (public)
+  :Mark article as public;
+else (members-only)
+  :Mark article as members-only;
+endif
+:Save changes;
+:Update article status;
+stop
+@enduml
+```

@@ -1,0 +1,18 @@
+@startuml
+|Customer|
+start
+:Provide Feedback;
+:Submit Feedback;
+|System|
+:Store Feedback;
+:Notify Developer about new feedback;
+|Developer|
+:View Feedback;
+if (Feedback actionable?) then (yes)
+  :Create Improvement Task;
+  :Implement Changes;
+else (no)
+  :Mark as Reviewed;
+endif
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+:Set up monitoring;
+repeat
+  :Monitor redundant copies\nfor changes;
+  if (Change detected?) then (yes)
+    :Detect issue and\nanalyze changes;
+    if (Restore needed?) then (yes)
+      :Restore original data\nfrom backup;
+    else (no)
+    endif
+  else (no)
+  endif
+repeat while (System running?) is (yes)
+-> (no)
+stop
+@enduml

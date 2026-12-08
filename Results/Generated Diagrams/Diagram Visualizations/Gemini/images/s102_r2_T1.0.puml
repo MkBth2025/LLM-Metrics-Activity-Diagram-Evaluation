@@ -1,0 +1,14 @@
+@startuml
+start
+:Select item in repository;
+:Identify financially responsible party;
+if (Contact details available?) then (yes)
+  :Verify contact details;
+else (no)
+  :Request contact details;
+endif
+:Input contact details;
+:Assign financial responsibility to item;
+:Save accountability record;
+stop
+@enduml

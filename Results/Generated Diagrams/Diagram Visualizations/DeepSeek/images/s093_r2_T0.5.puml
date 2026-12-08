@@ -1,0 +1,32 @@
+@startuml
+start
+:Navigate to profile;
+:Select "Buy Cryptocurrency";
+:View available cryptocurrencies and prices;
+:Select cryptocurrency and enter amount;
+:Calculate total cost and fees;
+:Proceed to payment;
+if (Payment method set up?) then (yes)
+  :Select payment method;
+else (no)
+  :Add new payment method;
+  :Verify payment method;
+  :Select payment method;
+endif
+:Authorize payment with provider;
+(A)
+if (Payment authorized?) then (yes)
+  :Execute trade (buy crypto);
+  :Update portfolio and balance;
+  :Show confirmation;
+  stop
+else (no)
+  :Show error message;
+  if (Retry payment?) then (yes)
+    -> A;
+  else (no)
+    :Cancel transaction;
+    stop
+  endif
+endif
+@enduml

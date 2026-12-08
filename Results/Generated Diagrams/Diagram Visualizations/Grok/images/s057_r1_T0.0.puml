@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Detect technical issue;
+:Access admin notification panel;
+:Compose notification message;
+:Select all users as recipients;
+if (Is message ready to send?) then (yes)
+  :Send broadcast notification;
+  :Log the notification event;
+  :Confirm delivery to users;
+else (no)
+  :Revise message;
+endif
+stop
+@enduml
+```

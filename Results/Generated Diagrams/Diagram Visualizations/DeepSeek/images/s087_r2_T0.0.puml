@@ -1,0 +1,16 @@
+@startuml
+start
+:User opens cryptocurrency app;
+:Choose a cryptocurrency from list;
+:Select time period (e.g., 7d, 30d, 1y);
+:Request growth trend data;
+if (Data available?) then (yes)
+  :Retrieve historical price data;
+  :Calculate growth percentages;
+  :Generate trend chart;
+  :Display chart to user;
+else (no)
+  :Display error message: "Data unavailable";
+endif
+stop
+@enduml

@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Administrator logs into system;
+:Navigate to Schedule Management;
+:View current scheduled tasks and events;
+
+:Select task or event to modify;
+
+if (Task/Event exists?) then (yes)
+  :Open task/event details;
+  :Modify task/event information;
+  
+  if (Change type?) then (reschedule)
+    :Update date and/or time;
+  else if (update details) then (yes)
+    :Update title, description, or location;
+  else (cancel event)
+    :Mark task/event as cancelled;
+  endif
+  
+  if (Conflicts detected?) then (yes)
+    :Display conflict warning;
+    if (Resolve conflict?) then (yes)
+      :Adjust schedule to resolve conflict;
+    else (no)
+      :Keep changes despite conflict;
+    endif
+  else (no)
+    :No conflicts found;
+  endif
+  
+  if (Notify participants?) then (yes)
+    :Send notifications to affected participants;
+    :Log notification sent;
+  else (no)
+    :Skip notifications;
+  endif
+  
+  :Save changes to schedule;
+  :Display success confirmation;
+
+else (no)
+  :Display error - Task/Event not found;
+  :Return to schedule view;
+endif
+
+:Review updated schedule;
+
+stop
+@enduml
+```

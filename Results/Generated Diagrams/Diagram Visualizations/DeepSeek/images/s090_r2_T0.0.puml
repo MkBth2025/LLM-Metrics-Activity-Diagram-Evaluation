@@ -1,0 +1,22 @@
+@startuml
+start
+:Staff member enters search criteria;
+:System searches property database;
+if (Property found?) then (no)
+  :Display "No results found";
+  stop
+else (yes)
+  fork
+    :Retrieve current ownership;
+  fork again
+    :Retrieve historical ownership records;
+  fork again
+    :Retrieve permits;
+  fork again
+    :Retrieve applications;
+  end fork
+  :Display property information
+  (ownership, permits, applications);
+  stop
+endif
+@enduml

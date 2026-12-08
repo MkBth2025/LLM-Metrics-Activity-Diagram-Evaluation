@@ -1,0 +1,16 @@
+@startuml
+start
+:Student logs in;
+if (Credentials valid?) then (yes)
+  :Select term/course;
+  :System retrieves grades;
+  if (Grades found?) then (yes)
+    :Display grades;
+  else (no)
+    :Display "No grades found" message;
+  endif
+else (no)
+  :Show error message;
+endif
+stop
+@enduml

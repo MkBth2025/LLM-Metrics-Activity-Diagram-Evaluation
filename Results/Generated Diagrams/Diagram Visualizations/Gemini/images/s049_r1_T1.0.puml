@@ -1,0 +1,18 @@
+@startuml
+start
+:Start Game Session;
+:Initialize Base Difficulty;
+repeat
+  :Monitor Player Performance;
+  :Calculate Player Skill Metric;
+  if (Player Skill > High Threshold?) then (yes)
+    :Increase Game Difficulty;
+  elseif (Player Skill < Low Threshold?) then (yes)
+    :Decrease Game Difficulty;
+  else (no)
+    :Maintain Current Difficulty;
+  endif
+  :Apply Difficulty Settings to Gameplay;
+repeat while (Is Game Still Active?) is (yes) not (no)
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Enter username and password;
+:Validate credentials;
+if (Credentials valid?) then (yes)
+  :Access granted;
+  stop
+else (no)
+  :Increment failed attempts counter;
+  if (Failed attempts >= limit?) then (yes)
+    :Lock account temporarily;
+    :Display lockout message;
+    stop
+  else (no)
+    :Display error message;
+    -> "Enter username and password";
+  endif
+endif
+@enduml

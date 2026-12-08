@@ -1,0 +1,21 @@
+@startuml
+start
+:User navigates to Account Security settings;
+:User selects "Update Password";
+repeat
+  :User submits current password and new password;
+  if (Is current password valid?) then (yes)
+    if (Is new password in recent passwords list?) then (no)
+      :System securely updates password;
+      :System adds new password to recent history;
+      :System notifies user of successful update;
+      stop
+    else (yes)
+      :System shows error: "Cannot reuse recent passwords";
+    endif
+  else (no)
+    :System shows error: "Invalid current password";
+  endif
+repeat while (Try again?) is (yes)
+stop
+@enduml

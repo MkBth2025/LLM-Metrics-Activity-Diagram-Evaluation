@@ -1,0 +1,14 @@
+@startuml
+start
+:User sends API request for combined data;
+:API processes request;
+:API requests data from Dataset A;
+:API requests data from Dataset B;
+if (Both datasets retrieved successfully?) then (yes)
+  :Combine data from Dataset A and B;
+  :Return combined data to user;
+else (no)
+  :Return error response;
+endif
+stop
+@enduml

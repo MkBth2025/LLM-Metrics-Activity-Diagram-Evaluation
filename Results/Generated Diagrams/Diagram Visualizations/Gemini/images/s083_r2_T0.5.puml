@@ -1,0 +1,19 @@
+@startuml
+start
+:Open Neurohub file browser;
+:View files during ongoing processing;
+:Select multiple files to move or rearrange;
+if (Files successfully selected?) then (yes)
+  :Specify target destination or new arrangement;
+  if (Is operation valid?) then (yes)
+    :Execute move and rearrange operation;
+    :Update file browser view;
+    :Data is organized efficiently;
+  else (no)
+    :Display invalid operation error;
+  endif
+else (no)
+  :Clear selection;
+endif
+stop
+@enduml

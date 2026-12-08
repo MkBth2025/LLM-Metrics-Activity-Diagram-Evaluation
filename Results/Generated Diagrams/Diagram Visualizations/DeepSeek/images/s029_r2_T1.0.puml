@@ -1,0 +1,10 @@
+@startuml
+start
+:Receive returned book;
+:Retrieve due date for book;
+if (Current date > due date?) then (yes)
+  :Notify user about late return;
+else (no)
+endif
+stop
+@enduml

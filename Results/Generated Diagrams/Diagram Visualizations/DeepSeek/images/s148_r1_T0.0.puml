@@ -1,0 +1,45 @@
+@startuml
+start
+:User opens the Taxi Booking App;
+:App displays simplified interface\nwith large text, clear buttons,\nand a “Help” option;
+if (User needs help?) then (yes)
+  :Connect to human support operator;
+  :Operator assists with booking;
+else (no)
+  :User selects “Book a Taxi”;
+endif
+if (Use voice input?) then (yes)
+  :User speaks pickup location,\ndestination, and time;
+else (no)
+  :User types destination and\nselects date and time using large pickers;
+endif
+:App validates input and confirms\naddress and time with the user;
+if (Booking for now or later?) then (now)
+  :Request immediate ride;
+else (later)
+  :Schedule ride for selected date/time;
+  :Set up reminder notification\nfor the user;
+endif
+:App searches for available drivers;
+if (Driver found?) then (yes)
+  :Show driver details and ETA\nin large, readable format;
+  :User confirms the booking;
+  :App provides confirmation\nand sends reminders if scheduled;
+  :User boards the taxi at pickup time;
+  :Ride in progress – driver takes user\nto destination;
+  :Payment handled automatically\nor via a simple cash/card selection;
+  stop
+else (no)
+  :Offer alternatives:\n- Try a different time\n- Retry search\n- Call support;
+  if (User selects retry?) then (yes)
+    :Adjust time or retry search;
+    :App searches again;
+  else if (User selects call support?) then (yes)
+    :Connect with human operator;
+    :Operator finds and books taxi;
+    :Proceed to confirmation;
+  else (cancel)
+    stop
+  endif
+endif
+@enduml

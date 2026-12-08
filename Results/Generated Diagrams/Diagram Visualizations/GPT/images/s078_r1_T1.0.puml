@@ -1,0 +1,20 @@
+@startuml
+start
+
+:User logs in;
+:Create/update user session;
+:Check for other active sessions\nfor the same account;
+
+if (Simultaneous login detected?) then (yes)
+  :Identify existing active sessions;
+  :Terminate previous session(s);
+  :Invalidate session token(s);
+  :Log security event;
+  :Notify user about simultaneous login;
+else (no)
+  :Maintain current session;
+endif
+
+:Grant access to account;
+stop
+@enduml

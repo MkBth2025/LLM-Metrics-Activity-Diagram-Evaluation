@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Authenticate as Admin;
+:Navigate to Risk Settings;
+:Select Simultaneous Crypto Limit;
+:Enter maximum number;
+if (Is limit valid?\n(e.g. 1-10)) then (yes)
+  :Save configuration;
+  :Apply limit to users;
+  :Log the change;
+  :Show success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to re-enter;
+endif
+stop
+@enduml
+```

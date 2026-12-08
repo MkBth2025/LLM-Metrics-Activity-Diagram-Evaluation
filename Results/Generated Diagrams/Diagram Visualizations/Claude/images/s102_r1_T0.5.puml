@@ -1,0 +1,59 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager initiates item tracking;
+:Select item from repository;
+
+if (Item exists in system?) then (yes)
+  :Retrieve item details;
+else (no)
+  :Create new item record;
+  :Enter item basic information;
+endif
+
+:Assign financial responsibility;
+
+if (Responsible party exists in system?) then (yes)
+  :Select responsible party from records;
+else (no)
+  :Create new responsible party profile;
+  :Enter responsible party name;
+  :Enter contact details (email, phone, address);
+endif
+
+:Link responsible party to item;
+
+if (Contact details complete?) then (yes)
+  :Validate contact information;
+else (no)
+  :Prompt to complete contact details;
+  :Enter missing contact information;
+  :Validate contact information;
+endif
+
+if (Contact information valid?) then (yes)
+  :Save financial responsibility record;
+  :Associate contact details with item;
+else (no)
+  :Display validation error;
+  :Request correction of contact details;
+  :Re-enter corrected contact information;
+  :Save financial responsibility record;
+endif
+
+:Update item record with accountability information;
+:Generate accountability report;
+
+if (Notification required?) then (yes)
+  :Send notification to responsible party;
+  :Confirm accountability assignment;
+else (no)
+  :Log assignment without notification;
+endif
+
+:Display confirmation of financial responsibility tracking;
+
+stop
+@enduml
+```

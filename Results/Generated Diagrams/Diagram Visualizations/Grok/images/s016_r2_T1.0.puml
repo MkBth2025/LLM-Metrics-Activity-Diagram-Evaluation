@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Log in as Site Administrator;
+:Define criteria for similar organizations;
+:Search and select similar organizations;
+:Retrieve content management data/practices;
+:Analyze effectiveness of practices;
+
+if (Sufficient data for insights?) then (yes)
+  :Identify effective practices;
+  :Document key findings;
+else (no)
+  :Expand research to more organizations;
+  :Retrieve additional data;
+endif
+
+:Make informed decisions on content practices;
+:Update site content strategy;
+
+stop
+@enduml
+```

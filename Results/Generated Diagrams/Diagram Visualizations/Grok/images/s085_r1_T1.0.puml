@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Receive digital asset to store;
+:Generate primary copy;
+:Create redundant copies\n(at least 2 total copies);
+:Store primary copy in main location;
+:Store redundant copies\nin independent locations;
+
+:Verify integrity of all copies;
+if (All copies valid?) then (yes)
+  :Storage confirmed;
+else (no)
+  :Log error;
+  :Fix and re-store copies;
+endif
+
+:Monitor for loss\nor corruption;
+if (Loss or corruption detected?) then (yes)
+  :Identify intact redundant copy;
+  :Recover data from redundant copy;
+  :Replicate new redundant copy;
+  :Verify restored redundancy;
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Receive educational visit request;
+:Search scans by keywords, topics or visit type;
+
+if (Relevant scans found?) then (yes)
+  :Review and select scans;
+  :Prepare selected scans for visit;
+else (no)
+  :Identify relevant archival material;
+  :Create digital scans;
+  :Add metadata (description, date, educational topics, keywords);
+  :Categorize and tag scans;
+  :Store scans in digital repository;
+  :Index for search;
+endif
+
+:Conduct educational visit using scans;
+:Update usage metadata and visit references;
+
+stop
+@enduml
+```

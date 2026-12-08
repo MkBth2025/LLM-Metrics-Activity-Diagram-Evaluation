@@ -1,0 +1,16 @@
+@startuml
+start
+:Access UI SME interface;
+:Initiate schedule design for UI improvements;
+:Input tasks and duration estimates;
+if (Are schedule inputs valid?) then (yes)
+  :Save schedule data;
+else (no)
+  :Highlight missing or invalid data;
+  :Correct schedule inputs;
+  :Save schedule data;
+endif
+:Generate expected timeline;
+:Review expected timeline for UI improvements;
+stop
+@enduml

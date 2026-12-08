@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access session as Moderator;
+:Prepare list of estimators to invite;
+if (Number of estimators <= 15?) then (yes)
+  :Send invitations;
+  :Estimators join session;
+  :Collaborate in manageable team;
+else (no)
+  :Show error: Maximum 15 estimators allowed;
+  :Reduce list and retry;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+:User enters username and password;
+:System checks if account is locked;
+if (Is account locked?) then (yes)
+  :Display "Account is temporarily locked";
+  :Inform user of lock duration;
+  stop
+else (no)
+  :Validate credentials;
+  if (Are credentials valid?) then (yes)
+    :Login successful;
+    :Reset failed attempts counter;
+    stop
+  else (no)
+    :Increment failed attempts counter;
+    if (Failed attempts >= 5?) then (yes)
+      :Temporarily lock the account;
+      :Display "Account locked after multiple failed attempts";
+      stop
+    else (no)
+      :Display "Invalid credentials. Try again";
+      stop
+    endif
+  endif
+endif
+@enduml
+```

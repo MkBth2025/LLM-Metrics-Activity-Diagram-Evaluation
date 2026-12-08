@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Identify source data from FABS and FPDS;
+:Extract required agency records;
+:Generate D Files from source data;
+
+if (D Files generated successfully?) then (yes)
+  :Apply agency validation rules;
+  :Check data accuracy;
+  :Check data consistency;
+
+  if (Validation passed?) then (yes)
+    :Mark D Files as valid;
+    :Use validated D Files for downstream reporting or submission;
+  else (no)
+    :Identify data errors or inconsistencies;
+    :Trace issues back to FABS and FPDS source data;
+    :Correct source data or transformation logic;
+    :Regenerate D Files;
+    :Revalidate D Files;
+  endif
+
+else (no)
+  :Identify generation issues;
+  :Review FABS and FPDS input data;
+  :Fix generation process or source mapping;
+  :Regenerate D Files;
+endif
+
+stop
+@enduml

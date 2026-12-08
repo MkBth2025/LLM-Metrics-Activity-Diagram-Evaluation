@@ -1,0 +1,18 @@
+@startuml
+start
+:Player progresses in the game;
+if (Is it a key moment?) then (yes)
+  :Initiate Autosave;
+  :Serialize game state;
+  :Write data to storage;
+  if (Save successful?) then (yes)
+    :Display autosave indicator;
+  else (no)
+    :Log save error;
+  endif
+  :Critical point secured for future resume;
+else (no)
+  :Continue gameplay;
+endif
+stop
+@enduml

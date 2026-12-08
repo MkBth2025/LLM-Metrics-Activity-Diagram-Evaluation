@@ -1,0 +1,9 @@
+@startuml
+start
+:Work on task;
+while (Task not completed?) is (yes)
+  :Continue working;
+endwhile (no)
+:Unlock in-game item;
+stop
+@enduml

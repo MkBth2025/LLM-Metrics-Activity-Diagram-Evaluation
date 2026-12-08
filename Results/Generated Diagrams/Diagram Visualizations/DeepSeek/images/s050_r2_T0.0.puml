@@ -1,0 +1,17 @@
+@startuml
+start
+:Retrieve upcoming appointments;
+if (Any appointments?) then (no)
+  :No reminders to send;
+  stop
+else (yes)
+  while (More appointments to process?) is (yes)
+    :Get next appointment;
+    if (Time to send reminder?) then (yes)
+      :Send reminder\n(SMS/Email);
+    else (no)
+    endif
+  endwhile (no)
+  stop
+endif
+@enduml

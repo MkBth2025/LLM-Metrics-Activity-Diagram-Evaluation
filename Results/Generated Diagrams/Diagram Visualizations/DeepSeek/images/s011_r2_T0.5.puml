@@ -1,0 +1,13 @@
+@startuml
+start
+:User requests course recommendations;
+:System retrieves user's completed courses;
+if (Has completed courses?) then (yes)
+  :Find related courses based on subject area;
+  :Display recommended courses to user;
+  stop
+else (no)
+  :Notify user: No completed courses to base recommendations;
+  stop
+endif
+@enduml

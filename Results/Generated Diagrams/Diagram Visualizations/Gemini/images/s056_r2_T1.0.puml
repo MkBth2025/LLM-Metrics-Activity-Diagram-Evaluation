@@ -1,0 +1,23 @@
+@startuml
+|Customer|
+start
+:Access feedback feature in app;
+:Submit feedback;
+
+|App System|
+:Receive feedback;
+:Store feedback data;
+:Update feedback dashboard;
+
+|Developer|
+:Monitor feedback dashboard;
+:Review customer feedback;
+if (Is feedback actionable?) then (yes)
+  :Plan app improvements;
+  :Implement changes;
+  :Deploy improved app version;
+else (no)
+  :Archive feedback;
+endif
+stop
+@enduml

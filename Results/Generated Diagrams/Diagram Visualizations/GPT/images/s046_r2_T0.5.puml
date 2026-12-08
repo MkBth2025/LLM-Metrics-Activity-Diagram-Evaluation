@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Researcher accesses dataset or data record;
+:System retrieves associated metadata;
+
+if (Metadata available?) then (yes)
+  :Standardize metadata format;
+  :Present standardized metadata to researcher;
+  :Researcher understands data more easily;
+  :Researcher shares data with others;
+else (no)
+  :Notify researcher that metadata is unavailable;
+endif
+
+stop
+@enduml

@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Collect FABS data;
+:Collect FPDS data;
+:Map and transform data to D File format;
+:Generate D Files;
+
+:Run validation checks;
+
+if (Validation passes?) then (yes)
+  :Verify cross-file consistency;
+  if (Data accurate & consistent?) then (yes)
+    :Approve and publish D Files;
+  else (no)
+    :Log consistency issues;
+    :Correct mapping rules;
+    :Regenerate D Files;
+  endif
+else (no)
+  :Log validation errors;
+  :Correct source data or transformation;
+  :Regenerate D Files;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in as Admin;
+:Select a news video;
+while (Are there segments to annotate?) is (yes)
+  :Define segment start and end times;
+  :Add text annotation to segment;
+  if (Does the appropriate topic exist?) then (yes)
+    :Select topic from existing categories;
+  else (no)
+    :Create new topic;
+  endif
+  :Assign topic to segment;
+  :Save segment annotation;
+endwhile (no)
+:Process video for categorization and analysis;
+stop
+@enduml

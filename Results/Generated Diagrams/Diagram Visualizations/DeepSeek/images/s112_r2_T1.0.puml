@@ -1,0 +1,35 @@
+@startuml
+start
+:User: "Hey ALFRED";
+:ALFRED: "How can I help you with culture?";
+:User: "Tell me about art exhibitions or museums";
+if (ALFRED understands?) then (yes)
+  :Search for exhibitions/museums;
+  :ALFRED lists results;
+  if (User selects one for details?) then (yes)
+    :ALFRED provides detailed info (location, hours, description);
+    :ALFRED asks: "Do you want to hear about another?";
+    if (Yes) then (yes)
+      -> "ALFRED lists results";
+    else (no)
+      stop
+    endif
+  else (no)
+    :ALFRED asks: "Anything else?";
+    if (Yes) then (yes)
+      -> "User: Tell me about art exhibitions or museums";
+    else (no)
+      stop
+    endif
+  endif
+else (no)
+  :ALFRED: "Sorry, could you repeat?";
+  :User rephrases;
+  if (ALFRED understands now?) then (yes)
+    -> "Search for exhibitions/museums";
+  else (no)
+    :ALFRED: "I'm having trouble. Please try again later.";
+    stop
+  endif
+endif
+@enduml

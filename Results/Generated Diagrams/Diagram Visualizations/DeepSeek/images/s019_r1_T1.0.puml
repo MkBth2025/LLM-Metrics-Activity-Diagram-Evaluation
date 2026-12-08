@@ -1,0 +1,12 @@
+@startuml
+start
+:Monthly trigger (end of month);
+:Retrieve borrowed books data for the month;
+if (Books borrowed?) then (yes)
+  :Compile detailed report;
+else (no)
+  :Prepare empty report;
+endif
+:Send report to admin via email;
+stop
+@enduml

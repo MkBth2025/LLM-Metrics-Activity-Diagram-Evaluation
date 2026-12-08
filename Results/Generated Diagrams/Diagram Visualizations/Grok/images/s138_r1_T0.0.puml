@@ -1,0 +1,13 @@
+```plantuml
+@startuml
+start
+:Receive player join request;
+if (Is server full?) then (yes)
+  :Notify player "Server is full";
+  :Place player in queue;
+else (no)
+  :Connect player to server;
+endif
+stop
+@enduml
+```

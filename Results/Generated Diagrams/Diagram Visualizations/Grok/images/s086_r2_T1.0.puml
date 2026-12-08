@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Site Admin;
+:Navigate to Performance Reports section;
+:Request trainer performance data;
+:System retrieves and displays results for each trainer;
+:Request class average data;
+:System calculates and displays class averages;
+:Review all displayed results;
+if (Outliers or issues identified?) then (yes)
+  :Flag outliers;
+  :Initiate investigation or corrective action;
+else (no)
+  :Record normal performance;
+endif
+stop
+@enduml
+```

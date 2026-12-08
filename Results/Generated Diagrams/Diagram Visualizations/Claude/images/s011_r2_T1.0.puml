@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:User completes or views a course;
+
+:System retrieves user's learning history;
+
+if (Learning history available?) then (yes)
+  :Analyze completed courses and topics;
+  :Identify user's areas of interest;
+  :Search for related courses in the same area;
+  if (Related courses found?) then (yes)
+    :Filter courses based on user level and preferences;
+    if (Filtered courses available?) then (yes)
+      :Rank courses by relevance;
+      :Display recommended courses to user;
+      if (User selects a recommended course?) then (yes)
+        :Enroll or preview selected course;
+        :Update user learning history;
+      else (no)
+        :Save recommendations for later;
+      endif
+    else (no)
+      :Display general popular courses in the area;
+    endif
+  else (no)
+    :Notify user no related courses found;
+    :Suggest exploring other categories;
+  endif
+else (no)
+  :Prompt user to complete profile and interests;
+  :Display general course recommendations;
+endif
+
+stop
+@enduml
+```

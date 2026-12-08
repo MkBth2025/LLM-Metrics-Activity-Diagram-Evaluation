@@ -1,0 +1,16 @@
+@startuml
+start
+:Open UI SME Interface;
+:Define UI improvement tasks;
+:Set dependencies and durations for each task;
+:Generate schedule;
+:Review resulting timeline;
+if (Satisfied with timeline?) then (yes)
+  :Save schedule;
+  stop
+else (no)
+  :Modify task details,\ndurations or dependencies;
+  detach
+  -> "Generate schedule";
+endif
+@enduml

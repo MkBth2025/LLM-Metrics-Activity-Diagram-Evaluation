@@ -1,0 +1,20 @@
+@startuml
+|Teacher|
+start
+:Select a course;
+|System|
+:Retrieve enrolled students;
+if (Students enrolled?) then (yes)
+  :Display student list;
+  |Teacher|
+  if (View student details?) then (yes)
+    :Select a student;
+    |System|
+    :Display student details;
+  else (no)
+  endif
+else (no)
+  :Display "No students enrolled";
+endif
+stop
+@enduml

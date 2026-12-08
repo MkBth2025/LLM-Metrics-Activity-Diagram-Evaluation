@@ -1,0 +1,47 @@
+@startuml
+start
+:Researcher initiates remote access;
+if (Network available?) then (yes)
+  :Connect to remote system;
+  :Prompt for authentication;
+  if (Credentials valid?) then (yes)
+    :Grant secure remote session;
+    :Access available datasets;
+    if (Data accessible?) then (yes)
+      :Perform research tasks (view, analyze, download);
+      :End research session;
+      :Logout;
+      stop
+    else (no)
+      :Show data access error;
+      :Attempt to resolve (e.g., permissions);
+      if (Resolved?) then (yes)
+        :Perform research tasks (view, analyze, download);
+        :End research session;
+        :Logout;
+        stop
+      else (no)
+        :Notify admin;
+        :Terminate session;
+        stop
+      endif
+    endif
+  else (no)
+    :Show authentication failure;
+    :Log failed attempt;
+    :Terminate connection;
+    stop
+  endif
+else (no)
+  :Display network error;
+  :Offer offline local cache options?;
+  if (Local data available?) then (yes)
+    :Access cached/local data;
+    :Perform limited research tasks;
+    stop
+  else (no)
+    :Advise to try again later;
+    stop
+  endif
+endif
+@enduml

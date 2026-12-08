@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to view leaderboard;
+:Select leaderboard type (e.g., global, friends);
+if (Data available?) then (yes)
+  :Retrieve user's own progress data;
+  :Retrieve other users' progress data;
+  :Calculate rankings;
+  :Display leaderboard;
+else (no)
+  :Display message "No data available";
+endif
+stop
+@enduml

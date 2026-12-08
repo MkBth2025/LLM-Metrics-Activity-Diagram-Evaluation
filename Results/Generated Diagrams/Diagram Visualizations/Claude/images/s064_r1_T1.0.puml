@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Developer defines in-game items and unlock conditions;
+:Player starts a task;
+:Player performs task activities;
+
+if (Task completed successfully?) then (yes)
+  :Mark task as completed;
+  :Check if task has associated item unlocks;
+  if (Items available to unlock?) then (yes)
+    :Unlock associated in-game items;
+    :Notify player of unlocked items;
+    :Display unlocked items in inventory;
+    if (Player wants to view unlocked items?) then (yes)
+      :Open inventory/items screen;
+      :Player reviews unlocked items;
+    else (no)
+      :Continue gameplay;
+    endif
+  else (no)
+    :No items to unlock for this task;
+    :Continue gameplay;
+  endif
+else (no)
+  :Task remains incomplete;
+  if (Player wants to retry task?) then (yes)
+    :Reset task progress;
+    :Player restarts task;
+    stop
+  else (no)
+    :Player abandons task;
+  endif
+endif
+
+:Update player progression status;
+:Check overall progression milestones;
+
+if (Milestone reached?) then (yes)
+  :Unlock milestone rewards and items;
+  :Notify player of milestone achievement;
+else (no)
+  :Continue to next task;
+endif
+
+stop
+@enduml
+```

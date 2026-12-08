@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:User navigates to Leaderboard section;
+:System fetches leaderboard data;
+
+if (Data fetch successful?) then (yes)
+  :System displays leaderboard with rankings;
+  :User views own position on leaderboard;
+  
+  if (User wants to filter leaderboard?) then (yes)
+    :User selects filter criteria\n(e.g., friends, global, time period);
+    :System updates leaderboard based on filter;
+    :System displays filtered leaderboard;
+  else (no)
+    :Display default leaderboard;
+  endif
+  
+  :User compares own progress with others;
+  
+  if (User wants to view detailed stats of another user?) then (yes)
+    :User selects a specific user from leaderboard;
+    :System displays selected user's profile and stats;
+    :User compares detailed performance metrics;
+  else (no)
+    :User reviews overall rankings;
+  endif
+  
+  :User evaluates own performance;
+  
+  if (User wants to share their ranking?) then (yes)
+    :User selects share option;
+    :System generates shareable content;
+    :User shares ranking on desired platform;
+  else (no)
+    :User continues browsing;
+  endif
+
+else (no)
+  :System displays error message;
+  :System prompts user to retry;
+  
+  if (User retries?) then (yes)
+    :System retries fetching leaderboard data;
+  else (no)
+    :User exits leaderboard section;
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Navigate to class page;
+
+if (Class exists?) then (yes)
+  :Retrieve class details;
+  :Display class information:\n- Title\n- Trainers\n- Location\n- Schedule\n- Skill Level\n- Availability;
+  :User evaluates class details;
+  if (Interested in registering?) then (yes)
+    if (Registration available?) then (yes)
+      :Click registration link;
+      :Redirect to registration page;
+    else (no)
+      :Display "Registration full" message;
+    endif
+  else (no)
+    :Browse other classes or leave page;
+  endif
+else (no)
+  :Display "Class not found" error;
+endif
+
+stop
+@enduml

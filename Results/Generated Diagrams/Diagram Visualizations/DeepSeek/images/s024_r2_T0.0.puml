@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin identifies returned item;
+:Check return date and due date;
+if (Return is late?) then (yes)
+  :Calculate overdue days;
+  :Compute fine amount;
+  :Apply fine to user account;
+  :Record fine;
+  :Notify user of fine;
+  stop
+else (no)
+  :No fine applied;
+  stop
+endif
+@enduml

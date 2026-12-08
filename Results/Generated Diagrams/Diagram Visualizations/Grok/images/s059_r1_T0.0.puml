@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access User Profile;
+:Navigate to Book Requests Section;
+:Enter desired book details\n(title, author, description);
+:Submit Request;
+if (Are details valid?) then (yes)
+  :Send request to library system;
+  :Display success confirmation;
+  :Notify user when content is available;
+else (no)
+  :Display validation error;
+  :Return to enter details;
+endif
+stop
+@enduml
+```

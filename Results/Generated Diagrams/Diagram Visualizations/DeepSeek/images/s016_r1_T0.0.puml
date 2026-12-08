@@ -1,0 +1,12 @@
+@startuml
+start
+:Identify similar organizations;
+repeat
+  :Collect data on content management practices;
+  :Analyze practices;
+  :Compare and evaluate effectiveness;
+  :Assess if understanding is sufficient for decision;
+repeat while (Sufficient?) is (no)
+:Make informed decisions;
+stop
+@enduml

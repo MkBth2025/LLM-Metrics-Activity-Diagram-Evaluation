@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Log in as Teacher;
+:Navigate to My Courses;
+:Retrieve taught courses;
+if (Courses available?) then (yes)
+  :Select a course;
+  :Retrieve enrolled students;
+  if (Students enrolled?) then (yes)
+    :Display list of students;
+    :Select student (optional);
+    :View detailed student information;
+  else (no)
+    :Display "No students enrolled";
+  endif
+else (no)
+  :Display "No courses assigned";
+endif
+:Use information to manage class;
+stop
+@enduml
+```

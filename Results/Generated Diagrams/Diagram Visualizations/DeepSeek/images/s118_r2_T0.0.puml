@@ -1,0 +1,88 @@
+@startuml
+skinparam ActivityBackgroundColor #F0F8FF
+skinparam ActivityBorderColor #1E90FF
+skinparam ActivityFontColor #000000
+skinparam DecisionBackgroundColor #FFFACD
+skinparam DecisionBorderColor #DAA520
+skinparam StartColor #32CD32
+skinparam EndColor #FF6347
+skinparam ArrowColor #333333
+
+start
+
+:Access FABS Data
+(Financial Assistance Brokerage System);
+:Access FPDS Data
+(Federal Procurement Data System);
+
+fork
+    :Extract FABS records;
+    :Extract FPDS records;
+fork end
+
+:Consolidate and transform data
+into D File format;
+
+:Apply data mapping rules
+and crosswalks;
+
+:Generate initial D Files;
+
+:Run D File validation suite;
+
+if (Validation passed?) then (Yes)
+    :Mark D Files as validated;
+    
+    if (Cross-file consistency checks passed?) then (Yes)
+        :Certify D Files for submission;
+        :Publish D Files to repository;
+        :Log successful generation
+        and validation;
+    else (No)
+        :Identify consistency issues
+        between FABS and FPDS data;
+        :Log consistency errors;
+        :Return to data transformation
+        for remediation;
+        stop
+    endif
+    
+else (No)
+    :Capture validation errors
+    and warnings;
+    
+    :Categorize errors by severity;
+    
+    if (Errors are critical?) then (Yes)
+        :Reject D Files;
+        :Notify developer of critical errors;
+        :Review and fix source data
+        in FABS or FPDS;
+        :Re-extract corrected data;
+        stop
+    else (No - Warnings only)
+        :Review warnings for
+        data quality issues;
+        
+        if (Warnings acceptable?) then (Yes)
+            :Document accepted warnings;
+            :Proceed with certified D Files;
+            :Log warnings for audit trail;
+        else (No)
+            :Address data quality issues;
+            :Regenerate D Files;
+            stop
+        endif
+        
+    endif
+
+endif
+
+:Finalize D File package;
+
+:Archive generation and
+validation results;
+
+stop
+
+@enduml

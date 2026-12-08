@@ -1,0 +1,14 @@
+@startuml
+start
+:Player initiates Save Game;
+:Pause game state;
+:Serialize current progress and data;
+:Write data to save file;
+if (Save successful?) then (yes)
+  :Notify Player of success;
+else (no)
+  :Notify Player of failure;
+endif
+:Resume game state;
+stop
+@enduml

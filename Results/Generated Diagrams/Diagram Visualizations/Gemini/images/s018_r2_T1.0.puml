@@ -1,0 +1,13 @@
+@startuml
+start
+:Track progress toward milestones;
+if (Is progress sufficient?) then (yes)
+  :Continue tracking;
+else (no)
+  :Generate reminder;
+  :Send reminder to user;
+  :User receives reminder;
+  :User adjusts efforts;
+endif
+stop
+@enduml

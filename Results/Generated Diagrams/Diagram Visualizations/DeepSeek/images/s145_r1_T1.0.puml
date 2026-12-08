@@ -1,0 +1,31 @@
+@startuml
+start
+:User initiates password change;
+:Enter current password;
+if (Current password correct?) then (No)
+  :Show error "Incorrect password";
+  stop
+else (Yes)
+  :Enter new password> as newpwd_entry;
+  :Validate new password;
+  if (New password meets complexity?) then (No)
+    :Show error "Password too weak";
+    -> newpwd_entry;
+  else (Yes)
+    if (New password same as current?) then (Yes)
+      :Show error "Must be different from current";
+      -> newpwd_entry;
+    else (No)
+      if (Password in recent history?) then (Yes)
+        :Show error "Cannot reuse recent password";
+        -> newpwd_entry;
+      else (No)
+        :Update password;
+        :Add password to history;
+        :Show success message;
+        stop
+      endif
+    endif
+  endif
+endif
+@enduml

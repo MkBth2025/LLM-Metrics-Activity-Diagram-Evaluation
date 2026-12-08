@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Admin initiates top performer identification;
+:Select course to analyze;
+
+if (Course exists?) then (yes)
+  :Retrieve all enrolled students for the course;
+  if (Students enrolled?) then (yes)
+    :Gather student performance data;
+    :Calculate grades and scores for each student;
+    :Rank students based on performance metrics;
+    :Define top performer threshold (e.g., top 10% or grade A);
+    if (Top performers found?) then (yes)
+      :Generate list of top-performing students;
+      :Display top performers to admin;
+      :Notify instructors of top-performing students;
+      if (Instructor wants to recognize achievement?) then (yes)
+        :Select recognition method (certificate, badge, announcement);
+        :Issue recognition to top-performing students;
+        :Notify students of their achievement;
+        :Log recognition in system;
+      else (no)
+        :Save top performer report for future reference;
+      endif
+    else (no)
+      :Display message - No top performers identified;
+      :Suggest reviewing performance threshold;
+    endif
+  else (no)
+    :Display message - No students enrolled in course;
+  endif
+else (no)
+  :Display error - Course not found;
+  :Prompt admin to select a valid course;
+endif
+
+:End process;
+
+stop
+@enduml
+```

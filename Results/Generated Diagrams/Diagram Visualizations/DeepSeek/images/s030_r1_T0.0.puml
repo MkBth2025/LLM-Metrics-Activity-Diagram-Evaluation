@@ -1,0 +1,13 @@
+@startuml
+start
+:User records food intake;
+:System calculates total daily calories;
+if (Calorie limit exceeded?) then (yes)
+    :System sends notification;
+    :User device displays notification;
+    :User views notification;
+else (no)
+    :No action;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+
+:API user requests user role/permissions;
+:Retrieve target user's permissions;
+
+if (Is user a publisher?) then (yes)
+  :Return "User is a publisher";
+  :Enable publisher functionality;
+else (no)
+  :Return "User is not a publisher";
+  :Disable publisher functionality;
+endif
+
+stop
+@enduml

@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Teacher receives student question;
+:Teacher reviews the question;
+
+if (Teacher has an answer?) then (yes)
+  :Teacher writes answer/response;
+  :Teacher submits the answer;
+  :System records the answer;
+  :System triggers notification;
+  
+  if (Student notification preferences set?) then (yes)
+    :System sends notification via preferred channel;
+  else (no)
+    :System sends default notification (email/in-app);
+  endif
+  
+  :Student receives notification;
+  :Student views the answered question;
+  
+  if (Student satisfied with answer?) then (yes)
+    :Student marks question as resolved;
+    :Communication complete;
+  else (no)
+    :Student posts follow-up question;
+    :Teacher receives follow-up notification;
+  endif
+
+else (no)
+  :Teacher marks question for later review;
+  
+  if (Other teacher available?) then (yes)
+    :Forward question to available teacher;
+  else (no)
+    :Schedule answer for later;
+  endif
+endif
+
+stop
+@enduml
+```

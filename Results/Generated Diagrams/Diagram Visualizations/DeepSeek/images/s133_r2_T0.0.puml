@@ -1,0 +1,14 @@
+@startuml
+start
+:ALFRED device initiates setup;
+if (Does user have vision difficulties?) then (yes)
+  :Open visual impairment adaptation;
+  :Adjust text size and contrast;
+  :Enable screen reader and voice guidance;
+  :Save accessibility preferences;
+else (no)
+  :Apply default visual settings;
+endif
+:Device ready for comfortable use;
+stop
+@enduml

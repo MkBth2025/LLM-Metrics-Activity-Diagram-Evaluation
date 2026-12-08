@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Collect all research outputs and datasets;
+:Review affiliation metadata for each item;
+if (Is affiliation properly attributed?) then (yes)
+  :Record as verified;
+else (no)
+  :Update metadata to include our affiliation;
+  :Submit corrections to source systems;
+  :Verify update in citation databases;
+endif
+:Monitor impact on citation metrics;
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+@startuml
+start
+repeat
+  if (Search by?) then (Keyword)
+    :Enter keywords;
+  else (Title)
+    :Enter title;
+  endif
+  :System searches reports and datasets;
+  :Display results;
+  if (Results found?) then (yes)
+    :View report/dataset information;
+    break
+  else (no)
+    :Show "No results found";
+  endif
+repeat while (Refine search?) is (yes)
+->no;
+stop
+@enduml

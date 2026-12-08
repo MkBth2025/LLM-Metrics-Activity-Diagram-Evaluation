@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+:Navigate to Course Schedule section;
+:System retrieves student enrollment data;
+
+if (Student is enrolled in current semester?) then (yes)
+  :System fetches current semester courses;
+  if (Courses found?) then (yes)
+    :Display list of current semester courses;
+    :Show course details (name, time, location, instructor);
+    if (Student wants to view specific course?) then (yes)
+      :Student selects a course;
+      :Display detailed course information;
+    else (no)
+      :Student views overall schedule;
+    endif
+    :Student tracks their schedule;
+  else (no)
+    :Display message "No courses found for current semester";
+  endif
+else (no)
+  :Display message "Not enrolled in current semester";
+  :Prompt student to contact advisor;
+endif
+
+:Student exits the schedule view;
+
+stop
+@enduml
+```

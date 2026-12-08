@@ -1,0 +1,21 @@
+@startuml
+start
+:Admin selects news video;
+:Play video and set segment boundaries (start/end time);
+:Enter annotation text for segment;
+if (Is there an existing suitable topic?) then (yes)
+  :Select topic from list;
+else (no)
+  :Create new topic;
+  :Save new topic;
+endif
+:Assign topic to segment;
+:Save segment annotation;
+if (Annotate another segment?) then (yes)
+  → Play video and set segment boundaries (start/end time)
+else (no)
+  :Review all segment annotations;
+  :Publish annotations for video;
+  stop
+endif
+@enduml

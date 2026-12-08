@@ -1,0 +1,12 @@
+@startuml
+start
+:User records new weight and height;
+:Calculate current BMI;
+:Load previous BMI;
+if (Is change significant?) then (yes)
+  :Send notification to user;
+else (no)
+endif
+:Update previous BMI with current BMI;
+stop
+@enduml

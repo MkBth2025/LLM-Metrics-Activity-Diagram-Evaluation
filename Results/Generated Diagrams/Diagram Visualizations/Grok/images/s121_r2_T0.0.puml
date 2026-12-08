@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Initiate Pipeline Creation;
+:Validate Dataset Compatibility;
+if (Datasets compatible?) then (yes)
+  :Create Pipeline;
+  :Return Success;
+else (no)
+  :Analyze Incompatibility;
+  :Generate Meaningful Error Message;
+  :Include specific schema mismatches\nor configuration issues;
+  :Return Detailed Error to Designer;
+endif
+stop
+@enduml
+```

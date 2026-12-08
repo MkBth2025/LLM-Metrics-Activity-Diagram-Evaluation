@@ -1,0 +1,17 @@
+@startuml
+start
+:Navigate to Course Progress dashboard;
+:Select "Share Progress" action;
+:System prompts for sharing method;
+if (Sharing Method?) then (Social Media)
+  :Select target social media platform;
+  :System generates progress summary post;
+  :Review and edit post;
+  :Publish to social media;
+else (Direct Link)
+  :System generates unique shareable link;
+  :Copy link to clipboard;
+endif
+:System displays success confirmation;
+stop
+@enduml

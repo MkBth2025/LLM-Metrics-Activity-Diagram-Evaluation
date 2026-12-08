@@ -1,0 +1,13 @@
+@startuml
+start
+:Trigger: Dataset change or scheduled review;
+while (Description approved?) is (no)
+  :Verify metadata accuracy and completeness;
+  if (Issues found?) then (yes)
+    :Update metadata (description, schema, etc.);
+  endif
+  :Submit updated metadata for review;
+endwhile (yes)
+:Publish updated description to catalog;
+stop
+@enduml

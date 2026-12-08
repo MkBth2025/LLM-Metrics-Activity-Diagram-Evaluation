@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Receive update to FABS submission;
+:Validate submission changes;
+if (Valid?) then (yes)
+  :Apply updates to submission;
+  if (Publish status changed?) then (yes)
+    :Update publish status;
+    :Record state change;
+    :Enable tracking of submission state;
+  else (no)
+    :Maintain current publish status;
+  endif
+  :Save updated submission;
+else (no)
+  :Reject update;
+  :Notify validation errors;
+endif
+stop
+@enduml
+```

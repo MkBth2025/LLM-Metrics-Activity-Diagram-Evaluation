@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin identifies technical issue;
+:Admin logs into admin portal;
+:Admin drafts notification message;
+:Admin selects "All Users" as audience;
+:Admin clicks "Send Notification";
+if (Is message valid?) then (yes)
+  :System retrieves all user contacts;
+  :System broadcasts notification;
+  :Users are informed promptly;
+else (no)
+  :System displays validation error;
+  :Admin edits message;
+endif
+stop
+@enduml

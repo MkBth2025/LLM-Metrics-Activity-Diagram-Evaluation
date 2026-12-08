@@ -1,0 +1,23 @@
+@startuml
+start
+:User turns on ALFRED device;
+:User wants to adapt the device for visual impairments;
+:Open Accessibility Settings;
+:Select "Vision Adaptation";
+repeat
+  :Present vision adaptation options;
+  if (Option: Increase font size?) then (yes)
+    :Set larger font size;
+  else if (Option: High contrast mode?) then (yes)
+    :Enable high contrast;
+  else if (Option: Voice feedback?) then (yes)
+    :Turn on voice guidance;
+  else (No further options)
+    :Finish selection;
+  endif
+repeat while (More adaptations?) is (yes)
+->no;
+:Save settings;
+:Device now comfortably adapted for visual impairment;
+stop
+@enduml

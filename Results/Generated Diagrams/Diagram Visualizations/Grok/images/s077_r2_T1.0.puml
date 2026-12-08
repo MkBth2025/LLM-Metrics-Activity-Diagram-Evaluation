@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access registration page;
+:Enter personal information;
+:Provide email address;
+:Opt-in to receive email notifications\nfor new report/dataset versions;
+:Submit registration form;
+if (Is form valid?) then (yes)
+  :Create personal account;
+  :Enable notification preferences;
+  :Send confirmation email;
+  :Account ready for updates;
+else (no)
+  :Display validation errors;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+if (Is user authenticated?) then (yes)
+else (no)
+  :Authenticate / Log in;
+endif
+
+:Navigate to Leaderboard;
+:Retrieve user's progress data;
+:Retrieve other users' progress data;
+:Calculate rankings;
+:Display leaderboard with user's position highlighted;
+:Compare own progress with others;
+:Evaluate personal performance;
+
+stop
+@enduml
+```

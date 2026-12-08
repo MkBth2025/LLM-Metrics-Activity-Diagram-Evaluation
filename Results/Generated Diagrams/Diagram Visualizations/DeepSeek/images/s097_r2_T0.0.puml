@@ -1,0 +1,19 @@
+@startuml
+start
+:Select source collection;
+:Select item;
+if (Item exists in source collection?) then (no)
+  :Display error: item not found;
+  stop
+else (yes)
+  :Select target collection;
+  if (Mapping already exists?) then (yes)
+    :Display message: Mapping already exists;
+    stop
+  else (no)
+    :Create mapping between item and target collection;
+    :Display success message;
+    stop
+  endif
+endif
+@enduml

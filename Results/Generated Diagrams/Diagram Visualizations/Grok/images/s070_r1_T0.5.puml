@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Navigate to Profile;
+:Select Account Type Option;
+:Choose New Account Type;
+:Review and Confirm Change;
+if (Is change valid?) then (yes)
+  :System updates account type;
+  :Display success notification;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,29 @@
+@startuml
+start
+repeat
+  :Anonymous user browses class listings;
+  :Selects a class;
+  :Dedicated class page displays:
+  - Title
+  - Trainers
+  - Location
+  - Schedule
+  - Skill level
+  - Availability
+  - Registration link;
+  if (User wants to register?) then (yes)
+    if (Class is available?) then (yes)
+      :Click registration link;
+      :Redirect to external registration;
+      stop
+    else (no)
+      :Display "Class Full" message;
+      :Return to browse listings;
+    endif
+  else (no)
+    :Return to browse listings;
+  endif
+repeat while (Evaluate another class?) is (yes)
+-> no;
+stop
+@enduml

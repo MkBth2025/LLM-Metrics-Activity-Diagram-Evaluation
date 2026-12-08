@@ -1,0 +1,11 @@
+@startuml
+start
+:Obtain user identifier;
+:Call permission check API;
+if (Is user a publisher?) then (yes)
+  :Enable publisher-specific functionality;
+else (no)
+  :Display error or restrict access;
+endif
+stop
+@enduml

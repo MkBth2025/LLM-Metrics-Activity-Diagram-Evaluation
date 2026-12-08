@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Site editor opens article settings;
+:Choose article visibility;
+
+if (Visibility set to public?) then (yes)
+  :Mark article as public;
+  :Save article;
+else (no)
+  :Mark article as members-only;
+  :Save article;
+  :Visitors see membership-only restriction;
+  :Encourage visitors to become members;
+endif
+
+stop
+@enduml

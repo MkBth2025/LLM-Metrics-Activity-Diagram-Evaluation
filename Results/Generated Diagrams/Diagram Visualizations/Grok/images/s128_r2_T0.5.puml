@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:Log into learning platform;
+:Navigate to course dashboard;
+:Select specific course;
+:View detailed progress;
+
+if (Decide to share?) then (yes)
+  :Click "Share Progress";
+  :Choose content to share\n(percentage, badges, certificate);
+  :Select sharing method\n(social, link, email);
+  
+  if (Social media selected?) then (yes)
+    :Compose message;
+    :Attach progress visuals;
+  else (no)
+    :Generate shareable link;
+  endif
+  
+  :Preview share content;
+  :Add personal note (optional);
+  :Confirm and publish;
+  :Display success confirmation;
+else (no)
+  :Continue learning;
+endif
+
+stop
+@enduml
+@enduml
+```

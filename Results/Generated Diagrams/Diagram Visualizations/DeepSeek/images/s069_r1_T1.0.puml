@@ -1,0 +1,15 @@
+@startuml
+start
+:User requests leaderboard;
+if (User has progress data?) then (yes)
+  :Retrieve user's progress;
+  :Retrieve other users' progress;
+  :Calculate rankings;
+  :Display leaderboard with user's rank;
+  :User evaluates performance by comparing with others;
+  stop
+else (no)
+  :Display "No progress data available.\nStart tracking to compare!";
+  stop
+endif
+@enduml

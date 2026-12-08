@@ -1,0 +1,16 @@
+@startuml
+start
+:Researcher initiates data publication;
+:Prepare data files and metadata;
+:Submit data package to CKAN;
+if (Is submission valid?) then (yes)
+  :Store data package in CKAN;
+  :Index metadata for discoverability;
+  :Enable API access for the data;
+  :Confirm successful publication;
+else (no)
+  :Display validation errors;
+  :Request corrections from Researcher;
+endif
+stop
+@enduml

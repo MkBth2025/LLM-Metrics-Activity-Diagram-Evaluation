@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Player is in game session;
+
+:Start inactivity timer;
+
+repeat
+  :Monitor player activity;
+  if (Player performs action?) then (yes)
+    :Reset inactivity timer;
+  else (no)
+    :Increment inactivity duration;
+    if (Inactivity exceeds threshold?) then (yes)
+      :Display inactivity warning message;
+      :Start countdown timer;
+      if (Player responds before countdown ends?) then (yes)
+        :Reset inactivity timer;
+      else (no)
+        :Save game state if applicable;
+        :Release system resources;
+        :Return player to main menu;
+        :Display session timeout message;
+        stop
+      endif
+    else (no)
+      :Continue monitoring;
+    endif
+  endif
+repeat while (Player exits game?) is (no)
+->yes;
+
+:Player exits game session;
+
+stop
+@enduml
+```

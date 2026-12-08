@@ -1,0 +1,25 @@
+@startuml
+start
+:用户请求更改密码;
+:输入当前密码;
+if (当前密码正确?) then (是)
+  :输入新密码 as input_new;
+  :验证新密码;
+  if (新密码符合策略?) then (否)
+    :提示无效;
+    -> input_new;
+  else (是)
+    if (近期使用过?) then (是)
+      :提示不可重用;
+      -> input_new;
+    else (否)
+      :更新密码并记录历史;
+      :显示成功;
+      stop
+    endif
+  endif
+else (否)
+  :显示错误;
+  stop
+endif
+@enduml

@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Trigger monthly report generation;
+:Query database for books borrowed this month;
+if (Records found?) then (yes)
+  :Aggregate statistics\n(total, trends, overdue);
+  :Compile detailed report;
+else (no)
+  :Prepare empty activity report;
+endif
+:Format report (PDF/Email);
+:Deliver report to Admin;
+:Admin receives and reviews report;
+stop
+@enduml
+```

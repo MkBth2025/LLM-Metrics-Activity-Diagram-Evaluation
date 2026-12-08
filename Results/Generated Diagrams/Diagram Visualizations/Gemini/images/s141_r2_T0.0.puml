@@ -1,0 +1,19 @@
+@startuml
+start
+:Open Admin Dashboard;
+:Navigate to Attendee Registration View;
+:Select Training Event;
+:System loads Attendee Statuses;
+if (Filter by specific status?) then (Yes)
+  if (Select Status Type) then (Attendance)
+    :Monitor Present and Registered Attendees;
+  elseif (Refunds)
+    :Monitor Refund Requests and Processed Refunds;
+  else (No-shows)
+    :Monitor Registered but Absent Attendees;
+  endif
+else (No)
+  :Review Complete Attendee List;
+endif
+stop
+@enduml

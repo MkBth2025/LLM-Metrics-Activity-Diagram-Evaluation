@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Customer uses the app;
+
+:App prompts customer for feedback;
+
+if (Customer agrees to provide feedback?) then (yes)
+  :Customer fills out feedback form;
+  :Customer submits feedback;
+  :System validates feedback submission;
+  if (Feedback is valid?) then (yes)
+    :Store feedback in database;
+    :Send confirmation to customer;
+    :Notify developer of new feedback;
+    :Developer opens feedback dashboard;
+    :Developer reviews submitted feedback;
+    if (Feedback requires action?) then (yes)
+      :Developer categorizes feedback;
+      :Developer prioritizes improvement tasks;
+      :Developer implements app improvements;
+      :Developer updates app version;
+      :Notify customers of improvements;
+    else (no)
+      :Developer marks feedback as reviewed;
+    endif
+  else (no)
+    :Display error message to customer;
+    :Prompt customer to resubmit;
+  endif
+else (no)
+  :Customer continues using app without feedback;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:Admin configures class capacity limit;
+:Student requests enrollment in class;
+:System retrieves current enrollment count;
+:System checks class capacity;
+
+if (Current enrollment < Maximum capacity?) then (yes)
+  :Allow enrollment;
+  :Add student to class roster;
+  :Increment enrollment count;
+  :Send enrollment confirmation to student;
+else (no)
+  :Deny enrollment request;
+  :Notify student that class is full;
+  if (Waitlist available?) then (yes)
+    :Offer student waitlist option;
+    if (Student accepts waitlist?) then (yes)
+      :Add student to waitlist;
+      :Send waitlist confirmation to student;
+    else (no)
+      :Cancel enrollment request;
+    endif
+  else (no)
+    :Inform student no waitlist is available;
+    :Suggest alternative classes;
+  endif
+endif
+
+:Log enrollment activity;
+stop
+@enduml
+```

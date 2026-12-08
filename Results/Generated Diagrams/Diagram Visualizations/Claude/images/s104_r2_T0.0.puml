@@ -1,0 +1,74 @@
+```plantuml
+@startuml
+start
+
+:Planning staff member initiates plan amendment or planning study;
+
+if (Is this a new record or existing?) then (New Record)
+  :Create new plan amendment or planning study record;
+  :Enter basic information (title, type, description);
+else (Existing Record)
+  :Search for existing plan amendment or planning study;
+  :Retrieve existing record;
+endif
+
+:Assign record to planning staff member;
+
+if (Is location-based information available?) then (Yes)
+  :Enter location-based information;
+  :Link geographic data or map coordinates;
+else (No)
+  :Skip location entry;
+endif
+
+:Set status of plan amendment or planning study;
+
+if (Is the work ongoing?) then (Yes)
+  :Mark record as In Progress;
+  :Document ongoing work activities;
+  :Update progress notes and milestones;
+  if (Are there interim outcomes?) then (Yes)
+    :Record interim outcomes;
+  else (No)
+    :Continue tracking progress;
+  endif
+else (No)
+  :Mark record as Completed;
+endif
+
+if (Is the plan amendment or study completed?) then (Yes)
+  :Record final outcomes and results;
+  :Attach supporting documents or reports;
+  :Update record status to Completed;
+  if (Does the outcome require plan update?) then (Yes)
+    :Initiate plan update process;
+    :Link amendment to affected plans;
+  else (No)
+    :Close record without plan update;
+  endif
+else (No)
+  :Save current progress;
+  :Schedule follow-up review;
+endif
+
+:Generate summary report of plan amendment or planning study;
+
+if (Does record need review or approval?) then (Yes)
+  :Submit record for review;
+  if (Is record approved?) then (Yes)
+    :Mark record as Approved;
+    :Notify relevant stakeholders;
+  else (No)
+    :Return record for revision;
+    :Update record with revision notes;
+    :Resubmit for review;
+  endif
+else (No)
+  :Finalize and archive record;
+endif
+
+:Record is saved and tracked in the system;
+
+stop
+@enduml
+```

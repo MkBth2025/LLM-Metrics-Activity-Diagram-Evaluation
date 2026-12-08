@@ -1,0 +1,20 @@
+@startuml
+start
+:Log in as Camp Administrator;
+:Navigate to Camp Groups dashboard;
+:Request to view camp groups and scheduled events;
+if (Camp groups exist?) then (yes)
+  :Retrieve list of camp groups;
+  :Retrieve scheduled events for each group;
+  if (Events scheduled?) then (yes)
+    :Display camp groups and their scheduled events;
+    :Review daily activities schedule;
+    :Inform counselors about daily activities;
+  else (no)
+    :Display "No events scheduled for groups";
+  endif
+else (no)
+  :Display "No camp groups found";
+endif
+stop
+@enduml

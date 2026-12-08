@@ -1,0 +1,16 @@
+@startuml
+start
+
+:View instructor's answer;
+:Select rating option;
+
+if (Submit rating?) then (yes)
+  :Submit rating;
+  :System records feedback;
+  :Display confirmation;
+else (no)
+  :Cancel rating;
+endif
+
+stop
+@enduml

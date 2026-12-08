@@ -1,0 +1,22 @@
+@startuml
+start
+:Access ALFRED device settings;
+:Navigate to Accessibility menu;
+:View visual impairment adaptation options;
+if (Need High Contrast?) then (yes)
+  :Enable High Contrast Theme;
+else (no)
+endif
+if (Need Larger Text?) then (yes)
+  :Increase Font Size;
+else (no)
+endif
+if (Need Screen Reader?) then (yes)
+  :Activate Voice Narration;
+else (no)
+endif
+:System saves accessibility preferences;
+:System applies visual adaptations;
+:User uses the ALFRED device comfortably;
+stop
+@enduml

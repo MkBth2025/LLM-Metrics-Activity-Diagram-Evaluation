@@ -1,0 +1,13 @@
+@startuml
+start
+:Retrieve user location;
+:Fetch news events for user location;
+if (Are there relevant local news events?) then (yes)
+  :Analyze local news topics;
+  :Generate content recommendations based on topics;
+  :Deliver local recommendations to user;
+else (no)
+  :Deliver standard content recommendations;
+endif
+stop
+@enduml

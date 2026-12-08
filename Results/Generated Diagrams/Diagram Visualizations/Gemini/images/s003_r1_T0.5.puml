@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to login screen;
+:Select option to view balance;
+:System prompts for PIN;
+:Enter PIN;
+if (Is PIN valid?) then (yes)
+  :Retrieve total balance;
+  :Display total balance on screen;
+else (no)
+  :Display invalid PIN error message;
+endif
+stop
+@enduml

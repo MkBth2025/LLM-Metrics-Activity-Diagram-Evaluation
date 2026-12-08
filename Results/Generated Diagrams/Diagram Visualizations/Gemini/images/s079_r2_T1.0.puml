@@ -1,0 +1,19 @@
+@startuml
+start
+:Access archive web interface;
+:Enter search criteria;
+:Submit search request;
+:System queries the archive;
+if (Results found?) then (yes)
+  :Display search results;
+  :Review results;
+  if (Data relevant to needs?) then (yes)
+    :Access relevant data;
+  else (no)
+    :Refine search criteria;
+  endif
+else (no)
+  :Display "No results found" message;
+endif
+stop
+@enduml

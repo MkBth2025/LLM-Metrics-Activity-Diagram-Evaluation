@@ -1,0 +1,16 @@
+@startuml
+start
+:Request access to system;
+if (Is user an Admin?) then (yes)
+  :Access Academic Management Dashboard;
+  fork
+    :View all courses;
+  fork again
+    :View instructor information;
+  end fork
+  :Manage academic data;
+else (no)
+  :Display access denied message;
+endif
+stop
+@enduml

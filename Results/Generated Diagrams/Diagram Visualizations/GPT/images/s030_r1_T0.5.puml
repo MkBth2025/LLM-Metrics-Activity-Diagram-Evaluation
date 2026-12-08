@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Track daily calorie intake;
+:Calculate total calories consumed;
+:Retrieve user's calorie limit;
+
+if (Total calories > calorie limit?) then (yes)
+  :Generate calorie limit exceeded notification;
+  :Send notification to user;
+else (no)
+  :Continue monitoring calorie intake;
+endif
+
+stop
+@enduml

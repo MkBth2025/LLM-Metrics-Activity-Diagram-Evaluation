@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Player initiates Save Game action;
+
+:System checks for available save slots;
+
+if (Save slots available?) then (yes)
+  :Display save slot options to player;
+  :Player selects a save slot;
+  if (Slot already has saved data?) then (yes)
+    :Prompt player to confirm overwrite;
+    if (Player confirms overwrite?) then (yes)
+      :Overwrite existing save data;
+    else (no)
+      :Return to save slot selection;
+      stop
+    endif
+  else (no)
+    :Create new save entry in slot;
+  endif
+  :Capture current game state;
+  :Serialize game data (progress, inventory, position, etc.);
+  :Write data to storage;
+  if (Save successful?) then (yes)
+    :Display success message to player;
+    :Return to game;
+  else (no)
+    :Display error message to player;
+    :Prompt player to retry or cancel;
+    if (Player retries?) then (yes)
+      :Attempt to save again;
+    else (no)
+      :Cancel save operation;
+      :Return to game without saving;
+    endif
+  endif
+else (no)
+  :Display message: No save slots available;
+  :Prompt player to delete an existing save;
+  if (Player deletes a save?) then (yes)
+    :Delete selected save data;
+    :Free up save slot;
+    :Proceed with saving current game;
+  else (no)
+    :Cancel save operation;
+    :Return to game without saving;
+  endif
+endif
+
+stop
+@enduml
+```

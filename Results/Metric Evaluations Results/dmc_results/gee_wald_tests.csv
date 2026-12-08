@@ -1,0 +1,36 @@
+analysis,outcome,size_adjusted,n_obs,n_clusters,term,chi2,df,p,status
+primary,dmc_consistent,False,4500,150,model,32.60702470931321,3,3.8978438810852596e-07,ok
+primary,dmc_consistent,False,4500,150,temperature,0.6710471130994091,2,0.7149636644362731,ok
+primary,dmc_consistent,False,4500,150,model x temperature,6.4484086347440694,6,0.3748751913019875,ok
+primary,dmc_consistent,True,4500,150,model,31.8210138111095,4,2.0811878065150127e-06,ok
+primary,dmc_consistent,True,4500,150,temperature,0.5638801365677751,2,0.7543188908040527,ok
+primary,dmc_consistent,True,4500,150,model x temperature,7.831026980238417,8,0.45014774986783035,ok
+primary,dmc_consistent,True,4500,150,log(1+size),4.249069298566203,1,0.03927184713691399,ok
+primary,skeleton_similarity,False,2250,150,model,570.3650273066166,4,4.012832932616422e-122,ok
+primary,skeleton_similarity,False,2250,150,temperature,13.671124054036547,2,0.0010748630433880353,ok
+primary,skeleton_similarity,False,2250,150,model x temperature,23.09720888888165,8,0.0032416576575213405,ok
+primary,skeleton_similarity,True,2250,150,model,720.9033448715164,4,1.037236776752309e-154,ok
+primary,skeleton_similarity,True,2250,150,temperature,19.59056005170637,2,5.571394820054477e-05,ok
+primary,skeleton_similarity,True,2250,150,model x temperature,29.023082366883393,8,0.00031415402417483805,ok
+primary,skeleton_similarity,True,2250,150,log(1+size),153.52897332185978,1,2.93540362794693e-35,ok
+secondary,dmc_score,False,4495,150,model,27.504117043517336,3,4.615332452530144e-06,ok
+secondary,dmc_score,False,4495,150,temperature,0.28941226835748607,2,0.8652765309513881,ok
+secondary,dmc_score,False,4495,150,model x temperature,6.16974394205074,6,0.4044465606312543,ok
+secondary,dmc_score,True,4495,150,model,28.448781227411537,4,1.0114992525638393e-05,ok
+secondary,dmc_score,True,4495,150,temperature,0.27247189057366134,2,0.8726367136771805,ok
+secondary,dmc_score,True,4495,150,model x temperature,6.349783948344254,8,0.6081133872540472,ok
+secondary,dmc_score,True,4495,150,log(1+size),0.04537621958618156,1,0.8313137444631578,ok
+sensitivity,dmc_consistent_sens,False,4499,150,model,31.1721316542328,3,7.819828022034309e-07,ok
+sensitivity,dmc_consistent_sens,False,4499,150,temperature,0.39943664748304897,2,0.8189614025759265,ok
+sensitivity,dmc_consistent_sens,False,4499,150,model x temperature,6.228843884657742,6,0.3980493498436583,ok
+sensitivity,dmc_consistent_sens,True,4499,150,model,30.39922272839234,4,4.0587962757745025e-06,ok
+sensitivity,dmc_consistent_sens,True,4499,150,temperature,0.2975832007942192,2,0.8617486842708089,ok
+sensitivity,dmc_consistent_sens,True,4499,150,model x temperature,8.57773002175227,8,0.37915935718704075,ok
+sensitivity,dmc_consistent_sens,True,4499,150,log(1+size),7.645172914605007,1,0.005692443941046441,ok
+sensitivity,skeleton_similarity_sens,False,2249,150,model,561.5753164608294,4,3.2017794429504405e-120,ok
+sensitivity,skeleton_similarity_sens,False,2249,150,temperature,14.67616516375057,2,0.0006502962160543971,ok
+sensitivity,skeleton_similarity_sens,False,2249,150,model x temperature,22.739394785813214,8,0.0037154519821395284,ok
+sensitivity,skeleton_similarity_sens,True,2249,150,model,713.4879797781339,4,4.184331514816267e-153,ok
+sensitivity,skeleton_similarity_sens,True,2249,150,temperature,21.708651617497274,2,1.9320848561366482e-05,ok
+sensitivity,skeleton_similarity_sens,True,2249,150,model x temperature,28.531568420989565,8,0.00038304584888781474,ok
+sensitivity,skeleton_similarity_sens,True,2249,150,log(1+size),162.75076981267898,1,2.835758509446414e-37,ok

@@ -1,0 +1,56 @@
+comparison,context,metric,n_blocks,n_blocks_available,n_blocks_excluded,k,test,pair,chi2,df,p,kendalls_W,status,p_holm
+temperature,GPT,total_absdiff,150,150,0,3,Friedman,all,0.09848484848527568,2.0,0.9519503258866336,0.0003282828282842523,ok,
+temperature,Claude,total_absdiff,150,150,0,3,Friedman,all,10.538888888889158,2.0,0.005146468928373228,0.035129629629630524,ok,
+temperature,Claude,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.0 vs T 0.5,,,0.043747483853213975,,ok,0.08749496770642795
+temperature,Claude,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.0 vs T 1.0,,,0.0016093976279327612,,ok,0.004828192883798283
+temperature,Claude,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.5 vs T 1.0,,,0.30242485504593075,,ok,0.30242485504593075
+temperature,DeepSeek,total_absdiff,148,150,2,3,Friedman,all,1.8615384615386388,2.0,0.3942503242193758,0.006288981288981888,ok,
+temperature,Gemini,total_absdiff,150,150,0,3,Friedman,all,20.165745856354096,2.0,4.1789187331454015e-05,0.06721915285451366,ok,
+temperature,Gemini,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.0 vs T 0.5,,,0.021655496481443225,,ok,0.04331099296288645
+temperature,Gemini,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.0 vs T 1.0,,,5.135274359826842e-05,,ok,0.00015405823079480527
+temperature,Gemini,total_absdiff,150,150,0,3,Wilcoxon paired,T 0.5 vs T 1.0,,,0.03286387498496293,,ok,0.04331099296288645
+temperature,Grok,total_absdiff,150,150,0,3,Friedman,all,0.36274509803955457,2.0,0.8341245485204478,0.0012091503267985153,ok,
+cross_model,T 0.0,total_absdiff,149,150,1,5,Friedman,all,81.18203309692683,4.0,9.784644098429783e-17,0.1362114649277296,ok,
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Claude,,,0.3037192327152981,,ok,0.6074384654305962
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs DeepSeek,,,9.990180992937893e-06,,ok,6.993126695056524e-05
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Gemini,,,1.9780465488362266e-05,,ok,0.00011868279293017359
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Grok,,,0.31523441889887704,,ok,0.6074384654305962
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs DeepSeek,,,0.0013395576773006033,,ok,0.005358230709202413
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs Gemini,,,7.220164378864624e-07,,ok,5.776131503091699e-06
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs Grok,,,0.049079376493023734,,ok,0.1472381294790712
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,DeepSeek vs Gemini,,,3.565662111110006e-13,,ok,3.5656621111100058e-12
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,DeepSeek vs Grok,,,3.380000235426268e-08,,ok,3.0420002118836415e-07
+cross_model,T 0.0,total_absdiff,149,150,1,5,Wilcoxon paired,Gemini vs Grok,,,0.0002081495822114399,,ok,0.0010407479110571996
+cross_model,T 0.5,total_absdiff,149,150,1,5,Friedman,all,70.40814140332085,4.0,1.861331632626441e-14,0.11813446544181351,ok,
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Claude,,,5.234953106957362e-05,,ok,0.0002617476553478681
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs DeepSeek,,,2.170151232975178e-07,,ok,1.578516696468442e-06
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Gemini,,,0.019868450469430532,,ok,0.07947380187772213
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,GPT vs Grok,,,0.5245154025031954,,ok,0.7508136361646396
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs DeepSeek,,,0.3754068180823198,,ok,0.7508136361646396
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs Gemini,,,9.365168789283684e-08,,ok,8.428651910355315e-07
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,Claude vs Grok,,,2.3777239753706674e-05,,ok,0.00014266343852224004
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,DeepSeek vs Gemini,,,4.757026585113793e-11,,ok,4.757026585113793e-10
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,DeepSeek vs Grok,,,1.9731458705855526e-07,,ok,1.578516696468442e-06
+cross_model,T 0.5,total_absdiff,149,150,1,5,Wilcoxon paired,Gemini vs Grok,,,0.0948390264491791,,ok,0.28451707934753734
+cross_model,T 1.0,total_absdiff,150,150,0,5,Friedman,all,47.938914027149245,4.0,9.71865539319038e-10,0.07989819004524874,ok,
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,GPT vs Claude,,,7.40340132884511e-06,,ok,5.562796974558088e-05
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,GPT vs DeepSeek,,,0.00014247313930231055,,ok,0.0007123656965115527
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,GPT vs Gemini,,,0.27744792004784946,,ok,1.0
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,GPT vs Grok,,,0.6756617107845369,,ok,1.0
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,Claude vs DeepSeek,,,0.5175123636148896,,ok,1.0
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,Claude vs Gemini,,,4.984328444032942e-07,,ok,4.984328444032942e-06
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,Claude vs Grok,,,6.95349621819761e-06,,ok,5.562796974558088e-05
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,DeepSeek vs Gemini,,,1.4287991071851777e-06,,ok,1.28591919646666e-05
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,DeepSeek vs Grok,,,2.9256144078963257e-05,,ok,0.00017553686447377954
+cross_model,T 1.0,total_absdiff,150,150,0,5,Wilcoxon paired,Gemini vs Grok,,,0.5395256103122392,,ok,1.0
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Friedman,all,137.21846661170662,4.0,1.1118735985090411e-28,0.23178795035761252,ok,
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,GPT vs Claude,,,2.491078206440896e-07,,ok,1.4946469238645374e-06
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,GPT vs DeepSeek,,,1.5937425469420343e-12,,ok,1.2749940375536275e-11
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,GPT vs Gemini,,,3.182734243428834e-05,,ok,0.00012730936973715337
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,GPT vs Grok,,,0.29506600110833336,,ok,0.29506600110833336
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,Claude vs DeepSeek,,,0.05331820046416746,,ok,0.10663640092833492
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,Claude vs Gemini,,,2.7571557649399573e-12,,ok,1.93000903545797e-11
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,Claude vs Grok,,,4.899861305734651e-07,,ok,2.449930652867325e-06
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,DeepSeek vs Gemini,,,3.059218471586198e-18,,ok,3.059218471586198e-17
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,DeepSeek vs Grok,,,2.886638115113682e-14,,ok,2.597974303602314e-13
+cross_model_temperature_mean,all_temperatures,total_absdiff,148,150,2,5,Wilcoxon paired,Gemini vs Grok,,,0.0019471060192753048,,ok,0.005841318057825914

@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+:Access Neurohub;
+:Open File Browser;
+:Navigate to target directory;
+:Select multiple files;
+if (Files selected?) then (yes)
+  :Initiate move/rearrange;
+  if (During active processing?) then (yes)
+    :Perform operation without interrupting processing;
+  else (no)
+    :Perform standard operation;
+  endif
+  if (Move files?) then (yes)
+    :Choose destination folder;
+    :Execute move;
+  else (rearrange)
+    :Set new order or drag-and-drop;
+    :Apply rearrangement;
+  endif
+  :Update browser view;
+  :Confirm successful organization;
+else (no)
+  :Show selection error;
+  :Return to browser;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Researcher accesses dataset or data record;
+:System retrieves available metadata;
+:Standardize metadata according to defined schema;
+
+if (Metadata complete and valid?) then (yes)
+  :Present standardized metadata to researcher;
+  :Researcher understands dataset details;
+  :Researcher shares data using standardized metadata;
+else (no)
+  :Flag missing or inconsistent metadata;
+  :Request metadata completion or correction;
+  :Update and standardize metadata;
+  :Present standardized metadata to researcher;
+  :Researcher understands dataset details;
+  :Researcher shares data using standardized metadata;
+endif
+
+stop
+@enduml

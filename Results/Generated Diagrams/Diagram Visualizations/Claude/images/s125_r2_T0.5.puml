@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Researcher/Publisher initiates data package publishing;
+:Prepare data package for CKAN;
+
+if (Data package is valid and complete?) then (yes)
+  :Authenticate with CKAN;
+  if (Authentication successful?) then (yes)
+    :Select or create target CKAN organization/group;
+    if (Organization/group exists?) then (no)
+      :Create new organization/group in CKAN;
+    else (yes)
+      :Use existing organization/group;
+    endif
+    :Fill in dataset metadata (title, description, tags, license);
+    :Upload data resources/files;
+    if (Upload successful?) then (yes)
+      :Set dataset visibility (public/private);
+      :Publish data package to CKAN;
+      if (Publishing successful?) then (yes)
+        :CKAN generates dataset URL and API endpoint;
+        :Data package is discoverable via CKAN portal;
+        :Data is accessible via CKAN API;
+        :Notify researcher/publisher of successful publication;
+      else (no)
+        :Display publishing error message;
+        :Log error details;
+        :Prompt researcher/publisher to retry or contact support;
+      endif
+    else (no)
+      :Display upload error message;
+      :Prompt researcher/publisher to check files and retry;
+    endif
+  else (no)
+    :Display authentication error;
+    :Prompt researcher/publisher to check credentials;
+  endif
+else (no)
+  :Display validation error message;
+  :Prompt researcher/publisher to fix data package issues;
+endif
+
+stop
+@enduml
+```

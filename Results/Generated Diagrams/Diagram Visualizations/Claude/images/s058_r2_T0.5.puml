@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to Purchase Limit Settings;
+:Admin sets maximum number of simultaneous cryptocurrency purchases allowed;
+:System saves the limit configuration;
+
+:User initiates a cryptocurrency purchase;
+:System retrieves user's current active purchases;
+:System retrieves configured purchase limit;
+
+if (Current active purchases < Purchase limit?) then (yes)
+  :Allow purchase to proceed;
+  :System processes the cryptocurrency purchase;
+  :System updates user's active purchase count;
+  :Purchase confirmation sent to user;
+else (no)
+  :System blocks the purchase request;
+  :System notifies user that purchase limit has been reached;
+  if (User wants to manage existing purchases?) then (yes)
+    :User reviews active cryptocurrency purchases;
+    if (User cancels an existing purchase?) then (yes)
+      :System updates active purchase count;
+      :User retries new purchase;
+      :Allow purchase to proceed;
+      :System processes the cryptocurrency purchase;
+      :Purchase confirmation sent to user;
+    else (no)
+      :User waits for existing purchase to complete;
+    endif
+  else (no)
+    :User exits without purchasing;
+  endif
+endif
+
+stop
+@enduml
+```

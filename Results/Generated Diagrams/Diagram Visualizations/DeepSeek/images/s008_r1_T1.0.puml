@@ -1,0 +1,13 @@
+@startuml
+start
+:User opens the application;
+:Navigate to weight tracking section;
+:System retrieves weight data;
+if (Data available?) then (yes)
+  :Compute weight changes over time;
+  :Display weight trend chart;
+else (no)
+  :Display "No weight data available";
+endif
+stop
+@enduml

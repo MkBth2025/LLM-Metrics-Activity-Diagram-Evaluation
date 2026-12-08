@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Launch game;
+:Detect hardware configuration;
+:Identify CPU, GPU, RAM, and display capabilities;
+:Analyze hardware performance profile;
+:Determine optimal graphics settings;
+
+if (Hardware meets recommended specs?) then (yes)
+  :Suggest high or ultra graphics settings;
+else (no)
+  if (Hardware meets minimum specs?) then (yes)
+    :Suggest medium or low graphics settings;
+  else (no)
+    :Suggest lowest graphics settings;
+    :Recommend reducing resolution and disabling advanced effects;
+  endif
+endif
+
+:Display suggested graphics settings to player;
+:Allow player to review and apply settings;
+
+stop
+@enduml

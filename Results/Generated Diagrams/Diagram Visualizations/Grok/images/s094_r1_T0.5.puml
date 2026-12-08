@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+
+:Navigate to Fitness Goals section;
+:Enter daily milestone target;
+:Enter weekly milestone target;
+:Submit milestones;
+
+if (Are inputs valid?) then (yes)
+  :Save daily and weekly milestones;
+  :Update user fitness profile;
+  :Display success confirmation;
+else (no)
+  :Show validation error;
+  :Prompt user to correct values;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,25 @@
+@startuml
+start
+:Enter search terms for digital items;
+:Submit search query;
+fork
+  :Search internal catalog;
+fork again
+  :Search external trusted systems;
+end fork
+:Combine search results;
+if (Results found?) then (yes)
+  :Display unified results;
+  :Select a digital item;
+  if (Is item external?) then (yes)
+    :Access via trusted connection;
+  else (no)
+    :Access from internal repository;
+  endif
+  :Provide access to item;
+  stop
+else (no)
+  :Display "No results found";
+  stop
+endif
+@enduml

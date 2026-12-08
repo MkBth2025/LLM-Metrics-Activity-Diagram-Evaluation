@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Open application;
+:Navigate to cryptocurrency trends section;
+:Select cryptocurrency;
+:Choose time range;
+:System retrieves historical price data;
+:System analyzes growth trends;
+:System displays charts and trend indicators;
+
+if (View another cryptocurrency?) then (yes)
+  :Select another cryptocurrency;
+  :Choose time range;
+  :System retrieves historical price data;
+  :System analyzes growth trends;
+  :System displays charts and trend indicators;
+else (no)
+endif
+
+:Review displayed trends;
+stop
+
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+start
+:Identify researchers with potential funder compliance requirements;
+:Inform researcher about Cornell’s repository system and funder archiving requirements;
+if (Researcher wants to archive?) then (yes)
+  :Assist researcher with metadata and submission process;
+  :Researcher archives and shares research in compliance;
+  stop
+else (no)
+  stop
+@enduml

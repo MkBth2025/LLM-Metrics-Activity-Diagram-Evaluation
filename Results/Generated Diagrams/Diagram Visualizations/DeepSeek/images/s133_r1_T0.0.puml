@@ -1,0 +1,34 @@
+@startuml
+start
+:Open Accessibility Settings;
+if (Enable visual impairment mode?) then (yes)
+  :Activate Visual Impairment Mode;
+  repeat
+    :Show adaptation options;
+    if (Use a preset profile?) then (yes)
+      :Select preset\n(e.g. Large Text, High Contrast,
+      Screen Reader);
+    else (no)
+      :Customize settings manually;
+      if (Increase font size?) then (yes)
+        :Set larger font;
+      endif
+      if (Enable high contrast?) then (yes)
+        :Activate high contrast theme;
+      endif
+      if (Enable screen reader?) then (yes)
+        :Configure speech rate and voice;
+      endif
+      if (Adjust brightness?) then (yes)
+        :Adjust brightness level;
+      endif
+    endif
+    :Apply all chosen settings;
+    :Test comfort;
+  repeat while (Not comfortable?)
+else (no)
+  :Continue with default interface;
+endif
+:Use ALFRED comfortably;
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Collect Agency Source Data;
+fork
+  :Process FABS Data;
+fork again
+  :Process FPDS Data;
+end fork
+:Generate D Files;
+:Run Validation Checks;
+if (Validation Passed?) then (yes)
+  :Confirm Data Accuracy;
+  :Confirm Data Consistency;
+else (no)
+  :Log Errors;
+  :Correct Source Data;
+  -> [Loop] Generate D Files;
+endif
+stop
+@enduml
+```

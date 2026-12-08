@@ -1,0 +1,15 @@
+@startuml
+start
+:Authenticate as Teacher;
+:Select Course;
+:Create or Select Exercise;
+:Set Deadline for Exercise;
+if (Is Deadline Valid?) then (yes)
+  :Assign Exercise to Students;
+  :Update Coursework Schedule;
+else (no)
+  :Display Invalid Deadline Error;
+  :Prompt to Re-enter Deadline;
+endif
+stop
+@enduml

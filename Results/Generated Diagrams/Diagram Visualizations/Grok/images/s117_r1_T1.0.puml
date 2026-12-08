@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Select scholarly work by ID/DOI;
+:Choose supplementary file\nto upload (dataset, slideshow, etc.);
+:Enter DOI for supplementary file;
+:Provide description/metadata;
+if (Is data valid?) then (yes)
+  :Upload file to repository;
+  :Register and link DOI;
+  :Associate with primary work;
+  :Update record for complete representation;
+  :Display success confirmation;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml
+```

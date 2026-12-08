@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to User Profile;
+if (Is User Logged In?) then (yes)
+  :Request Account Details;
+  :Retrieve Account Balance;
+  :Display Account Balance on Profile;
+  :User views Account Balance;
+else (no)
+  :Redirect to Login Page;
+endif
+stop
+@enduml

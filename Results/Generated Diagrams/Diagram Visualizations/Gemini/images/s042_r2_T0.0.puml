@@ -1,0 +1,17 @@
+@startuml
+start
+:View student questions;
+if (Has unanswered questions?) then (yes)
+  :Select question;
+  :Read question;
+  if (Needs clarification?) then (yes)
+    :Ask student for clarification;
+  else (no)
+    :Draft answer;
+  endif
+  :Submit response;
+else (no)
+  :Exit dashboard;
+endif
+stop
+@enduml

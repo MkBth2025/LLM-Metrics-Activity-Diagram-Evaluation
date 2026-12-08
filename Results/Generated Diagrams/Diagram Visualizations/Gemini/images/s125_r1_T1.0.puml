@@ -1,0 +1,16 @@
+@startuml
+start
+:Authenticate as Researcher/Publisher;
+:Initiate Data Package creation;
+:Enter metadata for discoverability;
+:Add data resources (upload files or link APIs);
+if (Are inputs and data resources valid?) then (yes)
+else (no)
+  :Display validation errors;
+  :Correct metadata and resource errors;
+endif
+:Publish Data Package to CKAN;
+:CKAN indexes data package for discoverability;
+:CKAN exposes data package via API;
+stop
+@enduml

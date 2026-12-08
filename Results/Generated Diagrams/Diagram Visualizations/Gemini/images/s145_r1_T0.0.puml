@@ -1,0 +1,19 @@
+@startuml
+start
+:User selects "Update Password";
+:User enters current password and new password;
+:System verifies current password;
+if (Current password correct?) then (yes)
+  :System checks password history;
+  if (Is new password in recent history?) then (yes)
+    :Show error "Cannot reuse recent passwords";
+  else (no)
+    :Update password in database;
+    :Add new password to history;
+    :Notify user of successful update;
+  endif
+else (no)
+  :Show error "Incorrect current password";
+endif
+stop
+@enduml

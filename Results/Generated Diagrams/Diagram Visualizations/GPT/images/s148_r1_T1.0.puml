@@ -1,0 +1,39 @@
+@startuml
+start
+
+:Need to travel to destination;
+:Open taxi booking support service;
+:Enter destination;
+:Enter desired pickup time;
+
+if (Pickup time valid?) then (yes)
+  :Confirm booking request;
+  :System searches for available taxi;
+  if (Taxi available?) then (yes)
+    :Reserve taxi;
+    :Send booking confirmation
+    with pickup time and driver details;
+    :Receive reminder before pickup time;
+    :Be ready for pickup;
+    :Take taxi to destination;
+  else (no)
+    :Notify no taxi available;
+    :Suggest alternative pickup time;
+    if (Accept alternative time?) then (yes)
+      :Confirm alternative booking;
+      :Reserve taxi;
+      :Send updated booking confirmation;
+      :Receive reminder before pickup time;
+      :Be ready for pickup;
+      :Take taxi to destination;
+    else (no)
+      :Cancel booking request;
+    endif
+  endif
+else (no)
+  :Show invalid time message;
+  :Re-enter desired pickup time;
+endif
+
+stop
+@enduml

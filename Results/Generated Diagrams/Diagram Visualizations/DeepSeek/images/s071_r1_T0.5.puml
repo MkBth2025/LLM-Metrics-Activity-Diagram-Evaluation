@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to extend return deadline;
+:System retrieves loan details;
+:Check if extension is possible;
+if (Extension allowed?) then (yes)
+  :Update return date;
+  :Notify user of new due date;
+else (no)
+  :Reject extension;
+  :Notify user of denial;
+endif
+stop
+@enduml

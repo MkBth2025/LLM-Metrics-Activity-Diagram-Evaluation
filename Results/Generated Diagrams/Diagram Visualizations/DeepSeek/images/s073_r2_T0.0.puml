@@ -1,0 +1,16 @@
+@startuml
+start
+:Teacher logs in;
+:Select course;
+:Create new exercise;
+:Enter exercise details;
+:Set deadline;
+if (Is deadline valid? (future date)) then (no)
+  :Show error message;
+  :Re-enter deadline;
+else (yes)
+  :Confirm assignment to students;
+  :Notify students (optional);
+endif
+stop
+@enduml

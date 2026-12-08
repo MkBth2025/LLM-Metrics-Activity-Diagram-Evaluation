@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Retrieve applied policies for objects/components;
+:Check expiration dates against threshold;
+if (Any policies due to expire soon?) then (yes)
+  :Generate expiration alert;
+  :Notify DAMS manager;
+  :Review list of expiring policies;
+  :Determine appropriate action;
+  :Execute action\n(renew/update/remove policy);
+else (no)
+  :Log "No expiring policies";
+endif
+stop
+@enduml
+```

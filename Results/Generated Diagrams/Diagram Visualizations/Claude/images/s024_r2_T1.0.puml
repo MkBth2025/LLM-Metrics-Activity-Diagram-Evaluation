@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Admin initiates fine application process;
+:System retrieves list of borrowed items;
+:Check due dates for all borrowed items;
+
+if (Are there any overdue items?) then (yes)
+  :Identify overdue borrowers;
+  :Calculate number of overdue days;
+  :Calculate fine amount based on overdue days;
+  
+  if (Is borrower account active?) then (yes)
+    :Apply fine to borrower's account;
+    :Update borrower's account balance;
+    :Send fine notification to borrower;
+    
+    if (Does borrower pay the fine?) then (yes)
+      :Record payment in system;
+      :Clear fine from borrower's account;
+      :Update borrowing status to allow future borrowing;
+    else (no)
+      :Mark fine as unpaid;
+      :Restrict borrower's borrowing privileges;
+      :Schedule follow-up reminder;
+    endif
+    
+  else (no)
+    :Flag account for manual review;
+    :Notify admin of inactive account issue;
+  endif
+  
+else (no)
+  :Display message - No overdue items found;
+endif
+
+:Generate fine report for admin;
+:Admin reviews fine report;
+
+stop
+@enduml
+```

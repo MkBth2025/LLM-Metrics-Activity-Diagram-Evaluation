@@ -1,0 +1,15 @@
+@startuml
+start
+:Locate item in source collection;
+:Select map item action;
+:Choose target collection;
+if (Is target collection valid and different from source?) then (yes)
+  :Map item to target collection;
+  :Update item visibility;
+  :Confirm item appears in both collections;
+else (no)
+  :Show error message;
+  :Abort mapping;
+endif
+stop
+@enduml

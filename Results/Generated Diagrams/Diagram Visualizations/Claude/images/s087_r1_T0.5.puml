@@ -1,0 +1,66 @@
+```plantuml
+@startuml
+start
+
+:User opens cryptocurrency application;
+:User navigates to growth trends section;
+
+if (User is logged in?) then (yes)
+  :Display cryptocurrency list;
+  :User selects cryptocurrency(ies);
+  :User selects time period (1D, 1W, 1M, 1Y, All);
+  
+  :System fetches historical price data;
+  
+  if (Data available for selected period?) then (yes)
+    :System processes and calculates growth trends;
+    :System generates trend charts and graphs;
+    :Display growth trend visualization;
+    :Show percentage change and statistics;
+    
+    if (User wants to compare multiple cryptocurrencies?) then (yes)
+      :User selects additional cryptocurrencies;
+      :System fetches comparative data;
+      :Display comparative growth trend chart;
+    else (no)
+      :Display single cryptocurrency trend;
+    endif
+    
+    if (User wants detailed analysis?) then (yes)
+      :Display detailed metrics (volume, market cap, etc.);
+      :Show growth indicators and signals;
+    else (no)
+      :Remain on summary view;
+    endif
+    
+    if (User wants to save or export trend data?) then (yes)
+      :User selects export format;
+      :System generates export file;
+      :Download or save trend report;
+    else (no)
+      :Continue viewing trends;
+    endif
+    
+    :User reviews growth trends;
+    :User makes informed investment decision;
+    
+  else (no)
+    :Display error message - Data unavailable;
+    :Suggest alternative time period;
+  endif
+
+else (no)
+  :Redirect to login page;
+  :User enters credentials;
+  
+  if (Login successful?) then (yes)
+    :Redirect back to growth trends section;
+  else (no)
+    :Display login error;
+    :Prompt user to retry or register;
+  endif
+endif
+
+stop
+@enduml
+```

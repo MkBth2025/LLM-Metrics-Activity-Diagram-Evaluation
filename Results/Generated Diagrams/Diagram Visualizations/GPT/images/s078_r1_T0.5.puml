@@ -1,0 +1,19 @@
+@startuml
+start
+
+:User logs in;
+:Record login session;
+:Check for other active sessions
+for the same account;
+
+if (Simultaneous login detected?) then (yes)
+  :Identify existing active sessions;
+  :Terminate existing session(s);
+  :Notify user of session termination;
+  :Maintain account security;
+else (no)
+  :Allow current session to continue;
+endif
+
+stop
+@enduml

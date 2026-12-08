@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Moderator;
+:Access collaboration session;
+:Open estimator invitation panel;
+:Enter/select estimator details;
+if (Current team size < 15?) then (yes)
+  :Send invitation;
+  :Add to invited list;
+  :Show success confirmation;
+else (no)
+  :Display "Maximum of 15 estimators reached";
+  :Offer to manage existing team members;
+endif
+:Review current team;
+stop
+@enduml
+```

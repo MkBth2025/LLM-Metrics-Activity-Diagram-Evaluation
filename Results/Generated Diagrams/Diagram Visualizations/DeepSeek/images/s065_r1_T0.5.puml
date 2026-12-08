@@ -1,0 +1,23 @@
+@startuml
+start
+:Trigger FABS go-live historical data load;
+:Extract historical financial assistance data from legacy source;
+:Validate and transform data;
+:Load transformed data into FABS;
+:Verify data integrity;
+if (Data loaded successfully?) then (yes)
+  :Confirm load completion;
+  :Notify agency user of readiness;
+  stop
+else (no)
+  :Log errors;
+  :Initiate error resolution;
+  if (Retry possible?) then (yes)
+    :Retry load;
+    :Verify data integrity;
+  else (no)
+    :Escalate to support team;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Admin navigates to error logs section;
+if (Authorized?) then (yes)
+  :System retrieves user error logs;
+  :Display logs to admin;
+  :Admin reviews and analyzes logs;
+  if (Issues found?) then (yes)
+    :Identify root causes;
+    :Resolve issues;
+  else (no)
+    :No action required;
+  endif
+else (no)
+  :Show access denied;
+endif
+stop
+@enduml
+```

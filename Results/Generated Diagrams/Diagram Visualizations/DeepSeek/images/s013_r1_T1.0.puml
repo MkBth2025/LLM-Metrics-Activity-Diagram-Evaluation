@@ -1,0 +1,12 @@
+@startuml
+|Site Editor|
+start
+:Select Article;
+if (Set Visibility?) then (Public)
+  :Mark Article as Public;
+else (Members-only)
+  :Mark Article as Members-only;
+endif
+:Save Changes;
+stop
+@enduml

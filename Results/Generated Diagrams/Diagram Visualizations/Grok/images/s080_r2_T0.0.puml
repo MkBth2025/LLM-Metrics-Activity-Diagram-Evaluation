@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:User navigates to My Courses;
+:Retrieve enrolled courses for the user;
+if (Has enrolled courses?) then (yes)
+  :Display list of courses;
+  :Allow user to select course for management;
+else (no)
+  :Display "No enrolled courses" message;
+endif
+stop
+@enduml
+```

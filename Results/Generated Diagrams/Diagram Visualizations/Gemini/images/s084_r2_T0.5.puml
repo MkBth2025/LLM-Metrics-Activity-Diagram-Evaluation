@@ -1,0 +1,15 @@
+@startuml
+start
+:ALFRED detects user preparing to leave the house;
+:ALFRED checks user profile and schedule for required items;
+if (Are there items needed?) then (yes)
+  :ALFRED generates a list of required items;
+  :ALFRED sends reminder to the user;
+  :User receives the reminder;
+  :User gathers the important items;
+else (no)
+  :ALFRED determines no reminder is needed;
+endif
+:User leaves the house;
+stop
+@enduml

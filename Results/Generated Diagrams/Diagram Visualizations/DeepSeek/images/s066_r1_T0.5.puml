@@ -1,0 +1,10 @@
+@startuml
+start
+:Configure dataset metadata;
+if (Set visibility to hidden?) then (yes)
+  :Save dataset with hidden status;
+else (no)
+  :Save dataset with public status;
+endif
+stop
+@enduml

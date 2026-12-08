@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin sets uncontrolled transaction limit for user;
+:User initiates transaction;
+if (Is transaction uncontrolled?) then (yes)
+  if (Is user within transaction limit?) then (yes)
+    :Process transaction;
+    :Increment user's uncontrolled transaction count;
+  else (no)
+    :Block transaction;
+    :Log risk mitigation event;
+  endif
+else (no)
+  :Process transaction normally;
+endif
+stop
+@enduml

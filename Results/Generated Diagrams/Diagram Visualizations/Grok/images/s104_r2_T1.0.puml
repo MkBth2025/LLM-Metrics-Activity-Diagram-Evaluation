@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Receive request for plan\namendment or study;
+:Create new record for\namendment/study;
+:Assign location-based data;
+if (Type?) then (Amendment)
+  :Conduct plan amendment;
+else (Study)
+  :Conduct planning study;
+endif
+:Track progress;
+while (Work ongoing?) is (yes)
+  :Record ongoing work;
+  :Update status and notes;
+  :Update location-based info;
+endwhile (no)
+:Record outcomes and results;
+:Finalize and archive record;
+stop
+@enduml
+```

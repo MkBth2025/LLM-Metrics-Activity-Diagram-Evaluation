@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Deploy app update;
+:Identify dataset instances in the system;
+
+if (Instance created by this app?) then (yes)
+  :Check for updated shared dataset type;
+  if (Updated shared dataset type available?) then (yes)
+    :Update instance to use updated shared dataset type;
+    :Maintain consistency for app-owned datasets;
+  else (no)
+    :Keep current dataset type;
+  endif
+else (no)
+  :Leave dataset instance unchanged;
+endif
+
+:Preserve external systems from unintended changes;
+stop
+
+@enduml

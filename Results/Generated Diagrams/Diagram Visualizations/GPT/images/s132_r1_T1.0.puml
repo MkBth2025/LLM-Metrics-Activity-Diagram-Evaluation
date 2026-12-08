@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Player is in the game/application;
+:Start inactivity timer;
+
+while (Player inactive for extended period?) is (No)
+  :Continue monitoring activity;
+endwhile (Yes)
+
+:Terminate current session state;
+:Release/preserve system resources;
+:Return player to main menu;
+
+stop
+@enduml

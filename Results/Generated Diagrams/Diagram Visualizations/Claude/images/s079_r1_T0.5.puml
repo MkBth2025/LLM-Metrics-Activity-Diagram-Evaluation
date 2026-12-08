@@ -1,0 +1,60 @@
+```plantuml
+@startuml
+start
+
+:Data Reuser accesses the archive website;
+:Navigate to search interface;
+:Enter search query/keywords;
+:Submit search request;
+
+:System processes search query;
+
+if (Search results found?) then (yes)
+  :Display list of relevant datasets;
+  :Browse through search results;
+  if (Results match needs?) then (yes)
+    :Select desired dataset;
+    :View dataset details;
+    if (Dataset is accessible?) then (yes)
+      :Download or access data;
+      stop
+    else (no)
+      :View access restrictions or requirements;
+      if (Want to request access?) then (yes)
+        :Submit access request;
+        stop
+      else (no)
+        :Refine search query;
+        :Enter new search keywords;
+        :Submit search request;
+      endif
+    endif
+  else (no)
+    :Refine search query;
+    :Apply filters (date, type, topic);
+    :Submit refined search request;
+    :Display updated search results;
+    :Browse through updated results;
+    if (Relevant data found?) then (yes)
+      :Select desired dataset;
+      stop
+    else (no)
+      :No suitable data found;
+      stop
+    endif
+  endif
+else (no)
+  :Display no results message;
+  if (Want to try different search?) then (yes)
+    :Modify search terms;
+    :Enter new search query;
+    :Submit search request;
+  else (no)
+    :Exit search;
+    stop
+  endif
+endif
+
+stop
+@enduml
+```

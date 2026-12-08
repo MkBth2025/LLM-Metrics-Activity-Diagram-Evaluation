@@ -1,0 +1,17 @@
+@startuml
+start
+:User logs in;
+:User navigates to profile;
+:User selects "Request New Book";
+:System displays request form;
+:User fills in book details and submits;
+:System checks if book already exists in catalog;
+if (Book exists?) then (yes)
+    :Notify user that book is available;
+    stop
+else (no)
+    :Record new book request;
+    :Send confirmation to user;
+    stop
+endif
+@enduml

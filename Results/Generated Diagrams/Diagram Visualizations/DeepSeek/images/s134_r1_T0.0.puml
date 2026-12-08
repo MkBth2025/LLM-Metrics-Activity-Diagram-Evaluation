@@ -1,0 +1,22 @@
+@startuml
+|System|
+start
+:Discount applied to a course;
+:Check user's notification preferences;
+if (Discount notifications enabled?) then (yes)
+  :Send notification;
+  |User|
+  :Receive notification;
+  :Open notification;
+  :View course details and discount;
+  if (User decides to purchase?) then (yes)
+    :Proceed to purchase course;
+  else (no)
+    :Ignore offer;
+  endif
+else (no)
+  :No action;
+endif
+|User|
+stop
+@enduml

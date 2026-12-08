@@ -1,0 +1,13 @@
+@startuml
+start
+:Collect all research data records;
+repeat
+  :Examine next record;
+  if (Is affiliation attribute correct?) then (yes)
+  else (no)
+    :Correct affiliation data;
+  endif
+repeat while (Are there more records?) is (yes) -> no
+:Update citation metrics;
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Select item in repository;
+if (Financial responsibility assigned?) then (yes)
+  :Review existing responsibility details;
+  if (Contact details up to date?) then (yes)
+    :Confirm accountability;
+  else (no)
+    :Update contact details;
+  endif
+else (no)
+  :Identify financially responsible party;
+  :Enter contact details;
+  :Assign financial responsibility to item;
+endif
+:Save item record;
+stop
+@enduml

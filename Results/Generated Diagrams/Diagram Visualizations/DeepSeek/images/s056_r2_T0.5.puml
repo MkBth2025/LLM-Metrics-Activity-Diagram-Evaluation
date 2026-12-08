@@ -1,0 +1,19 @@
+@startuml
+|Customer|
+start
+label loop_start
+:Use app;
+if (Want to provide feedback?) then (yes)
+  :Submit feedback;
+  |System|
+  :Store feedback;
+  |Developer|
+  :Monitor feedback;
+  :Analyze feedback;
+  :Identify improvements;
+  :Implement changes;
+  -> loop_start;
+else (no)
+  stop
+endif
+@enduml

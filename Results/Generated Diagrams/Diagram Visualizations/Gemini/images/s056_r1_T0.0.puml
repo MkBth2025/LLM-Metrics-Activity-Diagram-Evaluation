@@ -1,0 +1,25 @@
+@startuml
+|Customer|
+start
+:Use Application;
+if (Wants to provide feedback?) then (yes)
+  :Submit Feedback;
+  |System|
+  :Store Feedback Data;
+  :Update Monitoring Dashboard;
+  |Developer|
+  :Access Monitoring Dashboard;
+  :Review User Feedback;
+  if (Feedback requires improvement?) then (yes)
+    :Plan App Improvements;
+    :Implement Changes;
+    :Release App Update;
+  else (no)
+    :Archive Feedback;
+  endif
+else (no)
+  |Customer|
+  :Continue Using Application;
+endif
+stop
+@enduml

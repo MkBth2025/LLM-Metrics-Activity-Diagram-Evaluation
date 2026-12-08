@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access User Profile;
+:Navigate to Book Requests Section;
+:Select "Request New Book";
+:Enter Book Details\n(title, author, description);
+if (Details Valid?) then (yes)
+  :Submit Request;
+  :System Records Request;
+  :Receive Confirmation;
+else (no)
+  :Display Validation Error;
+  :Correct Details;
+  -[#blue]-> Back to Submit;
+endif
+stop
+@enduml
+```

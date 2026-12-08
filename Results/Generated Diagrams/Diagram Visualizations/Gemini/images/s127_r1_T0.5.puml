@@ -1,0 +1,17 @@
+@startuml
+start
+:Student initiates course enrollment;
+:System retrieves student GPA;
+:Student inputs requested credits;
+if (Is student GPA low?) then (yes)
+  if (Requested credits > Maximum limit for low GPA?) then (yes)
+    :Restrict enrollment;
+    :Notify student of credit limit restriction;
+  else (no)
+    :Approve enrollment;
+  endif
+else (no)
+  :Approve enrollment;
+endif
+stop
+@enduml

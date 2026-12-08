@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:User identifies a doubt or question;
+:User navigates to course page;
+:User locates instructor Q&A section;
+:User composes question;
+
+if (Is the question already answered in FAQ or previous Q&A?) then (yes)
+  :User reviews existing answer;
+  if (Is the existing answer sufficient?) then (yes)
+    :Doubt is clarified;
+  else (no)
+    :User submits new question to instructor;
+    :System notifies instructor of new question;
+    if (Does instructor respond?) then (yes)
+      :User receives notification of response;
+      :User reads instructor's answer;
+      if (Is the answer satisfactory?) then (yes)
+        :Doubt is clarified;
+      else (no)
+        :User sends follow-up question;
+        :Instructor provides additional clarification;
+        :Doubt is clarified;
+      endif
+    else (no)
+      :User waits or seeks alternative help;
+    endif
+  endif
+else (no)
+  :User submits new question to instructor;
+  :System notifies instructor of new question;
+  if (Does instructor respond?) then (yes)
+    :User receives notification of response;
+    :User reads instructor's answer;
+    if (Is the answer satisfactory?) then (yes)
+      :Doubt is clarified;
+    else (no)
+      :User sends follow-up question;
+      :Instructor provides additional clarification;
+      :Doubt is clarified;
+    endif
+  else (no)
+    :User waits or seeks alternative help;
+  endif
+endif
+
+stop
+@enduml
+```

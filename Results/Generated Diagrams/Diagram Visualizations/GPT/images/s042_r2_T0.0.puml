@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Teacher views student questions;
+if (Are there new student questions?) then (yes)
+  :Select a student question;
+  :Review the question details;
+  :Compose a response;
+  :Send response to student;
+  :Question marked as answered;
+else (no)
+  :No action needed;
+endif
+
+stop
+@enduml

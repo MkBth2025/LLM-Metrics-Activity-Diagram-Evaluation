@@ -1,0 +1,14 @@
+@startuml
+start
+:Monitor policies applied to objects and components;
+if (Is a policy due to expire?) then (yes)
+  :Identify expiring policy and associated object/component;
+  :Send expiration notification to DAMS Manager;
+  :DAMS Manager receives notification;
+  :DAMS Manager evaluates policy requirements;
+  :DAMS Manager takes appropriate action;
+else (no)
+  :Maintain current policy status;
+endif
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Player views locked in-game item;
+:Player attempts to unlock item;
+:System checks task completion status;
+
+if (Required tasks completed?) then (yes)
+  :Unlock in-game item;
+  :Update player progression;
+  :Notify player that item is unlocked;
+else (no)
+  :Keep item locked;
+  :Show remaining tasks needed;
+endif
+
+stop
+@enduml

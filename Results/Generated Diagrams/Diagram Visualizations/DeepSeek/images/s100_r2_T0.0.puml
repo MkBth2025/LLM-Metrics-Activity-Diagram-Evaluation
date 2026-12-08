@@ -1,0 +1,13 @@
+@startuml
+start
+:Retrieve all objects and components with policies;
+while (More policies to check?) is (yes)
+  :Get next policy;
+  :Check policy expiration date;
+  if (Is policy about to expire?) then (yes)
+    :Notify DAMS manager with details;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Create bond;
+:Submit bond for review;
+if (Is bond valid?) then (yes)
+  :Approve bond;
+  :Release bond;
+  stop
+else (no)
+  :Reject bond;
+  stop
+endif
+@enduml

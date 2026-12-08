@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Book is returned to library;
+:Update book status to Available;
+:Check reservation queue for the book;
+
+if (Reservation exists for this book?) then (yes)
+  :Retrieve next user in reservation queue;
+  :Send notification to reserved user;
+  :Mark book as "Pending Pickup" for user;
+  
+  if (User responds to notification?) then (yes)
+    if (User wants to borrow the book?) then (yes)
+      :User proceeds to borrow the book;
+      :Update book status to Borrowed;
+      :Remove reservation from queue;
+      :Record borrowing transaction;
+    else (no)
+      :User declines reservation;
+      :Remove user from reservation queue;
+      :Check for next user in queue;
+      if (Another reservation exists?) then (yes)
+        :Notify next reserved user;
+      else (no)
+        :Mark book as Available;
+      endif
+    endif
+  else (no)
+    :Reservation expires after timeout;
+    :Remove expired reservation from queue;
+    if (Another reservation exists?) then (yes)
+      :Notify next reserved user;
+    else (no)
+      :Mark book as Available;
+    endif
+  endif
+else (no)
+  :Mark book as Available on shelf;
+  :No notification needed;
+endif
+
+:Update library records;
+stop
+@enduml
+```

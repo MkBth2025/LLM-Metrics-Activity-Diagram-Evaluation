@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Employer submits help-wanted ad;
+:System receives ad submission;
+:System notifies site admin of pending ad;
+:Site admin reviews the ad;
+
+if (Ad meets quality standards?) then (yes)
+  :Site admin approves the ad;
+  :System publishes the ad on the site;
+  :System notifies employer of approval;
+else (no)
+  if (Ad needs revisions?) then (yes)
+    :Site admin requests revisions from employer;
+    :System notifies employer with revision details;
+    :Employer resubmits revised ad;
+    :Site admin reviews revised ad;
+    if (Revised ad meets quality standards?) then (yes)
+      :Site admin approves the revised ad;
+      :System publishes the ad on the site;
+      :System notifies employer of approval;
+    else (no)
+      :Site admin rejects the ad;
+      :System notifies employer of rejection with reasons;
+    endif
+  else (no)
+    :Site admin rejects the ad;
+    :System notifies employer of rejection with reasons;
+  endif
+endif
+
+:Ad review process complete;
+
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin requests to enroll a student in class;
+:System retrieves current class enrollment count and capacity;
+if (Current enrollment < capacity?) then (no)
+  :Enrollment prevented;
+  :Display error: "Class is full";
+else (yes)
+  :Enroll student into class;
+  :Increment enrollment count;
+endif
+stop
+@enduml

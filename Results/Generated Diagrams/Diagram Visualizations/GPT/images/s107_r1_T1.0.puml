@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Student reviews current course schedule;
+:Select course to drop;
+:Submit drop course request;
+
+if (Within allowed drop period?) then (yes)
+  if (Course has financial/academic implications?) then (yes)
+    :Display warning and implications;
+    if (Student confirms drop?) then (yes)
+      :Process course drop;
+      :Update enrollment record;
+      :Adjust student schedule;
+      :Notify student of successful drop;
+    else (no)
+      :Cancel drop request;
+    endif
+  else (no)
+    :Process course drop;
+    :Update enrollment record;
+    :Adjust student schedule;
+    :Notify student of successful drop;
+  endif
+else (no)
+  :Reject drop request;
+  :Notify student that drop period has ended;
+endif
+
+stop
+@enduml

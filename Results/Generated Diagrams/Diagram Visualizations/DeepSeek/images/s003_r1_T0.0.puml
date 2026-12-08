@@ -1,0 +1,14 @@
+@startuml
+start
+:User opens application;
+:Login screen appears;
+:User enters PIN;
+:System validates PIN;
+if (PIN is correct?) then (yes)
+  :Display total balance on login screen;
+  stop
+else (no)
+  :Show error message "Invalid PIN";
+  stop
+endif
+@enduml

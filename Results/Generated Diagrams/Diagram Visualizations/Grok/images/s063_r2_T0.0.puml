@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access Application Portal;
+:Enter Personal Information;
+:Upload Required Documents;
+:Review Application;
+if (Complete and Valid?) then (yes)
+  :Submit Application;
+  :Initiate County Transaction;
+  :Receive Confirmation Number;
+else (no)
+  :Correct Missing Information;
+  :Return to Review;
+endif
+stop
+@enduml
+```

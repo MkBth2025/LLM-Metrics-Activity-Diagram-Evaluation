@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Player completes a level;
+:Calculate player's score for the level;
+:Update player's total score and statistics;
+
+:Retrieve leaderboard data;
+
+if (Player is logged in?) then (yes)
+  :Save progress to player's account;
+  :Submit score to global leaderboard;
+  if (Score qualifies for leaderboard?) then (yes)
+    :Update leaderboard rankings;
+    :Highlight player's position on leaderboard;
+  else (no)
+    :Show player's current rank below top rankings;
+  endif
+else (no)
+  :Save progress locally;
+  :Display local leaderboard only;
+endif
+
+:Display leaderboard screen;
+:Show player's score and rank;
+:Show top players and their scores;
+
+if (Player wants to continue?) then (yes)
+  :Proceed to next level;
+  stop
+else (no)
+  if (Player wants to replay level?) then (yes)
+    :Restart current level;
+    stop
+  else (no)
+    :Return to main menu;
+    stop
+  endif
+endif
+
+@enduml
+```

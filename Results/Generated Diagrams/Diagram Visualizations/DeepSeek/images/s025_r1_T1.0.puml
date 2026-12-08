@@ -1,0 +1,16 @@
+@startuml
+start
+:User submits help-wanted ad;
+:System stores ad as pending;
+:Admin reviews pending ad;
+if (Ad meets quality standards?) then (yes)
+  :Admin approves ad;
+  :System publishes ad on the website;
+  stop
+else (no)
+  :Admin rejects ad;
+  :Admin provides rejection reason (optional);
+  :System notifies user of rejection;
+  stop
+endif
+@enduml

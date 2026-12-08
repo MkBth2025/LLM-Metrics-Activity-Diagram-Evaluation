@@ -1,0 +1,17 @@
+@startuml
+|Teacher|
+start
+:Request to notify students\nwho missed deadlines;
+|System|
+:Fetch all assignments and due dates;
+:Fetch submissions;
+:Identify students who did not submit\nby the deadline;
+:Set pointer to first such student;
+repeat
+  :Send notification to student;
+repeat while (More students to notify?) is (yes)
+->no;
+|Teacher|
+:Receive confirmation;
+stop
+@enduml

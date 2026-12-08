@@ -1,0 +1,40 @@
+DMC measures selected syntactic control-construct count reproducibility.
+Decision = if + elseif (else if accepted as an equivalent alias).
+Merge = endif (end if accepted as an alias, explicitly audited).
+Fork = fork opening, not fork again. Join = end fork/endfork.
+End merge is an auxiliary fork-convergence counter, not a join.
+These are NOT verified semantic UML graph nodes. Loop/switch decisions are outside scope.
+No inferred closure, semantic merge or repair is added. Visible source counts remain
+eligible when control balance warnings exist, even if rendering would fail. This is a
+source-level consistency measure, not a rendering-validity or workflow-correctness metric.
+Warnings and errors are separated. Warnings never exclude a pair. Errors denote missing
+input, ambiguous selected commands, lexical text/comment/header ambiguity, multiple UML
+blocks, or unresolved executable preprocessing. Both runs must be countable for a pair.
+Arrow text, activities, notes, comments, swimlanes, styles, aliases, and jump targets
+are shielded or treated as metadata. Their wording cannot create false selected counts.
+Unknown non-control lines are warnings; ambiguous selected-control text is an error.
+Only literal source constructs are counted; include/macro expansion is not attempted.
+Exactly one complete UML block is required; outside prose/fences are ignored with warnings.
+Exported valid/countable means scan-complete, not valid PlantUML. Structural balance
+warnings do not establish rendering invalidity. Source syntax validity is not certified.
+Story identity uses exact text and full SHA256, independent of workbook row order across
+models. Adjacent within-workbook runs must have exact same nonempty story text.
+Input workbooks must contain the same story sets. Default sheet is Reordered if present,
+otherwise first sheet; --sheet overrides. API run independence cannot be verified here.
+Ratio Krippendorff alpha is reported separately for each construct; no pooled alpha.
+Ratio disagreement = ((a-b)/(a+b))^2; 0/0 = 0. Constant pooled values make alpha undefined
+(blank), even for perfect agreement; EMR/MAD remain informative. No alpha=1 is invented.
+EMR_all_four = fraction of run-pairs whose entire four-count vector matches.
+MAD_sum_four = mean per-pair SUM of absolute count differences (not average per category).
+Run-shift tests detect systematic shifts, not reproducibility. Holm family: four construct
+run-shift tests within model/temperature; undefined tests remain blank.
+Friedman uses complete matched stories; Kendall W is reported. Complete ties give p=1,W=0.
+Post hoc paired Wilcoxon only follows significant Friedman p<.05; exactly two groups use
+direct paired Wilcoxon. Holm family: all group pairs within each context. Unexpected
+nonfinite tests raise errors, not fabricated nonsignificance. Continuous test outcomes
+are integer sums or temperature-averaged sums. Pooled tests require all three temperatures.
+Statistical block/exclusion counts are exported, including contexts with insufficient data.
+Optional verification_sample.csv is descriptive diagnostic material; no human input is
+required for scoring. Its prioritized sample cannot estimate an unbiased scanner error rate.
+Input/source hashes and package versions are recorded in run_metadata.json. Rerun old
+DMC results after this scanner/eligibility update; no unchanged-results claim is implied.

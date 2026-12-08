@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open application;
+
+if (Choose image source?) then (Take picture)
+  :Open camera;
+  :Capture picture;
+else (Upload image)
+  :Open gallery/file picker;
+  :Select image;
+endif
+
+:Preview selected image;
+
+if (Image confirmed?) then (Yes)
+  :Submit image;
+  :Analyze image content;
+  :Generate related video recommendations;
+  :Display video recommendations;
+else (No)
+  :Retake picture or choose another image;
+endif
+
+stop
+@enduml

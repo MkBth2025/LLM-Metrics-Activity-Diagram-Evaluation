@@ -1,0 +1,17 @@
+@startuml
+start
+if (Is user authenticated?) then (no)
+  :Login;
+endif
+:Navigate to "Recommend Digital Collection";
+repeat
+  :Enter collection details (name, description, research justification);
+  :Submit recommendation;
+  :System validates form for completeness;
+repeat while (Required fields missing?) is (yes)
+-> no;
+:Record recommendation;
+:Notify repository manager;
+:Display confirmation to faculty;
+stop
+@enduml

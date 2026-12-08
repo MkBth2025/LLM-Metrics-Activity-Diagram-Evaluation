@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Log in as Camp Administrator;
+:Navigate to Schedule Management;
+:View current tasks and events;
+:Select a task or event to modify;
+
+:Edit details\n(time, description, location, etc.);
+
+if (Changes are valid\nand no conflicts?) then (yes)
+  :Save modifications;
+  :Update the master schedule;
+  :Notify affected parties;
+else (no)
+  :Display error message;
+  :Return to edit details;
+endif
+
+:Verify schedule accuracy;
+stop
+
+@enduml
+```

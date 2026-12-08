@@ -1,0 +1,19 @@
+@startuml
+start
+:Initialize game;
+:Start gameplay;
+repeat
+  :Monitor player performance;
+  :Evaluate skill level;
+  if (Performance indicates high skill?) then (yes)
+    :Increase difficulty;
+  elseif (Performance indicates low skill?) then (yes)
+    :Decrease difficulty;
+  else (no change)
+    :Maintain current difficulty;
+  endif
+  :Continue gameplay;
+repeat while (Player is still playing?) is (yes)
+  ->no;
+stop
+@enduml

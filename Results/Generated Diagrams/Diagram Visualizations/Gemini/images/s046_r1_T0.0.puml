@@ -1,0 +1,17 @@
+@startuml
+start
+:Researcher requests data access;
+:System retrieves associated metadata;
+if (Is metadata already standardized?) then (yes)
+else (no)
+  :System formats metadata to standard schema;
+endif
+:System presents standardized metadata;
+:Researcher reviews metadata to understand data;
+if (Does Researcher want to share data?) then (yes)
+  :Researcher shares data and standardized metadata;
+else (no)
+  :Researcher uses data internally;
+endif
+stop
+@enduml

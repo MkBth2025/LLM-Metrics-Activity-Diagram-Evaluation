@@ -1,0 +1,18 @@
+@startuml
+start
+:Student requests course enrollment;
+:Retrieve student's GPA;
+if (GPA < 2.0?) then (yes)
+  :Set credit limit to 12;
+else (no)
+  :Set credit limit to 18;
+endif
+:Check total enrolled credits + requested credits;
+if (Total > credit limit?) then (yes)
+  :Reject enrollment;
+  stop
+else (no)
+  :Approve enrollment;
+  stop
+endif
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+
+:Select master file;
+:Choose checksum method\n(e.g. MD5, SHA-256);
+:Compute checksum;
+
+if (Computation successful?) then (yes)
+  :Record checksum value;
+  :Record checksum method;
+  :Associate both with master file metadata;
+  :Save to DAMS repository;
+else (no)
+  :Display error;
+  :Log failure for review;
+endif
+
+stop
+@enduml
+```

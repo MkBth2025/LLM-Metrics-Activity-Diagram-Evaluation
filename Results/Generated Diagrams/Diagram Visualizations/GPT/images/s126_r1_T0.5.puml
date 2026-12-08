@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Archivist accesses scan management for educational visits;
+:Search or browse existing scans of archival material;
+
+if (Existing scan found?) then (yes)
+  :Review scan details and preview;
+  if (Suitable for future visit?) then (yes)
+    :Select scan for reuse;
+    :Associate scan with future educational visit;
+  else (no)
+    :Update metadata or classification;
+    :Continue search or create new scan record;
+  endif
+else (no)
+  :Create new scan record;
+  :Upload or link scan of archival material;
+  :Enter metadata;
+  :Categorize for educational visits;
+  :Save scan record;
+endif
+
+:Store scan in searchable archive;
+:Confirm scan is available for future visits;
+
+stop
+@enduml

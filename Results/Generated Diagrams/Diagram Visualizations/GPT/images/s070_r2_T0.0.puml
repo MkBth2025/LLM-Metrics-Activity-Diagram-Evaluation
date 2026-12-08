@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Open profile;
+:Select "Change Account Type";
+:System displays available account types;
+:Choose desired account type;
+:System validates selection;
+
+if (Selection valid?) then (yes)
+  :Show confirmation prompt;
+  if (User confirms?) then (yes)
+    :Update account type;
+    :Display success message;
+  else (no)
+    :Cancel change;
+    :Display cancellation message;
+  endif
+else (no)
+  :Display validation error;
+endif
+
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Admin selects "View Camp Groups and Scheduled Events";
+:System retrieves all camp groups;
+if (Groups found?) then (yes)
+  :Display list of all camp groups;
+  repeat
+    :Admin selects a camp group;
+    :System displays scheduled events for selected group;
+  repeat while (View another group?) is (yes)
+  -> no;
+  :Admin informs counselors about daily activities;
+  stop
+else (no)
+  :Show message "No camp groups exist";
+  stop
+endif
+@enduml

@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Receive update to FABS submission;
+:Apply data changes to submission record;
+:Evaluate current vs new publish status;
+if (Publish status changed?) then (yes)
+  :Reflect updated publish status;
+  :Log submission state change;
+  :Update tracking metadata;
+else (no)
+  :No status change to reflect;
+endif
+:Persist final submission state;
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Admin Dashboard;
+:Search and Select Student;
+:Retrieve Performance Metrics;
+if (Is student high-performing?) then (yes)
+  :Grant exception to credit limit;
+  :Set increased credit limit;
+  :Update student record;
+  :Log the override action;
+  :Notify student of reward;
+else (no)
+  :Retain standard credit limit;
+  :Log review action;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Process book return;
+:Check return date vs due date;
+if (Is late?) then (yes)
+  :Increment user's violation count;
+  if (Violations >= threshold?) then (yes)
+    :Block user account;
+    :Notify admin and user;
+  else (no)
+    :Issue warning;
+  endif
+else (no)
+  :Record on-time return;
+endif
+:Complete transaction;
+stop
+@enduml
+```

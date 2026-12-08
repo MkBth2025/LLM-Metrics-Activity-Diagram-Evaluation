@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access video annotation system;
+:Select news video;
+:Load video segments;
+while (More segments to process?) is (yes)
+  :Select next segment;
+  :Annotate segment\n(add description, notes, timestamps);
+  :Assign one or more topics/categories;
+endwhile (no)
+:Review all annotations and topics;
+:Save changes to database;
+stop
+@enduml
+```

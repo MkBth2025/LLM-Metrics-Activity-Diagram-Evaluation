@@ -1,0 +1,19 @@
+@startuml
+start
+:Request access to system;
+if (Has Admin Privileges?) then (yes)
+  :Navigate to Academic Data Management;
+  :Select information to access;
+  if (Data Type?) then (Courses)
+    :Retrieve all courses;
+    :Manage course data;
+  else (Instructors)
+    :Retrieve all instructor information;
+    :Manage instructor data;
+  endif
+  :Save updates to academic data;
+else (no)
+  :Display access denied message;
+endif
+stop
+@enduml

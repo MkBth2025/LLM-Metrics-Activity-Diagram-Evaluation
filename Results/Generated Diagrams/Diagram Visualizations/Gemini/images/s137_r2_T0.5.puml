@@ -1,0 +1,22 @@
+@startuml
+start
+:Admin initiates top performer identification;
+:System retrieves course list;
+:Admin selects a course;
+:System fetches student performance data;
+if (Does course have enrolled students?) then (yes)
+  :System calculates grades for all students;
+  :System ranks students in descending order;
+  :System highlights top-performing students;
+  if (Auto-notify instructors?) then (yes)
+    :System sends top performers list to instructors;
+  else (no)
+    :Admin exports list;
+    :Admin sends list to instructors;
+  endif
+  :Instructors recognize student achievement;
+else (no)
+  :System displays "No data available";
+endif
+stop
+@enduml

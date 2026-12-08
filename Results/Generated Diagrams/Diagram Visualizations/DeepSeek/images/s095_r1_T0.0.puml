@@ -1,0 +1,16 @@
+@startuml
+start
+:User initiates "Add Asset";
+:Enter asset name and amount;
+while (Currency not selected or invalid?) is (yes)
+  :Select currency from available list;
+  if (Is currency supported?) then (yes)
+    break
+  else (no)
+    :Show error message: "Unsupported currency";
+  endif
+endwhile (valid currency selected)
+:Store asset with chosen currency;
+:Display success notification;
+stop
+@enduml

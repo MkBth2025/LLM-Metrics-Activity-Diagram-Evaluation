@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager accesses admin panel;
+:Navigates to System Messages section;
+:Selects option to create new scheduled message;
+:Enters message content;
+:Sets start date and time for message display;
+:Sets end date and time for message display;
+
+if (All required fields filled?) then (yes)
+  if (End date/time is after start date/time?) then (yes)
+    :Saves scheduled message to system;
+    :System confirms message scheduled successfully;
+    :System monitors current time continuously;
+    if (Current time reaches start date/time?) then (yes)
+      :System displays message to all users;
+      :Users see notification about event (e.g., downtime);
+      if (Current time reaches end date/time?) then (yes)
+        :System removes message from display;
+        :Message marked as expired;
+      else (no)
+        :Message continues to be displayed;
+        stop
+      endif
+    else (no)
+      :Message remains in scheduled queue;
+      stop
+    endif
+  else (no)
+    :System shows error - invalid date range;
+    :Repository Manager corrects date/time values;
+    :Returns to date/time entry step;
+  endif
+else (no)
+  :System shows validation error;
+  :Repository Manager fills in missing fields;
+  :Returns to message entry step;
+endif
+
+:Message lifecycle complete;
+
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:System checks appointment schedule;
+if (Is there an upcoming appointment?) then (yes)
+  :Calculate time until appointment;
+  if (Is it time to send reminder?) then (yes)
+    :Generate reminder message;
+    :Send reminder to older person;
+    :Older person receives reminder;
+  else (no)
+  endif
+else (no)
+endif
+stop
+@enduml

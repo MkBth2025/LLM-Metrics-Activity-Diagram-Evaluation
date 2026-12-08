@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:Moderator visits login page;
+:Moderator clicks "Forgot Password";
+:System displays password reminder request form;
+:Moderator enters registered email address;
+:Moderator submits the form;
+
+if (Email address exists in system?) then (yes)
+  :System generates password reminder/reset token;
+  :System sends password reminder email to moderator;
+  :Moderator receives email;
+  if (Moderator opens email and follows instructions?) then (yes)
+    :Moderator resets or retrieves password;
+    :Moderator logs in with new/retrieved password;
+    :Access granted;
+  else (no)
+    :Moderator does not regain access;
+    stop
+  endif
+else (no)
+  :System displays error message "Email not found";
+  :Moderator is prompted to try again or contact support;
+  if (Moderator tries again?) then (yes)
+    :Moderator re-enters email address;
+  else (no)
+    stop
+  endif
+endif
+
+stop
+@enduml
+```

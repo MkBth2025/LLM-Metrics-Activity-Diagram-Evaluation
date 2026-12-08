@@ -1,0 +1,14 @@
+@startuml
+start
+:Select student for credit limit evaluation;
+:Review student academic performance;
+if (Is student high-performing?) then (yes)
+  :Approve credit limit override;
+  :Allow student to exceed standard credit limit;
+else (no)
+  :Deny credit limit override;
+  :Enforce standard credit limit;
+endif
+:Update student record;
+stop
+@enduml

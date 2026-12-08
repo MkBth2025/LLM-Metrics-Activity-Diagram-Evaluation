@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Online Library;
+:Log in to Account;
+:Search for Book;
+:Select Book from Results;
+if (Book available for reservation?) then (yes)
+  :Initiate Reservation;
+  :System creates reservation;
+  :Update book status;
+  :Send confirmation to user;
+else (no)
+  :Display unavailability message;
+  :Offer waitlist option;
+endif
+stop
+@enduml
+```

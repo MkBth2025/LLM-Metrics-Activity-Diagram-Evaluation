@@ -1,0 +1,44 @@
+@startuml
+start
+
+:Admin accesses library management system;
+:Select unavailable book;
+:View current waiting list;
+
+if (Update waiting list?) then (yes)
+  :Choose maintenance action;
+
+  if (Add user to waiting list?) then (yes)
+    :Enter user details;
+    :Validate user and book availability;
+    if (Valid request?) then (yes)
+      :Add user to waiting list;
+      :Set user's queue position;
+      :Save waiting list;
+    else (no)
+      :Show validation error;
+    endif
+
+  else (no)
+    if (Remove user from waiting list?) then (yes)
+      :Select user from waiting list;
+      :Remove user;
+      :Reorder queue positions;
+      :Save waiting list;
+    else (no)
+      if (Reorder waiting list?) then (yes)
+        :Adjust queue positions;
+        :Save waiting list;
+      else (no)
+        :No changes made;
+      endif
+    endif
+  endif
+
+  :Display updated waiting list;
+else (no)
+  :Exit waiting list maintenance;
+endif
+
+stop
+@enduml

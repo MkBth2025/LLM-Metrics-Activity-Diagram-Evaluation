@@ -1,0 +1,16 @@
+@startuml
+start
+:User requests visualization
+(e.g., treemap, bubble chart, map, pivot table);
+:Extract all distinct years from the data;
+if (Multiple years exist?) then (yes)
+  :Determine the most recent year;
+  :Set most recent year as default;
+else (no)
+  :Use the single available year
+(or leave year undefined if none);
+endif
+:Render visualization
+with default year selected;
+stop
+@enduml

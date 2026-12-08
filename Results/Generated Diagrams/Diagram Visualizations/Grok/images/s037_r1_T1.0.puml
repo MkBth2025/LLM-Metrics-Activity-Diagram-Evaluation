@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Access Master File Management;
+:Select master file;
+if (Checksum method predefined?) then (yes)
+  :Use predefined method;
+else (no)
+  :Select checksum method;
+endif
+:Compute checksum;
+:Record checksum value and method;
+if (Recording valid?) then (yes)
+  :Update master file metadata;
+  :Log success;
+else (no)
+  :Display error;
+  :Rollback changes;
+endif
+stop
+@enduml
+```

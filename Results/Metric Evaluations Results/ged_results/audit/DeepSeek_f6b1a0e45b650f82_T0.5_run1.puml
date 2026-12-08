@@ -1,0 +1,23 @@
+@startuml
+start
+:User requests to view enrolled courses;
+if (User logged in?) then (no)
+  :Display login form;
+  repeat
+    :User enters credentials;
+    :Validate credentials;
+    if (Credentials valid?) then (no)
+      :Show error message;
+    else (yes)
+    endif
+  repeat while (Credentials invalid?) is (yes)
+else (yes)
+endif
+:Retrieve enrolled courses from database;
+if (Any enrolled courses?) then (no)
+  :Display "No enrolled courses" message;
+else (yes)
+  :Display list of enrolled courses;
+endif
+stop
+@enduml

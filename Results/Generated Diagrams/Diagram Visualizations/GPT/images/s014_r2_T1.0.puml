@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Receive requirement to assess data reproducibility efficiency;
+:Identify the dataset and its generation process;
+:Review inputs, tools, parameters, and dependencies needed to reproduce data;
+:Estimate time, cost, and effort to reproduce the data;
+
+if (Can data be reproduced efficiently?) then (yes)
+  :Classify data as efficiently reproducible;
+  :Decide to store minimal necessary metadata, provenance, and reproduction instructions;
+else (no)
+  :Classify data as not efficiently reproducible;
+  :Decide to store the data itself with sufficient metadata and provenance;
+endif
+
+:Record storage decision;
+stop
+
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+:Teacher logs in;
+:System validates credentials;
+if (Credentials valid?) then (yes)
+  :System retrieves list of courses for the teacher;
+  if (Courses assigned?) then (yes)
+    :Display list of courses;
+    :Teacher selects a course;
+    :System retrieves enrolled students;
+    if (Students enrolled?) then (yes)
+      :Display student list with basic information;
+      :Teacher selects a student;
+      :System shows detailed student information;
+    else (no)
+      :Show "No students enrolled" message;
+    endif
+  else (no)
+    :Show "No courses assigned" message;
+  endif
+else (no)
+  :Show "Invalid credentials" message;
+endif
+stop
+@enduml

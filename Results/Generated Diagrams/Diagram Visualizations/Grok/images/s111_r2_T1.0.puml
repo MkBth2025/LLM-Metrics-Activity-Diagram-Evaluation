@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Player chooses to save the game;
+:System captures current game state;
+:System writes state to persistent storage;
+if (Save successful?) then (yes)
+  :Display "Game saved successfully";
+else (no)
+  :Display error message;
+endif
+:Return to gameplay;
+stop
+@enduml
+```

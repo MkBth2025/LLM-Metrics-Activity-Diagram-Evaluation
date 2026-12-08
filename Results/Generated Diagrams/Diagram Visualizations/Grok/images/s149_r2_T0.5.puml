@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Load news video;
+:Retrieve video segments;
+if (Segments available?) then (yes)
+  :Select segment;
+  while (More segments to annotate?) is (yes)
+    :Annotate segment\n(description, tags, timestamps);
+    :Assign topics to segment;
+    :Save segment annotations;
+    :Select next segment;
+  endwhile (no)
+  :Review all annotations;
+  :Submit for categorization;
+else (no)
+  :Show error message;
+  :Abort process;
+endif
+stop
+@enduml
+```

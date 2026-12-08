@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:DPC selects publication;
+:DPC chooses publish or unpublish;
+if (Action?) then (publish)
+  :Publish the publication;
+else (unpublish)
+  :Unpublish the publication;
+endif
+:Enter comments;
+:Record event;
+:Include performer (DPC);
+:Include action type;
+:Include timestamp;
+:Include comments;
+:Store event for tracking;
+stop
+@enduml
+```

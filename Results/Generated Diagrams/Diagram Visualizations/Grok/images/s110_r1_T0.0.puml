@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Receive login attempt\n(username & password);
+
+if (Is account already locked?) then (yes)
+  :Reject login;
+  :Display "Account is temporarily locked";
+  stop
+else (no)
+  :Validate credentials;
+  if (Credentials valid?) then (yes)
+    :Login successful;
+    :Reset failed attempts counter to 0;
+    stop
+  else (no)
+    :Increment failed attempts counter;
+    if (Failed attempts >= max limit?) then (yes)
+      :Temporarily lock the account;
+      :Notify user of lockout\n(and duration if applicable);
+      stop
+    else (no)
+      :Display "Invalid credentials";
+      stop
+    endif
+  endif
+endif
+
+@enduml
+```

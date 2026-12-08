@@ -1,0 +1,61 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager initiates item tracking;
+:Select item from repository;
+
+if (Item exists in system?) then (yes)
+  :Retrieve item details;
+else (no)
+  :Create new item record;
+  :Enter item basic information;
+endif
+
+:Assign financial responsibility;
+
+if (Responsible party exists in system?) then (yes)
+  :Select responsible party from records;
+else (no)
+  :Create new responsible party record;
+  :Enter responsible party name;
+  :Enter contact details (email, phone, address);
+endif
+
+:Link responsible party to item;
+:Define financial accountability scope;
+
+if (Budget/cost information available?) then (yes)
+  :Enter financial details (budget, cost center, account);
+else (no)
+  :Flag item for financial details update;
+  :Notify responsible party to provide financial info;
+endif
+
+:Set accountability start date;
+
+if (Accountability end date known?) then (yes)
+  :Set accountability end date;
+else (no)
+  :Mark as ongoing responsibility;
+endif
+
+:Review entered information;
+
+if (Information is complete and accurate?) then (yes)
+  :Save financial responsibility record;
+  :Generate accountability report;
+  :Notify responsible party of assignment;
+  :Update repository records;
+else (no)
+  :Identify missing or incorrect information;
+  :Correct or complete information;
+  :Review entered information;
+endif
+
+:Confirm accountability is clearly defined;
+:Archive record for audit trail;
+
+stop
+@enduml
+```

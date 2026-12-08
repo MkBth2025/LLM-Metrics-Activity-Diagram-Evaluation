@@ -1,0 +1,23 @@
+@startuml
+start
+:Teacher logs in;
+if (Login successful?) then (yes)
+  :Select course;
+else (no)
+  :Display login error;
+  stop
+endif
+:Click "Assign Exercise";
+:Enter exercise details;
+:Set deadline (date and time);
+if (Deadline valid and in the future?) then (yes)
+  :Save exercise;
+  :Notify students (optional);
+  :Confirm assignment;
+else (no)
+  :Show deadline validation error;
+  :Prompt to re-enter deadline;
+  stop
+endif
+stop
+@enduml

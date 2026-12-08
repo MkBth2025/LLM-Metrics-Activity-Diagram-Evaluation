@@ -1,0 +1,22 @@
+@startuml
+start
+:User navigates to milestone settings;
+:Select milestone type;
+if (Daily Milestone?) then (yes)
+  repeat
+    :Define daily milestone parameters;
+    :Save daily milestone;
+    :Validate daily milestone;
+  repeat while (Invalid input?) is (yes)
+  -> :Display daily milestone confirmation;
+  stop
+else (no)
+  repeat
+    :Define weekly milestone parameters;
+    :Save weekly milestone;
+    :Validate weekly milestone;
+  repeat while (Invalid input?) is (yes)
+  -> :Display weekly milestone confirmation;
+  stop
+endif
+@enduml

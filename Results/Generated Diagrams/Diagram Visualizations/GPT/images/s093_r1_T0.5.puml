@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Open profile;
+:Select "Purchase Cryptocurrency";
+:View available cryptocurrencies;
+:Choose cryptocurrency;
+:Enter purchase amount;
+
+if (Sufficient funds?) then (yes)
+  :Review purchase details;
+  if (Confirm purchase?) then (yes)
+    :Process transaction;
+    :Update portfolio balance;
+    :Display purchase confirmation;
+  else (no)
+    :Cancel purchase;
+  endif
+else (no)
+  :Display insufficient funds message;
+endif
+
+stop
+@enduml

@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Access class roster;
+:Retrieve assignment records;
+:Initialize at-risk students list;
+
+while (More students to check?) is (yes)
+  :Select next student;
+  :Count missing assignments;
+  if (Exceeds threshold?) then (yes)
+    :Add student to at-risk list;
+  else (no)
+  endif
+endwhile (no)
+
+:Generate report of students with excessive missing assignments;
+:Present report to teacher;
+
+stop
+@enduml
+```

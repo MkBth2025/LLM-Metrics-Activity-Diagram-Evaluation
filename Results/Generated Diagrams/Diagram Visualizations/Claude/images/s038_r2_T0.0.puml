@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Receive API request to check user permissions;
+:Authenticate API user;
+
+if (Is API user authenticated?) then (yes)
+  :Retrieve user account details;
+  :Check user role/permissions in system;
+  if (Does user have publisher role?) then (yes)
+    :Set publisher flag to TRUE;
+    :Enable publisher functionality;
+    :Return response: user is a publisher;
+  else (no)
+    :Set publisher flag to FALSE;
+    :Restrict publisher functionality;
+    :Return response: user is not a publisher;
+  endif
+else (no)
+  :Return 401 Unauthorized error;
+  :Deny access to permission check;
+endif
+
+:API user receives permission result;
+
+stop
+@enduml
+```

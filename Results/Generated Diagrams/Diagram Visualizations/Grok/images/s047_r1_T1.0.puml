@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Complete all course modules and assessments;
+:Submit course for completion;
+:System verifies requirements;
+if (All criteria met?) then (yes)
+  :Generate certificate;
+  :Deliver certificate (email/download);
+  :Receive certificate;
+  :Validate achievement;
+else (no)
+  :Notify of incomplete status;
+  :Provide pending requirements;
+endif
+stop
+@enduml
+```

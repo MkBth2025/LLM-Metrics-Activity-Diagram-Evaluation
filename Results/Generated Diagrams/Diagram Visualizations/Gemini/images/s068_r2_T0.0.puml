@@ -1,0 +1,16 @@
+@startuml
+start
+:Authenticate as Repository Manager;
+:Initiate collection composition;
+if (Composition method?) then (Shared provenance)
+  :Query items by shared provenance;
+  :Add matching items to collection;
+else (Combine existing)
+  :Select existing collections;
+  :Select existing objects;
+  :Merge selected entities into collection;
+endif
+:Review meaningfully organized content;
+:Save new collection;
+stop
+@enduml

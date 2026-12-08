@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Navigate to Pending Classes section;
+:Retrieve all classes where status = 'pending';
+:Display list of pending classes;
+:Select a class to review;
+:Review class details and content;
+if (Class meets requirements?) then (yes)
+  :Approve the class;
+  :Update status to 'approved';
+else (no)
+  :Reject the class;
+  :Update status to 'rejected';
+endif
+stop
+@enduml
+```

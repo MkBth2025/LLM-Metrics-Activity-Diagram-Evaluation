@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Authenticate as IT Service Provider;
+:Access Data Export Module;
+:Select "Export All Data";
+:Choose target system and format;
+if (Export feasible?) then (yes)
+  :Extract all data from platform;
+  :Transform data to target format;
+  :Transfer data to target system;
+  if (Transfer successful?) then (yes)
+    :Log successful export;
+    :Notify IT provider of completion;
+  else (no)
+    :Log error details;
+    :Notify IT provider of failure;
+  endif
+else (no)
+  :Display error message;
+  :Suggest alternative export options;
+endif
+stop
+@enduml
+```

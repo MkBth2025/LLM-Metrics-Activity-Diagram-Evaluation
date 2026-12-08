@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+:Navigate to account security settings;
+:Select Change Password;
+:Enter current password;
+if (Current password correct?) then (yes)
+  :Enter new password;
+  repeat
+    :Confirm new password;
+    if (Passwords match?) then (yes)
+      if (New password used recently?) then (no)
+        break
+      else (yes)
+        :Show error: Cannot reuse recent passwords;
+        :Enter different new password;
+      endif
+    else (no)
+      :Show error: Passwords do not match;
+      :Enter new password;
+    endif
+  repeat while (Validation failed) is (retry)
+  :Update password in system;
+  :Add new password to history;
+  :Display success message;
+else (no)
+  :Show error: Incorrect current password;
+endif
+stop
+@enduml
+```

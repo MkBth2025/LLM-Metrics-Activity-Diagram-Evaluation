@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:User opens fitness app;
+:User navigates to Goals/Milestones section;
+:User selects "Set Milestone";
+
+if (Choose milestone type?) then (Daily)
+  :User selects Daily Milestone;
+  :User enters daily goal details;
+  :User sets target value for the day;
+else (Weekly)
+  :User selects Weekly Milestone;
+  :User enters weekly goal details;
+  :User sets target value for the week;
+endif
+
+:User selects fitness category;
+note right
+  e.g., steps, calories,
+  distance, workout time
+end note
+
+:User enters target value;
+
+if (Is input valid?) then (yes)
+  :System validates milestone data;
+  if (Does milestone already exist?) then (yes)
+    :System prompts user to update or create new;
+    if (User chooses to?) then (Update)
+      :System updates existing milestone;
+    else (Create New)
+      :System creates new milestone;
+    endif
+  else (no)
+    :System saves new milestone;
+  endif
+  :System confirms milestone saved;
+  :User receives confirmation notification;
+  :System displays updated milestones list;
+else (no)
+  :System displays error message;
+  :User is prompted to correct input;
+  :User corrects the input;
+  :System re-validates input;
+endif
+
+if (User wants to set another milestone?) then (yes)
+  :User returns to milestone selection;
+  stop
+else (no)
+  :User exits milestone setting;
+endif
+
+stop
+@enduml
+```

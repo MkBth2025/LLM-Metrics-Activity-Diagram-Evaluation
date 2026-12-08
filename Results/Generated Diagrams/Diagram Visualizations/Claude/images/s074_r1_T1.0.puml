@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:IT Service Provider initiates data export;
+:Select target system or format;
+:Authenticate and authorize export request;
+
+if (Authorization successful?) then (yes)
+  :Select data categories to export;
+  :Configure export settings and parameters;
+  
+  if (Export format supported by target system?) then (yes)
+    :Validate data integrity before export;
+    
+    if (Data validation passed?) then (yes)
+      :Convert data to compatible format;
+      :Package data for export;
+      :Initiate data transfer to target system;
+      
+      if (Transfer successful?) then (yes)
+        :Confirm data received by target system;
+        :Log successful export activity;
+        :Notify IT service provider of success;
+      else (no)
+        :Log transfer failure;
+        :Notify IT service provider of failure;
+        :Retry or troubleshoot transfer;
+      endif
+      
+    else (no)
+      :Log validation errors;
+      :Notify IT service provider of data issues;
+      :Fix data integrity issues;
+    endif
+    
+  else (no)
+    :Notify IT service provider of incompatibility;
+    :Suggest alternative formats or adapters;
+    :Select alternative export format;
+  endif
+
+else (no)
+  :Log unauthorized access attempt;
+  :Notify IT service provider of authorization failure;
+  :Request appropriate permissions;
+endif
+
+:Review export logs and audit trail;
+
+stop
+@enduml
+```

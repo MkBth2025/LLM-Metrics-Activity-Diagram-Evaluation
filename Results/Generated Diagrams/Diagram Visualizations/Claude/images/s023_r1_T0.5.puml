@@ -1,0 +1,52 @@
+```plantuml
+@startuml
+start
+
+:Repository manager selects a component;
+
+:Repository manager opens component details;
+
+:Repository manager navigates to statute management section;
+
+:Repository manager initiates statute association;
+
+if (Statutes available in the system?) then (yes)
+  :Display list of available statutes;
+  :Repository manager selects a statute;
+  if (Statute already applied to this component?) then (yes)
+    :Display warning - statute already exists;
+    if (Repository manager wants to update?) then (yes)
+      :Update statute association for component;
+    else (no)
+      :Cancel operation;
+      stop
+    endif
+  else (no)
+    :Apply statute to specific component;
+  endif
+  :System marks statute as applicable to component only;
+  :System distinguishes component statute from object-level statute;
+  :Save statute association;
+  :Display confirmation message;
+  :Component now shows statute indicator;
+else (no)
+  :Display error - no statutes available;
+  :Prompt to add statutes to the system;
+  stop
+endif
+
+:Repository manager reviews component with statute applied;
+
+if (Statute correctly distinguishes component from object?) then (yes)
+  :Confirm and finalize statute application;
+else (no)
+  :Repository manager modifies statute association;
+  :Update statute association for component;
+  :Save changes;
+endif
+
+:System updates repository records;
+
+stop
+@enduml
+```

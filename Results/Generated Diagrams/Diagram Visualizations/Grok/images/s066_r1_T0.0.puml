@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+
+:Data Publishing User initiates "Add Dataset";
+:Provide dataset metadata and files;
+:System validates input;
+
+if (Validation successful?) then (yes)
+  :Create dataset in HIDDEN state;
+  :Notify user of successful creation;
+  :User works on dataset (edit, enrich, review);
+  
+  if (Ready to publish?) then (yes)
+    :User sets dataset to PUBLIC state;
+    :System makes dataset discoverable;
+  else (no)
+    :Dataset remains hidden for further work;
+  endif
+else (no)
+  :Display validation errors;
+  :User corrects input;
+  :Return to provide metadata;
+endif
+
+stop
+@enduml
+```

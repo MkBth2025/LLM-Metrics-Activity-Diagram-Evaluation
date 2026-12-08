@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Admin initiates enrollment request;
+:Get current class enrollment count;
+if (Capacity reached?) then (yes)
+  :Prevent enrollment;
+  :Return error "Class is full";
+else (no)
+  :Enroll student;
+  :Increment enrollment count;
+  :Update class records;
+endif
+:Log enrollment outcome;
+stop
+@enduml
+```

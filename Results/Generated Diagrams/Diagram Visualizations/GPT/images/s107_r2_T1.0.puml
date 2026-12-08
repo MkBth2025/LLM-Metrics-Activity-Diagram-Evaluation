@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Student accesses course registration system;
+:View enrolled courses;
+:Select course to drop;
+
+if (Within drop period?) then (yes)
+  :System checks drop eligibility;
+  if (Eligible to drop?) then (yes)
+    :Confirm course drop;
+    :System removes course from schedule;
+    :System updates student record;
+    :System displays drop confirmation;
+  else (no)
+    :System displays ineligibility message;
+  endif
+else (no)
+  :System displays drop period closed message;
+endif
+
+stop
+@enduml

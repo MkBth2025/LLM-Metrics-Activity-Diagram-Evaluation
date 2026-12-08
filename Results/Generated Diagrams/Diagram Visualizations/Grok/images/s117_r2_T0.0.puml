@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Select target work record;
+:Navigate to supplementary materials section;
+:Choose local file to upload\n(dataset, slideshow, etc.);
+:Upload file to system;
+:Enter DOI for supplementary file;
+if (Is input valid?) then (yes)
+  :Associate file and DOI with work;
+  :Update repository record;
+  :Confirm successful upload;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml
+```

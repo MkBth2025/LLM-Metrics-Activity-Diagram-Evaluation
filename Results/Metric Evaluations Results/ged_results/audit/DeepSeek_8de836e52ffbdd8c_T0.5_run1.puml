@@ -1,0 +1,23 @@
+@startuml
+start
+:Retrieve list of all courses;
+if (Courses list empty?) then (yes)
+  :No courses available;
+  stop
+else (no)
+  :Initialize empty top students report;
+  repeat
+    :Fetch grades for current course;
+    if (Course has enrolled students?) then (yes)
+      :Calculate performance metric;
+      :Identify top-performing students;
+      :Add (course, top students) to report;
+    endif
+    :Move to next course;
+  repeat while (More courses?) is (yes)
+  ->no;
+  :Generate final report;
+  :Notify instructors;
+  stop
+endif
+@enduml

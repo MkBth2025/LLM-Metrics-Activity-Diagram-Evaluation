@@ -1,0 +1,15 @@
+@startuml
+start
+:Moderator selects "Forgot Password";
+:Moderator enters email address;
+:Submit request;
+if (Is email associated with a Moderator account?) then (yes)
+  :System generates password reminder;
+  :System sends password reminder via email;
+  :Moderator receives email;
+  :Moderator uses reminder to regain access;
+else (no)
+  :System displays error or generic confirmation;
+endif
+stop
+@enduml

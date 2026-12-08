@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to Leaderboard;
+:Fetch progress data;
+if (Is data available?) then (yes)
+  :Display Leaderboard;
+  :Highlight user's progress;
+  :View others' progress;
+  :Compare progress with others;
+  :Evaluate performance;
+else (no)
+  :Display empty leaderboard message;
+endif
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+if (Is it the last day of the month?) then (yes)
+  :Retrieve all book borrowings for the current month;
+  if (Borrowings exist?) then (yes)
+    :Generate detailed borrowings report;
+  else (no)
+    :Generate empty report (no borrowings);
+  endif
+  :Send report to admin via email;
+  stop
+else (no)
+  stop
+endif
+@enduml

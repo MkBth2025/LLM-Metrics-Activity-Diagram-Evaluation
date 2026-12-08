@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Login Page;
+:Select "Forgot Password";
+:Enter Email Address;
+:Submit Request;
+if (Email exists in system?) then (yes)
+  :Generate Password Reminder;
+  :Send Password Reminder Email;
+  :Receive Email;
+  :Use Reminder to Regain Access;
+else (no)
+  :Display Generic Message;
+endif
+stop
+@enduml

@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Research evaluation manager initiates data review;
+:Retrieve research data records;
+
+if (Data records found?) then (yes)
+  :Review each data record for affiliation;
+  if (Affiliation properly attributed?) then (yes)
+    :Mark record as compliant;
+    :Include record in citation metrics calculation;
+  else (no)
+    :Flag record for correction;
+    :Notify responsible researcher/author;
+    :Request affiliation update;
+    if (Researcher responds with correction?) then (yes)
+      :Update affiliation information;
+      :Verify updated affiliation;
+      if (Affiliation now correct?) then (yes)
+        :Mark record as compliant;
+        :Include record in citation metrics calculation;
+      else (no)
+        :Escalate to data management team;
+        :Apply manual correction;
+        :Mark record as compliant;
+        :Include record in citation metrics calculation;
+      endif
+    else (no)
+      :Escalate to supervisor;
+      :Apply institutional affiliation manually;
+      :Mark record as resolved;
+    endif
+  endif
+  :Aggregate all compliant records;
+  :Generate citation metrics report;
+  :Verify report accuracy;
+  if (Report is accurate?) then (yes)
+    :Submit citation metrics report;
+    :Archive processed records;
+  else (no)
+    :Identify discrepancies;
+    :Correct metrics data;
+    :Resubmit citation metrics report;
+  endif
+else (no)
+  :Log no data found;
+  :Notify stakeholders of empty dataset;
+endif
+
+stop
+@enduml
+```

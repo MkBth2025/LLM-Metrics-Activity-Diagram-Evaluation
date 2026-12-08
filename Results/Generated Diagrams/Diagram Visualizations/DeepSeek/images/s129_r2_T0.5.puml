@@ -1,0 +1,11 @@
+@startuml
+start
+:Identify data for reuse;
+:Determine required information;
+while (All required details present?) is (no)
+    :Gather missing details;
+    :Update data record;
+endwhile (yes)
+:Data ready for reuse;
+stop
+@enduml

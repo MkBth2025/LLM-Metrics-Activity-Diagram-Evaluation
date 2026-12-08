@@ -1,0 +1,22 @@
+@startuml
+start
+:Select master files for checksum recording;
+:Get first file from list;
+while (File available?) is (yes)
+  if (Checksum already recorded for this file?) then (yes)
+    if (Overwrite existing checksum?) then (yes)
+      :Select checksum method (e.g., MD5, SHA-256);
+      :Compute checksum value;
+      :Record checksum and method in DAMS;
+    else (no)
+      :Skip this file (keep existing);
+    endif
+  else (no)
+    :Select checksum method;
+    :Compute checksum value;
+    :Record checksum and method in DAMS;
+  endif
+  :Move to next file in list;
+endwhile (no)
+stop
+@enduml

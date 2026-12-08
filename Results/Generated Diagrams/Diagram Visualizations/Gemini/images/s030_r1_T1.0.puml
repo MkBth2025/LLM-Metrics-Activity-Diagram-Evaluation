@@ -1,0 +1,12 @@
+@startuml
+start
+:Log consumed calories;
+:Calculate total daily calories;
+if (Total calories > calorie limit?) then (yes)
+  :Receive notification;
+  :Adjust behavior;
+else (no)
+  :Continue normal tracking;
+endif
+stop
+@enduml

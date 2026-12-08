@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Open course platform;
+:Navigate to course page;
+:Open "Ask Instructor" section;
+:Enter question details;
+
+if (Question valid?) then (yes)
+  :Submit question;
+  :System sends question to instructor;
+  :System confirms submission to user;
+else (no)
+  :Show validation error;
+  :Edit question details;
+  :Resubmit question;
+  :System sends question to instructor;
+  :System confirms submission to user;
+endif
+
+stop
+@enduml

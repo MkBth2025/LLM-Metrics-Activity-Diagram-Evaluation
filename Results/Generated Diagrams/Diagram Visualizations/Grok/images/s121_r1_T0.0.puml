@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Pipeline Designer initiates\npipeline creation;
+:Validate datasets for compatibility;
+if (Datasets compatible?) then (yes)
+  :Create pipeline;
+  :Return success;
+else (no)
+  :Analyze incompatibility type;
+  if (Schema mismatch?) then (yes)
+    :Generate detailed schema\nerror message;
+  else (no)
+    :Generate detailed configuration\nerror message;
+  endif
+  :Return meaningful error\nto designer;
+  :Designer reviews error details;
+  :Designer fixes schema\nor configuration issues;
+endif
+stop
+@enduml
+```

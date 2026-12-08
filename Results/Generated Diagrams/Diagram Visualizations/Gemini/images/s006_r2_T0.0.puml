@@ -1,0 +1,14 @@
+@startuml
+start
+:Authenticate as Donor Representative;
+:Access Collection Dashboard;
+:Browse or Search for Scanned Images;
+:Select Image;
+if (Is Image Scanned and Available?) then (yes)
+  :View Scanned Image;
+  :Retrieve Image for Exhibits and Reports;
+else (no)
+  :Display "Image Unavailable" Message;
+endif
+stop
+@enduml

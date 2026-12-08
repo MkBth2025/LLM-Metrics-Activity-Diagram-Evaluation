@@ -1,0 +1,27 @@
+@startuml
+|System|
+start
+:Monitor policy expiration dates;
+:Check policies\n(e.g., daily);
+if (Any policy due to expire\nwithin notification window?) then (yes)
+  :Notify DAMS manager;
+else (no)
+  stop
+endif
+
+|DAMS Manager|
+:Receive notification;
+:Review expiring policy details;
+:Decide on appropriate action;
+if (Action?) then (Renew)
+  :Renew policy;
+elseif (Modify)
+  :Modify policy;
+elseif (Remove)
+  :Remove policy;
+else (Ignore)
+  :Log decision\nto ignore;
+endif
+:Update policy status\nin DAMS;
+stop
+@enduml

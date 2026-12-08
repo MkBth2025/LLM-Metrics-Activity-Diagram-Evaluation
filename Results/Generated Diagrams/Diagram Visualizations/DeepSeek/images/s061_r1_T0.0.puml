@@ -1,0 +1,12 @@
+@startuml
+start
+repeat
+  :User provides personal data\n(age, weight, goals, restrictions);
+  :System verifies completeness;
+repeat while (Data incomplete?) is (yes)
+->no;
+:Analyze user's nutritional needs;
+:Generate personalized diet plan;
+:Display plan to user;
+stop
+@enduml

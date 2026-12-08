@@ -1,0 +1,13 @@
+@startuml
+start
+:User selects action;
+if (Take picture?) then (yes)
+  :Capture image using camera;
+else (no)
+  :Upload existing image;
+endif
+:System processes image;
+:System generates video recommendations;
+:User receives video recommendations;
+stop
+@enduml

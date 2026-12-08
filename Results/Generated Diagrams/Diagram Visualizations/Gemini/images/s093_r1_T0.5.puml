@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Purchase Cryptocurrency";
+:Choose Cryptocurrency Type;
+:Enter Investment Amount;
+:Review Transaction Details;
+if (Confirm Purchase?) then (yes)
+  :Initiate Payment;
+  if (Payment Successful?) then (yes)
+    :Process Transaction;
+    :Allocate Cryptocurrency to Account;
+    :Display Success Message;
+  else (no)
+    :Display Payment Error Message;
+  endif
+else (no)
+  :Cancel Transaction;
+endif
+stop
+@enduml

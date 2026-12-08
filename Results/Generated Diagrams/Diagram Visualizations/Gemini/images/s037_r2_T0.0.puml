@@ -1,0 +1,14 @@
+@startuml
+start
+:Select master file in DAMS;
+:Determine checksum method;
+:Generate or input checksum value;
+if (Are checksum and method valid?) then (yes)
+  :Record checksum and method to master file metadata;
+  :Enable data integrity verification for preservation managers;
+else (no)
+  :Display validation error;
+  :Prompt to correct checksum details;
+endif
+stop
+@enduml

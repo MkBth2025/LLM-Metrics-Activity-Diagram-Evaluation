@@ -1,0 +1,79 @@
+```plantuml
+@startuml
+start
+
+:Developer initiates D File generation process;
+
+:Identify data source (FABS or FPDS);
+
+if (Data source is FABS?) then (yes)
+  :Retrieve FABS financial assistance data;
+  :Apply FABS-specific formatting rules;
+else (no)
+  :Retrieve FPDS procurement data;
+  :Apply FPDS-specific formatting rules;
+endif
+
+:Aggregate agency data into D File format;
+
+:Apply data transformation and normalization;
+
+if (Data transformation successful?) then (yes)
+  :Generate D File;
+else (no)
+  :Log transformation error;
+  :Notify developer of failure;
+  stop
+endif
+
+:Submit D File for validation;
+
+:Run schema validation checks;
+
+if (Schema validation passed?) then (yes)
+  :Run business rule validations;
+else (no)
+  :Log schema validation errors;
+  :Return errors to agency;
+  :Agency corrects data;
+  :Resubmit corrected D File;
+endif
+
+if (Business rule validation passed?) then (yes)
+  :Run cross-reference checks with USASpending data;
+else (no)
+  :Log business rule errors;
+  :Return errors to agency;
+  :Agency corrects data;
+  :Resubmit corrected D File;
+endif
+
+if (Cross-reference checks passed?) then (yes)
+  :Mark D File as validated;
+  :Store validated D File;
+  :Make D File available for reporting;
+else (no)
+  :Log cross-reference discrepancies;
+  :Flag inconsistencies for review;
+  :Notify agency of discrepancies;
+  :Agency investigates and resolves issues;
+endif
+
+:Generate validation summary report;
+
+:Developer reviews data accuracy and consistency;
+
+if (Data accuracy confirmed?) then (yes)
+  :Finalize D File submission;
+  :Update audit trail;
+else (no)
+  :Identify root cause of inaccuracy;
+  :Apply corrections;
+  :Restart validation process;
+endif
+
+:D File successfully generated and validated;
+
+stop
+@enduml
+```

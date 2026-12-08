@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Access Admin Dashboard;
+:Generate late returns report;
+:Select user from report;
+:Retrieve user's violation count;
+if (Violations >= 3?) then (yes)
+  :Block user account;
+  :Update user status to "blocked";
+  :Log blocking action;
+  :Notify user of suspension;
+else (no)
+  :Issue formal warning;
+  :Increment violation count;
+endif
+:Save updated records;
+stop
+@enduml
+```

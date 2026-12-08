@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Select dataset from project;
+:Retrieve current description;
+if (Is description up-to-date?) then (no)
+  :Analyze current dataset structure and content;
+  :Update description with latest details;
+  :Enhance metadata for completeness;
+else (yes)
+endif
+:Validate accuracy and completeness;
+if (Meets quality standards?) then (yes)
+  :Save updated description;
+  :Log maintenance activity;
+else (no)
+  :Revise description;
+  :Save updated description;
+  :Log maintenance activity;
+endif
+:Schedule next review;
+stop
+@enduml
+```

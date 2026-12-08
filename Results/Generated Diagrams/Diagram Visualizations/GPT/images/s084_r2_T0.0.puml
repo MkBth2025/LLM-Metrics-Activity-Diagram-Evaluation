@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Detect that the older person is leaving the house;
+:Determine context for leaving;
+:Retrieve checklist of needed items;
+
+if (Are there required items for this outing?) then (yes)
+  :Check which required items are missing;
+  if (Are any required items missing?) then (yes)
+    :Send reminder from ALFRED about missing items;
+    :Older person reviews reminder;
+    :Collect missing items;
+  else (no)
+    :No reminder needed;
+  endif
+else (no)
+  :No reminder needed;
+endif
+
+:Older person leaves the house;
+stop
+
+@enduml

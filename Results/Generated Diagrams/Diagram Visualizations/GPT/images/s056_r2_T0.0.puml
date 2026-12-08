@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Customer uses the app;
+:Customer provides feedback on the app;
+:Feedback is submitted and stored;
+
+:Developer accesses feedback monitoring interface;
+:Developer reviews collected feedback;
+
+if (Is new feedback available?) then (yes)
+  :Analyze user input;
+  :Identify improvements for the app;
+  :Plan and implement app updates;
+else (no)
+  :Continue monitoring for feedback;
+endif
+
+stop
+@enduml

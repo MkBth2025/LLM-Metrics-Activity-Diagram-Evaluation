@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Playing the game;
+if (Player wants to save?) then (yes)
+  :Capture current game state;
+  :Write state to save file;
+  :Display "Game saved" confirmation;
+else (no)
+  :Continue playing;
+endif
+stop
+@enduml
+```

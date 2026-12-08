@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Collect FABS data;
+:Collect FPDS data;
+
+:Generate D Files from source data;
+
+if (Source data complete and properly formatted?) then (yes)
+  :Validate D Files against FABS data;
+  :Validate D Files against FPDS data;
+
+  if (Validation errors found?) then (yes)
+    :Identify discrepancies;
+    :Correct source data or generation logic;
+    :Regenerate D Files;
+    :Revalidate D Files;
+  else (no)
+    :Confirm data accuracy and consistency;
+  endif
+
+else (no)
+  :Identify missing or invalid source data;
+  :Correct FABS and FPDS input data;
+  :Regenerate D Files;
+  :Validate regenerated D Files;
+endif
+
+stop
+@enduml

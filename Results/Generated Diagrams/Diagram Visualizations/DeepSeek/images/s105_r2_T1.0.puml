@@ -1,0 +1,12 @@
+@startuml
+start
+:User requests access to paid content;
+if (Has payment been made?) then (yes)
+else (no)
+  :Show payment page;
+  :User makes payment;
+  :Update payment status;
+endif
+:Display paid content;
+stop
+@enduml

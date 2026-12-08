@@ -1,0 +1,19 @@
+@startuml
+start
+:Determine reuse context
+(e.g., research purpose, compliance);
+:Identify required information categories
+(metadata, provenance, license, format, quality);
+(check_again)
+:Check dataset completeness
+against required info;
+if (All required info available?) then (yes)
+  :Proceed to data reuse;
+  stop
+else (no)
+  :List missing information items;
+  :Attempt to acquire/generate
+missing information;
+  ->check_again;
+endif
+@enduml

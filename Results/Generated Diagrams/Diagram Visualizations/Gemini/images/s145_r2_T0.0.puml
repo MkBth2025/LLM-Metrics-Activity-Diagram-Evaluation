@@ -1,0 +1,28 @@
+@startuml
+start
+if (Is it time for regular password update?) then (yes)
+  :System prompts user to update password;
+else (no)
+  :User manually initiates password update;
+endif
+:User enters current password;
+if (Is current password correct?) then (yes)
+  :User enters new password;
+  :User confirms new password;
+  if (Do new passwords match?) then (yes)
+    if (Is new password in recent history?) then (yes)
+      :Show error: Password used recently;
+      :Reject password update;
+    else (no)
+      :Update account password;
+      :Log new password in recent history;
+      :Show success message;
+    endif
+  else (no)
+    :Show error: Passwords do not match;
+  endif
+else (no)
+  :Show error: Incorrect current password;
+endif
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open admin view;
+:Select training session;
+:System retrieves attendee registrations;
+:Display attendee list with registration status;
+
+if (Attendee attended?) then (yes)
+  :Mark as attended;
+else (no)
+  if (Refund requested?) then (yes)
+    :Mark as refunded;
+  else (no)
+    :Mark as no-show;
+  endif
+endif
+
+:Update registration status summary;
+:Monitor attendance, refunds, and no-shows;
+
+stop
+@enduml

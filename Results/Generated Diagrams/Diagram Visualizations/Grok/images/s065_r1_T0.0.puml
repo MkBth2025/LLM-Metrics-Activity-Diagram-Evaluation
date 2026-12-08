@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Initiate FABS go-live sequence;
+:Extract historical financial assistance data\nfrom legacy systems;
+:Transform data to FABS format;
+:Load historical data into FABS;
+:Validate completeness and integrity;
+if (All records loaded successfully?) then (yes)
+  :Activate FABS for agency users;
+  :Agency users access complete records from start;
+else (no)
+  :Log errors;
+  :Notify data team to correct issues;
+  :Reload corrected historical data;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify similar organizations;
+:Review how they manage content;
+:Evaluate observed content management practices;
+if (Is the practice effective?) then (yes)
+  :Note practice as effective;
+  :Make informed decision to adopt or adapt;
+else (no)
+  :Note practice as ineffective;
+  :Avoid adopting practice;
+endif
+stop
+@enduml

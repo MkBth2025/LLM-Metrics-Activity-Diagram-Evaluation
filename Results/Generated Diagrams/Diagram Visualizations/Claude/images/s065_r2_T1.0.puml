@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Agency user requests access to financial assistance data;
+
+:System checks if FABS go-live has occurred;
+
+if (Is FABS go-live completed?) then (yes)
+  :Access historical financial assistance data;
+  
+  if (Is historical data loaded?) then (yes)
+    :Retrieve complete historical records;
+    :Display financial assistance data to agency user;
+    
+    if (Data is complete and accurate?) then (yes)
+      :Agency user views complete records from start;
+      :Generate reports or perform analysis as needed;
+    else (no)
+      :Flag data discrepancies;
+      :Notify data management team;
+      :Initiate data correction process;
+      :Reload corrected historical data;
+      :Display corrected records to agency user;
+    endif
+    
+  else (no)
+    :Initiate historical data loading process;
+    :Extract historical financial assistance data;
+    :Validate data format and integrity;
+    
+    if (Data validation passed?) then (yes)
+      :Load historical data into FABS system;
+      :Confirm data load completion;
+      :Notify agency user that data is available;
+      :Agency user accesses complete records;
+    else (no)
+      :Log validation errors;
+      :Notify technical team;
+      :Correct data issues;
+      :Retry data loading process;
+    endif
+    
+  endif
+
+else (no)
+  :Notify agency user that FABS is not yet live;
+  :Provide estimated go-live date;
+  :Schedule data access notification for go-live date;
+  :Wait for FABS go-live;
+endif
+
+stop
+@enduml
+```

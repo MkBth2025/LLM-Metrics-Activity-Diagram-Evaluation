@@ -1,0 +1,19 @@
+@startuml
+start
+:Trigger: Dataset change detected or review cycle;
+:Check if a description already exists for the dataset;
+if (Description exists?) then (yes)
+  :Retrieve current description;
+else (no)
+  :Create initial description from metadata and documentation;
+endif
+:Review dataset structure, semantics, and context;
+:Update the description to reflect new insights or changes;
+:Verify completeness and correctness of the description;
+while (Is the description accurate and complete?) is (no)
+  :Correct errors or fill missing parts;
+  :Re-validate description against data;
+endwhile (yes)
+:Publish and store the updated description;
+stop
+@enduml

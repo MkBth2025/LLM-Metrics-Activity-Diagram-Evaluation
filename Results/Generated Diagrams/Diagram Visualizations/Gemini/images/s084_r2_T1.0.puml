@@ -1,0 +1,16 @@
+@startuml
+start
+:User prepares to leave the house;
+:ALFRED detects departure intent;
+:ALFRED evaluates required items for the outing;
+:ALFRED checks items currently with the User;
+if (Are any required items missing?) then (yes)
+  :ALFRED generates reminder for missing items;
+  :ALFRED sends reminder to User;
+  :User receives reminder;
+  :User fetches missing items;
+else (no)
+endif
+:User leaves the house;
+stop
+@enduml

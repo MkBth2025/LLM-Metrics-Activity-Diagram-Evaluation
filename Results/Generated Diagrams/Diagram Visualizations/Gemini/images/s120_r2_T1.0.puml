@@ -1,0 +1,21 @@
+@startuml
+start
+:Request access to multiple datasets via API;
+if (Is API request authenticated?) then (yes)
+  fork
+    :Retrieve data from Dataset A;
+  fork again
+    :Retrieve data from Dataset B;
+  end fork
+  if (Are all datasets retrieved successfully?) then (yes)
+    :Combine data from multiple datasets;
+    :Return combined data payload;
+    :Build richer user experience;
+  else (no)
+    :Return data retrieval error;
+  endif
+else (no)
+  :Return authentication error;
+endif
+stop
+@enduml

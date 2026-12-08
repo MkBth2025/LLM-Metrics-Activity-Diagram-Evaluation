@@ -1,0 +1,12 @@
+@startuml
+start
+:Initialize game;
+while (Game is running?) is (yes)
+  :Run gameplay;
+  if (Key moment reached?) then (yes)
+    :Autosave progress;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify candidate workflows to test;
+:Collect relevant data
+(e.g., user feedback, analytics);
+:Analyze and score each workflow
+based on impact, frequency, and risk;
+if (Candidates available?) then (yes)
+  :Prioritize list (rank by score);
+  :Generate prioritized list of workflow candidates;
+else (no)
+  :Report no candidates found;
+endif
+stop
+@enduml

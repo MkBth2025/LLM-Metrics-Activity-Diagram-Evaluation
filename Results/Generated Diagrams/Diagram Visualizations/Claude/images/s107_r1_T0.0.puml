@@ -1,0 +1,60 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+:Student navigates to course management;
+:Student views enrolled courses;
+:Student selects course to drop;
+
+if (Is within drop deadline?) then (yes)
+  if (Is the course required for graduation?) then (yes)
+    :System displays warning message;
+    if (Student confirms to proceed?) then (yes)
+      :System checks for financial implications;
+      if (Are there financial penalties?) then (yes)
+        :System notifies student of penalties;
+        if (Student accepts penalties?) then (yes)
+          :System processes course drop;
+          :System updates student enrollment record;
+          :System sends confirmation email to student;
+          :Student workload is adjusted;
+        else (no)
+          :Drop request is cancelled;
+        endif
+      else (no)
+        :System processes course drop;
+        :System updates student enrollment record;
+        :System sends confirmation email to student;
+        :Student workload is adjusted;
+      endif
+    else (no)
+      :Drop request is cancelled;
+    endif
+  else (no)
+    :System checks for financial implications;
+    if (Are there financial penalties?) then (yes)
+      :System notifies student of penalties;
+      if (Student accepts penalties?) then (yes)
+        :System processes course drop;
+        :System updates student enrollment record;
+        :System sends confirmation email to student;
+        :Student workload is adjusted;
+      else (no)
+        :Drop request is cancelled;
+      endif
+    else (no)
+      :System processes course drop;
+      :System updates student enrollment record;
+      :System sends confirmation email to student;
+      :Student workload is adjusted;
+    endif
+  endif
+else (no)
+  :System displays error - drop deadline passed;
+  :Student is advised to contact academic advisor;
+endif
+
+stop
+@enduml
+```

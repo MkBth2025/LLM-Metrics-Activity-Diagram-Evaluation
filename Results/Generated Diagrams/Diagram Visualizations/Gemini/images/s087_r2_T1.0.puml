@@ -1,0 +1,13 @@
+@startuml
+start
+:User navigates to Cryptocurrency Trends section;
+:System fetches cryptocurrency growth data;
+if (Is trend data available?) then (yes)
+  :System displays growth trend charts and metrics;
+  :User analyzes the growth trends;
+  :User makes informed investment decision;
+else (no)
+  :System displays "Data Unavailable" error message;
+endif
+stop
+@enduml

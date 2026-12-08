@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin requests credit limit override for a student;
+:System retrieves student performance data;
+if (Is student high-performing?) then (yes)
+  :System grants override\n(allow exceeding standard limit);
+  stop
+else (no)
+  :System denies override;
+  stop
+endif
+@enduml

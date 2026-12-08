@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin detects technical issue;
+if (Admin decides to notify all users?) then (yes)
+  :System retrieves list of all users;
+  while (For each user) is (yes)
+    :Send notification to user;
+  endwhile (no)
+  :All users notified;
+  stop
+else (no)
+  stop
+endif
+@enduml

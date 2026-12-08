@@ -1,0 +1,34 @@
+@startuml
+partition Customer {
+start
+:Open app;
+:Navigate to feedback form;
+:Enter feedback details;
+:Submit feedback;
+if (Required fields filled?) then (yes)
+  :Store feedback in database;
+  :Notify developer;
+  stop
+else (no)
+  :Show validation error;
+  stop
+endif
+}
+
+partition Developer {
+start
+repeat
+  :Log into feedback dashboard;
+  :View feedback list;
+  :Select a feedback entry;
+  if (Feedback requires action?) then (yes)
+    :Create improvement task;
+    :Assign to team;
+  else (no)
+    :Mark as reviewed;
+  endif
+repeat while (More feedback to review?) is (yes)
+->no;
+stop
+}
+@enduml

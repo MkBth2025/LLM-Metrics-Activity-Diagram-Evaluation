@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Monitor system for technical issues;
+if (Technical issue detected?) then (yes)
+  :Prepare notification message;
+  :Include issue details and ETA;
+  :Select "All Users" as recipients;
+  :Set high priority;
+  if (Message approved?) then (yes)
+    :Broadcast notification;
+    :Log the notification event;
+    :Users receive alert;
+  else (no)
+    :Revise message;
+    --> [back] Prepare notification message;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

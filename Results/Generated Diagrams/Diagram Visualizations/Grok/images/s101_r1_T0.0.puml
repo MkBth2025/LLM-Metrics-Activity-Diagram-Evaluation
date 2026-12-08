@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Identify datasets in project;
+:Access current dataset descriptions;
+:Analyze dataset contents and context;
+if (Description up-to-date, accurate and complete?) then (yes)
+  :Document review;
+else (no)
+  :Update description with current information;
+  :Validate accuracy and completeness;
+  :Document changes;
+endif
+:Save updated descriptions to metadata repository;
+:Notify relevant stakeholders;
+stop
+@enduml
+```

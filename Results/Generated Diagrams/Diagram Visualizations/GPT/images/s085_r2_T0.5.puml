@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Receive digital copy for storage;
+:Store primary copy;
+:Create redundant copy;
+:Store redundant copy in separate location;
+:Verify both copies are stored successfully;
+
+if (Both copies stored and verified?) then (yes)
+  :Mark asset as redundantly stored;
+  :Enable recovery from alternate copy if needed;
+else (no)
+  :Log storage failure;
+  :Retry storage or alert asset manager;
+endif
+
+stop
+@enduml

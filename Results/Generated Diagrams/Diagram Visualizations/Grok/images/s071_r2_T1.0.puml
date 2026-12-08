@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Select a borrowed book;
+:Submit extension request;
+if (Is the book eligible for extension?) then (yes)
+  :Calculate new return deadline;
+  :Update the return deadline;
+  :Notify user of successful extension;
+else (no)
+  :Notify user of extension denial;
+endif
+stop
+@enduml
+```

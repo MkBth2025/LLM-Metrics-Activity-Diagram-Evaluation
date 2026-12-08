@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Receive enrollment request;
+:Get current enrollment count;
+:Get class capacity limit;
+if (Capacity reached?) then (yes)
+  :Prevent enrollment;
+  :Return capacity limit error;
+else (no)
+  :Enroll student;
+  :Update enrollment count;
+endif
+stop
+@enduml
+```

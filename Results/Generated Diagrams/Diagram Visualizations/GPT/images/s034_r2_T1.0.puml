@@ -1,0 +1,14 @@
+@startuml
+start
+
+:Admin reviews student performance;
+if (Student is high-performing?) then (yes)
+  :Approve credit overload;
+  :Allow student to exceed standard credit limit;
+  :Record exception in system;
+else (no)
+  :Maintain standard credit limit;
+endif
+
+stop
+@enduml

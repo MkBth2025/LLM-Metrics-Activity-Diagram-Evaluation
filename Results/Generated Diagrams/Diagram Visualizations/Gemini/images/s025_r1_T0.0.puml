@@ -1,0 +1,12 @@
+@startuml
+start
+:Access pending help-wanted ads;
+:Review ad for quality;
+if (Does ad meet quality standards?) then (yes)
+  :Approve ad;
+  :Publish ad;
+else (no)
+  :Reject ad;
+endif
+stop
+@enduml

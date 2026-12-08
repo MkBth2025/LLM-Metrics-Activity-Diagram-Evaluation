@@ -1,0 +1,21 @@
+@startuml
+start
+:App developer initiates deployment of new version;
+:Read the dataset type defined in the app's new version;
+:Retrieve all dataset instances associated with the app;
+:Set index i = 0;
+:Get total number of instances N;
+while (i < N?) is (yes)
+    :Get instance i;
+    if (Instance type equals app-defined type?) then (yes)
+        :Mark as consistent;
+    else (no)
+        :Update instance type to app-defined type;
+        :Mark as updated;
+    endif
+    :i = i + 1;
+endwhile (no)
+:All dataset instances now use the app-defined type;
+:Deployment completed successfully;
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Access System as Training Coordinator;
+:Navigate to Admin View;
+:Load Attendee Registration Data;
+:Display Registration Status Dashboard;
+if (Select Monitoring Category?) then (Attendance)
+  :Monitor Attendance Records;
+elseif (Select Monitoring Category?) then (Refunds)
+  :Monitor Refund Statuses;
+else (No-shows)
+  :Monitor No-show Records;
+endif
+stop
+@enduml

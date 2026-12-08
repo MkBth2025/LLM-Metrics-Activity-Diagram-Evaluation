@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Request personalized diet plan;
+:Provide personal data\n(age, weight, height, goals, preferences, allergies, health conditions);
+if (Is data valid and complete?) then (yes)
+  :Analyze user data;
+  :Generate personalized diet plan;
+  :Deliver diet plan to user;
+  :Receive and review plan;
+else (no)
+  :Display validation error;
+  :Prompt for missing information;
+endif
+stop
+@enduml
+```

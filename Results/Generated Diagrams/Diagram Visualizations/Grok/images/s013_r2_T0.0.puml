@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Select an article;
+:Open visibility settings;
+if (Set to public?) then (yes)
+  :Mark article as public;
+else (no)
+  :Mark article as members-only;
+endif
+:Save changes;
+:Article visibility updated;
+stop
+@enduml
+```

@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:Access Schedule Management;
+:View Current Tasks and Events;
+:Select Task or Event to Modify;
+
+:Edit Details\n(time, description, location, participants);
+
+if (Changes Valid?) then (yes)
+  :Check for Conflicts;
+  if (Conflicts Detected?) then (yes)
+    :Resolve Conflicts;
+    :Re-validate Changes;
+  else (no)
+  endif
+  :Save Modifications;
+  :Update Schedule;
+  :Notify Affected Users;
+else (no)
+  :Display Validation Error;
+  :Discard Changes;
+  stop
+endif
+
+:Confirm Schedule Updated;
+stop
+@enduml
+```

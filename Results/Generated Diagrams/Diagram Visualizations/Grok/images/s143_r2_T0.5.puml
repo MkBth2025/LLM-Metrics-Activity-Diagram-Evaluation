@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Player sets objective;
+:System computes initial optimal path;
+:Display optimal path to player;
+repeat
+  :Player navigates using current path;
+  :Monitor environment and player progress;
+  if (Does path need updating?) then (yes)
+    :Recalculate optimal path;
+    :Update displayed path;
+  else (no)
+  endif
+repeat while (Objective reached?) is (no)
+:Navigation complete;
+stop
+@enduml
+```

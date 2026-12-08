@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Admin monitors reserved books;
+:Check if reserved book is returned;
+
+if (Book returned?) then (yes)
+  :Update book status to Available;
+  :Retrieve list of users who reserved the book;
+  if (Users in reservation list?) then (yes)
+    :Identify next user in queue;
+    :Send notification to user;
+    :User receives notification;
+    if (User responds within time limit?) then (yes)
+      :User proceeds to borrow the book;
+      :Update book status to Borrowed;
+      :Remove user from reservation list;
+    else (no)
+      :Mark user as non-responsive;
+      :Move to next user in queue;
+      if (More users in queue?) then (yes)
+        :Send notification to next user;
+      else (no)
+        :Set book status back to Available;
+        :Clear reservation list;
+      endif
+    endif
+  else (no)
+    :Set book status to Available on shelf;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+@enduml
+```

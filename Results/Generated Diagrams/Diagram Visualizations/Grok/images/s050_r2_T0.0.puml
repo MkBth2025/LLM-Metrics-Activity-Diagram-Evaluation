@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Schedule appointment;
+:Set reminder time;
+:Store appointment details;
+:Monitor current time;
+if (Is it time to send reminder?) then (yes)
+  :Generate reminder notification;
+  :Send reminder to older person;
+  :Older person receives reminder;
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

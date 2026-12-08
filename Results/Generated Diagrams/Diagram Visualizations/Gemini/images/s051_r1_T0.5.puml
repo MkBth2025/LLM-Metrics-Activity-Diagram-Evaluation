@@ -1,0 +1,16 @@
+@startuml
+start
+:Log into the application;
+:Navigate to Workout Plan section;
+:Request weekly workout plan;
+if (Does weekly plan exist?) then (yes)
+  :Retrieve workout plan data;
+  :Display weekly workout plan;
+  :View daily exercises and routine;
+  :Track progress;
+else (no)
+  :Display "No workout plan available";
+  :Prompt to create a new weekly plan;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:User selects option to store assets;
+:User enters asset amount;
+:User selects desired currency for storage;
+if (Is currency supported?) then (yes)
+  :System processes asset allocation;
+  :System stores assets in the selected currency balance;
+  :System updates multi-currency portfolio;
+  :User views updated flexible fund balances;
+else (no)
+  :System displays unsupported currency error;
+  :System prompts user to select a valid currency;
+endif
+stop
+@enduml

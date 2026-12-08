@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:User clicks "My Courses";
+:System retrieves user's enrollments;
+if (Has enrolled courses?) then (yes)
+  :Fetch course details;
+  :Display list of enrolled courses;
+  :User reviews list;
+else (no)
+  :Display "No courses enrolled" message;
+endif
+stop
+@enduml
+```

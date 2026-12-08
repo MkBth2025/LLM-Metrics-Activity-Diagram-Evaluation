@@ -1,0 +1,19 @@
+@startuml
+start
+:Initialize heart rate monitor;
+repeat
+  :Read heart rate from sensor;
+  if (Data valid?) then (no)
+    :Log sensor error;
+    stop
+  else (yes)
+    :Log heart rate data;
+    if (Heart rate in normal range?) then (no)
+      :Send alert to user;
+    else (yes)
+    endif
+    :Wait for next reading interval;
+  endif
+repeat while (User stop request?) not
+stop
+@enduml

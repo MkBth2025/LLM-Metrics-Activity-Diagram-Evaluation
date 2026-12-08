@@ -1,0 +1,72 @@
+```plantuml
+@startuml
+start
+
+:Older person requests taxi booking support;
+
+:Open taxi booking system or app;
+
+if (User needs assistance navigating the system?) then (yes)
+  :Provide guided step-by-step instructions;
+else (no)
+  :User proceeds independently;
+endif
+
+:Enter destination details;
+
+if (Destination is valid?) then (yes)
+  :Confirm destination;
+else (no)
+  :Display error and prompt re-entry;
+  :Enter destination details;
+  :Confirm destination;
+endif
+
+:Select desired travel date and time;
+
+if (Selected time is available?) then (yes)
+  :Confirm travel time;
+else (no)
+  :Display available time slots;
+  :Select alternative time;
+  :Confirm travel time;
+endif
+
+:Review booking details;
+
+if (Details are correct?) then (yes)
+  :Confirm booking;
+else (no)
+  :Edit booking details;
+  :Review booking details;
+  :Confirm booking;
+endif
+
+:System sends booking confirmation to user;
+
+:Send reminder notification before travel time;
+
+if (User needs pickup reminder?) then (yes)
+  :Send additional reminder alert;
+else (no)
+  :Proceed without extra reminder;
+endif
+
+:Taxi arrives at pickup location on time;
+
+if (Taxi arrives on time?) then (yes)
+  :User boards taxi;
+else (no)
+  :Notify user of delay;
+  :Provide updated arrival time;
+  :User waits for taxi;
+  :User boards taxi;
+endif
+
+:User travels to destination;
+
+:User arrives at destination reliably;
+
+stop
+@enduml
+```

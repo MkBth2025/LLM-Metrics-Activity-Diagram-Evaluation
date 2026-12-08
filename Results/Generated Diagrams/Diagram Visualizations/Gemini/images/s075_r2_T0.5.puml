@@ -1,0 +1,14 @@
+@startuml
+start
+:DPC selects publication;
+if (Action to perform?) then (Publish)
+  :DPC provides comments;
+  :System publishes publication;
+  :System records Publish Event\n(Action, User, Timestamp, Comments);
+else (Unpublish)
+  :DPC provides reason/comments;
+  :System unpublishes publication;
+  :System records Unpublish Event\n(Action, User, Timestamp, Comments);
+endif
+stop
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Navigate to Admin Panel;
+:Authenticate as Admin;
+if (Authentication successful?) then (yes)
+fork
+:Retrieve all courses;
+:Display course list;
+fork again
+:Retrieve instructor information;
+:Display instructor list;
+end fork
+:Manage academic data\n(update/add/delete);
+:Save changes to system;
+else (no)
+:Display access denied;
+endif
+stop
+@enduml
+```

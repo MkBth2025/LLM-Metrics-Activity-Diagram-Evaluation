@@ -1,0 +1,12 @@
+@startuml
+start
+:Patron enters keywords or titles;
+:System searches for matching reports or datasets;
+if (Matches found?) then (yes)
+  :System displays matching reports and datasets;
+  :Patron locates the needed information;
+else (no)
+  :System displays "No results found" message;
+endif
+stop
+@enduml

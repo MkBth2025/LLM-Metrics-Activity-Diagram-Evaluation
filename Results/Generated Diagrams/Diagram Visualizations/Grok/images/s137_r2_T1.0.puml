@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Retrieve list of all active courses;
+while (Courses remaining?) is (yes)
+  :Select next course;
+  :Retrieve enrolled students\nand their performance data;
+  :Calculate scores for each student;
+  if (Students enrolled?) then (yes)
+    :Rank students by score;
+    :Identify top performers\n(top 10% or score threshold);
+    :Record top performers for course;
+  else (no)
+    :Log "No students enrolled";
+  endif
+endwhile (no)
+:Compile summary report\nof top students per course;
+:Present report to instructors\nfor achievement recognition;
+stop
+@enduml
+```

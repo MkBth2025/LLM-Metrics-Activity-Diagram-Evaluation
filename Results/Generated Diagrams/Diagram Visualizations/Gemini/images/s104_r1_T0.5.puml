@@ -1,0 +1,14 @@
+@startuml
+start
+:Initiate Plan Amendment or Planning Study;
+:Record location-based information;
+:Conduct planning work;
+:Record ongoing work details;
+if (Is the amendment or study complete?) then (yes)
+  :Record outcomes;
+  :Finalize tracking record;
+else (no)
+  :Save tracking record as in-progress;
+endif
+stop
+@enduml

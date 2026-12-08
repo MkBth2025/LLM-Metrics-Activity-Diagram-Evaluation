@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Developer updates data in repository;
+:Repository notifies connected online service;
+:Online service retrieves updated data;
+:Perform validation on data;
+
+if (Data is valid?) then (yes)
+  :Accept the update;
+  :Return success to repository;
+else (no)
+  :Reject the update;
+  :Return validation errors;
+endif
+
+:Notify developer of result;
+stop
+
+@enduml
+```

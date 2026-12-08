@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests access to academic data;
+if (Is user authenticated as Admin?) then (yes)
+  :Retrieve all courses;
+  :Retrieve instructor information;
+  :Display academic data dashboard;
+  :Admin manages academic data (add/edit/delete);
+  :System updates academic records;
+else (no)
+  :Display access denied message;
+endif
+stop
+@enduml

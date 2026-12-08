@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Process returned book;
+:Record book return;
+:Check for active reservations on this book;
+if (Has active reservation?) then (yes)
+  :Retrieve next user in reservation queue;
+  :Prepare availability notification;
+  :Send notification to user (email/SMS);
+  :Update reservation status to "notified";
+  :Place book on hold for the user;
+else (no)
+  :Mark book as available;
+endif
+:Log the transaction;
+stop
+@enduml
+```

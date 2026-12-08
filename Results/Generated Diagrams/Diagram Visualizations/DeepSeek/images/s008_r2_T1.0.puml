@@ -1,0 +1,12 @@
+@startuml
+start
+:User selects "View Weight History";
+:System retrieves weight records;
+if (Records found?) then (yes)
+  :Calculate weight changes over time;
+  :Display weight history chart;
+else (no)
+  :Display "No weight records found" message;
+endif
+stop
+@enduml

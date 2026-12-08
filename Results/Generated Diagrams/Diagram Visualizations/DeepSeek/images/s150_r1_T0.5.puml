@@ -1,0 +1,13 @@
+@startuml
+start
+:Create bond;
+while (Bond not released?) is (yes)
+  :Track bond status\n(update information, monitor progress);
+  if (Release conditions met?) then (yes)
+    :Release bond;
+    break
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

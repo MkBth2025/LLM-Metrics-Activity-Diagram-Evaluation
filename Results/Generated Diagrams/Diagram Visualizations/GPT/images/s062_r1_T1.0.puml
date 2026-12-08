@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Open application;
+:Log in to account;
+
+if (Authentication successful?) then (yes)
+  :Navigate to profile;
+  :Request account balance;
+  :Retrieve account balance from system;
+  :Display account balance in profile;
+else (no)
+  :Display login error message;
+endif
+
+stop
+@enduml

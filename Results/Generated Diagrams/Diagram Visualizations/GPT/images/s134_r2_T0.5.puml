@@ -1,0 +1,21 @@
+@startuml
+start
+
+:User enables notification preferences;
+:System monitors course discounts;
+
+if (Discounted course available?) then (yes)
+  :System generates discount notification;
+  :System sends notification to user;
+  :User receives notification;
+  if (User opens notification?) then (yes)
+    :User views discounted course offer;
+  else (no)
+    :Notification remains unread;
+  endif
+else (no)
+  :No notification sent;
+endif
+
+stop
+@enduml

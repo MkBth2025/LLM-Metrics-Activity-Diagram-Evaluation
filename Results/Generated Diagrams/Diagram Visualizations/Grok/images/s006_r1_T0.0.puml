@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Authenticate as Donor Representative;
+:Navigate to My Collections;
+:Select desired collection;
+if (Has scanned images?) then (yes)
+  :Display image thumbnails;
+  :Select specific image;
+  :View high-resolution scanned image;
+else (no)
+  :Display "No images available" message;
+endif
+stop
+@enduml
+```

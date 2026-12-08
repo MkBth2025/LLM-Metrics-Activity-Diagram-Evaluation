@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Player launches game;
+:Game initializes hardware detection module;
+:Scan CPU specifications;
+:Scan GPU specifications;
+:Scan RAM capacity;
+:Scan storage type and speed;
+:Collect hardware data;
+
+if (Hardware data collected successfully?) then (yes)
+  :Analyze hardware capabilities;
+  if (High-end hardware detected?) then (yes)
+    :Suggest Ultra/High graphics settings;
+  else (no)
+    if (Mid-range hardware detected?) then (yes)
+      :Suggest Medium graphics settings;
+    else (no)
+      :Suggest Low graphics settings;
+    endif
+  endif
+  :Display recommended settings to player;
+  if (Player accepts suggested settings?) then (yes)
+    :Apply recommended graphics settings;
+  else (no)
+    :Open manual graphics settings menu;
+    :Player adjusts settings manually;
+    :Apply custom graphics settings;
+  endif
+  :Save graphics settings to profile;
+  :Launch game with selected settings;
+  :Monitor performance during gameplay;
+  if (Performance below target FPS?) then (yes)
+    :Notify player of performance issues;
+    :Suggest lowering graphics settings;
+  else (no)
+    :Continue gameplay with current settings;
+  endif
+else (no)
+  :Display hardware detection error;
+  :Apply default graphics settings;
+  :Notify player to configure settings manually;
+endif
+
+:Player continues game session;
+
+stop
+@enduml
+```

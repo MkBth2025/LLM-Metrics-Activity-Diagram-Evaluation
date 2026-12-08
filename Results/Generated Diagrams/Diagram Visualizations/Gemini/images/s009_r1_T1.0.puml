@@ -1,0 +1,15 @@
+@startuml
+start
+:Trigger weekly schedule;
+:Retrieve user workout data for the week;
+if (Has workout data?) then (yes)
+  :Calculate weekly performance stats;
+  :Generate workout report;
+else (no)
+  :Generate "no workouts" summary;
+endif
+:Send weekly report to user;
+:User receives report;
+:User reviews performance;
+stop
+@enduml

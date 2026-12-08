@@ -1,0 +1,34 @@
+@startuml
+start
+:User requests paid content;
+if (Is payment made?) then (yes)
+  :Grant access to content;
+  :Display content;
+else (no)
+  :Redirect to payment page;
+  :User completes payment;
+  if (Payment successful?) then (yes)
+    :Record payment;
+    :Grant access to content;
+    :Display content;
+  else (no)
+    :Show payment failure message;
+    :Offer retry or cancel;
+    if (User retries?) then (yes)
+      :Redirect to payment page;
+      :User completes payment;
+      if (Payment successful?) then (yes)
+        :Record payment;
+        :Grant access to content;
+        :Display content;
+      else (no)
+        :Show payment failure message;
+        :Restrict access;
+      endif
+    else (no)
+      :Restrict access;
+    endif
+  endif
+endif
+stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:User selects "Share Health Progress";
+:System presents available health metrics;
+:User chooses metrics to share;
+:System generates a shareable preview;
+:User reviews preview;
+if (Proceed with sharing?) then (Yes)
+  :Select sharing channel;
+  if (Channel?) then (Social media)
+    :System posts update to social platform;
+  elseif (Direct message)
+    :System sends progress via message;
+  else (Copy link)
+    :System copies shareable link to clipboard;
+  endif
+  :System displays success confirmation;
+else (No)
+  :Cancel sharing;
+endif
+stop
+@enduml

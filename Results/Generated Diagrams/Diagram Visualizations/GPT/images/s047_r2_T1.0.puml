@@ -1,0 +1,16 @@
+@startuml
+start
+
+:User completes course;
+
+if (Course completion criteria met?) then (yes)
+  :System verifies course completion;
+  :System generates certificate;
+  :System notifies user;
+  :User receives certificate;
+else (no)
+  :System informs user that certificate is not available yet;
+endif
+
+stop
+@enduml

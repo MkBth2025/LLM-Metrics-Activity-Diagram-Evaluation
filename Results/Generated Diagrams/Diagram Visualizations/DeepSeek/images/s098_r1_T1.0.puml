@@ -1,0 +1,12 @@
+@startuml
+start
+:Request to create new item;
+:Select a pre-populated template;
+:System loads template with common metadata;
+if (Need to modify metadata?) then (yes)
+  :Edit metadata fields;
+else (no)
+endif
+:Save item;
+stop
+@enduml

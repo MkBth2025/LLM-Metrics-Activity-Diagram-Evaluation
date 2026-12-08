@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:Team member requests updated acquisitions roadmap;
+
+:Check current roadmap status;
+
+if (Roadmap exists?) then (yes)
+  :Review existing roadmap;
+  if (Roadmap is up to date?) then (yes)
+    :Notify team member roadmap is current;
+  else (no)
+    :Identify outdated information;
+    :Gather new acquisitions data;
+    :Update roadmap with new information;
+    :Review and validate updated roadmap;
+    if (Roadmap approved?) then (yes)
+      :Publish updated roadmap;
+      :Notify team members of updates;
+    else (no)
+      :Revise roadmap based on feedback;
+      :Resubmit for approval;
+      :Publish updated roadmap;
+      :Notify team members of updates;
+    endif
+  endif
+else (no)
+  :Create new acquisitions roadmap;
+  :Gather acquisitions data and requirements;
+  :Draft roadmap with milestones and timelines;
+  :Review and validate new roadmap;
+  if (Roadmap approved?) then (yes)
+    :Publish new roadmap;
+    :Notify team members;
+  else (no)
+    :Revise roadmap based on feedback;
+    :Resubmit for approval;
+    :Publish new roadmap;
+    :Notify team members;
+  endif
+endif
+
+:Team member accesses updated roadmap;
+
+:Team member plans work based on roadmap;
+
+stop
+@enduml
+```

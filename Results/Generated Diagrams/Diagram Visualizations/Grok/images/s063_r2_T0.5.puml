@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access County Portal;
+:Begin New Application;
+:Enter Personal Information;
+:Upload Required Documents;
+if (All required fields and documents complete?) then (yes)
+  :Review Application Summary;
+  :Submit Application;
+  :Initiate Transaction with County;
+  :Receive Submission Confirmation;
+else (no)
+  :Display Validation Errors;
+  :Correct Information or Documents;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Teacher navigates to course management;
+:Teacher selects a course;
+:Teacher chooses to create an assignment;
+:Teacher selects exercise(s) to assign;
+:Teacher enters assignment details (title, description);
+:Teacher sets a deadline date and time;
+
+if (Deadline is valid?) then (yes)
+  if (Exercises selected?) then (yes)
+    :System saves the assignment;
+    :System notifies students of new assignment;
+    :Assignment appears in student dashboard with deadline;
+    if (Send reminder notifications?) then (yes)
+      :Teacher configures reminder settings;
+      :System schedules reminder notifications;
+    else (no)
+      :No reminders scheduled;
+    endif
+    :Teacher views assignment confirmation;
+    :Teacher monitors student submissions;
+    if (Deadline reached?) then (yes)
+      :System closes submission window;
+      :Teacher reviews submitted exercises;
+      :Teacher provides feedback and grades;
+    else (no)
+      :Assignment remains open for submissions;
+    endif
+  else (no)
+    :System displays error - no exercises selected;
+    :Teacher selects exercise(s) to assign;
+  endif
+else (no)
+  :System displays error - invalid deadline;
+  :Teacher corrects the deadline;
+endif
+
+stop
+@enduml
+```

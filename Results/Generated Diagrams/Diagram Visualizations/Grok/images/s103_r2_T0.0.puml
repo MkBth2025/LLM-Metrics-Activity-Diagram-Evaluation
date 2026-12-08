@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Authenticate as Admin;
+:Navigate to User Management;
+:Select Target User;
+:Access Transaction Limit Settings;
+:Enter Max Uncontrolled Transactions;
+if (Is limit valid\n(positive integer)?) then (yes)
+  :Apply limit to user account;
+  :Update system risk parameters;
+  :Log configuration change;
+  :Notify admin of success;
+else (no)
+  :Display validation error;
+  :Prompt to re-enter value;
+endif
+stop
+@enduml
+```

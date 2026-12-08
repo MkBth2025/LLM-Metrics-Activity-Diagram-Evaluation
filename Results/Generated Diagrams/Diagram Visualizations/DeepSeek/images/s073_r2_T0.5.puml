@@ -1,0 +1,18 @@
+@startuml
+start
+:Select course/class;
+:Enter exercise details (title, description);
+:Set deadline (date/time);
+:Assign to students/class;
+:Submit assignment;
+if (Assignment valid?) then (yes)
+  :Save assignment;
+  :Notify students;
+  stop
+else (no)
+  :Display error;
+  :Edit details (teacher corrects);
+  note right: Teacher re-enters details\nand resubmits
+  -> :Enter exercise details (title, description);
+endif
+@enduml

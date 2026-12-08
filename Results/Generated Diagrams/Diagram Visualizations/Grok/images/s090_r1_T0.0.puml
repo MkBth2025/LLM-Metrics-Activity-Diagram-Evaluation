@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:Navigate to Property Search;
+:Enter search criteria\n(address, parcel ID, owner name, etc.);
+:Submit search query;
+
+if (Results found?) then (yes)
+  :Display search results list;
+  :Select a property;
+  :View property details;
+  
+  if (Access ownership?) then (yes)
+    :Display current and historical ownership;
+  endif
+  
+  if (Access permits?) then (yes)
+    :Display permits information;
+  endif
+  
+  if (Access applications?) then (yes)
+    :Display applications;
+  endif
+else (no)
+  :Show "No results" message;
+  :Prompt to refine search;
+endif
+
+stop
+@enduml
+```

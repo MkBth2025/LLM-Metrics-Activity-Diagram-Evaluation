@@ -1,0 +1,12 @@
+@startuml
+start
+|Teacher|
+:Select student question;
+:Write answer;
+:Submit answer;
+|System|
+:Send notification to student;
+|Student|
+:Receive notification;
+stop
+@enduml

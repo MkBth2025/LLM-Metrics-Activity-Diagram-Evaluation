@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Open Application Form;
+:Provide Personal Information;
+:Upload Required Documents;
+:Review Application;
+if (Is Application Complete?) then (yes)
+  :Submit Application;
+  :Initiate Transaction with County;
+  :Receive Confirmation;
+else (no)
+  :Display Validation Errors;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,52 @@
+```plantuml
+@startuml
+start
+
+:User accesses asset management system;
+:User navigates to currency settings;
+
+if (User has existing account?) then (yes)
+  :Load existing asset portfolio;
+else (no)
+  :Create new asset portfolio;
+endif
+
+:User selects option to add/manage currency;
+
+if (Multiple currencies supported?) then (yes)
+  :Display list of available currencies;
+  :User selects desired currency;
+  
+  if (Currency already added?) then (yes)
+    :Notify user currency already exists;
+  else (no)
+    :Add new currency wallet to portfolio;
+    :Set initial balance for currency;
+  endif
+  
+  :User inputs or transfers funds;
+  
+  if (Sufficient funds available?) then (yes)
+    :Allocate funds to selected currency wallet;
+    :Update asset balances across currencies;
+    :Display updated portfolio with all currencies;
+  else (no)
+    :Notify user of insufficient funds;
+    :Prompt user to add funds or cancel;
+  endif
+
+else (no)
+  :Notify user that multiple currencies are not supported;
+  :Suggest upgrade or alternative options;
+endif
+
+if (User wants to manage more currencies?) then (yes)
+  :Return to currency selection;
+else (no)
+  :Save portfolio changes;
+  :Display final multi-currency portfolio summary;
+endif
+
+stop
+@enduml
+```

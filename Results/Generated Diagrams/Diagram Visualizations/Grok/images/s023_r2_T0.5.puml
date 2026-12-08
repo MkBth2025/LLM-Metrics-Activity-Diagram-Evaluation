@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Select object in repository;
+:Select specific component;
+if (Does statute apply\nto this component?) then (yes)
+  :Indicate statute applies\nto the component;
+  :Add distinction note\nfrom object as whole;
+else (no)
+  :Indicate statute applies\nto object as whole;
+  :Record component is excluded;
+endif
+:Save metadata update;
+stop
+@enduml
+```

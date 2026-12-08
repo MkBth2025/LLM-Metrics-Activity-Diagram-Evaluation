@@ -1,0 +1,10 @@
+@startuml
+start
+:New shop items become available;
+if (Player has notifications enabled?) then (yes)
+  :Send notification to player;
+else (no)
+  :Do nothing;
+endif
+stop
+@enduml

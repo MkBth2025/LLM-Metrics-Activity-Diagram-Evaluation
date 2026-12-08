@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin logs into system;
+:Admin searches for student;
+:View student performance records;
+if (Is student high-performing?) then (yes)
+  :Allow credit limit override;
+  :Set new, higher credit limit;
+  :System saves changes;
+  stop
+else (no)
+  :Display error: student does not meet performance criteria;
+  stop
+endif
+@enduml

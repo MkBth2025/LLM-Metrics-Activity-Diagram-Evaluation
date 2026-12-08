@@ -1,0 +1,22 @@
+@startuml
+start
+:Log into student portal;
+:Select additional elective course;
+:Attempt to enroll;
+if (Course exceeds credit limit?) then (yes)
+  :Prompt for credit overload request;
+  :Submit overload request;
+  :Advisor reviews request;
+  if (Request approved?) then (yes)
+    :Process enrollment;
+    :Confirm enrollment to student;
+  else (no)
+    :Reject enrollment;
+    :Notify student of rejection;
+  endif
+else (no)
+  :Process enrollment;
+  :Confirm enrollment to student;
+endif
+stop
+@enduml

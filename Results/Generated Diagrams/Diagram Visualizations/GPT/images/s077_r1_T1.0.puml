@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Open account registration page;
+:Enter personal details and email address;
+:Submit registration form;
+
+if (Form data valid?) then (yes)
+  :Create personal account;
+  :Enable email notification preference;
+  :Display confirmation message;
+  :Send account confirmation email;
+else (no)
+  :Display validation errors;
+  :Prompt patron to correct and resubmit form;
+endif
+
+stop
+@enduml

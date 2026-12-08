@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Access learning platform;
+:Navigate to My Courses;
+:Select View Progress;
+
+if (Authenticated?) then (yes)
+  :Retrieve enrolled courses;
+  if (Has enrolled courses?) then (yes)
+    :Calculate progress for each course;
+    :Display progress overview\n(with percentages and status);
+    :User reviews progress per course;
+  else (no)
+    :Display "No courses enrolled" message;
+    :Suggest browsing courses;
+  endif
+else (no)
+  :Redirect to login page;
+endif
+
+stop
+@enduml
+```

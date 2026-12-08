@@ -1,0 +1,39 @@
+@startuml
+start
+:Administrator configures backup schedule;
+:Backup schedule triggered;
+:Initialize retry_count = 0;
+while (true) is (yes)
+  :Check system readiness (disk space, active processes);
+  if (System ready?) then (yes)
+    :Perform pre-backup actions (lock databases, quiesce);
+    if (Full backup required?) then (yes)
+      :Execute full backup;
+    else (no)
+      :Execute incremental backup;
+    endif
+    :Copy backup to secure location;
+    :Verify backup integrity (checksum / test restore);
+    if (Verification successful?) then (yes)
+      :Unlock system resources;
+      :Log backup success;
+      :Notify administrator (success);
+      break
+    else (no)
+      if (retry_count < MAX_RETRIES?) then (yes)
+        :Increment retry_count;
+        :Wait for retry interval;
+        :Clean up failed backup data;
+      else (no)
+        :Unlock system resources;
+        :Log backup failure;
+        :Notify administrator (failure);
+        break
+      endif
+    endif
+  else (no)
+    :Wait for system readiness;
+  endif
+endwhile (yes)
+stop
+@enduml

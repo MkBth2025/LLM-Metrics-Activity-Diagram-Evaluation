@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Open application;
+:Detect or retrieve user's area;
+:Fetch relevant news events for the area;
+
+if (Relevant local news events found?) then (yes)
+  :Analyze local news topics;
+  :Match news topics with available content;
+  if (Matching content available?) then (yes)
+    :Generate personalized recommendations;
+    :Display content recommendations to the user;
+  else (no)
+    :Display fallback popular local content;
+  endif
+else (no)
+  :Display general content recommendations;
+endif
+
+stop
+@enduml

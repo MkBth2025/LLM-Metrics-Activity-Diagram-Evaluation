@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Receive student question;
+:Review question;
+
+if (Question is clear?) then (yes)
+  :Prepare response;
+else (no)
+  :Request clarification from student;
+  :Receive clarification;
+  :Review clarified question;
+  :Prepare response;
+endif
+
+:Send response to student;
+:Support student learning;
+
+stop
+@enduml

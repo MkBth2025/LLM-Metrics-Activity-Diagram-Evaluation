@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+
+:Navigate to Deleted Packages section;
+:Select a deleted data package;
+:Click Restore button;
+
+if (Confirm restoration?) then (yes)
+  :System restores the package;
+  :Update package visibility;
+  :Show success notification;
+else (no)
+  :Cancel operation;
+endif
+
+stop
+@enduml
+```

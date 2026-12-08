@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to Health Progress section;
+:Select progress data to share;
+:Choose sharing method;
+:Preview shareable content;
+if (Confirm sharing?) then (Yes)
+  :Share progress data;
+  :Display success message;
+else (No)
+  :Cancel sharing;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Log in to system;
+:Navigate to assigned courses;
+:Select a specific course;
+:Request to view student roster;
+if (Are students enrolled in the course?) then (yes)
+  :Retrieve student data;
+  :Display list of enrolled students;
+  :Select a student to view detailed information;
+  :Review student details to manage class;
+else (no)
+  :Display "No students enrolled" message;
+endif
+stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+start
+
+:User attempts login;
+:Authenticate credentials;
+
+if (Credentials valid?) then (yes)
+  :Check for existing active sessions;
+  if (Simultaneous login detected?) then (yes)
+    :Identify active sessions for the account;
+    :Terminate existing session(s);
+    :Log simultaneous login event;
+    :Notify user of session termination;
+  else (no)
+  endif
+  :Create new session;
+  :Grant account access;
+else (no)
+  :Deny login attempt;
+  :Log failed authentication attempt;
+endif
+
+stop
+@enduml

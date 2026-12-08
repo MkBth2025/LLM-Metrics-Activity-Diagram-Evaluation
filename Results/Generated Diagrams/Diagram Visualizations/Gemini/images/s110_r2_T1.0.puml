@@ -1,0 +1,18 @@
+@startuml
+start
+:User enters login credentials;
+:System validates credentials;
+if (Are credentials valid?) then (yes)
+  :Reset failed login counter;
+  :Log user into account;
+else (no)
+  :Increment failed login counter;
+  if (Failed attempts >= maximum limit?) then (yes)
+    :Temporarily lock account;
+    :Notify user of account lock;
+  else (no)
+    :Show invalid credentials error;
+  endif
+endif
+stop
+@enduml

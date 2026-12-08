@@ -1,0 +1,22 @@
+@startuml
+start
+:Enter research topic;
+:Search Cornell researcher database;
+if (Researchers found?) then (yes)
+  :Display list of researchers and profiles;
+  :Student reviews information;
+  if (Interested in pursuing?) then (yes)
+    :Contact researcher / Start application process;
+    stop
+  else (no)
+    stop
+  endif
+else (no)
+  :Display "No matching researchers found";
+  if (Try a different topic?) then (yes)
+    -> [Enter research topic];
+  else (no)
+    stop
+  endif
+endif
+@enduml

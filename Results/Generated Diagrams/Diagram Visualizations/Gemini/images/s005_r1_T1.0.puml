@@ -1,0 +1,18 @@
+@startuml
+start
+:Select a specific file;
+if (Is file loaded successfully?) then (yes)
+  :Process and analyze file contents;
+  :Enter a question about the file;
+  :System processes the question against file data;
+  if (Is information found in the file?) then (yes)
+    :Display answer to the Researcher;
+    :Review answer to gain understanding of contents;
+  else (no)
+    :Display "Information not found in file" message;
+  endif
+else (no)
+  :Display file loading error;
+endif
+stop
+@enduml

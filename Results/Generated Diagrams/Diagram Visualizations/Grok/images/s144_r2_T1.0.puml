@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Start Game Session;
+repeat
+  :Player performs actions;
+  :Update game state;
+  if (Key moment reached?) then (yes)
+    :Autosave current state;
+    :Mark as resume point;
+  else (no)
+    :Continue gameplay;
+  endif
+repeat while (Game still in progress?) is (yes)
+:Session ends;
+stop
+@enduml
+```

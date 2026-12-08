@@ -1,0 +1,19 @@
+@startuml
+start
+:Select master files;
+if (Valid files selected?) then (yes)
+  :Select checksum method;
+  if (Method supported?) then (yes)
+    :Compute checksum(s) for each file;
+    :Record checksum and method;
+    note right: Enables preservation managers\n to verify data integrity
+    stop
+  else (no)
+    :Display error "Unsupported checksum method";
+    stop
+  endif
+else (no)
+  :Display error "No valid files selected";
+  stop
+endif
+@enduml

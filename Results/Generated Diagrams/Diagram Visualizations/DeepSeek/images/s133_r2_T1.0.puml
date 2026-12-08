@@ -1,0 +1,15 @@
+@startuml
+start
+:User turns on ALFRED device;
+:Device prompts: "Do you experience vision difficulties?";
+if (User indicates visual impairment?) then (yes)
+  :Display accessibility adaptation options;
+  :User selects preferred settings
+  (e.g., large text, high contrast, voice guidance);
+  :System applies the chosen adaptations;
+  :User can now comfortably use the device;
+else (no)
+  :Device starts with standard default settings;
+endif
+stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+start
+:Admin logs in;
+:Navigate to Waiting List Management;
+:Search for a book;
+if (Book is available?) then (yes)
+  :Cannot maintain waiting list.
+  Book is available;
+  stop
+else (no)
+  :Display current waiting list;
+  if (Admin action?) then (Add patron)
+    :Enter patron details;
+    :Add patron to waiting list;
+  elseif (Remove patron) then (yes)
+    :Select patron from list;
+    :Remove patron from waiting list;
+  else (Exit)
+    :End maintenance;
+    stop
+  endif
+  -> Display current waiting list;
+endif
+@enduml

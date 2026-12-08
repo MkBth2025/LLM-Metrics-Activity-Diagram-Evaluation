@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+:Navigate to Property Search;
+:Enter search criteria\n(address, parcel ID, owner name);
+:Submit search query;
+if (Valid criteria?) then (yes)
+  :Query database for property records;
+  if (Matching properties found?) then (yes)
+    :Display search results list;
+    :Select a property;
+    :View property details;
+    :Access current ownership info;
+    :Access historical ownership info;
+    :Access permits;
+    :Access applications;
+  else (no)
+    :Display "No matching properties found";
+    :Option to refine search;
+  endif
+else (no)
+  :Display validation error;
+  :Return to enter criteria;
+endif
+stop
+@enduml
+```

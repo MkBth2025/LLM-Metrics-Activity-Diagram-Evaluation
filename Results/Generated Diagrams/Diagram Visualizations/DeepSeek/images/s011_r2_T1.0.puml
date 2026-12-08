@@ -1,0 +1,20 @@
+@startuml
+start
+:User navigates to recommendations section;
+:System examines user's learning history and current enrollments;
+if (Has learning history or enrolled courses?) then (yes)
+  :Identify the main area/topic of study;
+  :Search for related courses in that area;
+  if (Related courses found?) then (yes)
+    :Display list of recommended courses;
+  else (no)
+    :Inform user that no related courses are available at this time;
+  endif
+else (no)
+  :Prompt user to select an area of interest;
+  :User selects area;
+  :Search for courses in that area;
+  :Display courses as initial recommendations;
+endif
+stop
+@enduml

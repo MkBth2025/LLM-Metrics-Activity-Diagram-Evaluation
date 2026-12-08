@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Access data reuse guidelines;
+:Retrieve list of required information\n(metadata, provenance, license, etc.);
+:Review current data documentation;
+if (All required information available?) then (yes)
+  :Confirm data is ready for reuse;
+else (no)
+  :Identify missing information;
+  :Collect or generate missing details;
+  :Update data record;
+endif
+:Ensure all necessary details are available;
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:User selects cryptocurrencies to purchase;
+:System determines the number of cryptocurrencies in the request;
+:System retrieves the admin-defined simultaneous purchase limit;
+if (Number of cryptocurrencies <= Admin limit?) then (yes)
+  :Approve purchase request;
+  :Process transaction;
+else (no)
+  :Reject purchase request;
+  :Notify user that the simultaneous purchase limit is exceeded;
+endif
+stop
+@enduml

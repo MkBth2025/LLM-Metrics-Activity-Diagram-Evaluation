@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Access Waiting List Management;
+:Select unavailable book;
+if (Does waiting list exist?) then (yes)
+  :Display current waiting list;
+else (no)
+  :Create new waiting list;
+endif
+:Enter patron information;
+if (Is patron already on list?) then (yes)
+  :Update patron entry/position;
+else (no)
+  :Add patron to end of list;
+endif
+:Record request timestamp;
+:Update demand metrics;
+:Save changes;
+stop
+@enduml
+```

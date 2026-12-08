@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin requests to view teacher rankings;
+:System retrieves teacher profiles;
+:System retrieves student ratings for teachers;
+if (Are student ratings available?) then (yes)
+  :System calculates average rating for each teacher;
+  :System sorts teachers by rating in descending order;
+  :System displays ranked list of teachers;
+  :Admin reviews list to evaluate performance;
+else (no)
+  :System displays "No ratings available" message;
+endif
+stop
+@enduml

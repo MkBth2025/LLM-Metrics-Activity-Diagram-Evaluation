@@ -1,0 +1,25 @@
+@startuml
+start
+:Enter search criteria;
+:Search for property;
+if (Property found?) then (yes)
+    :Display property details;
+    while (View more information?) is (yes)
+        :Select information type;
+        if (Selection?) then (Ownership)
+            :Display Ownership Details;
+            note right
+                Current and historical ownership
+            end note
+        elseif (Selection?) then (Permits)
+            :Display Permits Details;
+        else (Applications)
+            :Display Applications Details;
+        endif
+    endwhile (no)
+    stop
+else (no)
+    :Show "Property not found" error;
+    stop
+endif
+@enduml

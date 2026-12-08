@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Player is playing the game;
+:Player chooses "Save Game";
+
+if (Save requested?) then (yes)
+  :Capture current game state;
+  :Validate save data;
+  if (Save data valid?) then (yes)
+    :Write save file;
+    if (Save successful?) then (yes)
+      :Confirm game saved to player;
+    else (no)
+      :Display save error message;
+    endif
+  else (no)
+    :Display invalid save data error;
+  endif
+else (no)
+endif
+
+stop
+@enduml

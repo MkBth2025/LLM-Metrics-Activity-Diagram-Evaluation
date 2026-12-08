@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Asset Manager initiates monitoring;
+:System identifies all redundant copies;
+
+repeat
+  :Monitor redundant copies for changes;
+  :Compare copies against original data;
+  
+  if (Changes detected?) then (yes)
+    :Log detected changes;
+    :Notify Asset Manager;
+    
+    if (Changes are authorized?) then (yes)
+      :Update original data record;
+      :Sync all redundant copies;
+      :Log successful update;
+    else (no)
+      :Flag as unauthorized change / issue;
+      :Asset Manager reviews issue;
+      
+      if (Restore original data?) then (yes)
+        :Retrieve original data from backup;
+        :Restore original data to affected copy;
+        :Verify restoration integrity;
+        
+        if (Restoration successful?) then (yes)
+          :Log successful restoration;
+          :Notify Asset Manager of success;
+        else (no)
+          :Log restoration failure;
+          :Escalate to system administrator;
+        endif
+      else (no)
+        :Document decision;
+        :Accept current state;
+      endif
+    endif
+  else (no)
+    :Log no changes detected;
+    :All copies intact;
+  endif
+
+repeat while (Monitoring active?) is (yes)
+->no;
+
+:Stop monitoring;
+
+stop
+@enduml
+```

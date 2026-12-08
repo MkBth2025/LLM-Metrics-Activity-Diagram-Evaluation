@@ -1,0 +1,17 @@
+@startuml
+start
+:Log in as Researcher/Publisher;
+:Initiate data package creation;
+:Provide metadata and upload data files;
+:Submit data package to CKAN;
+if (Is submission valid?) then (yes)
+  :Publish data package;
+  :Index data package for discoverability;
+  :Make data accessible via CKAN API;
+  :Notify user of successful publication;
+else (no)
+  :Display validation errors;
+  :Allow user to correct and resubmit;
+endif
+stop
+@enduml

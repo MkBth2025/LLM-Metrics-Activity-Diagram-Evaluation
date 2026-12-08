@@ -1,0 +1,15 @@
+@startuml
+start
+:Enter property search criteria;
+:Search the system;
+if (Property exists?) then (yes)
+  :Retrieve ownership records\n(current and historical);
+  :Retrieve permits;
+  :Retrieve applications;
+  :Display all information;
+  stop
+else (no)
+  :Show error message;
+  stop
+endif
+@enduml

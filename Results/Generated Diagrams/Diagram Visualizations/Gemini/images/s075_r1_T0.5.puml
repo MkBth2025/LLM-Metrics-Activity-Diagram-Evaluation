@@ -1,0 +1,15 @@
+@startuml
+start
+:DPC selects publication;
+if (Action to perform?) then (Publish)
+  :DPC enters publish comments;
+  :System publishes publication;
+else (Unpublish)
+  :DPC enters unpublish comments;
+  :System unpublishes publication;
+endif
+:System captures User ID;
+:System captures Comments;
+:System records event in audit log;
+stop
+@enduml

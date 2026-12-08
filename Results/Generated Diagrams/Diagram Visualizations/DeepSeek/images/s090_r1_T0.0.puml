@@ -1,0 +1,33 @@
+@startuml
+start
+:Enter search criteria
+(property ID, owner name, address);
+:System searches property database;
+if (Property found?) then (yes)
+    :Display property overview;
+    :Select type of information to view;
+    if (Selection?) then (Current Ownership)
+        :Display current ownership details;
+    elseif (Historical Ownership)
+        :Display historical ownership records;
+    elseif (Permits)
+        :Display permit information;
+    elseif (Applications)
+        :Display application records;
+    endif
+    if (View more information?) then (yes)
+        :Return to information selection;
+        detach
+    else (no)
+    endif
+else (no)
+    :Display "No matching property found";
+    if (Try new search?) then (yes)
+        :Return to search criteria entry;
+        detach
+    else (no)
+    endif
+endif
+:End session;
+stop
+@enduml

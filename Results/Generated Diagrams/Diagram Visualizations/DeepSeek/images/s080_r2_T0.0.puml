@@ -1,0 +1,11 @@
+@startuml
+start
+:User selects "View My Courses";
+:System fetches enrolled courses;
+if (Enrolled courses found?) then (yes)
+  :Display list of enrolled courses;
+else (no)
+  :Display "No enrolled courses" message;
+endif
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:User requests to view weight history;
+:System retrieves weight entries;
+if (Weight data exists?) then (no)
+  :Display "No weight data available" message;
+  stop
+else (yes)
+  :Display weight chart over time;
+  :User examines progress;
+  stop
+endif
+@enduml

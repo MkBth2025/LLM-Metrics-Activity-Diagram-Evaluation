@@ -1,0 +1,13 @@
+@startuml
+start
+:Visitor requests to view upcoming courses;
+:System retrieves list of upcoming courses;
+:System displays upcoming courses;
+:Visitor browses the course list;
+if (Is a suitable course found?) then (yes)
+  :Visitor chooses the most suitable course;
+else (no)
+  :Visitor leaves the course list;
+endif
+stop
+@enduml

@@ -1,0 +1,57 @@
+```plantuml
+@startuml
+start
+
+:Teacher accesses student management system;
+:Teacher navigates to assignment tracking section;
+:System retrieves all students and their assignment records;
+
+:Teacher sets threshold for excessive missing assignments;
+
+repeat
+  :Select next student;
+  :Retrieve student's assignment submission records;
+  :Count number of missing assignments;
+
+  if (Missing assignments exceed threshold?) then (yes)
+    :Flag student as having excessive missing assignments;
+    :Add student to intervention list;
+    :Generate alert/notification for student;
+
+    if (Parent/guardian contact required?) then (yes)
+      :Send notification to parent/guardian;
+    else (no)
+      :Log flag in system only;
+    endif
+
+    if (Academic counselor involvement needed?) then (yes)
+      :Notify academic counselor;
+    else (no)
+      :Teacher handles intervention directly;
+    endif
+
+    :Schedule follow-up meeting with student;
+    :Document intervention plan;
+  else (no)
+    :Mark student as within acceptable range;
+    :No action required;
+  endif
+
+repeat while (More students to review?) is (yes)
+-> no;
+
+:Generate summary report of flagged students;
+:Review intervention list;
+
+if (Intervention list is empty?) then (yes)
+  :Log that all students meet academic standards;
+else (no)
+  :Implement academic support measures;
+  :Monitor flagged students' progress;
+endif
+
+:Save and close report;
+
+stop
+@enduml
+```

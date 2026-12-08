@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:User requests content access;
+if (Is content paid?) then (no)
+  :Grant access;
+else (yes)
+  if (Has user paid?) then (yes)
+    :Grant access;
+  else (no)
+    :Restrict access;
+    :Show paywall / Prompt for payment;
+  endif
+endif
+stop
+@enduml
+```

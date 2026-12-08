@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Access gradebook system;
+:Retrieve list of students;
+:Retrieve assignment records;
+:Set threshold for excessive missing assignments;
+
+while (Students remaining?) is (yes)
+  :Count missing assignments for current student;
+  if (Missing > threshold?) then (yes)
+    :Flag student as at-risk;
+    :Add to identification list;
+  else (no)
+  endif
+endwhile (no)
+
+:Generate report of identified students;
+:Review list and plan interventions;
+stop
+@enduml
+```

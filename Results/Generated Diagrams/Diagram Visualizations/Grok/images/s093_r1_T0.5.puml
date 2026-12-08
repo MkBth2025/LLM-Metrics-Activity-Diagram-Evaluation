@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+
+:Access User Profile;
+:Navigate to Buy Cryptocurrency;
+:Select Cryptocurrency;
+:Enter Purchase Amount;
+
+if (Sufficient Funds?) then (yes)
+  :Review Order Details;
+  :Confirm Purchase;
+  :Process Transaction;
+  
+  if (Transaction Successful?) then (yes)
+    :Update Portfolio;
+    :Display Success Confirmation;
+  else (no)
+    :Display Error Message;
+  endif
+else (no)
+  :Display Insufficient Funds;
+  :Offer Add Funds Option;
+endif
+
+stop
+@enduml
+```

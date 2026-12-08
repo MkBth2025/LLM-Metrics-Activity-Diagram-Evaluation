@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Open profile page;
+:System retrieves account information;
+
+if (Account data available?) then (yes)
+  :Display account balance in profile;
+  :User views account balance;
+else (no)
+  :Display error message;
+endif
+
+stop
+@enduml

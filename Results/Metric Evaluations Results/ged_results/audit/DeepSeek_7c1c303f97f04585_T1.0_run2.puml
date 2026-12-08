@@ -1,0 +1,28 @@
+@startuml
+start
+:Retrieve upcoming appointments
+within reminder period;
+if (Appointments exist?) then (no)
+  stop
+else (yes)
+  repeat
+    :Check if reminder already sent
+    for this appointment;
+    if (Already sent?) then (yes)
+      :Do nothing;
+    else (no)
+      :Send reminder via preferred
+      channel (SMS/email/phone call);
+      :Wait for user acknowledgment;
+      if (Acknowledged within timeout?) then (yes)
+        :Log successful acknowledgment;
+      else (no)
+        :Resend reminder or
+        escalate to caregiver;
+      endif
+    endif
+    :Proceed to next appointment;
+  repeat while (More appointments to process?) is (yes)
+  -> stop;
+endif
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+start
+:Receive maintenance trigger\n(e.g., project phase change, data update);
+:Fetch current dataset descriptions;
+while (Are descriptions not accurate or complete?) is (yes)
+  :Update descriptions to correct inaccuracies\nand add missing information;
+  :Validate updates for accuracy and completeness;
+endwhile (no)
+:Mark descriptions as up-to-date;
+stop
+@enduml

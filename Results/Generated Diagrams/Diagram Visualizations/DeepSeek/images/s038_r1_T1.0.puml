@@ -1,0 +1,11 @@
+@startuml
+start
+:Receive request to check if user is a publisher;
+:Retrieve user permissions from the identity system;
+if (User has "publisher" permission?) then (yes)
+    :Return true (publisher);
+else (no)
+    :Return false (not publisher);
+endif
+stop
+@enduml

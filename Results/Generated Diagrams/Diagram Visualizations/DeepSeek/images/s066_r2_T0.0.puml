@@ -1,0 +1,17 @@
+@startuml
+start
+:User clicks "Add Dataset";
+:System displays dataset creation form;
+:User fills in dataset metadata;
+if (Visibility selection?) then (Hidden)
+  :User selects "Hidden" state;
+  :System validates metadata;
+  :System saves dataset with status = HIDDEN;
+  :Dataset saved but not publicly discoverable;
+else (Public)
+  :User selects "Public" state;
+  :System saves dataset with status = PUBLIC;
+  :Dataset becomes publicly discoverable;
+endif
+stop
+@enduml

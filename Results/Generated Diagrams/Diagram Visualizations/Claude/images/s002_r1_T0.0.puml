@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User navigates to Browse/Categories section;
+:System loads available categories;
+:Display list of categories to user;
+:User selects a category;
+:System searches for books in selected category;
+
+if (Books found in category?) then (yes)
+  :Display list of books in selected category;
+  :User browses books in category;
+  if (User selects a book?) then (yes)
+    :Display book details;
+    if (User wants to perform an action?) then (yes)
+      :User performs action (e.g., borrow, reserve, add to wishlist);
+    else (no)
+      :User returns to category book list;
+    endif
+  else (no)
+    :User remains on category list;
+  endif
+else (no)
+  :Display "No books found in this category" message;
+  :Suggest other categories or search options;
+endif
+
+if (User wants to browse another category?) then (yes)
+  :User goes back to category list;
+  :User selects a different category;
+else (no)
+  :User exits category browsing;
+endif
+
+stop
+@enduml
+```

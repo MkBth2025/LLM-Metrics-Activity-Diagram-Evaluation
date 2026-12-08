@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Admin defines transaction control policy;
+:Specify per-user transaction limits;
+:System stores and activates limits;
+
+:User initiates transaction;
+:System identifies user;
+:System retrieves user's transaction limits;
+:System evaluates transaction against limits;
+
+if (Transaction within allowed limit?) then (yes)
+  :Approve transaction;
+  :Record transaction;
+else (no)
+  :Block transaction;
+  :Notify user/admin of limit violation;
+  :Log risk control event;
+endif
+
+stop
+@enduml

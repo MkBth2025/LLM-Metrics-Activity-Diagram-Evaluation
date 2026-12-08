@@ -1,0 +1,53 @@
+@startuml
+skinparam ActivityBackgroundColor #F0F8FF
+skinparam ActivityBorderColor #2C3E50
+skinparam ActivityFontColor #2C3E50
+skinparam ArrowColor #2C3E50
+skinparam DecisionBackgroundColor #FFFACD
+skinparam DecisionBorderColor #DAA520
+skinparam StartNodeBackgroundColor #27AE60
+skinparam EndNodeBackgroundColor #E74C3C
+
+start
+:User accesses the application;
+:User navigates to "Cryptocurrency Trends" section;
+:System displays list of available cryptocurrencies;
+
+:User selects a cryptocurrency from the list;
+:System prompts for time period selection;
+
+:User selects time period
+(e.g., 7 days, 30 days, 90 days, 1 year);
+
+:System fetches historical price data
+for the selected cryptocurrency;
+
+if (Data retrieved successfully?) then (Yes)
+  :System calculates growth trend metrics
+  (percentage change, moving averages, etc.);
+  :System generates growth trend visualization
+  (charts, graphs, key indicators);
+  :System displays the growth trend
+  to the user;
+  :User analyzes the trend data
+  to assess investment potential;
+else (No)
+  :System displays error message:
+  "Unable to fetch data. Please try again.";
+  :User decides next action;
+  if (Retry with same cryptocurrency?) then (Yes)
+    :Return to time period selection;
+  else (No)
+  endif
+endif
+
+if (View another cryptocurrency?) then (Yes)
+  :Return to cryptocurrency selection;
+else (No)
+endif
+
+:User makes informed
+investment decision;
+
+stop
+@enduml

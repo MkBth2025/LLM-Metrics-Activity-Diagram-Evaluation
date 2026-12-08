@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open application;
+:Navigate to leaderboard;
+:System retrieves user progress data;
+:System retrieves other users' progress data;
+
+if (Leaderboard data available?) then (yes)
+  :Calculate rankings and comparison metrics;
+  :Display leaderboard with user's position;
+  :User reviews rankings and compares performance;
+else (no)
+  :Display error or no data available message;
+endif
+
+stop
+@enduml

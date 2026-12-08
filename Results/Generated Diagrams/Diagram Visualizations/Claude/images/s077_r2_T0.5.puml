@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Patron visits the website;
+:Patron navigates to Account Registration page;
+:Patron fills in personal details
+(name, email, password);
+:Patron submits registration form;
+
+if (Are all required fields valid?) then (yes)
+  :System creates personal account;
+  :System sends verification email to patron;
+  :Patron opens verification email;
+  if (Does patron click verification link?) then (yes)
+    :Account is activated;
+    :Patron logs into account;
+    :Patron navigates to Notification Preferences;
+    :Patron selects reports or datasets to follow;
+    if (Does patron confirm notification settings?) then (yes)
+      :System saves notification preferences;
+      :System monitors for new versions of
+      selected reports or datasets;
+      if (Is a new version available?) then (yes)
+        :System sends email notification to patron;
+        :Patron receives email notification;
+        :Patron stays updated with latest versions;
+      else (no)
+        :System continues monitoring;
+      endif
+    else (no)
+      :Patron returns to Notification Preferences;
+    endif
+  else (no)
+    :Account remains inactive;
+    :System prompts patron to resend
+    verification email;
+  endif
+else (no)
+  :System displays validation errors;
+  :Patron corrects the form fields;
+  :Patron resubmits the form;
+endif
+
+stop
+@enduml
+```

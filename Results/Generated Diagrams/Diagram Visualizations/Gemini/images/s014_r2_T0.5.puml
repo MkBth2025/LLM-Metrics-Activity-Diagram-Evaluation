@@ -1,0 +1,11 @@
+@startuml
+start
+:Evaluate data reproducibility;
+if (Can data be reproduced efficiently?) then (yes)
+  :Decide on storage strategy for reproducible data;
+else (no)
+  :Decide on storage strategy for non-reproducible data;
+endif
+:Implement storage decision;
+stop
+@enduml

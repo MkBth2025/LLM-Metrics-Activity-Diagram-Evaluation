@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Student opens course portal;
+:Select "Current Semester Courses";
+
+if (Student is authenticated?) then (yes)
+  :System retrieves current semester course list;
+  if (Courses found?) then (yes)
+    :Display current semester courses;
+    :Student reviews schedule;
+  else (no)
+    :Display message "No courses found for current semester";
+  endif
+else (no)
+  :Prompt student to log in;
+endif
+
+stop
+@enduml

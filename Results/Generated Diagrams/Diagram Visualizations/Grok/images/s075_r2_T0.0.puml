@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:DPC initiates publish/unpublish on publication;
+if (Action type?) then (publish)
+  :Publish the publication;
+else (unpublish)
+  :Unpublish the publication;
+endif
+:Capture actor (who);
+:Capture timestamp (when);
+:Capture comments (why);
+:Create and record event;
+:Store event for audit/tracking;
+stop
+@enduml
+```

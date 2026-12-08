@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Access student portal;
+:Navigate to My Courses;
+:Select course to drop;
+:Submit drop request;
+if (Is within drop period\nand no restrictions?) then (yes)
+  :Remove enrollment from course;
+  :Update student's schedule;
+  :Adjust workload in records;
+  :Send confirmation notification;
+  :Display success message;
+else (no)
+  :Display error with reason;
+  :Offer alternatives (e.g. withdraw);
+endif
+stop
+@enduml
+```

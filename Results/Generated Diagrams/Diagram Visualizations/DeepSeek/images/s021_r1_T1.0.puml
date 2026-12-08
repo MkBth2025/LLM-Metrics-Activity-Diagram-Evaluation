@@ -1,0 +1,37 @@
+@startuml
+start
+:Admin logs in;
+:Authenticate credentials;
+if (Valid?) then (no)
+  :Display error;
+  stop
+else (yes)
+  :Display admin dashboard;
+  (A)
+  :Choose data to access;
+  if (Access courses?) then (yes)
+    :Retrieve all courses;
+    :Display list of courses;
+    if (Manage courses?) then (yes)
+      :Perform course management\n(e.g., add, edit, delete);
+    else (no)
+    endif
+  else (no)
+    if (Access instructors?) then (yes)
+      :Retrieve all instructors;
+      :Display list of instructors;
+      if (Manage instructors?) then (yes)
+        :Perform instructor management\n(e.g., add, edit, delete);
+      else (no)
+      endif
+    else (no)
+      :Show invalid choice;
+    endif
+  endif
+  if (Continue working?) then (yes)
+    -> A
+  else (no)
+    stop
+  endif
+endif
+@enduml

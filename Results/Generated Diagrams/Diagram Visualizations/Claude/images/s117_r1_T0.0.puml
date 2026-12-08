@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:Library staff member initiates upload process;
+:Select work/publication record;
+
+if (Work record exists?) then (yes)
+  :Open supplementary files upload section;
+  :Select supplementary file(s) to upload;
+  note right: e.g., datasets, slideshows
+
+  if (File(s) selected?) then (yes)
+    :Validate file format and size;
+
+    if (File validation passed?) then (yes)
+      :Enter metadata for supplementary file;
+      :Assign or enter DOI for supplementary file;
+
+      if (DOI available?) then (yes)
+        :Validate DOI format;
+
+        if (DOI format valid?) then (yes)
+          :Upload supplementary file with DOI;
+          :Link supplementary file to main work record;
+          :Confirm successful upload;
+          :Display complete representation of work with supplementary files;
+        else (no)
+          :Display DOI format error message;
+          :Prompt staff to correct DOI;
+        endif
+
+      else (no)
+        :Generate new DOI for supplementary file;
+        :Upload supplementary file with generated DOI;
+        :Link supplementary file to main work record;
+        :Confirm successful upload;
+        :Display complete representation of work with supplementary files;
+      endif
+
+    else (no)
+      :Display file validation error message;
+      :Prompt staff to select valid file;
+    endif
+
+  else (no)
+    :Display error: No file selected;
+    :Prompt staff to select a file;
+  endif
+
+else (no)
+  :Display error: Work record not found;
+  :Prompt staff to create or locate work record;
+endif
+
+stop
+@enduml
+```

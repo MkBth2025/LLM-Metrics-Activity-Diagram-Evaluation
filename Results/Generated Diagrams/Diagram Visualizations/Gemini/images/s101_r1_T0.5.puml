@@ -1,0 +1,12 @@
+@startuml
+start
+:Select dataset from project;
+:Review dataset description;
+if (Is description accurate and complete?) then (yes)
+  :Mark description as up-to-date;
+else (no)
+  :Edit dataset description;
+  :Save updated description;
+endif
+stop
+@enduml

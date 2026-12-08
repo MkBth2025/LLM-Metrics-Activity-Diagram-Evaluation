@@ -1,0 +1,15 @@
+@startuml
+start
+if (Is it the end of the week?) then (yes)
+  :Retrieve workouts for the past week;
+  if (Workout data exists?) then (yes)
+    :Generate performance summary with stats;
+  else (no)
+    :Generate "No workouts this week" message;
+  endif
+  :Send weekly report to user;
+  stop
+else (no)
+  stop
+endif
+@enduml

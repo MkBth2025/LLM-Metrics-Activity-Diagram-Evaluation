@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Log in as teacher;
+:Select course/class;
+:Create new assignment;
+:Choose exercises;
+:Set deadline(s);
+if (Deadline valid?) then (yes)
+  :Assign to students;
+  :Publish assignment;
+  :Notify students;
+else (no)
+  :Show error message;
+endif
+stop
+@enduml
+```

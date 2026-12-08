@@ -1,0 +1,21 @@
+@startuml
+start
+:Process Book Return;
+:Retrieve User's Borrowing Record;
+
+if (Is the return late?) then (yes)
+  :Increment Late Return Count;
+  if (Late return count >= 3?) then (yes)
+    :Block User Account;
+    :Notify Admin of Blocked User;
+    :Send Block Notification to User;
+  else (no)
+    :Record Late Return Violation;
+    :Send Warning to User;
+  endif
+else (no)
+  :Update Return Status as On-Time;
+endif
+
+stop
+@enduml

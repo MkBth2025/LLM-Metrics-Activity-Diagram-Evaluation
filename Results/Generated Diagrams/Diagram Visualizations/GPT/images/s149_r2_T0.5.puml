@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Admin opens news video annotation module;
+:Select news video;
+:Load video and existing segments;
+
+if (Segments already exist?) then (yes)
+  :Review existing segments;
+else (no)
+  :Create video segments;
+endif
+
+repeat
+  :Select a segment;
+  :Annotate segment details;
+  :Assign one or more topics to segment;
+
+  if (Annotation valid?) then (yes)
+    :Save segment annotation and topics;
+  else (no)
+    :Correct annotation or topic assignment;
+    :Save segment annotation and topics;
+  endif
+
+repeat while (More segments to annotate?) is (yes)
+
+:Store all categorized segment data;
+stop
+@enduml

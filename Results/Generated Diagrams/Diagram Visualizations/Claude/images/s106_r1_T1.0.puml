@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:User logs into the library system;
+:User searches for a book;
+
+if (Book found?) then (yes)
+  :User views book details;
+  if (Book available?) then (yes)
+    :User clicks "Reserve Book";
+    :System processes reservation;
+    if (Reservation successful?) then (yes)
+      :System confirms reservation;
+      :System sends confirmation notification to user;
+      :User receives reservation confirmation;
+    else (no)
+      :System displays error message;
+      :User is prompted to try again;
+    endif
+  else (no)
+    :System displays "Book not available";
+    if (User wants to join waitlist?) then (yes)
+      :User is added to waitlist;
+      :System notifies user when book becomes available;
+    else (no)
+      :User exits reservation process;
+    endif
+  endif
+else (no)
+  :System displays "Book not found";
+  :User refines search or exits;
+endif
+
+stop
+@enduml
+```

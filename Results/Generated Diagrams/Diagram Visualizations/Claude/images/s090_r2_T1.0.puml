@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Staff member initiates property search;
+:Enter search criteria
+(address, parcel ID, owner name, etc.);
+:Submit search query;
+
+if (Search results found?) then (yes)
+  :Display list of matching properties;
+  :Staff member selects a property;
+  :Load property information dashboard;
+
+  fork
+    :View current ownership details;
+  fork again
+    :View historical ownership records;
+  fork again
+    :View permits associated with property;
+  fork again
+    :View applications associated with property;
+  end fork
+
+  if (Need more details on a specific record?) then (yes)
+    :Select specific record;
+    :Display detailed record information;
+    if (Need to export or print information?) then (yes)
+      :Export or print record;
+    else (no)
+    endif
+  else (no)
+  endif
+
+  if (Search for another property?) then (yes)
+    :Clear current search;
+    :Enter new search criteria;
+    :Submit new search query;
+  else (no)
+  endif
+
+else (no)
+  :Display no results found message;
+  if (Refine search criteria?) then (yes)
+    :Modify search criteria;
+    :Resubmit search query;
+  else (no)
+    :Exit search;
+  endif
+endif
+
+stop
+@enduml
+```

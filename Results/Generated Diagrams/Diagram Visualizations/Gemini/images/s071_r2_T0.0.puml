@@ -1,0 +1,15 @@
+@startuml
+start
+:Select borrowed book;
+:Request deadline extension;
+:Check extension eligibility;
+if (Is eligible for extension?) then (yes)
+  :Extend return deadline;
+  :Update book record;
+  :Display success message;
+else (no)
+  :Deny extension request;
+  :Display rejection reason;
+endif
+stop
+@enduml

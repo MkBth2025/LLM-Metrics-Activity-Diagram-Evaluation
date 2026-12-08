@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Patron accesses search interface;
+:Patron enters keyword or title;
+
+if (Search input is valid?) then (yes)
+  :System processes search query;
+  :System searches reports and datasets;
+  if (Matching results found?) then (yes)
+    :System displays list of matching reports/datasets;
+    :Patron reviews search results;
+    if (Patron finds desired item?) then (yes)
+      :Patron selects report or dataset;
+      :System displays full details of selected item;
+      :Patron accesses the information needed;
+    else (no)
+      :Patron refines search keywords or title;
+      :System processes refined search query;
+      if (Refined results found?) then (yes)
+        :System displays refined results;
+        :Patron selects desired report or dataset;
+        :System displays full details of selected item;
+      else (no)
+        :System displays no results message;
+        :Patron exits search or tries different terms;
+      endif
+    endif
+  else (no)
+    :System displays no results found message;
+    :Patron modifies search terms;
+    if (Patron wants to retry?) then (yes)
+      :Patron enters new keyword or title;
+      :System processes new search query;
+      :System displays new search results;
+    else (no)
+      :Patron exits search;
+    endif
+  endif
+else (no)
+  :System displays input validation error;
+  :Patron corrects search input;
+  :Patron re-enters keyword or title;
+endif
+
+stop
+@enduml
+```

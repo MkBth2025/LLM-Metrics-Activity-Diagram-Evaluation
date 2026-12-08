@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Identify need for plan amendment or study;
+:Create new planning record;
+if (Type of activity?) then (Amendment)
+  :Conduct plan amendment process;
+else (Study)
+  :Conduct planning study;
+endif
+:Record ongoing work and progress;
+:Add location-based information;
+:Document outcomes and results;
+:Update tracking status;
+if (Process complete?) then (yes)
+  :Finalize and archive record;
+else (no)
+  :Continue work;
+endif
+stop
+@enduml
+```

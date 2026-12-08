@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Player chooses to save the game;
+
+if (Is the game currently running?) then (yes)
+  :Pause current gameplay state;
+  :Collect current progress and game state;
+  :Write save data to storage;
+  if (Save successful?) then (yes)
+    :Confirm game saved to player;
+    :Resume gameplay;
+  else (no)
+    :Show save error message;
+    :Resume gameplay;
+  endif
+else (no)
+  :Load current game state context;
+  :Write save data to storage;
+  if (Save successful?) then (yes)
+    :Confirm game saved to player;
+  else (no)
+    :Show save error message;
+  endif
+endif
+
+stop
+@enduml

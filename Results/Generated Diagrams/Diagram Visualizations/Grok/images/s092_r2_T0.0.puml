@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:User opens app or triggers recommendation request;
+:Get user's current location/area;
+:Fetch recent news events for the area;
+if (Relevant news events found?) then (yes)
+  :Analyze key topics from news events;
+  :Generate content recommendations based on local news;
+else (no)
+  :Generate fallback recommendations (preferences/popular);
+endif
+:Deliver recommendations to user;
+:User views recommendations;
+stop
+@enduml
+```

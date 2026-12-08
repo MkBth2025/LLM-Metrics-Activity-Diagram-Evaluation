@@ -1,0 +1,17 @@
+@startuml
+start
+:Navigate to Borrowing History section;
+if (Is user authenticated?) then (yes)
+  :Fetch user's borrowing history;
+  if (Does history exist?) then (yes)
+    :Format history chronologically;
+    :Display borrowing history over time;
+    :Review past activity;
+  else (no)
+    :Display "No past activity found";
+  endif
+else (no)
+  :Redirect to Login;
+endif
+stop
+@enduml

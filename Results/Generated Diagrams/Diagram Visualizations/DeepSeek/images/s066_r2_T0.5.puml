@@ -1,0 +1,18 @@
+@startuml
+start
+:User initiates dataset creation;
+if (Is user authenticated and authorized?) then (No)
+  :Show login/authorization error;
+  stop
+endif
+:Provide dataset metadata and content;
+:Set visibility to "hidden";
+:Submit for creation;
+if (Are all required fields valid?) then (No)
+  :Display validation errors;
+  stop
+endif
+:Create dataset in hidden state;
+:Confirm creation to user;
+stop
+@enduml

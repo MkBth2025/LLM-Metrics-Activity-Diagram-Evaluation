@@ -1,0 +1,18 @@
+@startuml
+start
+:Log into course enrollment system;
+:Select elective courses;
+if (Total credits > credit limit?) then (yes)
+  :Request override approval;
+  if (Approval granted?) then (yes)
+    :Enroll in courses;
+    :Receive enrollment confirmation;
+  else (no)
+    :Cannot enroll;
+  endif
+else (no)
+  :Enroll in courses;
+  :Receive enrollment confirmation;
+endif
+stop
+@enduml

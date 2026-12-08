@@ -1,0 +1,18 @@
+@startuml
+start
+:Game detects a key moment 
+(e.g., level completed, boss defeated,
+checkpoint reached);
+if (Autosave feature enabled?) then (yes)
+  :Create or overwrite autosave slot;
+  :Serialize and persist game state;
+  if (Save operation successful?) then (yes)
+    :Show "Game saved" notification;
+  else (no)
+    :Show "Autosave failed" error message;
+  endif
+else (no)
+  :Skip autosave;
+endif
+stop
+@enduml

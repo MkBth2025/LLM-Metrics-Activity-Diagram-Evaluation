@@ -1,0 +1,14 @@
+@startuml
+start
+:Request performance results dashboard;
+:Retrieve trainer performance data;
+:Calculate class averages;
+:Display trainer performance and class averages;
+:Analyze performance data;
+if (Outliers or issues found?) then (yes)
+  :Identify and document outliers and issues;
+else (no)
+  :Complete analysis;
+endif
+stop
+@enduml

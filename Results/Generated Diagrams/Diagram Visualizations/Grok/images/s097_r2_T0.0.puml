@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Select source collection;
+:Select item to map;
+:Select target collection;
+
+if (Is target different from source?) then (yes)
+  if (Mapping already exists?) then (no)
+    :Create mapping for item;
+    :Update item to appear in both collections;
+    :Verify visibility in both collections;
+    :Notify user of success;
+  else (yes)
+    :Display existing mapping notification;
+  endif
+else (no)
+  :Display error: Target must be different collection;
+endif
+
+stop
+@enduml
+```

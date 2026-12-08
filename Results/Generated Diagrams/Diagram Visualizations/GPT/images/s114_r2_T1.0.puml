@@ -1,0 +1,44 @@
+@startuml
+start
+
+:Review hearing details and execution requirements;
+:Identify participants and required materials;
+:Prepare hearing agenda, documents, and logistics;
+
+if (Are all required documents available?) then (yes)
+  :Verify document completeness and accuracy;
+else (no)
+  :Request missing documents;
+  :Follow up until documents are received;
+  :Verify document completeness and accuracy;
+endif
+
+:Notify participants of hearing schedule, location, and instructions;
+
+if (Are all participants confirmed?) then (yes)
+  :Record confirmations;
+else (no)
+  :Contact unconfirmed participants;
+  :Provide reminders and support;
+  if (Participants confirmed after follow-up?) then (yes)
+    :Record confirmations;
+  else (no)
+    :Escalate attendance issue;
+  endif
+endif
+
+:Check room, equipment, and access arrangements;
+
+if (Are logistics ready?) then (yes)
+  :Finalize hearing execution checklist;
+else (no)
+  :Resolve logistical issues;
+  :Finalize hearing execution checklist;
+endif
+
+:Support hearing execution on the day;
+:Assist participants and address last-minute issues;
+:Confirm all requirements are met and participants are ready;
+
+stop
+@enduml

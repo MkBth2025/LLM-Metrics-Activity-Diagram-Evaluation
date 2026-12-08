@@ -1,0 +1,14 @@
+@startuml
+start
+:Player gets stuck in game;
+:Player chooses to reload from last safe checkpoint;
+:System checks for last safe checkpoint;
+if (Checkpoint available?) then (yes)
+  :Load game state from last checkpoint;
+  :Player resumes from checkpoint;
+else (no)
+  :Display message: "No checkpoint found";
+  :Return to main menu;
+endif
+stop
+@enduml

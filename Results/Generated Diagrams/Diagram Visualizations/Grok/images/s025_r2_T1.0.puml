@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Receive help-wanted ad submission;
+:Review ad content and details;
+if (Meets quality standards?) then (yes)
+  :Approve ad;
+  :Publish ad;
+else (no)
+  :Reject ad;
+  :Send feedback to submitter;
+endif
+stop
+@enduml
+```

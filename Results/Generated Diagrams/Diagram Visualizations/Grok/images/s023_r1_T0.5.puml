@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Select object in repository;
+:Select associated statute;
+:Select specific component;
+if (Does statute apply to this component?) then (yes)
+  :Indicate applies to component;
+else (no)
+  :Indicate applies to object as whole;
+endif
+:Save applicability flag;
+stop
+@enduml
+```

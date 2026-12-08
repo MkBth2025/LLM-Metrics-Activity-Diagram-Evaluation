@@ -1,0 +1,39 @@
+@startuml
+start
+:Enter property search criteria\n(e.g., address, PIN);
+:Validate input;
+if (Input valid?) then (no)
+  :Display error message;
+  if (Retry?) then (yes)
+    -> Enter search criteria;
+  else (no)
+    stop
+  endif
+else (yes)
+  :Perform property search;
+  if (Property found?) then (no)
+    :Display "No properties found";
+    if (Search again?) then (yes)
+      -> Enter search criteria;
+    else (no)
+      stop
+    endif
+  else (yes)
+    :Display property summary with options;
+    repeat
+      :Choose category\n(Ownership, Permits,\nApplications, Exit);
+      if (Choice?) then (Ownership)
+        :View current and historical\nownership details;
+      elseif (Permits?) then (Permits)
+        :View permits list and details;
+      elseif (Applications?) then (Applications)
+        :View applications list\and details;
+      else (Exit)
+        break
+      endif
+      :Continue browsing?;
+    repeat while (Continue?) is (yes)
+  endif
+endif
+stop
+@enduml

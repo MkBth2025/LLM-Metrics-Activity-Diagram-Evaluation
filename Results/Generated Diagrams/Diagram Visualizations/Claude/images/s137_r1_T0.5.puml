@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to Reports/Analytics section;
+:Admin selects "Top-Performing Students" report;
+:Admin selects a specific course or all courses;
+:System retrieves student performance data for selected course(s);
+
+if (Performance data available?) then (yes)
+  :System calculates performance metrics\n(grades, scores, completion rates);
+  :System ranks students based on performance metrics;
+  :System identifies top-performing students\nper course;
+  
+  if (Multiple courses selected?) then (yes)
+    :System groups top performers by course;
+    :System generates report with top performers\nlisted under each course;
+  else (no)
+    :System generates report with top performers\nfor selected course;
+  endif
+  
+  :Admin reviews the list of top-performing students;
+  
+  if (Admin wants to export report?) then (yes)
+    :Admin selects export format (PDF/Excel/CSV);
+    :System exports report in selected format;
+    :Admin downloads the report;
+  else (no)
+    :Admin views report on screen;
+  endif
+  
+  if (Admin wants to notify instructors?) then (yes)
+    :System sends report/notification to\nrespective course instructors;
+    :Instructors receive top-performing\nstudents list;
+    :Instructors recognize student achievements;
+  else (no)
+    :Admin manually shares information\nwith instructors;
+  endif
+
+else (no)
+  :System displays message:\n"No performance data available\nfor selected course(s)";
+  :Admin selects a different course\nor checks back later;
+endif
+
+stop
+@enduml
+```

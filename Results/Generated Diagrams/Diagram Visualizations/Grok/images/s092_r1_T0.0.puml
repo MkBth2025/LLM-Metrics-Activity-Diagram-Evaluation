@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+
+:User opens application\nor requests recommendations;
+
+:Get user's current location;
+
+if (Location obtained?) then (yes)
+  :Fetch recent news events\nfor the local area;
+  :Filter for relevant news\nbased on user profile;
+  if (Relevant news found?) then (yes)
+    :Generate content recommendations\nbased on local news events;
+  else (no)
+    :Generate general local content\nrecommendations;
+  endif
+else (no)
+  :Prompt for location or\nuse default area;
+  :Generate general recommendations;
+endif
+
+:Display personalized recommendations\nto the user;
+
+:User reviews content;
+
+stop
+@enduml
+```

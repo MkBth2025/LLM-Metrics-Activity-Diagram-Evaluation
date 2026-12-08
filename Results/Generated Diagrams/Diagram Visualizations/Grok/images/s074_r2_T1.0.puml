@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Authenticate IT Service Provider;
+:Initiate "Export All Data" Request;
+
+:Collect All University Data\n(students, courses, faculty, grades, etc.);
+
+:Select Target System/Format;
+
+if (Is Data Exportable?) then (yes)
+  :Transform Data to Target Format;
+  :Establish Connection to Target System;
+  :Transfer Data;
+  
+  if (Transfer Successful?) then (yes)
+    :Log Success;
+    :Notify IT Provider of Completion;
+  else (no)
+    :Log Transfer Error;
+    :Notify IT Provider of Failure;
+  endif
+else (no)
+  :Log Incompatibility Issue;
+  :Notify IT Provider;
+endif
+
+stop
+@enduml
+```

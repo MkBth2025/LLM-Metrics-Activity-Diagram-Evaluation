@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Player plays the game;
+:Player completes a task;
+
+if (Task completed successfully?) then (yes)
+  :Validate task completion;
+  if (Unlock condition met?) then (yes)
+    :Unlock in-game item;
+    :Update player progression;
+    :Notify player of unlocked item;
+  else (no)
+    :Keep item locked;
+    :Allow player to continue progression;
+  endif
+else (no)
+  :Keep item locked;
+  :Allow player to retry task;
+endif
+
+stop
+@enduml

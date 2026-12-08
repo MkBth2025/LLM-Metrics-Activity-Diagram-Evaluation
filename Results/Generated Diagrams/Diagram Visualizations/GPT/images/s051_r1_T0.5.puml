@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Open fitness app;
+:Navigate to workout plan section;
+:Request weekly workout plan;
+
+if (Weekly workout plan available?) then (yes)
+  :Display weekly workout plan;
+  :Review daily workouts;
+  :Track routine;
+else (no)
+  :Display message "No weekly workout plan available";
+endif
+
+stop
+@enduml

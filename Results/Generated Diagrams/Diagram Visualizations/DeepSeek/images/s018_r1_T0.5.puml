@@ -1,0 +1,11 @@
+@startuml
+start
+:Monitor progress towards milestones;
+if (Progress lagging?) then (yes)
+  :Send reminder;
+  :User adjusts efforts;
+  stop
+else (no)
+  stop
+endif
+@enduml

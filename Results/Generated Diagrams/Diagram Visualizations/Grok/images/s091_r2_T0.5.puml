@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Authenticate as Teacher;
+:Navigate to My Courses;
+if (Has active courses?) then (yes)
+  :Select a Course;
+  :Fetch list of enrolled students;
+  if (Students enrolled?) then (yes)
+    :Display student list\n(name, ID, contact, progress);
+    :Optionally select student;
+    :View detailed student information;
+  else (no)
+    :Display "No students enrolled" message;
+  endif
+else (no)
+  :Display "No active courses" message;
+endif
+:Use information to manage class;
+stop
+@enduml
+```

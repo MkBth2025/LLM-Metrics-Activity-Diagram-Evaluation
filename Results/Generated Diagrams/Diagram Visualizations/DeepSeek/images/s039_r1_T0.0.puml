@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin selects user to review;
+:System retrieves late return history;
+:Count late returns in evaluation period;
+if (Late returns > allowed limit?) then (yes)
+  :Block user account;
+  :Notify admin;
+else (no)
+  :No action needed;
+endif
+stop
+@enduml

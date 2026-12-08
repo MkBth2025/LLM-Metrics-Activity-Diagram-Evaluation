@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:User completes or views a course;
+:System identifies the primary subject area;
+:System retrieves user's learning history and preferences;
+:System queries database for related courses;
+
+if (Related courses found?) then (yes)
+  :Filter out completed courses;
+  :Rank by relevance, level and ratings;
+  :Display personalized recommendations;
+else (no)
+  :Show popular courses in similar fields;
+endif
+
+:User receives and reviews recommendations;
+
+stop
+@enduml
+```

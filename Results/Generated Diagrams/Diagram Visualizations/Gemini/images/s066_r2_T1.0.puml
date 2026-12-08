@@ -1,0 +1,20 @@
+@startuml
+start
+:User initiates adding a new dataset;
+:User enters dataset metadata and details;
+if (Set state to Hidden?) then (yes)
+  :System saves dataset in Hidden state;
+  :Dataset is excluded from public search;
+  :User works on the dataset;
+  if (Is dataset ready for public discovery?) then (yes)
+    :User changes dataset state to Public;
+    :System makes dataset publicly discoverable;
+  else (no)
+    :Dataset remains Hidden;
+  endif
+else (no)
+  :System saves dataset in Public state;
+  :System makes dataset publicly discoverable;
+endif
+stop
+@enduml

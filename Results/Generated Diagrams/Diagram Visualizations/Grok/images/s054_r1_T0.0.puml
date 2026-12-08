@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:User requests visualization;
+:Load dataset;
+if (Multiple years in data?) then (yes)
+  :Determine most recent year;
+  :Set as default year filter;
+else (no)
+  :Use available year as filter;
+endif
+:Generate visualization\n(treemap, bubble chart, map, pivot table);
+:Display visualization to user;
+stop
+@enduml
+```

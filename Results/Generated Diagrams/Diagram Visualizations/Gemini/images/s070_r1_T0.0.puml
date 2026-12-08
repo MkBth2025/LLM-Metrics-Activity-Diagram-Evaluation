@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Change Account Type";
+:View available account types;
+:Select new account type;
+if (Confirm change?) then (yes)
+  :Update account type in system;
+  :Show success message;
+else (no)
+  :Cancel operation;
+endif
+stop
+@enduml

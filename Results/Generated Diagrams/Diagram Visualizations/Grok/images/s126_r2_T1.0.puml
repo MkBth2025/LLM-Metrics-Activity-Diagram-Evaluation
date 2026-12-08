@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Create scans of archival material;
+:Add metadata\n(topics, keywords, dates, educational context);
+:Review and validate;
+if (Valid?) then (yes)
+  :Save to digital archive;
+  :Index for search;
+else (no)
+  :Fix scan or update metadata;
+endif
+:Search archive by keywords or category;
+:Retrieve relevant scans;
+:Reuse in future educational visits;
+stop
+@enduml
+```

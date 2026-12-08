@@ -1,0 +1,17 @@
+@startuml
+start
+:Select specific file;
+if (Is file valid and readable?) then (yes)
+  :Load file contents;
+  while (Want to ask a question?) is (yes)
+    :Input question about the file;
+    :Analyze file contents;
+    :Generate answer;
+    :Display answer to researcher;
+  endwhile (no)
+  :Gain better understanding of contents;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+:Anonymous user navigates to a dedicated class page;
+:System retrieves class information;
+:System displays title, trainers, location, schedule, and skill level;
+if (Is class available?) then (yes)
+  :System displays availability status;
+  :System displays registration link;
+else (no)
+  :System displays class as full or unavailable;
+endif
+:User evaluates class details;
+if (Is this the right class?) then (yes)
+  if (Is registration link available?) then (yes)
+    :User clicks registration link;
+  else (no)
+    :User notes unavailability;
+  endif
+else (no)
+  :User leaves page to browse other classes;
+endif
+stop
+@enduml

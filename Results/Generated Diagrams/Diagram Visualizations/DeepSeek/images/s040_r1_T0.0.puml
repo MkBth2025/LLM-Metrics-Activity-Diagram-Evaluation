@@ -1,0 +1,23 @@
+@startuml
+start
+:Owner opens UI SME interface;
+repeat
+  :Enter or modify UI improvement items;
+  :Assign durations and dependencies;
+  :System validates inputs;
+  if (Inputs valid?) then (yes)
+    :Calculate expected timeline;
+    :Display schedule on UI SME interface;
+    if (Schedule acceptable?) then (yes)
+      :Finalize schedule;
+      break
+    else (no)
+      :Owner decides to modify schedule;
+    endif
+  else (no)
+    :Show validation errors;
+    :Owner corrects inputs;
+  endif
+repeat while (Modifications needed?)
+stop
+@enduml

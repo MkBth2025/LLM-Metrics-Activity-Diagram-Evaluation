@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin initiates "Send notification to all users";
+:System displays notification form;
+:Admin composes notification message;
+:Admin clicks send;
+if (Admin confirms send?) then (yes)
+  :System retrieves all users;
+  :System sends notification to each user;
+  :Display success message;
+  stop
+else (no)
+  :Cancel operation;
+  stop
+endif
+@enduml

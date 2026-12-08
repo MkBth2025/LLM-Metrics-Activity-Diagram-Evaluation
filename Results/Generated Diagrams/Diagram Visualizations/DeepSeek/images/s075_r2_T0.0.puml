@@ -1,0 +1,11 @@
+@startuml
+start
+:DPC initiates publish or unpublish action on a publication;
+:Provide comments (optional);
+if (Action?) then (publish)
+  :Record published event\n(includes actor and comments);
+else (unpublish)
+  :Record unpublished event\n(includes actor and comments);
+endif
+stop
+@enduml

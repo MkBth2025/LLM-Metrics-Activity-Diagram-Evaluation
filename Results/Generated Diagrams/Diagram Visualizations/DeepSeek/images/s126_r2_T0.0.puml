@@ -1,0 +1,27 @@
+@startuml
+start
+:Archivist accesses the system;
+:Select "Manage Scans";
+if (Action?) then (Scan new material)
+    :Scan archival document or artifact;
+    :Enter metadata (description, date, associated educational visit);
+    :Link scan to the educational visit;
+    :Save scan;
+    stop
+else (Search for existing scans)
+    :Enter search criteria (keywords, visit name, date, category);
+    :System retrieves matching scans;
+    :Display list of scans;
+    if (Reuse scan for a future educational visit?) then (yes)
+        :Select scan;
+        :Attach scan to new educational visit record;
+        :Update metadata if necessary;
+        stop
+    else (no)
+        :View scan details;
+        stop
+    endif
+else (Exit)
+    stop
+endif
+@enduml

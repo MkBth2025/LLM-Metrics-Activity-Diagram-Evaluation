@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Launch Game;
+:Detect Hardware\n(CPU, GPU, RAM, etc.);
+:Analyze Hardware Capabilities;
+:Calculate Optimal\nGraphics Settings;
+:Suggest Settings to Player;
+if (Player accepts\nsuggestions?) then (yes)
+  :Apply Suggested Settings;
+else (no)
+  :Allow Manual Adjustment;
+endif
+:Proceed to Main Menu;
+stop
+@enduml
+```

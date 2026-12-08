@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin navigates to Course Performance section;
+:Admin selects a specific course;
+:System retrieves student grades for the course;
+if (Are grades available?) then (yes)
+  :System calculates final scores;
+  :System ranks students by final scores;
+  :System identifies top-performing students;
+  :Admin reviews the list of top performers;
+  :Admin forwards the list to instructors;
+  :Instructors recognize student achievements;
+else (no)
+  :System displays "No grading data available";
+endif
+stop
+@enduml

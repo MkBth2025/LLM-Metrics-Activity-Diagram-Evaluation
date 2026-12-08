@@ -1,0 +1,13 @@
+@startuml
+start
+:Designer requests pipeline creation;
+:Validate dataset compatibility;
+if (Datasets compatible?) then (yes)
+  :Create pipeline;
+  stop
+else (no)
+  :Generate meaningful error message\ndetailing schema/config issues;
+  :Display error to designer;
+  stop
+endif
+@enduml

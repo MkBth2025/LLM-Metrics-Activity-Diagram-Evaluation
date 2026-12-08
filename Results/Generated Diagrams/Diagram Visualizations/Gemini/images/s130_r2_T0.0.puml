@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects a book;
+:System retrieves book availability;
+if (Is book unavailable?) then (yes)
+  :Admin accesses waiting list;
+  if (Action to perform?) then (Add User)
+    :Admin enters user details;
+    :System adds user to waiting list;
+  else (Remove User)
+    :Admin selects user;
+    :System removes user from waiting list;
+  endif
+  :System saves waiting list updates;
+else (no)
+  :System displays book is currently available;
+endif
+stop
+@enduml

@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:User completes or views a course;
+:Request related course recommendations;
+
+:System retrieves user's learning history\nand current course topic;
+
+if (Has sufficient history?) then (yes)
+  :Analyze completed courses\nfor related topics;
+else (no)
+  :Use current course category;
+endif
+
+:System searches database\nfor related courses;
+:System ranks by relevance\nand excludes completed ones;
+
+if (Recommendations available?) then (yes)
+  :Generate personalized list;
+  :Display recommended courses;
+  :User reviews recommendations;
+else (no)
+  :Display "No related courses found";
+  :Suggest popular alternatives;
+endif
+
+stop
+@enduml
+```

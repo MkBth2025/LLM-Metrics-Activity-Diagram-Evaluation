@@ -1,0 +1,16 @@
+@startuml
+start
+:Initiate managed backup protocol;
+:Identify target data for backup;
+:Perform data snapshot;
+:Transfer data to secure storage;
+:Verify backup integrity;
+if (Is backup verified and recoverable?) then (yes)
+  :Log successful backup;
+  :Update backup registry;
+else (no)
+  :Log backup failure;
+  :Trigger alert to System Administrator;
+endif
+stop
+@enduml

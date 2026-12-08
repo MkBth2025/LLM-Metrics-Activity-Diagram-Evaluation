@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+:Navigate to grades section;
+:Request to view previous grades;
+
+if (Is student authenticated?) then (yes)
+  :Retrieve grades from database;
+  if (Are grades available?) then (yes)
+    :Display list of previous grades;
+    :Show course name, grade, and semester;
+    if (Does student want to filter grades?) then (yes)
+      :Apply filter criteria (semester, course, etc.);
+      :Display filtered grades;
+    else (no)
+      :Display all grades;
+    endif
+    if (Does student want to view grade details?) then (yes)
+      :Select specific course grade;
+      :Display detailed grade breakdown;
+    else (no)
+      :Stay on grades overview;
+    endif
+    :Student monitors academic performance;
+  else (no)
+    :Display message "No grades available";
+  endif
+else (no)
+  :Redirect to login page;
+  :Display error message;
+endif
+
+stop
+@enduml
+```

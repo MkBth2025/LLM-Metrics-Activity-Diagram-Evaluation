@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Admin initiates credit limit review;
+:System retrieves student academic records;
+:System calculates student performance metrics;
+
+if (Is student high-performing?) then (yes)
+  :Identify current credit limit for student;
+  :Determine new elevated credit limit;
+  if (Admin approves elevated credit limit?) then (yes)
+    :Update student credit limit in system;
+    :Notify student of increased credit limit;
+    :Log credit limit change in audit trail;
+    :Student can enroll in additional credits;
+  else (no)
+    :Keep standard credit limit;
+    :Notify student no change was made;
+  endif
+else (no)
+  :Maintain standard credit limit;
+  :Notify student they do not qualify;
+  if (Does student want to appeal?) then (yes)
+    :Student submits appeal request;
+    :Admin reviews appeal;
+    if (Appeal approved?) then (yes)
+      :Update student credit limit in system;
+      :Notify student of approved appeal;
+      :Log credit limit change in audit trail;
+    else (no)
+      :Reject appeal;
+      :Notify student of rejected appeal;
+    endif
+  else (no)
+    :Process ends with no change;
+  endif
+endif
+
+stop
+@enduml
+```

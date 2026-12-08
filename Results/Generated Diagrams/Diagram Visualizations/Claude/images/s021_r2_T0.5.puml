@@ -1,0 +1,70 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+
+:Navigate to Admin Dashboard;
+
+if (Authentication successful?) then (yes)
+  :Access Admin Panel;
+  
+  fork
+    :View All Courses;
+    :Display course list with details;
+    
+    if (Manage Course?) then (yes)
+      :Select Course Action;
+      
+      if (Action Type?) then (Add)
+        :Add New Course;
+        :Save Course Data;
+      else if (Edit) then (Edit)
+        :Edit Course Information;
+        :Update Course Data;
+      else (Delete)
+        :Delete Course;
+        :Remove Course Data;
+      endif
+      
+      :Confirm Course Changes;
+    else (no)
+      :Continue Browsing Courses;
+    endif
+    
+  fork again
+    :View All Instructor Information;
+    :Display instructor list with details;
+    
+    if (Manage Instructor?) then (yes)
+      :Select Instructor Action;
+      
+      if (Action Type?) then (Add)
+        :Add New Instructor;
+        :Save Instructor Data;
+      else if (Edit) then (Edit)
+        :Edit Instructor Information;
+        :Update Instructor Data;
+      else (Delete)
+        :Delete Instructor;
+        :Remove Instructor Data;
+      endif
+      
+      :Confirm Instructor Changes;
+    else (no)
+      :Continue Browsing Instructors;
+    endif
+    
+  end fork
+  
+  :Academic Data Successfully Managed;
+  :Generate Management Report;
+
+else (no)
+  :Display Authentication Error;
+  :Redirect to Login Page;
+endif
+
+stop
+@enduml
+```

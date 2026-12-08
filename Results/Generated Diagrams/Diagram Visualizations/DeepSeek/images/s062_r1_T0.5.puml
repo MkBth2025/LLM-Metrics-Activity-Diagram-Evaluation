@@ -1,0 +1,12 @@
+@startuml
+start
+:User navigates to profile;
+:Retrieve user session token;
+if (Session valid?) then (yes)
+  :Retrieve account balance from database;
+  :Display balance on profile page;
+else (no)
+  :Redirect to login page;
+endif
+stop
+@enduml

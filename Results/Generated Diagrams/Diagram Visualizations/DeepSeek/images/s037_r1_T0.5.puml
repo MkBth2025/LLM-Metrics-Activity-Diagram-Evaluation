@@ -1,0 +1,19 @@
+@startuml
+start
+:Select master file;
+:Choose checksum method(s);
+:Check if checksum already exists for the selected method;
+if (Checksum exists?) then (yes)
+  :Prompt whether to overwrite existing checksum;
+  if (Overwrite?) then (yes)
+    :Compute checksum;
+    :Record checksum value and method (update);
+  else (no)
+    :Retain existing checksum;
+  endif
+else (no)
+  :Compute checksum;
+  :Record checksum value and method;
+endif
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Receive returned item;
+:Check return date against due date;
+if (Is the item late?) then (yes)
+  :Calculate number of days late;
+  :Calculate fine amount;
+  :Apply fine to user account;
+  :Notify user of applied fine;
+else (no)
+  :Process standard return;
+endif
+:Update item status to available;
+stop
+@enduml

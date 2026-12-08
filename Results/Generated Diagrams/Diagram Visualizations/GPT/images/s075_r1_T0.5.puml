@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Publication publish/unpublish action initiated;
+:Capture action type;
+:Capture performer identity;
+if (Comments provided?) then (yes)
+  :Capture comments;
+else (no)
+  :Record no comments;
+endif
+
+if (Action = Publish?) then (yes)
+  :Record "Publication Published" event;
+else (no)
+  :Record "Publication Unpublished" event;
+endif
+
+:Store event details
+(action, performer, comments, timestamp);
+:Make event available for tracking/audit;
+
+stop
+@enduml

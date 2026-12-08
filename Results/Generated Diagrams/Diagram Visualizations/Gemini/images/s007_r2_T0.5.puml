@@ -1,0 +1,16 @@
+@startuml
+start
+:Log in to learning platform;
+:Navigate to Dashboard;
+:Request to view course progress;
+:Retrieve user's enrolled courses;
+if (Are courses found?) then (yes)
+  :Calculate completion percentage for each course;
+  :Display list of courses with progress indicators;
+  :Review advancement in each course;
+else (no)
+  :Display "No enrolled courses" message;
+  :Prompt to browse available courses;
+endif
+stop
+@enduml

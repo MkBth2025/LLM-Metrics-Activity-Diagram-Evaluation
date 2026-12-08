@@ -1,0 +1,12 @@
+@startuml
+start
+:Choose input method;
+if (Take picture?) then (yes)
+  :Activate camera and capture image;
+else (no)
+  :Browse and upload image file;
+endif
+:Process image;
+:Display video recommendations;
+stop
+@enduml

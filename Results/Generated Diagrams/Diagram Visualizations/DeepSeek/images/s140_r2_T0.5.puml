@@ -1,0 +1,32 @@
+@startuml
+|Administrator|
+start
+:Login (enter credentials);
+|System|
+if (Valid credentials?) then (yes)
+  :Retrieve all camp groups;
+  if (Groups exist?) then (no)
+    :Display "No camp groups available";
+    stop
+  else (yes)
+    :Display list of camp groups;
+  endif
+else (no)
+  :Show login error;
+  stop
+endif
+|Administrator|
+:Select a camp group;
+|System|
+:Retrieve scheduled events for selected group;
+if (Scheduled events exist?) then (no)
+  :Display "No scheduled events for this group";
+  stop
+else (yes)
+  :Display scheduled events;
+endif
+|Administrator|
+:Review events;
+:Inform counselors about daily activities;
+stop
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open data publishing interface;
+:Choose to add a new dataset;
+:Enter dataset details;
+:Set dataset state to "Hidden";
+:Save dataset;
+
+if (Dataset saved successfully?) then (yes)
+  :Dataset is created in hidden state;
+  :Work on dataset privately;
+else (no)
+  :Show validation/errors;
+  :Correct dataset details;
+  :Save dataset;
+  if (Dataset saved successfully?) then (yes)
+    :Dataset is created in hidden state;
+    :Work on dataset privately;
+  else (no)
+    :Cancel or retry later;
+  endif
+endif
+
+stop
+@enduml

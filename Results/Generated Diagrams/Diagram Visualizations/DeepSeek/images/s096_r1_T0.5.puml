@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify researcher;
+if (Researcher has funder mandate?) then (yes)
+  :Inform about Cornell's repository system
+  and how to archive for compliance;
+  :Offer further assistance if needed;
+  stop
+else (no)
+  :Share general information about the repository
+  for research visibility and sharing;
+  stop
+endif
+@enduml

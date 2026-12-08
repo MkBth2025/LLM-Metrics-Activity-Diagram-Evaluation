@@ -1,0 +1,18 @@
+@startuml
+start
+:Researcher requests dataset metadata;
+:System retrieves raw metadata;
+if (Is metadata in standard format?) then (yes)
+  :System loads metadata;
+else (no)
+  :System standardizes metadata format;
+endif
+:System displays standardized metadata to Researcher;
+:Researcher reviews metadata to understand data;
+if (Does Researcher want to share data?) then (yes)
+  :Researcher shares data and standardized metadata;
+else (no)
+  :Researcher proceeds with independent analysis;
+endif
+stop
+@enduml

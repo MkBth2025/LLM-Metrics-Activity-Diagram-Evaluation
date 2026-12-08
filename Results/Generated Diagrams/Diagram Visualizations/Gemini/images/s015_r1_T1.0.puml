@@ -1,0 +1,15 @@
+@startuml
+start
+:Gather workflow candidates;
+:Assess importance of each candidate;
+:Generate prioritized list of workflow candidates;
+if (Is the list correctly prioritized?) then (yes)
+  :Accept prioritized list;
+else (no)
+  :Adjust prioritization criteria;
+  :Regenerate prioritized list;
+endif
+:Focus on most important areas;
+:Test selected workflow candidates;
+stop
+@enduml

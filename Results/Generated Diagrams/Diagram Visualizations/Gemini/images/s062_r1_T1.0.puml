@@ -1,0 +1,17 @@
+@startuml
+start
+:User accesses application;
+if (Is user logged in?) then (yes)
+  :Navigate to profile section;
+  :System retrieves account details;
+  if (Is retrieval successful?) then (yes)
+    :System displays account balance;
+    :User views balance to monitor financial status;
+  else (no)
+    :System displays error message;
+  endif
+else (no)
+  :Prompt user to log in;
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+repeat
+  :Teacher receives student question;
+  if (Question is clear?) then (yes)
+    :Teacher provides answer or guidance;
+    stop
+  else (no)
+    :Teacher asks for clarification;
+    :Student clarifies the question;
+  endif
+repeat while (Further clarification needed?) is (yes)
+stop
+@enduml

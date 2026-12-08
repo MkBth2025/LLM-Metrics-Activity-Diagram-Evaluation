@@ -1,0 +1,21 @@
+@startuml
+start
+:Identify historical financial assistance data sources;
+:Extract historical data;
+:Transform and cleanse data;
+if (Data validation successful?) then (yes)
+  :Load data into FABS;
+  :Verify load completeness;
+  if (Complete records accessible?) then (yes)
+    :Notify agency users of go-live readiness;
+    stop
+  else (no)
+    :Log error and notify support;
+    stop
+  endif
+else (no)
+  :Fix data issues;
+  :Retry extraction/transformation;
+  :Return to transformation step;
+endif
+@enduml

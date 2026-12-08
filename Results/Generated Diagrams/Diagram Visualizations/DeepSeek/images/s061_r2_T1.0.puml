@@ -1,0 +1,14 @@
+@startuml
+start
+:User provides personal data;
+:Validate data;
+if (Data valid?) then (yes)
+  :Generate personalized diet plan;
+  :Display diet plan to user;
+  stop
+else (no)
+  :Show error message;
+  :Request data correction;
+  stop
+endif
+@enduml

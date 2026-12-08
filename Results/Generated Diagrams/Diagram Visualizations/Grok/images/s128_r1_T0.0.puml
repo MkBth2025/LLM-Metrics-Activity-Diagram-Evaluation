@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Navigate to course dashboard;
+:Select a course;
+:View progress details;
+:Click "Share Progress";
+if (Share publicly?) then (yes)
+  :Generate public badge/link;
+  :Customize message;
+  :Post to profile/feed;
+else (no)
+  :Select specific users/groups;
+  :Customize message;
+  :Send private share;
+endif
+:Receive confirmation;
+:Update motivation stats;
+stop
+@enduml
+```

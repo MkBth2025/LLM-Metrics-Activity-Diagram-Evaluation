@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Identify travel need;
+:Specify destination;
+:Specify desired pickup time;
+
+:Request booking support
+(with simplified interface/voice input);
+
+:Search for available taxis;
+
+if (Taxi available\nat desired time?) then (yes)
+  :Review options with support;
+  :Select taxi and confirm details;
+  :System completes booking;
+  :Receive confirmation\nand arrival estimate;
+  :Taxi arrives on time;
+  :Travel reliably to destination;
+else (no)
+  :Receive alternative suggestions;
+  :Adjust time or destination\n(with assistance);
+  :Repeat search;
+endif
+
+stop
+@enduml
+```

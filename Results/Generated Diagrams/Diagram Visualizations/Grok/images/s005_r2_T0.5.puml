@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Select specific file;
+:Formulate and enter question;
+:Submit question;
+if (Can access and process file?) then (yes)
+  :Extract relevant content from file;
+  :Analyze content and generate answer;
+  :Display answer;
+  :Review answer;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml
+```

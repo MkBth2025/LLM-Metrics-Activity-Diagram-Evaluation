@@ -1,0 +1,9 @@
+@startuml
+start
+:Admin processes book return;
+if (Returned after due date?) then (yes)
+  :System notifies user about late return;
+else (no)
+endif
+stop
+@enduml

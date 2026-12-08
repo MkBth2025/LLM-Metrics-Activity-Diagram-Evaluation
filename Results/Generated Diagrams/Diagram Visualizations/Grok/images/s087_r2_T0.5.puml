@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Open Crypto Application;
+:Navigate to Market Trends Section;
+:Select Cryptocurrency;
+
+:Choose Time Period;
+
+:Request Growth Data from API;
+
+if (Data Retrieval Successful?) then (yes)
+  :Process Historical Data;
+  :Generate Trend Visualization;
+  :Display Growth Chart;
+  :View Metrics and Insights;
+  :Analyze for Investment Decisions;
+else (no)
+  :Show Error Message;
+  :Offer Retry Option;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Navigate to Leaderboard;
+:Request user's progress data;
+:Request other users' progress data;
+if (Data retrieved successfully?) then (yes)
+  :Rank all users by progress;
+  :Display leaderboard;
+  :Highlight user's position;
+  :Compare scores visually;
+  :Evaluate personal performance;
+else (no)
+  :Show error notification;
+  :Offer to retry or go back;
+endif
+stop
+@enduml
+```

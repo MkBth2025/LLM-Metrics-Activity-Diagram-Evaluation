@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Enter specific research topic;
+:Submit search request;
+:System searches Cornell researchers by topic;
+
+if (Researchers found?) then (yes)
+  :Display list of matching researchers;
+  :View researcher profiles, labs, and publications;
+  :Evaluate alignment with academic or research interests;
+  :Decide whether to pursue studies or research at Cornell;
+else (no)
+  :Display no matching researchers found;
+  :Refine or change search topic;
+endif
+
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+:Identify specific file;
+:Upload or open file;
+if (Is file accessible and readable?) then (yes)
+  :Process file contents;
+  while (Needs better understanding?) is (yes)
+    :Ask question about the file;
+    :Analyze question against file contents;
+    :Generate answer based on contents;
+    :Review answer to gain understanding;
+  endwhile (no)
+else (no)
+  :Display error accessing file;
+endif
+stop
+@enduml

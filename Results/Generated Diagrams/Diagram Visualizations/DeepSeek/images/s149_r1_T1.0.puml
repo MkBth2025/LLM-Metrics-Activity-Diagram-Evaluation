@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin selects a news video;
+:Segment the video into segments;
+:Initialize segment list;
+:Process each segment;
+repeat
+  :Select next segment;
+  :Add annotation to segment;
+  :Assign topic(s) to segment;
+  :Mark segment as annotated;
+repeat while (More segments to annotate?) is (yes)
+->no;
+:Review and confirm all annotations;
+:Save annotations and topics;
+stop
+@enduml

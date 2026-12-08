@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Library staff member accesses work record;
+:Choose to upload supplementary file;
+:Select supplementary file;
+:Enter file metadata;
+:Enter DOI;
+
+if (DOI provided?) then (yes)
+  :Validate DOI format;
+  if (DOI valid?) then (yes)
+    :Upload supplementary file;
+    :Associate file and DOI with the work;
+    :Save record;
+    :Display confirmation of successful upload;
+  else (no)
+    :Display DOI validation error;
+    :Request corrected DOI;
+  endif
+else (no)
+  :Display error: DOI is required;
+endif
+
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+
+:User wears/activates heart rate monitor;
+:System starts monitoring heart rate;
+:Read heart rate data;
+:Record heart rate data;
+
+if (Heart rate abnormal?) then (yes)
+  :Generate alert;
+  :Notify user;
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Select Object;
+:Select Statute;
+if (Applies to specific component?) then (yes)
+  :Select specific Component;
+  :Indicate statute applies to component;
+  :Distinguish from object as a whole;
+else (no)
+  :Indicate statute applies to object as whole;
+endif
+:Save changes;
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Teacher reviews student assignment records;
+:Calculate missing assignments for each student;
+
+if (Any student exceeds missing assignment threshold?) then (yes)
+  :Identify students with excessive missing assignments;
+  :Flag students for follow-up;
+  :Prepare list/report of flagged students;
+else (no)
+  :No students need follow-up;
+endif
+
+stop
+@enduml

@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:User requests access to paid content;
+
+:Check user authentication;
+
+if (Is user authenticated?) then (yes)
+  :Check payment status;
+  if (Has user paid for content?) then (yes)
+    :Grant access to paid content;
+    :Display paid content to user;
+  else (no)
+    :Display payment required message;
+    :Present payment options;
+    :User initiates payment;
+    if (Payment successful?) then (yes)
+      :Record payment in system;
+      :Update user payment status;
+      :Grant access to paid content;
+      :Display paid content to user;
+    else (no)
+      :Display payment failed message;
+      :Deny access to paid content;
+    endif
+  endif
+else (no)
+  :Redirect user to login page;
+  :User enters credentials;
+  if (Login successful?) then (yes)
+    :Check payment status;
+    if (Has user paid for content?) then (yes)
+      :Grant access to paid content;
+      :Display paid content to user;
+    else (no)
+      :Display payment required message;
+      :Present payment options;
+      :User initiates payment;
+      if (Payment successful?) then (yes)
+        :Record payment in system;
+        :Update user payment status;
+        :Grant access to paid content;
+        :Display paid content to user;
+      else (no)
+        :Display payment failed message;
+        :Deny access to paid content;
+      endif
+    endif
+  else (no)
+    :Display login failed message;
+    :Deny access to paid content;
+  endif
+endif
+
+stop
+@enduml
+```

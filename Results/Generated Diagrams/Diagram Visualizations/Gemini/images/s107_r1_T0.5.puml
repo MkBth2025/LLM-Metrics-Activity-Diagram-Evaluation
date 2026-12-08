@@ -1,0 +1,17 @@
+@startuml
+start
+:Log into student portal;
+:Navigate to current semester schedule;
+:Select course to drop;
+:Initiate drop course action;
+if (Is current date past the drop deadline?) then (yes)
+  :Display deadline passed error;
+  :Cancel drop action;
+else (no)
+  :Remove course from student schedule;
+  :Recalculate total credit workload;
+  :Save updated schedule;
+  :Display successful drop confirmation;
+endif
+stop
+@enduml

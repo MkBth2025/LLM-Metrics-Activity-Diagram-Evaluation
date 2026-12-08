@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Admin opens performance reporting module;
+:Retrieve courses and student performance data;
+
+if (Courses available?) then (yes)
+  :For each course;
+  :Calculate performance metrics for enrolled students;
+  
+  if (Students enrolled?) then (yes)
+    :Rank students by performance;
+    :Identify top-performing student(s);
+    :Generate top-performer list for the course;
+    :Display/report results to admin;
+    :Instructors can review recognized students;
+  else (no)
+    :Mark course as having no enrolled students;
+  endif
+
+  :Repeat for next course if any;
+else (no)
+  :Display message: No courses available;
+endif
+
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+:User accesses course materials;
+:User completes coursework and assessments;
+if (All course requirements met?) then (yes)
+  :System verifies completion;
+  :System generates certificate;
+  :User receives certificate;
+  stop
+else (no)
+  :User continues incomplete work;
+  :User retries assessments or revisits materials;
+  :System re-evaluates progress;
+  if (All requirements now met?) then (yes)
+    :System generates certificate;
+    :User receives certificate;
+    stop
+  else (no)
+    :User must complete remaining items;
+    stop
+  endif
+endif
+@enduml

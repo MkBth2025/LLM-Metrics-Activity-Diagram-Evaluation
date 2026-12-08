@@ -1,0 +1,301 @@
+item_id,model,temperature,run,story_id,req_id,score,best_label
+M0001,Gemini,T 0.0,2,b99694d432553cf1,G1,0.54,access scan management system
+M0002,Gemini,T 0.0,1,de2e1831eadfc06e,G1,0.32000000000000006,display trainer performance and class averages
+M0003,Grok,T 0.5,2,3b7730b3954e88c0,G1,0.16000000000000003,display weight chart
+M0004,GPT,T 0.5,1,5380200ed0dfb64e,G1,0.0,player progresses through the game
+M0005,GPT,T 1.0,1,399dd5276756de8e,G1,0.30000000000000004,send search query to external trusted systems
+M0006,Grok,T 0.0,1,80f9e09826827d93,G1,1.0,return to main menu
+M0007,Grok,T 1.0,1,bcdbbcbfefdc7950,G2,1.0,notify offender
+M0008,Gemini,T 0.5,2,50e9e66698d410ea,G1,0.8,user receives weekly report
+M0009,GPT,T 0.5,1,c9ca9533893e9cfe,G1,0.0,collect research output data
+M0010,Gemini,T 1.0,2,8837d621862e1a59,G1,0.0,user completes an action
+M0011,GPT,T 0.5,2,cfe12273a2bcd46e,G1,0.6,select share progress
+M0012,GPT,T 0.0,2,bc7c6797dbe58d79,G1,0.48,question marked as answered
+M0013,Claude,T 0.0,1,67819bb7981510d0,G1,0.0,data manager accesses dataset registry
+M0014,Claude,T 1.0,1,74f9729b9d0d8954,G1,0.4,staff member initiates property search
+M0015,Claude,T 0.5,2,838663ed548e7596,G1,0.6,select scanned image(s) to view
+M0016,GPT,T 0.0,1,65a5341bbb10ffe5,G1,0.6,move and rearrange selected files
+M0017,Grok,T 0.5,2,8de836e52ffbdd8c,G1,0.36000000000000004,initiate identify top performers
+M0018,GPT,T 0.5,1,4827d860a442b645,G1,0.8,system retrieves current semester course list
+M0019,GPT,T 1.0,2,c1265907a4394115,G1,0.0,prepare to leave the house
+M0020,Claude,T 1.0,1,9929bb255f7ecd30,G1,0.6,selects option to create new scheduled message
+M0021,Gemini,T 0.0,2,74d4fe213225a877,G2,0.0,customer uses app
+M0022,Grok,T 0.5,1,8de836e52ffbdd8c,G1,0.36000000000000004,select identify top performers
+M0023,GPT,T 1.0,1,ed9397f8f4c5b45d,G1,1.0,detect hardware configuration
+M0024,Grok,T 0.0,2,838663ed548e7596,G1,0.6,view high-resolution scanned image
+M0025,Gemini,T 0.5,2,1dd6a13e7f6668f6,G1,0.0,api user requests data from multiple datasets
+M0026,DeepSeek,T 0.5,2,2bf6b7b07eb5facb,G1,0.8,send return reminder to each user
+M0027,Claude,T 1.0,1,58f7095574f5b8bf,G1,0.0,user views instructor's answer
+M0028,Gemini,T 0.0,2,434a9aa03a4a0199,G1,1.0,monitor redundant copies for changes
+M0029,Claude,T 0.5,2,3662196684cc72c5,G1,0.7,select supplementary file(s) to upload
+M0030,DeepSeek,T 0.0,2,9444d352ae40abe1,G1,1.0,user clicks add dataset
+M0031,Grok,T 0.0,2,8e0e5db2f8cca1af,G2,0.8,display instructor information
+M0032,Gemini,T 0.5,2,f66bcdc5eac4ebf9,G1,1.0,receive reminder
+M0033,GPT,T 0.5,1,bc7c6797dbe58d79,G1,0.0,receive student question
+M0034,Gemini,T 0.5,1,859123d6f17f0104,G1,0.54,enter annotation for segment
+M0035,Gemini,T 0.0,1,74f9729b9d0d8954,G1,0.4,enter property search criteria
+M0036,DeepSeek,T 1.0,2,3ad7ac0ef520638a,G1,0.6,enroll student in course
+M0037,Claude,T 0.0,1,8e0e5db2f8cca1af,G2,0.32000000000000006,display instructor list
+M0038,Grok,T 0.5,1,330e8489a8975286,G1,0.48,display interactive chart with trends and metrics
+M0039,Claude,T 1.0,1,cad06e24cb03f589,G1,0.0,user requests access to paid content
+M0040,Grok,T 0.0,2,399dd5276756de8e,G1,0.24000000000000005,query trusted external systems
+M0041,DeepSeek,T 1.0,2,7c1c303f97f04585,G1,0.8,check if reminder already sent for this appointment
+M0042,GPT,T 1.0,2,bcdbbcbfefdc7950,G3,1.0,suspend account
+M0043,DeepSeek,T 0.5,2,862f0fc2ce83eb2c,G1,0.0,open ui sme interface
+M0044,Gemini,T 1.0,1,3ad7ac0ef520638a,G1,0.0,log into student portal
+M0045,Gemini,T 0.0,2,aa8fe89d9c5ca040,G1,0.6533333333333332,system displays dedicated class page
+M0046,Claude,T 0.5,1,58f7095574f5b8bf,G1,0.4,system recalculates instructor's average rating
+M0047,Grok,T 0.5,2,d4caf2e9592f7990,G1,0.5439999999999999,display recommended courses
+M0048,Gemini,T 0.5,2,a0ad75531e1dd71b,G1,1.0,user initiates password update
+M0049,Grok,T 0.5,2,9444d352ae40abe1,G1,1.0,initiate add dataset as data publishing user
+M0050,Grok,T 1.0,2,5dbdbe1b124b221b,G1,1.0,notify player server is full
+M0051,Gemini,T 0.5,1,a897ead6913335b9,G1,0.9999999999999999,identify historical financial assistance data
+M0052,DeepSeek,T 0.5,2,d1296cd459f80dcc,G1,1.0,view list of upcoming courses
+M0053,Grok,T 1.0,1,6db1158e8c165af4,G1,1.0,conduct plan amendment activities
+M0054,Grok,T 0.0,2,124d8f25a0b174ec,G1,0.6,system updates displayed path
+M0055,Gemini,T 0.5,1,8b289b088fdba799,G1,0.0,select repository item
+M0056,Gemini,T 0.0,1,776d1eaf4e010b9b,G1,0.48,deliver recommendations to user
+M0057,Grok,T 0.5,1,a4e8d0aa5cf277cd,G1,0.48,display interactive history timeline
+M0058,DeepSeek,T 0.0,1,b3ce97f9a8e78ecb,G1,0.8,system sends notification
+M0059,GPT,T 1.0,1,45f3bc3f2ed55652,G1,0.7333333333333333,admin receives monthly report
+M0060,Gemini,T 1.0,2,74f9729b9d0d8954,G1,0.4,enter property search criteria
+M0061,Grok,T 0.0,1,63318dd32dc45612,G1,0.6400000000000001,display error logs list
+M0062,GPT,T 0.0,1,13aec6612839ea0e,G1,0.6,show request reactivation option
+M0063,DeepSeek,T 0.0,1,58f7095574f5b8bf,G1,0.4,select instructor's answer to rate
+M0064,Grok,T 1.0,2,74f9729b9d0d8954,G1,0.4,access property search module
+M0065,Gemini,T 1.0,1,5380200ed0dfb64e,G1,0.0,player plays the game
+M0066,Grok,T 0.0,1,3662196684cc72c5,G1,0.6,upload file to system
+M0067,GPT,T 0.0,2,6db1158e8c165af4,G1,0.0,planning staff member initiates work item
+M0068,DeepSeek,T 1.0,1,0a37aeb63e848f70,G1,0.0,
+M0069,DeepSeek,T 0.5,1,a0ad75531e1dd71b,G2,0.0,user navigates to change password
+M0070,Claude,T 0.0,1,2fc70c6e387af389,G1,1.0,create personal account
+M0071,Grok,T 1.0,1,bc7c6797dbe58d79,G1,0.0,receive student question
+M0072,Gemini,T 0.0,2,74f9729b9d0d8954,G1,0.4,enter property search criteria
+M0073,DeepSeek,T 0.5,2,8e0e5db2f8cca1af,G2,0.4,admin requests access to all courses and instructors
+M0074,Gemini,T 0.5,2,67819bb7981510d0,G1,0.0,is project active?
+M0075,Gemini,T 0.5,2,8e0e5db2f8cca1af,G2,0.48,request access to academic data
+M0076,Claude,T 1.0,1,3d9d0edddab377ab,G1,1.0,review composed collection
+M0077,Grok,T 1.0,2,48ca98131c8bdeba,G1,0.9,apply difficulty adjustments
+M0078,Grok,T 0.0,2,de2e1831eadfc06e,G1,0.72,display results for each trainer and class averages
+M0079,Grok,T 0.0,1,4827d860a442b645,G1,0.48,display course list and schedule
+M0080,GPT,T 1.0,2,330e8489a8975286,G1,0.48,"display charts, metrics, and trend indicators"
+M0081,Claude,T 0.5,1,cbeecba2300073cd,G1,0.9,student notification preferences set?
+M0082,DeepSeek,T 1.0,2,c77c2c330173ae6e,G1,0.4,admin configures maximum simultaneous cryptocurrency purchases limit
+M0083,DeepSeek,T 1.0,2,9dfbdf1d1db9edb3,G1,0.0,request enrollment for class
+M0084,Claude,T 0.5,2,ddc366282bd9eb8b,G1,0.6,user navigates to book request section
+M0085,Claude,T 1.0,1,6db1158e8c165af4,G3,0.0,planning staff member initiates plan amendment or planning study
+M0086,Gemini,T 0.5,1,d5cb2e6aab346643,G1,0.6933333333333334,display total balance on screen
+M0087,DeepSeek,T 0.0,1,b6dca494ed53c7b8,G1,1.0,notify all users who reserved the book
+M0088,Claude,T 0.0,1,8b289b088fdba799,G1,0.14400000000000002,repository manager initiates item tracking
+M0089,Grok,T 1.0,1,d4caf2e9592f7990,G1,0.48,display recommendations to user
+M0090,DeepSeek,T 0.0,2,2fc70c6e387af389,G1,0.6,create account with notification preferences
+M0091,Grok,T 0.0,1,330e8489a8975286,G1,0.6400000000000001,display growth trends to user
+M0092,DeepSeek,T 1.0,2,ed9397f8f4c5b45d,G2,0.0,launch game
+M0093,Gemini,T 0.5,2,d1296cd459f80dcc,G1,0.8,display list of upcoming courses
+M0094,Claude,T 0.5,2,cd4c69fc4b18df2e,G1,0.0,user logs into the library system
+M0095,GPT,T 1.0,1,d1296cd459f80dcc,G2,0.8,display list of upcoming courses
+M0096,DeepSeek,T 1.0,2,13aec6612839ea0e,G1,0.6,user chooses to request reactivation
+M0097,DeepSeek,T 1.0,1,50ac2714bdd678d9,G1,0.6,admin approves ad
+M0098,Gemini,T 1.0,2,28b62d16388b14f9,G1,0.5439999999999999,system displays ranked list to admin
+M0099,Grok,T 0.0,2,5380200ed0dfb64e,G1,0.0,start/resume game
+M0100,Gemini,T 0.0,2,a6d684fe41629709,G1,0.48,submit question
+M0101,GPT,T 0.0,2,c9ca9533893e9cfe,G1,0.0,identify research outputs and related data
+M0102,Grok,T 0.5,2,63318dd32dc45612,G1,0.48,display logs in dashboard
+M0103,Claude,T 0.5,2,399dd5276756de8e,G1,0.30000000000000004,search includes external trusted systems?
+M0104,Claude,T 0.5,1,c1265907a4394115,G1,0.8,alfred sends reminder notification to user (voice/visual alert)
+M0105,Grok,T 0.0,1,67819bb7981510d0,G1,0.0,identify datasets in project
+M0106,GPT,T 1.0,1,bc7c6797dbe58d79,G1,0.32000000000000006,student receives answer
+M0107,Grok,T 0.0,1,ed9397f8f4c5b45d,G2,0.6,suggest settings to player
+M0108,Gemini,T 0.5,1,67819bb7981510d0,G1,0.0,select dataset from project
+M0109,Grok,T 0.5,2,434a9aa03a4a0199,G1,1.0,monitor redundant copies for changes
+M0110,GPT,T 0.5,1,89ca8519389f324a,G1,0.6,choose to set milestones
+M0111,Grok,T 1.0,2,23bbbd6fe1a1b12c,G1,0.12,is the book eligible for extension?
+M0112,Gemini,T 0.0,2,776d1eaf4e010b9b,G1,0.48,deliver recommendations to user
+M0113,Gemini,T 0.0,1,2bf6b7b07eb5facb,G1,0.0,admin initiates notification process
+M0114,Gemini,T 1.0,2,65a5341bbb10ffe5,G2,0.0,open neurohub file browser
+M0115,GPT,T 0.5,2,6d4057a5c623abce,G2,1.0,provide final instructions and support information
+M0116,DeepSeek,T 0.0,1,6db1158e8c165af4,G2,0.48,conduct work and record ongoing progress
+M0117,Gemini,T 1.0,1,7caf3acf20c385df,G1,0.8,user receives diet plan
+M0118,GPT,T 1.0,1,d117f8e819d56c9f,G1,1.0,provide standardized metadata to researcher
+M0119,DeepSeek,T 0.5,2,8de836e52ffbdd8c,G1,0.36000000000000004,initiate identify top performers
+M0120,Claude,T 0.5,2,72bff108b9269b33,G1,1.0,developer initiates update to fabs submission
+M0121,Grok,T 1.0,1,d117f8e819d56c9f,G1,0.6,system provides dataset with metadata to researcher
+M0122,Claude,T 0.0,2,434a9aa03a4a0199,G1,1.0,asset manager initiates monitoring of redundant copies
+M0123,Claude,T 0.0,1,b99694d432553cf1,G1,0.6,select manage scans option
+M0124,DeepSeek,T 0.5,1,f95753d818922c4d,G3,0.6,delete description
+M0125,Grok,T 0.0,1,d1296cd459f80dcc,G2,0.6400000000000001,display list of courses
+M0126,DeepSeek,T 0.0,1,63318dd32dc45612,G1,0.8,admin views error logs
+M0127,Gemini,T 1.0,1,c4be639d25f9d419,G1,0.6400000000000001,choose image source
+M0128,DeepSeek,T 0.5,2,399dd5276756de8e,G1,0.7,initiate search for digital items
+M0129,GPT,T 0.5,2,bc7c6797dbe58d79,G1,0.32000000000000006,student receives answer
+M0130,Gemini,T 0.0,1,3662196684cc72c5,G1,0.7,initiate supplementary file upload
+M0131,GPT,T 1.0,1,6db1158e8c165af4,G1,0.0,planning staff member initiates work
+M0132,Gemini,T 0.0,2,a3619d4db6530a90,G1,1.0,user accesses alfred device
+M0133,Claude,T 0.0,2,330e8489a8975286,G1,0.6,continue viewing single trend
+M0134,GPT,T 0.5,1,fffb100a438da48e,G1,0.6,select share progress
+M0135,Claude,T 0.5,2,3f04b25d96eb2bff,G1,0.48,system displays grades for selected course/semester
+M0136,Gemini,T 1.0,1,c4be639d25f9d419,G2,1.0,select and upload existing image
+M0137,Grok,T 0.0,1,5380200ed0dfb64e,G1,0.0,start game session
+M0138,Grok,T 0.5,1,5229d3c6866c5cd8,G1,0.8666666666666666,generate prioritized list of workflows to test
+M0139,GPT,T 0.5,1,b3ce97f9a8e78ecb,G1,0.8,send notification to user
+M0140,Gemini,T 0.0,1,3662196684cc72c5,G2,0.0,select work record
+M0141,GPT,T 1.0,2,5dbdbe1b124b221b,G1,1.0,notify player that server is full
+M0142,GPT,T 0.5,2,c1265907a4394115,G1,0.48,generate reminder notification
+M0143,Claude,T 0.5,1,859123d6f17f0104,G1,0.6,more segments to annotate?
+M0144,Gemini,T 0.5,1,8e0e5db2f8cca1af,G2,0.48,request access to academic data
+M0145,DeepSeek,T 1.0,2,669e83bdab307587,G1,0.4,view student details?
+M0146,GPT,T 0.0,1,aa8fe89d9c5ca040,G1,0.6533333333333332,navigate to dedicated class page
+M0147,DeepSeek,T 0.5,2,c1265907a4394115,G1,0.48,send reminder to user (notification/voice listing items)
+M0148,GPT,T 0.5,1,2d4aae4ff9785e70,G1,1.0,select purchase cryptocurrency
+M0149,DeepSeek,T 0.0,2,de2e1831eadfc06e,G1,0.64,display trainer performance results
+M0150,Claude,T 1.0,2,5229d3c6866c5cd8,G1,0.26666666666666666,begin user testing on prioritized workflows
+M0151,Gemini,T 0.5,2,8de836e52ffbdd8c,G1,0.32400000000000007,admin initiates top performer identification
+M0152,GPT,T 1.0,1,74f9729b9d0d8954,G1,0.4,staff member opens property search
+M0153,Gemini,T 0.0,1,6db1158e8c165af4,G3,0.0,select activity type
+M0154,Gemini,T 1.0,1,838663ed548e7596,G1,0.6,view scanned images
+M0155,GPT,T 1.0,2,124d8f25a0b174ec,G1,0.0,player sets or has an objective
+M0156,Claude,T 1.0,2,65a5341bbb10ffe5,G1,0.6,initiate file move operation
+M0157,Claude,T 1.0,2,89ca8519389f324a,G1,0.6,user selects set milestone
+M0158,Gemini,T 0.5,1,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0159,Claude,T 0.5,2,fc261ef93e4aef08,G1,0.0,library staff member identifies researcher
+M0160,Grok,T 1.0,2,0ff6925c32f05d95,G2,1.0,select a task or event to modify
+M0161,Grok,T 1.0,1,a64ebf624b27c90e,G2,1.0,record checksum value and method
+M0162,Grok,T 0.0,1,c4be639d25f9d419,G2,1.0,select and upload image from gallery
+M0163,DeepSeek,T 1.0,1,7dc133b6e713e9e4,G1,1.0,select bond to manage
+M0164,GPT,T 1.0,1,5380200ed0dfb64e,G1,0.0,player progresses through the game
+M0165,Claude,T 1.0,2,1dd6a13e7f6668f6,G2,1.0,transform combined data
+M0166,DeepSeek,T 0.5,2,45f3bc3f2ed55652,G1,0.48,send report to admin
+M0167,GPT,T 0.0,2,330e8489a8975286,G1,0.48,system displays charts and trend indicators
+M0168,Grok,T 0.5,2,a0ad75531e1dd71b,G2,0.0,navigate to account settings
+M0169,Grok,T 0.0,1,de2e1831eadfc06e,G1,0.7,select view performance results
+M0170,Claude,T 1.0,2,f95753d818922c4d,G1,0.8,enter new archival description details
+M0171,Claude,T 0.0,2,d4caf2e9592f7990,G1,0.5439999999999999,user has completed some recommended courses?
+M0172,GPT,T 1.0,1,6db1158e8c165af4,G3,0.6,maintain tracked amendment/study information
+M0173,Grok,T 1.0,1,d1296cd459f80dcc,G1,0.6400000000000001,system displays course list
+M0174,GPT,T 0.0,1,bcdbbcbfefdc7950,G1,1.0,detect potential cheating
+M0175,GPT,T 1.0,2,aa8fe89d9c5ca040,G1,0.6533333333333332,open class details page
+M0176,Gemini,T 0.0,2,50e9e66698d410ea,G1,0.6,user receives report
+M0177,DeepSeek,T 0.0,1,77d8fec327bef290,G1,1.0,it provider initiates export all data request
+M0178,DeepSeek,T 0.0,1,de2e1831eadfc06e,G1,0.5599999999999999,display results and averages
+M0179,Grok,T 0.5,1,859123d6f17f0104,G1,0.6,"annotate segment (description, notes, metadata)"
+M0180,GPT,T 0.0,1,dd5d9c374528673e,G1,0.0,open alfred
+M0181,Gemini,T 1.0,2,859123d6f17f0104,G1,0.8,annotate video segment
+M0182,GPT,T 0.0,2,8c019673ac153b5e,G1,0.9,limit invitations to a maximum of 15 estimators
+M0183,Claude,T 0.5,2,396d3f233e14a996,G1,1.0,system applies fine to borrower account
+M0184,Claude,T 0.0,1,4827d860a442b645,G1,0.8,display list of current semester courses
+M0185,GPT,T 0.0,1,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0186,Grok,T 0.0,1,3b7730b3954e88c0,G1,0.16000000000000003,display interactive weight chart
+M0187,Grok,T 0.5,2,c4be639d25f9d419,G1,0.6400000000000001,select image file
+M0188,Grok,T 1.0,1,c9ca9533893e9cfe,G1,0.0,collect research outputs and publications
+M0189,DeepSeek,T 0.5,2,0932835542dbd0c9,G1,1.0,"generate meaningful error message (identifying schema mismatches, configuration conflicts, etc.)"
+M0190,DeepSeek,T 0.0,1,8a16d7984404d4f1,G1,0.0,admin accesses waiting list management
+M0191,DeepSeek,T 0.5,2,6db1158e8c165af4,G3,0.0,create new plan amendment or planning study
+M0192,Gemini,T 0.5,2,776d1eaf4e010b9b,G1,0.8,deliver standard content recommendations
+M0193,GPT,T 0.5,2,dd5d9c374528673e,G1,0.0,open alfred
+M0194,Claude,T 1.0,2,74f9729b9d0d8954,G1,0.4,staff member initiates property search
+M0195,Claude,T 0.5,2,6db1158e8c165af4,G3,0.0,planning staff member initiates plan amendment or planning study
+M0196,DeepSeek,T 1.0,2,3662196684cc72c5,G2,0.0,select work
+M0197,DeepSeek,T 0.5,1,f046fa6eb53237d4,G2,0.0,
+M0198,Gemini,T 0.0,2,c1bb0063447c7e32,G1,1.0,block user account
+M0199,Gemini,T 1.0,1,9417411c22a8868c,G1,1.0,can data be reproduced efficiently?
+M0200,GPT,T 0.0,1,2fc70c6e387af389,G1,1.0,create personal account
+M0201,Claude,T 0.0,2,8bc83e9fc07b2b47,G1,0.48,system renders visualization with default year data
+M0202,DeepSeek,T 1.0,2,50ac2714bdd678d9,G1,0.0,user submits help-wanted ad
+M0203,GPT,T 1.0,1,cf3571e7d9bd7ba8,G1,0.0,site administrator identifies need to improve content management
+M0204,Gemini,T 0.0,2,e84fdf969da2b8e7,G1,1.0,view course progress
+M0205,Claude,T 0.5,2,cfe12273a2bcd46e,G1,0.6,is there progress to share?
+M0206,GPT,T 0.5,2,a0ad75531e1dd71b,G2,0.0,user initiates password update
+M0207,Gemini,T 0.0,1,95d0c6fcf5d0f95a,G1,0.0,access student assignment records
+M0208,Claude,T 0.0,1,cad06e24cb03f589,G1,0.0,user requests access to paid content
+M0209,DeepSeek,T 1.0,1,b99694d432553cf1,G1,0.6,archivist begins managing scans
+M0210,Grok,T 1.0,1,8e0e5db2f8cca1af,G2,0.32000000000000006,display instructors list
+M0211,DeepSeek,T 1.0,1,cfe12273a2bcd46e,G1,0.6,choose share progress option
+M0212,Claude,T 1.0,1,b99694d432553cf1,G1,0.612,navigates to archival scans management
+M0213,GPT,T 1.0,2,6db1158e8c165af4,G1,0.0,planning staff member identifies need for work
+M0214,DeepSeek,T 1.0,2,859123d6f17f0104,G1,0.6,annotate another segment?
+M0215,Grok,T 0.5,1,8e0e5db2f8cca1af,G2,0.32000000000000006,display instructor list
+M0216,DeepSeek,T 0.0,1,124d8f25a0b174ec,G1,0.6,update displayed path
+M0217,Claude,T 1.0,1,24af6dac62c82d67,G1,0.6,user receives notification
+M0218,Claude,T 1.0,1,67819bb7981510d0,G1,0.0,data manager accesses dataset registry
+M0219,DeepSeek,T 1.0,1,45f3bc3f2ed55652,G1,0.48,send report to admin via email
+M0220,GPT,T 0.0,2,50ac2714bdd678d9,G1,0.6,approve ad
+M0221,DeepSeek,T 1.0,2,6db1158e8c165af4,G3,0.4,planning staff member selects plan action to conduct/track
+M0222,DeepSeek,T 0.5,1,9417411c22a8868c,G1,1.0,can data be reproduced efficiently?
+M0223,Gemini,T 0.0,1,9929bb255f7ecd30,G1,0.6,submit scheduled message
+M0224,Claude,T 1.0,2,8b1d3f0c8986e6b0,G1,0.0,repository manager selects a component
+M0225,GPT,T 0.5,2,aa8fe89d9c5ca040,G1,0.6799999999999998,navigate to dedicated class details page
+M0226,GPT,T 0.0,1,c77c2c330173ae6e,G1,0.4,view current cryptocurrency purchase limit policy
+M0227,Gemini,T 0.0,1,63318dd32dc45612,G1,0.6400000000000001,system displays error logs
+M0228,Claude,T 1.0,1,fffb100a438da48e,G1,0.6,user clicks share progress button
+M0229,Claude,T 0.5,1,c77c2c330173ae6e,G1,0.4,select cryptocurrency purchase limit configuration
+M0230,Gemini,T 0.5,1,6db1158e8c165af4,G1,0.32000000000000006,conduct planning work
+M0231,GPT,T 0.5,2,5dcbd6ed492f09a5,G1,0.9,generate bmi change notification
+M0232,Gemini,T 1.0,2,65a5341bbb10ffe5,G1,0.6,move files to target destination
+M0233,DeepSeek,T 1.0,2,ba5c997aa044b9ff,G1,0.8,store asset record with currency and amount
+M0234,DeepSeek,T 1.0,2,7caf3acf20c385df,G1,0.6400000000000001,display diet plan to user
+M0235,Grok,T 0.5,2,50e9e66698d410ea,G1,0.48,deliver report to user
+M0236,GPT,T 0.0,2,f776f0a2d8f79e3b,G1,1.0,camp administrator opens camp groups view
+M0237,Claude,T 1.0,2,9444d352ae40abe1,G1,0.8,user initiates dataset creation
+M0238,DeepSeek,T 0.0,2,0a37aeb63e848f70,G1,0.0,start monitoring
+M0239,DeepSeek,T 0.0,2,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0240,Claude,T 1.0,2,58f7095574f5b8bf,G1,0.0,user views instructor's answer
+M0241,Claude,T 0.0,1,6db1158e8c165af4,G4,0.48,generate tracking report or summary
+M0242,DeepSeek,T 0.5,1,bec19122683620cf,G1,0.0,level completed
+M0243,Gemini,T 0.5,2,386caa98503e73c5,G2,0.0,gather fabs data
+M0244,Grok,T 1.0,1,50ac2714bdd678d9,G1,0.6,approve the ad
+M0245,Claude,T 0.5,1,d1296cd459f80dcc,G2,0.8,display list of upcoming courses
+M0246,Grok,T 0.0,1,6db1158e8c165af4,G4,0.0,access planning module
+M0247,GPT,T 0.0,2,23bbbd6fe1a1b12c,G1,0.6599999999999999,request return deadline extension
+M0248,Gemini,T 1.0,2,95d0c6fcf5d0f95a,G1,0.6,review identified students
+M0249,DeepSeek,T 1.0,1,3f04b25d96eb2bff,G1,0.48,display grades
+M0250,Grok,T 0.0,1,74f9729b9d0d8954,G1,0.4,navigate to property search
+M0251,Claude,T 0.5,1,f265175971fbabce,G1,0.6,new limit exceeds maximum allowed threshold?
+M0252,GPT,T 0.5,1,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0253,DeepSeek,T 0.5,1,1dd6a13e7f6668f6,G1,0.0,user sends api request for combined data
+M0254,Gemini,T 1.0,2,c77c2c330173ae6e,G1,0.4,cryptocurrency count <= admin limit?
+M0255,DeepSeek,T 1.0,2,3b7730b3954e88c0,G1,0.2,user selects view weight history
+M0256,GPT,T 1.0,1,50e9e66698d410ea,G1,0.6400000000000001,send weekly report to user
+M0257,Gemini,T 0.0,2,124d8f25a0b174ec,G1,0.6,system updates path display
+M0258,GPT,T 1.0,1,838663ed548e7596,G1,0.6,request to view scanned images
+M0259,Gemini,T 0.0,2,0089e316fc4fdf48,G1,0.0,navigate to course
+M0260,Claude,T 0.5,1,3662196684cc72c5,G2,0.0,library staff member initiates upload process
+M0261,Grok,T 0.0,2,65a5341bbb10ffe5,G2,0.0,open neurohub file browser
+M0262,GPT,T 0.5,2,74f9729b9d0d8954,G1,0.4,enter property search criteria
+M0263,DeepSeek,T 0.0,2,8e0e5db2f8cca1af,G2,0.48,display information
+M0264,DeepSeek,T 0.5,1,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0265,Claude,T 0.0,1,8bc83e9fc07b2b47,G1,0.48,system renders visualization with default year data
+M0266,Claude,T 0.5,2,7174326fcd851b56,G1,1.0,update dataset instances to use app-defined dataset type
+M0267,DeepSeek,T 0.5,2,859123d6f17f0104,G1,0.6,add annotated segment
+M0268,DeepSeek,T 1.0,2,1dd6a13e7f6668f6,G1,0.0,api receives request to combine data from multiple datasets
+M0269,Grok,T 1.0,2,45f3bc3f2ed55652,G1,0.48,system delivers report to admin
+M0270,GPT,T 0.5,1,8c019673ac153b5e,G1,0.6,enter/select estimators to invite
+M0271,Gemini,T 0.5,2,330e8489a8975286,G1,0.6400000000000001,display growth trend visualizations
+M0272,Gemini,T 1.0,2,1d2567cb31b4534f,G1,0.8666666666666666,initiate managed backup protocol
+M0273,Claude,T 1.0,2,e84fdf969da2b8e7,G1,1.0,user exits progress view
+M0274,GPT,T 1.0,2,3662196684cc72c5,G1,0.7,selects upload supplementary files
+M0275,GPT,T 1.0,1,24af6dac62c82d67,G1,0.48,system sends notification to user
+M0276,Claude,T 0.0,1,9dfbdf1d1db9edb3,G1,0.0,admin configures class capacity limit
+M0277,Grok,T 1.0,2,0089e316fc4fdf48,G1,0.0,log in as teacher
+M0278,Grok,T 0.0,1,5dbdbe1b124b221b,G1,1.0,notify player server is full
+M0279,GPT,T 1.0,1,c1265907a4394115,G1,0.48,notify older person with reminder
+M0280,Claude,T 0.5,1,0a37aeb63e848f70,G1,1.0,user wears heart rate monitor
+M0281,Grok,T 1.0,2,396d3f233e14a996,G1,1.0,apply fine to user's account
+M0282,Gemini,T 0.0,2,2dfb90846b2e9caa,G1,0.36000000000000004,researcher initiates data publication
+M0283,Grok,T 0.5,1,74d4fe213225a877,G2,0.0,launch the app
+M0284,Claude,T 0.0,1,74f9729b9d0d8954,G1,0.4,staff member initiates property search
+M0285,DeepSeek,T 0.5,2,72bff108b9269b33,G1,1.0,receive update request for fabs submission
+M0286,Claude,T 1.0,1,65a5341bbb10ffe5,G1,0.48,prompt user to select files
+M0287,DeepSeek,T 0.0,1,503ae7b411619542,G1,1.0,submit application
+M0288,GPT,T 0.5,1,6db1158e8c165af4,G3,0.32000000000000006,save and track planning work record
+M0289,DeepSeek,T 0.5,2,d4caf2e9592f7990,G1,0.5439999999999999,display recommended courses to user
+M0290,Grok,T 0.0,1,669e83bdab307587,G1,0.32000000000000006,display student list with details
+M0291,Grok,T 0.5,1,1d2567cb31b4534f,G1,0.13333333333333333,initialize backup process
+M0292,Claude,T 1.0,1,8de836e52ffbdd8c,G1,0.36000000000000004,top performers identified?
+M0293,Gemini,T 1.0,1,776d1eaf4e010b9b,G1,0.48,display recommendations to user
+M0294,GPT,T 0.5,2,d3294837003ddeab,G1,0.0,open application
+M0295,Claude,T 0.0,2,74f9729b9d0d8954,G1,0.4,staff member initiates property search
+M0296,DeepSeek,T 0.0,2,80f9e09826827d93,G1,1.0,return player to main menu
+M0297,Claude,T 1.0,2,8de836e52ffbdd8c,G1,0.32400000000000007,admin initiates top performer identification
+M0298,DeepSeek,T 0.0,1,bc7c6797dbe58d79,G1,0.32000000000000006,provide answer to student
+M0299,Grok,T 0.0,1,cad06e24cb03f589,G1,0.6,restrict access
+M0300,Grok,T 0.5,1,bc7c6797dbe58d79,G1,0.48,question is clear and i can answer?

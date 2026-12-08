@@ -1,0 +1,12 @@
+@startuml
+start
+:Student initiates enrollment;
+if (Is class at capacity?) then (yes)
+  :Deny enrollment with "Class full" message;
+  stop
+else (no)
+  :Enroll student in class;
+  :Send enrollment confirmation;
+  stop
+endif
+@enduml

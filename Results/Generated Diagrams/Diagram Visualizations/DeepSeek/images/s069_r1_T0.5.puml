@@ -1,0 +1,26 @@
+@startuml
+start
+:User requests to view leaderboard;
+if (User authenticated?) then (no)
+  :Authenticate user;
+  if (Authentication successful?) then (yes)
+    :Proceed;
+  else (no)
+    stop
+  endif
+endif
+:Fetch user's progress data;
+:Fetch other participants' progress data;
+:Calculate rankings;
+:Display leaderboard view;
+if (User wants to apply filters?) then (yes)
+  :Select filter criteria
+  (e.g., time period, category);
+  :Reload leaderboard with filters;
+else (no)
+  :Continue;
+endif
+:User reviews leaderboard
+and compares performance;
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Navigate to Health Progress Dashboard;
+:Select "Share Progress" option;
+if (Is progress data available?) then (yes)
+  :Select sharing platform (e.g., Social Media, Email, Community);
+  :System generates shareable preview;
+  if (Approve preview?) then (yes)
+    :Confirm sharing;
+    :System publishes progress to selected platform;
+    :Display success message;
+  else (no)
+    :Cancel sharing;
+  endif
+else (no)
+  :Display "No progress data to share" message;
+endif
+stop
+@enduml

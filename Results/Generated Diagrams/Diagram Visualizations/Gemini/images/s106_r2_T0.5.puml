@@ -1,0 +1,14 @@
+@startuml
+start
+:Search for a book online;
+:Select desired book;
+:Request reservation;
+if (Is book available?) then (yes)
+  :Process reservation;
+  :Update book status to reserved;
+  :Display reservation confirmation;
+else (no)
+  :Display book unavailable message;
+endif
+stop
+@enduml

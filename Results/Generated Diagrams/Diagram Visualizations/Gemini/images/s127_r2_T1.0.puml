@@ -1,0 +1,17 @@
+@startuml
+start
+:Student initiates enrollment request;
+:System calculates total requested credits;
+:System retrieves student GPA;
+if (Is student GPA considered low?) then (yes)
+  if (Are requested credits equal to or greater than maximum?) then (yes)
+    :Reject enrollment request;
+    :Notify student of credit restriction due to low GPA;
+  else (no)
+    :Approve enrollment request;
+  endif
+else (no)
+  :Approve enrollment request;
+endif
+stop
+@enduml

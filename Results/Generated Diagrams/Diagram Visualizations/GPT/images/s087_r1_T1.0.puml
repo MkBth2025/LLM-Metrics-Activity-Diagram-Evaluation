@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Open application;
+:Navigate to cryptocurrency trends section;
+:Request growth trend data;
+:System retrieves historical and current cryptocurrency data;
+:System analyzes price changes and growth patterns;
+:Display growth trends to user;
+
+if (User wants to inspect a specific cryptocurrency?) then (yes)
+  :Select cryptocurrency;
+  :System filters and updates trend visualization;
+  :Display detailed growth trend;
+else (no)
+  :View overall market growth trends;
+endif
+
+if (User wants to compare multiple cryptocurrencies?) then (yes)
+  :Select cryptocurrencies to compare;
+  :System generates comparative growth trends;
+  :Display comparison chart;
+else (no)
+endif
+
+:Review displayed trends;
+stop
+
+@enduml

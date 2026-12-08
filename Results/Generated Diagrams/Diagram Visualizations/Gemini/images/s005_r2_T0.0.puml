@@ -1,0 +1,20 @@
+@startuml
+start
+:Select specific file;
+if (File loaded successfully?) then (yes)
+  :Read file contents;
+  :Formulate question;
+  :Submit question;
+  if (Question relates to file?) then (yes)
+    :Analyze file contents;
+    :Generate answer;
+    :Display answer;
+    :Gain better understanding of contents;
+  else (no)
+    :Display error: Question out of scope;
+  endif
+else (no)
+  :Display error: Cannot read file;
+endif
+stop
+@enduml

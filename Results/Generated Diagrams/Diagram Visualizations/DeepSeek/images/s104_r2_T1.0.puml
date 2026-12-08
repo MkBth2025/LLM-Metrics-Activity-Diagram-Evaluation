@@ -1,0 +1,16 @@
+@startuml
+start
+:Planning staff member selects\nplan action to conduct/track;
+if (Action type?) then (Plan Amendment)
+  :Conduct Plan Amendment;
+  :Record amendment details\nand location-based information;
+else (Planning Study)
+  :Conduct Planning Study;
+  :Record study details\nand location-based information;
+endif
+while (Is work ongoing?) is (Yes)
+  :Update progress and\nlog location-based updates;
+endwhile (No)
+:Record final outcomes;
+stop
+@enduml

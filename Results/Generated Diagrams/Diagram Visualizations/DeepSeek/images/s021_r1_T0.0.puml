@@ -1,0 +1,42 @@
+@startuml
+start
+:Admin logs in;
+if (Login successful?) then (yes)
+else (no)
+  :Display error;
+  stop
+endif
+
+while (Continue managing?) is (yes)
+  :Choose management option;
+  if (Option?) then (Courses)
+    :Retrieve all courses;
+    :Display course list;
+    if (Action?) then (Add)
+      :Add new course;
+    elseif (Edit)
+      :Edit selected course;
+    elseif (Delete)
+      :Delete selected course;
+      :Confirm deletion;
+    else (Return)
+      :Return to option menu;
+    endif
+  else (Instructors)
+    :Retrieve all instructors;
+    :Display instructor list;
+    if (Action?) then (Add)
+      :Add new instructor;
+    elseif (Edit)
+      :Edit selected instructor;
+    elseif (Delete)
+      :Delete selected instructor;
+      :Confirm deletion;
+    else (Return)
+      :Return to option menu;
+    endif
+  endif
+endwhile (no)
+
+stop
+@enduml

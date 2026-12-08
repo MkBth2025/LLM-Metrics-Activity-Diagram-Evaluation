@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin reviews returned book;
+if (Is the book returned after the due date?) then (yes)
+  :Retrieve user contact information;
+  :Generate late return violation notice;
+  :Send notification to user;
+else (no)
+  :Process standard book return;
+endif
+stop
+@enduml

@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Retrieve FABS dataset;
+:Retrieve FPDS dataset;
+
+:Transform and merge source data;
+:Generate D Files;
+
+:Execute validation rules;
+
+if (Validation passed?) then (yes)
+  :Confirm data accuracy;
+  :Confirm data consistency;
+  :Document agency process;
+else (no)
+  :Log validation failures;
+  :Analyze root causes;
+  :Correct source data or rules;
+  :Regenerate D Files;
+endif
+
+stop
+@enduml
+```

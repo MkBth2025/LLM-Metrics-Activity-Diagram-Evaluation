@@ -1,0 +1,13 @@
+@startuml
+start
+:User selects to view weight progress;
+:System retrieves historical weight data;
+if (Is weight data available?) then (yes)
+  :System generates chart of weight changes over time;
+  :User views weight progress;
+else (no)
+  :System displays "No data available" message;
+  :System prompts User to log current weight;
+endif
+stop
+@enduml

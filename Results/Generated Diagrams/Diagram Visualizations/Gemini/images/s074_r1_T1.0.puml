@@ -1,0 +1,22 @@
+@startuml
+start
+:Initiate data export request;
+:Check user permissions;
+if (Is user authorized?) then (yes)
+  :Extract all system data;
+  if (Extraction successful?) then (yes)
+    :Format data for portability (e.g., JSON, CSV);
+    :Generate export archive;
+    :Provide secure download link;
+    :Download data archive;
+    :Transfer data to new systems;
+  else (no)
+    :Log extraction error;
+    :Display error message to user;
+  endif
+else (no)
+  :Deny export request;
+  :Display permission denied;
+endif
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Access User Profile;
+:Navigate to Book Request section;
+:Fill out book request form;
+:Submit request;
+if (Is form valid?) then (yes)
+  if (Is book already available?) then (yes)
+    :Show book already exists message;
+  else (no)
+    :Process book request;
+    :Show success message;
+  endif
+else (no)
+  :Show validation error;
+endif
+stop
+@enduml

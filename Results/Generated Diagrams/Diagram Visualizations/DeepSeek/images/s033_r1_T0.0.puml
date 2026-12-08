@@ -1,0 +1,15 @@
+@startuml
+start
+:User submits data update request;
+:Service receives update request;
+:Service fetches current data from repository;
+:Service sends data to third-party validation service;
+if (Data is valid?) then (yes)
+  :Apply update to repository;
+  :Send success response;
+  stop
+else (no)
+  :Send validation error response;
+  stop
+endif
+@enduml

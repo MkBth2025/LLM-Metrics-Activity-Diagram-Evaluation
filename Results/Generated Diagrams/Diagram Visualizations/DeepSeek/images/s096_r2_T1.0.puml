@@ -1,0 +1,17 @@
+@startuml
+start
+:Identify researchers who need repository information;
+:Contact researcher to provide information about Cornell's repository system;
+:Explain how the repository enables archiving and sharing
+in compliance with funder requirements;
+if (Researcher interested in using the repository?) then (yes)
+  :Guide researcher through archiving process;
+  :Provide support for metadata and submission;
+  :Researcher archives and shares research;
+  stop
+else (no)
+  :Record that researcher declined repository use;
+  :Schedule a follow-up if appropriate;
+  stop
+endif
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to cryptocurrency dashboard;
+:Select specific cryptocurrency;
+:Request to view growth trends;
+:Fetch historical market data;
+if (Is market data available?) then (yes)
+  :Calculate growth metrics;
+  :Generate trend visualization;
+  :Display growth trends;
+  :Analyze growth trends;
+  if (Does trend indicate favorable investment?) then (yes)
+    :Make informed investment decision;
+  else (no)
+    :Continue monitoring market;
+  endif
+else (no)
+  :Display data unavailable error;
+endif
+stop
+@enduml

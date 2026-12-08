@@ -1,0 +1,10 @@
+@startuml
+start
+:Retrieve upcoming appointments;
+if (Appointment within reminder window?) then (yes)
+  :Send reminder to older person;
+  stop
+else (no)
+  stop
+endif
+@enduml

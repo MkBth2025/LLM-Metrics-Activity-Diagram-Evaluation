@@ -1,0 +1,18 @@
+@startuml
+start
+:Initialize attempts = 0;
+:Show PIN entry screen;
+while (attempts < 3?) is (true)
+  :User enters PIN;
+  :Increment attempts;
+  :Validate PIN;
+  if (PIN correct?) then (yes)
+    :Display total balance;
+    stop
+  else (no)
+    :Show error message;
+  endif
+endwhile (false)
+:Lock account / Show lockout message;
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+start
+:Player triggers save;
+if (Is saving allowed?) then (yes)
+  :Save game progress;
+  :Show "Game saved" notification;
+else (no)
+  :Show "Cannot save at this moment" notification;
+endif
+stop
+@enduml

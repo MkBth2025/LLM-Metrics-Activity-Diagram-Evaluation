@@ -1,0 +1,13 @@
+@startuml
+start
+:Log into application;
+:Navigate to User Profile;
+:System requests account balance;
+if (Balance retrieved successfully?) then (yes)
+  :System displays account balance;
+  :User views account balance;
+else (no)
+  :System displays error message;
+endif
+stop
+@enduml

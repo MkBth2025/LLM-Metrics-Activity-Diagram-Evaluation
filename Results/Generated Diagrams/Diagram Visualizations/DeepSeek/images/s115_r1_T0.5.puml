@@ -1,0 +1,12 @@
+@startuml
+start
+:Student enters topic of interest;
+:System searches Cornell researchers and their work;
+:Display results to student;
+if (Researchers found and matching interests?) then (yes)
+  :Decide to pursue studies or research at Cornell;
+else (no)
+  :Decide not to pursue;
+endif
+stop
+@enduml

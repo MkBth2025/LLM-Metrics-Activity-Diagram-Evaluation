@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access returned books database;
+:Retrieve list of recent returns;
+if (Any late returns?) then (yes)
+  :Filter late return records;
+  while (More late returns to process?) is (yes)
+    :Get user details for violation;
+    :Prepare notification message\n(with violation details);
+    :Send notification to user;
+  endwhile
+else (no)
+  :Log "No late returns found";
+endif
+:Update admin activity log;
+stop
+@enduml
+```

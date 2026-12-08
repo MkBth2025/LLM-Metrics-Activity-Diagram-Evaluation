@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Week ends;
+:Collect user's workout data for the week;
+
+if (Any workouts recorded this week?) then (yes)
+  :Calculate weekly performance metrics;
+  :Generate weekly workout report;
+  :Send report to user;
+  :User receives weekly report;
+  :User reviews performance;
+else (no)
+  :Generate empty weekly report or no-activity summary;
+  :Send report to user;
+  :User receives weekly report;
+  :User reviews lack of activity;
+endif
+
+stop
+@enduml

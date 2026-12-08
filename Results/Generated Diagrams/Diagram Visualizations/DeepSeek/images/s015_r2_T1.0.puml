@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify potential workflow candidates;
+:Compile initial list;
+while (More candidates to evaluate?) is (yes)
+  :Select next candidate;
+  :Assess candidate impact,
+  frequency, and user value;
+  :Calculate priority score;
+endwhile (no)
+:Sort candidates by priority score (highest first);
+:Produce prioritized workflow list;
+stop
+@enduml

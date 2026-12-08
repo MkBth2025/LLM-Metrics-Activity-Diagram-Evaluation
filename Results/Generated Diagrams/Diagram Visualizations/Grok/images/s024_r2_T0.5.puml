@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Access late returns management;
+:Retrieve list of late returns;
+if (Late returns found?) then (yes)
+  :Select a late return record;
+  :Review return details (days overdue);
+  if (Fine applicable per policy?) then (yes)
+    :Calculate fine amount;
+    :Apply fine to user's account;
+    :Update loan record with fine;
+    :Notify user of fine;
+  else (no)
+    :Record as waived or no fine;
+  endif
+  :Log transaction;
+else (no)
+  :Show "No late returns to process";
+endif
+stop
+@enduml
+```

@@ -1,0 +1,8 @@
+@startuml
+start
+:Play level;
+:Complete level;
+:System displays leaderboard
+with player's progress;
+stop
+@enduml

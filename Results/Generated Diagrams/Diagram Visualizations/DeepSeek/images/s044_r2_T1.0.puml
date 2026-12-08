@@ -1,0 +1,12 @@
+@startuml
+start
+:User achieves milestone;
+:System logs milestone;
+if (Badge criteria met?) then (yes)
+    :System awards badge;
+    :Notify user;
+else (no)
+    :Nothing awarded;
+endif
+stop
+@enduml

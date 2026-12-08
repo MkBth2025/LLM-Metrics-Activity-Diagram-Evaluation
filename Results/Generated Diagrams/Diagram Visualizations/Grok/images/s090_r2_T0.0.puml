@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Staff Member initiates property search;
+:Enter search criteria\n(address, parcel ID, owner name, etc.);
+:Submit search request;
+:Query database for matches;
+
+if (Properties found?) then (yes)
+  :Display list of matching properties;
+  :Select a property from results;
+  :Display detailed property view;
+  :Access current ownership info;
+  :Access historical ownership info;
+  :Access permits (current & historical);
+  :Access applications (current & historical);
+else (no)
+  :Display "No results found" message;
+  :Option to refine search criteria;
+endif
+
+stop
+@enduml
+```

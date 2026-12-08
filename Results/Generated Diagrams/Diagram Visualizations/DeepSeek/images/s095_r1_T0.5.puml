@@ -1,0 +1,26 @@
+@startuml
+start
+:User initiates asset storage;
+label select_currency
+:Select desired currency;
+if (Currency supported?) then (yes)
+  :Enter asset amount;
+  if (Amount valid?) then (yes)
+    :Store asset in currency;
+    :Update multi-currency balance;
+    stop
+  else (no)
+    :Show invalid amount error;
+    stop
+  endif
+else (no)
+  :Prompt: Add new currency?;
+  if (User wants to add?) then (yes)
+    :Add new currency to supported list;
+    -> select_currency;
+  else (no)
+    :Cancel storage;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Start game session;
+:Track player performance metrics;
+:Evaluate player skill level;
+
+if (Player skill above target?) then (yes)
+  :Increase difficulty;
+  :Adjust enemy strength, speed,\nand challenge complexity;
+else (no)
+  if (Player skill below target?) then (yes)
+    :Decrease difficulty;
+    :Reduce enemy strength, speed,\nand challenge complexity;
+  else (no)
+    :Maintain current difficulty;
+  endif
+endif
+
+:Apply updated difficulty settings;
+:Continue gameplay loop;
+stop
+
+@enduml

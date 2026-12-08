@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to Course Management;
+:Admin selects a course;
+:System retrieves enrolled students for the course;
+:System fetches performance data (grades, scores, assignments);
+
+if (Performance data available?) then (yes)
+  :System calculates performance metrics for each student;
+  :System ranks students based on performance metrics;
+  if (Top performers identified?) then (yes)
+    :System displays list of top-performing students;
+    :Admin reviews top-performing students;
+    if (Admin wants to notify instructors?) then (yes)
+      :System sends notification to course instructor;
+      :Instructor receives achievement recognition report;
+      if (Instructor wants to recognize students?) then (yes)
+        :Instructor acknowledges top-performing students;
+        :System records recognition action;
+      else (no)
+        :Instructor skips recognition;
+      endif
+    else (no)
+      :Admin saves report for future reference;
+    endif
+    if (Admin wants to check another course?) then (yes)
+      :Admin selects another course;
+      :System retrieves enrolled students for the course;
+      :System fetches performance data (grades, scores, assignments);
+      :System calculates performance metrics for each student;
+      :System ranks students based on performance metrics;
+      :System displays list of top-performing students;
+    else (no)
+      :Admin exits course management;
+    endif
+  else (no)
+    :System displays message - No top performers identified;
+    :Admin reviews grading criteria;
+  endif
+else (no)
+  :System displays error - No performance data available;
+  :Admin verifies data entry and grading completion;
+endif
+
+stop
+@enduml
+```

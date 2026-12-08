@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin accesses performance dashboard;
+:Admin selects option to view teacher rankings;
+:System retrieves teachers and student ratings;
+if (Are student ratings available?) then (yes)
+  :System calculates overall ratings for each teacher;
+  :System sorts teachers by ratings;
+  :System displays ranked list to Admin;
+  :Admin evaluates teacher performance based on list;
+else (no)
+  :System shows "No data available" message;
+endif
+stop
+@enduml

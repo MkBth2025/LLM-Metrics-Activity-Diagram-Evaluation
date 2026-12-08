@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Library staff initiates search query;
+
+:System receives search request;
+
+:Search local collection;
+
+:Query external trusted systems via API;
+
+if (External systems available?) then (yes)
+  :Retrieve digital items from external systems;
+  if (Items found in external systems?) then (yes)
+    :Aggregate external results with local results;
+    :Normalize metadata across collections;
+    :Remove duplicate entries;
+  else (no)
+    :Return only local results;
+  endif
+else (no)
+  :Log external system unavailability;
+  :Return only local results;
+endif
+
+:Display unified search results to staff;
+
+if (Staff selects an item?) then (yes)
+  :Identify item source (local or external);
+  if (Item is from external system?) then (yes)
+    :Authenticate access to external system;
+    if (Access granted?) then (yes)
+      :Provide seamless access to digital item;
+    else (no)
+      :Display access denied message;
+      :Suggest alternative access options;
+    endif
+  else (no)
+    :Provide direct access to local digital item;
+  endif
+else (no)
+  :Staff refines or exits search;
+endif
+
+stop
+@enduml
+```

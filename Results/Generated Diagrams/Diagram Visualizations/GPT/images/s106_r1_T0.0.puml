@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Open library website or app;
+:Search for desired book;
+
+if (Book found?) then (yes)
+  :View book details;
+  if (Book available for reservation?) then (yes)
+    :Select "Reserve Book";
+    :Log in to account;
+    if (Login successful?) then (yes)
+      :Confirm reservation request;
+      :System reserves the book;
+      :Display reservation confirmation;
+    else (no)
+      :Display login error;
+    endif
+  else (no)
+    :Display unavailable message;
+  endif
+else (no)
+  :Display no results found;
+endif
+
+stop
+@enduml

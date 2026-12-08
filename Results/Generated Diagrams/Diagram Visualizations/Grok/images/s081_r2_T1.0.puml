@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Receive updated user metrics;
+:Calculate current BMI;
+:Retrieve previous BMI;
+:Compute BMI difference;
+if (Change is significant?) then (yes)
+  :Prepare notification;
+  :Send notification to user;
+else (no)
+  :No notification needed;
+endif
+:Store current BMI as previous;
+stop
+@enduml
+```

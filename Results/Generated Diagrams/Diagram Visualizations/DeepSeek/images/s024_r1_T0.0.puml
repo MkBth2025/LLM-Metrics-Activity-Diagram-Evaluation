@@ -1,0 +1,21 @@
+@startuml
+start
+:Admin initiates fine application process;
+:Select returned loan and enter return date;
+:System retrieves loan details and due date;
+if (Return date > due date?) then (yes)
+  :Calculate overdue days;
+  :Calculate fine based on overdue rules;
+  :Admin reviews fine amount;
+  if (Apply fine?) then (yes)
+    :Apply fine to member account;
+    :Update fine records;
+    :Notify member about the fine;
+  else (no)
+    :Cancel application;
+  endif
+else (no)
+  :No fine applicable;
+endif
+stop
+@enduml

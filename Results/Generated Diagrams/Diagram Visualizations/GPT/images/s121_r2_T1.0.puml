@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Pipeline designer initiates pipeline creation;
+:System validates selected datasets and pipeline configuration;
+
+if (Datasets compatible\nand configuration valid?) then (yes)
+  :Create pipeline;
+  :Display success confirmation;
+  stop
+else (no)
+  :Detect incompatibility cause;
+  
+  if (Schema mismatch?) then (yes)
+    :Generate error message with schema issue details;
+  else (no)
+    if (Configuration issue?) then (yes)
+      :Generate error message with configuration issue details;
+    else (no)
+      :Generate generic incompatibility error message;
+    endif
+  endif
+
+  :Display meaningful error message;
+  :Pipeline designer reviews issue details;
+  :Pipeline designer fixes schema or configuration issues;
+  stop
+endif
+
+@enduml

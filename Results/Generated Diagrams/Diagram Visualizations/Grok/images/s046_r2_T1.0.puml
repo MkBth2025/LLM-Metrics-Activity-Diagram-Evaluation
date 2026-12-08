@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Researcher requests data access;
+:System locates dataset;
+if (Metadata exists?) then (yes)
+  :Apply standardization rules to metadata;
+else (no)
+  :Generate standardized metadata;
+endif
+:Validate standardized metadata;
+if (Validation passed?) then (yes)
+  :Attach standardized metadata to dataset;
+  :Return dataset with standardized metadata;
+  :Researcher reviews metadata to understand data;
+else (no)
+  :Notify researcher of metadata issues;
+  :Request manual metadata input;
+endif
+stop
+@enduml
+```

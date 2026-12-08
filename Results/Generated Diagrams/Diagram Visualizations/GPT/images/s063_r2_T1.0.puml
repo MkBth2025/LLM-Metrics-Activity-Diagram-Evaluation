@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open application form;
+:Enter personal and application information;
+:Upload required documents;
+
+if (Is all required information provided?) then (yes)
+  if (Are all required documents uploaded?) then (yes)
+    :Review application;
+    :Submit application;
+    :Receive submission confirmation;
+  else (no)
+    :Prompt applicant to upload missing documents;
+  endif
+else (no)
+  :Prompt applicant to complete missing information;
+endif
+
+stop
+@enduml

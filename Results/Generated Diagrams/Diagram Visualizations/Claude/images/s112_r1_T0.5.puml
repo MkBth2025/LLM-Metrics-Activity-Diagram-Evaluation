@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Older person opens ALFRED application;
+:User requests information about art exhibitions or museums;
+:ALFRED processes the request;
+
+if (User location available?) then (yes)
+  :ALFRED retrieves nearby art exhibitions and museums;
+else (no)
+  :ALFRED asks user to provide location or city;
+  :User provides location information;
+  :ALFRED retrieves art exhibitions and museums for given location;
+endif
+
+if (Results found?) then (yes)
+  :ALFRED displays list of art exhibitions and museums;
+  :User browses through the cultural content options;
+  if (User selects a specific exhibition or museum?) then (yes)
+    :ALFRED displays detailed information;
+    :Show description, opening hours, and accessibility info;
+    if (User wants directions?) then (yes)
+      :ALFRED provides directions or navigation assistance;
+    else (no)
+      :Stay on details page;
+    endif
+    if (User wants to save or bookmark?) then (yes)
+      :ALFRED saves the exhibition or museum to favorites;
+    else (no)
+      :Continue browsing;
+    endif
+  else (no)
+    :User refines search criteria;
+    :ALFRED updates results based on new criteria;
+  endif
+else (no)
+  :ALFRED notifies user that no results were found;
+  :ALFRED suggests broadening the search area;
+  if (User wants to broaden search?) then (yes)
+    :ALFRED retrieves results from wider area;
+    :ALFRED displays updated list;
+  else (no)
+    :Session ends without results;
+  endif
+endif
+
+:User finishes exploring cultural content;
+stop
+@enduml
+```

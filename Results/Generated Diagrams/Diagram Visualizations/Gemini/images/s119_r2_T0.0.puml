@@ -1,0 +1,20 @@
+@startuml
+start
+:Access Schedule Management;
+:Search for scheduled task or event;
+if (Task or event found?) then (yes)
+  :Select task or event;
+  :Modify details (time, location, description);
+  :Submit modifications;
+  if (Are modifications valid and conflict-free?) then (yes)
+    :Update schedule database;
+    :Display success confirmation;
+  else (no)
+    :Display validation or conflict error;
+    :Prompt to correct details;
+  endif
+else (no)
+  :Display not found error;
+endif
+stop
+@enduml

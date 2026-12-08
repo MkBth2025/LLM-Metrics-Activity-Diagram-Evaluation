@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:User accesses weight tracking feature;
+:Retrieve user's weight history from database;
+if (Sufficient data available?) then (yes)
+  :Calculate weight changes over time;
+  :Generate trend visualization;
+  :Display weight changes chart;
+else (no)
+  :Display "No weight history available" message;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,17 @@
+@startuml
+start
+:Create Bond;
+:Submit for Approval;
+if (Approved?) then (yes)
+  :Activate Bond;
+  repeat
+    :Monitor Bond;
+    :Check Release Conditions;
+  while (Release conditions not met?)
+  :Release Bond;
+  stop
+else (no)
+  :Reject Bond;
+  stop
+endif
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Authenticate with API;
+:Select multiple datasets;
+fork
+  :Request data from Dataset 1;
+  :Receive Dataset 1;
+fork again
+  :Request data from Dataset 2;
+  :Receive Dataset 2;
+end fork
+:Combine datasets;
+if (Combination successful?) then (yes)
+  :Build richer user experiences;
+else (no)
+  :Handle errors and retry;
+endif
+stop
+@enduml
+```

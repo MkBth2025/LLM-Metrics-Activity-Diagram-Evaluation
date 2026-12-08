@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Launch Game;
+:Detect Hardware Specs\n(CPU, GPU, RAM, VRAM);
+if (Detection Successful?) then (yes)
+  :Analyze Hardware Capabilities;
+  :Determine Optimal Graphics Settings\nbased on benchmarks;
+  :Suggest Optimal Settings to Player;
+  if (Player Accepts?) then (yes)
+    :Apply Suggested Settings;
+  else (no)
+    :Allow Manual Adjustment;
+  endif
+else (no)
+  :Load Safe Default Settings;
+  :Notify Player of Limited Detection;
+endif
+:Proceed to Main Menu;
+stop
+@enduml
+```

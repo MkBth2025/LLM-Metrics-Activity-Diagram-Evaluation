@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Teacher answers student's question;
+:System saves the answer;
+:System identifies the student who asked the question;
+
+if (Student notifications enabled?) then (yes)
+  :System creates notification;
+  :System sends notification to student;
+  :Student receives notification that the question was answered;
+else (no)
+  :System does not send notification;
+endif
+
+stop
+@enduml

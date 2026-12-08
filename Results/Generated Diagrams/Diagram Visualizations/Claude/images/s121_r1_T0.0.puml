@@ -1,0 +1,67 @@
+```plantuml
+@startuml
+start
+
+:Pipeline Designer initiates pipeline creation;
+:System validates pipeline configuration;
+
+if (Configuration syntax valid?) then (yes)
+  :Load selected datasets;
+  :Check dataset schema compatibility;
+  if (Schemas are compatible?) then (yes)
+    :Validate data types across datasets;
+    if (Data types match?) then (yes)
+      :Check dataset connection settings;
+      if (Connection settings valid?) then (yes)
+        :Validate pipeline parameters;
+        if (Parameters valid?) then (yes)
+          :Create pipeline successfully;
+          :Display success confirmation to designer;
+        else (no)
+          :Generate error message: Invalid pipeline parameters;
+          :Highlight specific parameter issues;
+          :Suggest parameter corrections;
+          :Display error details to designer;
+        endif
+      else (no)
+        :Generate error message: Invalid connection settings;
+        :Identify misconfigured connection fields;
+        :Provide connection configuration guidance;
+        :Display error details to designer;
+      endif
+    else (no)
+      :Generate error message: Data type mismatch detected;
+      :Identify conflicting fields and data types;
+      :Suggest type conversion or schema adjustment;
+      :Display error details to designer;
+    endif
+  else (no)
+    :Generate error message: Schema incompatibility detected;
+    :Identify incompatible fields between datasets;
+    :Highlight missing or conflicting columns;
+    :Suggest schema alignment fixes;
+    :Display detailed error report to designer;
+  endif
+else (no)
+  :Generate error message: Invalid configuration syntax;
+  :Highlight syntax errors with line references;
+  :Provide syntax correction suggestions;
+  :Display error details to designer;
+endif
+
+if (Error occurred?) then (yes)
+  :Designer reviews error message;
+  if (Designer wants to fix issue?) then (yes)
+    :Designer corrects schema or configuration;
+    :Resubmit pipeline creation request;
+  else (no)
+    :Designer cancels pipeline creation;
+    stop
+  endif
+else (no)
+  stop
+endif
+
+stop
+@enduml
+```

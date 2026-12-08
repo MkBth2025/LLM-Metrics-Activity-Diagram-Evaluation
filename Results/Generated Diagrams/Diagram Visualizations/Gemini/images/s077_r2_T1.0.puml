@@ -1,0 +1,21 @@
+@startuml
+start
+:Patron initiates account creation;
+:Patron enters personal details;
+if (Are details valid?) then (yes)
+  :System creates personal account;
+  :Patron accesses account settings;
+  :Patron selects reports and datasets to track;
+  :Patron enables email notifications for tracked items;
+  :System monitors for updates;
+  if (Is a new version available?) then (yes)
+    :System sends email notification;
+    :Patron receives update notification;
+  else (no)
+    :System continues monitoring;
+  endif
+else (no)
+  :System displays validation error;
+endif
+stop
+@enduml

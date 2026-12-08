@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:User logs health data
+(weight/height);
+
+:System calculates
+current BMI;
+
+:System retrieves
+previous BMI record;
+
+if (Previous BMI record exists?) then (yes)
+  :Calculate BMI difference;
+  if (BMI change is significant?) then (yes)
+    :Determine BMI category change
+    (Underweight/Normal/Overweight/Obese);
+    :Generate notification message
+    with BMI details;
+    if (User notifications enabled?) then (yes)
+      :Send notification to user;
+      :Display BMI change alert
+      in app dashboard;
+      :User receives and
+      views notification;
+      if (User wants more details?) then (yes)
+        :Display detailed BMI
+        history and trends;
+        :Provide health
+        recommendations;
+      else (no)
+        :Dismiss notification;
+      endif
+    else (no)
+      :Log BMI change
+      without notification;
+    endif
+  else (no)
+    :No significant change detected;
+    :Update BMI record silently;
+  endif
+else (no)
+  :Store initial BMI record;
+  :Display current BMI
+  to user;
+endif
+
+:Update BMI history
+in database;
+
+stop
+@enduml
+```

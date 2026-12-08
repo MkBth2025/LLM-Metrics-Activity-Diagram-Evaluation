@@ -1,0 +1,13 @@
+@startuml
+start
+:Patron accesses search interface;
+:Patron enters keywords or titles;
+:System processes search query;
+if (Matching reports or datasets found?) then (yes)
+  :System displays search results;
+  :Patron locates needed information;
+else (no)
+  :System displays "No results found" message;
+endif
+stop
+@enduml

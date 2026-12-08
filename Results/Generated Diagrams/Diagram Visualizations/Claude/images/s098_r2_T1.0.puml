@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Researcher opens data entry form;
+
+if (Pre-populated templates available?) then (yes)
+  :Display list of available templates;
+  :Researcher selects a template;
+  :System loads template with common metadata;
+  :Form is pre-populated with metadata;
+  if (Metadata is correct and complete?) then (yes)
+    :Researcher reviews pre-populated data;
+    :Researcher makes minor adjustments if needed;
+  else (no)
+    :Researcher edits incorrect fields;
+    :Researcher fills in missing information;
+  endif
+else (no)
+  :Researcher manually enters all metadata;
+  if (Save as new template?) then (yes)
+    :Researcher saves metadata as template;
+    :System stores template for future use;
+  else (no)
+    :Continue without saving template;
+  endif
+endif
+
+:Researcher submits completed form;
+
+if (Submission successful?) then (yes)
+  :System confirms data entry;
+  :Metadata is stored in the system;
+else (no)
+  :System displays error message;
+  :Researcher corrects errors;
+  :Researcher resubmits form;
+endif
+
+stop
+@enduml
+```

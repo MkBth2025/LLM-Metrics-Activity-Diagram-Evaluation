@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Player is in the game/application;
+:Monitor player activity;
+
+if (Player inactive for extended period?) then (yes)
+  :Save or release necessary session resources;
+  :Return player to main menu;
+else (no)
+  :Keep current session active;
+endif
+
+stop
+@enduml

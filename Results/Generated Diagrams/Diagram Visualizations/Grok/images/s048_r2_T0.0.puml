@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Detect cheating;
+if (Cheating detected?) then (yes)
+  :Notify offenders;
+  if (Suspension required?) then (yes)
+    :Suspend account;
+  else (no)
+    :Log warning;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

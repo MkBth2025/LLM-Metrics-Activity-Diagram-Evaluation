@@ -1,0 +1,14 @@
+@startuml
+start
+:Researcher opens new record form;
+:Select pre-populated template from list;
+:Retrieve common metadata from template;
+:Auto-fill metadata fields;
+:Review pre-filled metadata;
+if (Need to edit?) then (yes)
+  :Modify metadata fields;
+else (no)
+endif
+:Submit / Save record with metadata;
+stop
+@enduml

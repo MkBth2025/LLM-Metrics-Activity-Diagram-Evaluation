@@ -1,0 +1,15 @@
+@startuml
+start
+:Access master file record;
+:Input checksum value;
+:Select checksum method;
+:Submit data to DAMS;
+if (Is data valid?) then (yes)
+  :Record checksum and method;
+  :Make data available for integrity verification;
+else (no)
+  :Display error message;
+  :Prompt to re-enter data;
+endif
+stop
+@enduml

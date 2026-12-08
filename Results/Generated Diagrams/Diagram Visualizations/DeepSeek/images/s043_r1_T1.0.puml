@@ -1,0 +1,22 @@
+@startuml
+start
+:User selects "View Borrowing History";
+if (Is user authenticated?) then (no)
+  :Redirect to login page;
+  :User logs in;
+  :Return to borrowing history;
+endif
+:System retrieves borrowing records;
+if (Records exist?) then (no)
+  :Display "No borrowing history" message;
+  stop
+else (yes)
+  :Display borrowing history list;
+endif
+:User optionally filters by date range;
+if (Filter applied?) then (yes)
+  :System filters records by selected dates;
+  :Update borrowing history display;
+endif
+stop
+@enduml

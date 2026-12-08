@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin triggers deadline check;
+:Retrieve active book loans;
+while (Unprocessed loans remain?) is (yes)
+  :Select next book loan;
+  if (Is return deadline approaching?) then (yes)
+    :Fetch user contact info;
+    :Send reminder notification to user;
+  else (no)
+  endif
+endwhile (no)
+:Finish deadline check;
+stop
+@enduml

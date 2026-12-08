@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Initiate data export request;
+:Identify all data to be exported;
+:Validate export scope and permissions;
+
+if (Permissions valid?) then (yes)
+  :Select target external system or export format;
+  :Transform data into interoperable format;
+  :Package complete dataset;
+  :Transfer exported data to external system;
+  if (Transfer successful?) then (yes)
+    :Confirm export completion;
+  else (no)
+    :Log transfer error;
+    :Notify administrator of export failure;
+  endif
+else (no)
+  :Reject export request;
+  :Notify requester of insufficient permissions;
+endif
+
+stop
+@enduml

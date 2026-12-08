@@ -1,0 +1,15 @@
+@startuml
+start
+:User selects "Browse by Category";
+:System fetches list of categories;
+:System displays available categories;
+:User selects a specific category;
+:System fetches books for the selected category;
+if (Are books found?) then (yes)
+  :System displays list of books;
+  :User views the books;
+else (no)
+  :System displays "No books found in this category";
+endif
+stop
+@enduml

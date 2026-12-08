@@ -1,0 +1,15 @@
+@startuml
+start
+if (Technical issue detected?) then (yes)
+  :Admin decides to send notifications;
+  :System retrieves all user contacts;
+  repeat
+    :Send notification to user;
+  repeat while (More users?) is (yes)
+  ->no;
+  :Notify admin of completion;
+  stop
+else (no)
+  stop
+endif
+@enduml

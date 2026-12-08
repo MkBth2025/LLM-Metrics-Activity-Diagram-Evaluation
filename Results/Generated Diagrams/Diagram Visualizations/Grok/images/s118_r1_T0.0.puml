@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Retrieve FABS data;
+:Retrieve FPDS data;
+:Transform and aggregate data;
+:Generate D Files;
+:Validate D Files against rules;
+if (Data accurate and consistent?) then (yes)
+  :Publish D Files;
+  :Confirm accuracy and consistency;
+else (no)
+  :Log validation errors;
+  :Notify agency to correct source data;
+  :Update FABS or FPDS records;
+  :Regenerate D Files;
+endif
+stop
+@enduml
+```

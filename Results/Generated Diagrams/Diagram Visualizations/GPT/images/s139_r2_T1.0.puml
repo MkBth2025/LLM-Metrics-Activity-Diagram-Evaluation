@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Identify original data and redundant copies;
+:Continuously monitor redundant copies for changes;
+
+while (Monitoring active?) is (yes)
+  :Detect change in redundant copy;
+
+  if (Change detected?) then (yes)
+    :Analyze change;
+    if (Change is expected/authorized?) then (yes)
+      :Log valid change;
+    else (no)
+      :Flag issue;
+      :Notify asset manager;
+      if (Original data available for restore?) then (yes)
+        :Restore redundant copy from original data;
+        :Verify restoration;
+      else (no)
+        :Escalate restoration failure;
+      endif
+    endif
+  else (no)
+    :Continue monitoring;
+  endif
+
+endwhile (no)
+
+stop
+@enduml

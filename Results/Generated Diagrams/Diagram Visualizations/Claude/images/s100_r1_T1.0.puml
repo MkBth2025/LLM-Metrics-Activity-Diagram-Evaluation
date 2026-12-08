@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:DAMS Manager accesses the system;
+:System retrieves objects and components with applied policies;
+
+if (Are there objects/components with policies?) then (yes)
+  :System checks expiration dates of all policies;
+  :System compares expiration dates with current date;
+  
+  if (Is any policy due to expire soon or expired?) then (yes)
+    :System generates expiration notification;
+    :System displays list of objects/components with expiring/expired policies;
+    :DAMS Manager reviews the expiration details;
+    
+    if (Is policy already expired?) then (yes)
+      :DAMS Manager evaluates object/component status;
+      if (Does object/component need a new policy?) then (yes)
+        :DAMS Manager applies a new policy;
+        :System updates policy for object/component;
+      else (no)
+        :DAMS Manager removes or archives object/component;
+        :System updates object/component status;
+      endif
+    else (no - expiring soon)
+      :DAMS Manager reviews current policy;
+      if (Should policy be renewed?) then (yes)
+        :DAMS Manager renews or extends the policy;
+        :System updates expiration date;
+      else (no)
+        :DAMS Manager schedules action for expiration date;
+        :System logs scheduled action;
+      endif
+    endif
+    
+    :System confirms changes and updates records;
+    :DAMS Manager receives confirmation;
+  else (no)
+    :System displays no upcoming expirations message;
+    :DAMS Manager acknowledges the status;
+  endif
+else (no)
+  :System displays no policies applied message;
+  :DAMS Manager considers applying policies to objects/components;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:User initiates a transaction;
+:System retrieves user transaction history;
+:System checks admin-defined transaction limits;
+if (Transaction exceeds limit?) then (yes)
+  :Block transaction;
+  :Notify user of limit restriction;
+  :Log uncontrolled transaction attempt;
+else (no)
+  :Process transaction;
+  :Update user transaction metrics;
+endif
+stop
+@enduml

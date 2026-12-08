@@ -1,0 +1,14 @@
+@startuml
+start
+:Gather FABS Data;
+:Gather FPDS Data;
+:Generate D File;
+:Perform Validation Checks;
+if (Is Data Accurate and Consistent?) then (yes)
+  :Approve and Finalize D File;
+else (no)
+  :Log Validation Errors;
+  :Correct Source Data;
+endif
+stop
+@enduml

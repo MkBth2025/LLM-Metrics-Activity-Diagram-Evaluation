@@ -1,0 +1,20 @@
+@startuml
+start
+
+:User subscribes to course discount notifications;
+:System stores user notification preferences;
+
+while (Are there discounted courses available?) is (yes)
+  :System detects discounted course;
+  :System prepares discount notification;
+  :System sends notification to user;
+
+  if (Does user view the notification?) then (yes)
+    :User checks discounted course offer;
+  else (no)
+    :Notification remains unread;
+  endif
+endwhile (no)
+
+stop
+@enduml

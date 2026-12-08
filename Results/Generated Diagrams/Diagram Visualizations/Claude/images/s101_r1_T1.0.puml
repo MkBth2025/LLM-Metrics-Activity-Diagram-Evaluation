@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:Data Manager accesses dataset registry;
+:Select dataset to review;
+
+if (Dataset description exists?) then (yes)
+  :Review existing dataset description;
+  if (Description is accurate and complete?) then (yes)
+    :Mark description as verified;
+    :Log verification timestamp;
+  else (no)
+    :Identify inaccuracies or missing information;
+    :Update dataset description;
+    :Add missing metadata fields;
+    :Save updated description;
+    :Log update timestamp and changes;
+  endif
+else (no)
+  :Create new dataset description;
+  :Fill in required metadata fields;
+  :Add dataset attributes and details;
+  :Save new description;
+  :Log creation timestamp;
+endif
+
+:Validate description against schema;
+
+if (Validation successful?) then (yes)
+  :Mark description as complete;
+  :Notify stakeholders of update;
+else (no)
+  :Identify validation errors;
+  :Correct invalid or missing fields;
+  :Re-validate description;
+  if (Re-validation successful?) then (yes)
+    :Mark description as complete;
+    :Notify stakeholders of update;
+  else (no)
+    :Escalate issues to project team;
+    :Schedule review meeting;
+  endif
+endif
+
+if (Project lifecycle stage changed?) then (yes)
+  :Review all dataset descriptions for relevance;
+  :Update descriptions to reflect new stage;
+  :Archive outdated descriptions;
+else (no)
+  :Schedule next periodic review;
+endif
+
+:Update dataset registry;
+
+stop
+@enduml
+```

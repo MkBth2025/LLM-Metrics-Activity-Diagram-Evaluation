@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin selects student to adjust credit limit;
+:System retrieves student's performance data;
+if (Student qualifies as high-performing?) then (yes)
+  :Admin sets new credit limit that exceeds the standard;
+  :System updates the credit limit;
+  :Student is notified of the new limit;
+  stop
+else (no)
+  :System notifies admin: student not eligible;
+  stop
+endif
+@enduml

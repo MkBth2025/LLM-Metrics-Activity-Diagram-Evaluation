@@ -1,0 +1,17 @@
+@startuml
+start
+:User requests to view books by category;
+:System displays list of categories;
+:User selects a category;
+if (Category exists?) then (yes)
+  :Retrieve books for selected category;
+  if (Books found?) then (yes)
+    :Display list of books;
+  else (no)
+    :Display "No books found" message;
+  endif
+else (no)
+  :Display "Invalid category" error;
+endif
+stop
+@enduml

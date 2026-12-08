@@ -1,0 +1,19 @@
+@startuml
+start
+:Choose source collection;
+:Choose item to map;
+:Choose target collection;
+if (Is target collection same as source?) then (yes)
+  :Show error: Cannot map to same collection;
+  stop
+else (no)
+  if (Is item already in target collection?) then (yes)
+    :Show info: Item already mapped;
+    stop
+  else (no)
+    :Map item to target collection;
+    :Item appears in both collections;
+    stop
+  endif
+endif
+@enduml

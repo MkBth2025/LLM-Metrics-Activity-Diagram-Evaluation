@@ -1,0 +1,10 @@
+@startuml
+start
+:Monitor appointment schedule;
+while (Is it time for a reminder?) is (no)
+  :Wait for next check;
+endwhile (yes)
+:Send reminder notification;
+:Older person receives reminder;
+stop
+@enduml

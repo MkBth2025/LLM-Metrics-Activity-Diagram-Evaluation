@@ -1,0 +1,13 @@
+@startuml
+title Save Game Activity
+
+start
+:Player initiates save game;
+if (Is saving allowed?) then (yes)
+  :Save progress to storage;
+  :Display "Save successful" message;
+else (no)
+  :Display "Save failed" message;
+endif
+stop
+@enduml

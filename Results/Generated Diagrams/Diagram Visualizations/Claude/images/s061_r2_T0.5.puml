@@ -1,0 +1,66 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User navigates to Diet Plan section;
+
+if (User is logged in?) then (yes)
+  :User views profile data form;
+  :User enters personal data
+  (age, weight, height, gender);
+  :User enters health goals
+  (weight loss, muscle gain, maintenance);
+  :User enters dietary preferences
+  (vegetarian, vegan, allergies, etc.);
+  :User submits data;
+
+  if (All required data provided?) then (yes)
+    :System validates input data;
+
+    if (Data is valid?) then (yes)
+      :System analyzes user data;
+      :System calculates BMI and caloric needs;
+      :System applies personalization algorithm;
+      :System generates personalized diet plan;
+
+      if (Diet plan generated successfully?) then (yes)
+        :System displays personalized diet plan to user;
+        :User reviews diet plan;
+
+        if (User accepts the diet plan?) then (yes)
+          :System saves diet plan to user profile;
+          :System sends diet plan to user email;
+          :User starts following the diet plan;
+        else (no)
+          :User requests modifications;
+          :User updates preferences or goals;
+          :System regenerates diet plan;
+          :System displays updated diet plan;
+          :System saves updated diet plan;
+        endif
+
+      else (no)
+        :System displays error message;
+        :User is prompted to retry;
+      endif
+
+    else (no)
+      :System displays validation errors;
+      :User corrects the data;
+    endif
+
+  else (no)
+    :System highlights missing fields;
+    :User fills in required fields;
+  endif
+
+else (no)
+  :System redirects user to login page;
+  :User logs in or registers;
+  :System redirects back to Diet Plan section;
+endif
+
+stop
+@enduml
+```

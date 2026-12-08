@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin logs into the system;
+:Navigate to Performance Dashboard;
+:View performance results for each trainer;
+:View class averages;
+:Analyze results for outliers or issues;
+if (Outliers or issues identified?) then (yes)
+  :Investigate and log the issue;
+else (no)
+  :No action required;
+endif
+stop
+@enduml

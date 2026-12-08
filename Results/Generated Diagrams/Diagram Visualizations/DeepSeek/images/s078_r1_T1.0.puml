@@ -1,0 +1,19 @@
+@startuml
+start
+:User attempts login;
+:Authenticate credentials;
+if (Credentials valid?) then (true)
+  :Check for existing active sessions;
+  if (Active session found?) then (true)
+    :Terminate existing session;
+    :Notify user about simultaneous login;
+  else (false)
+  endif
+  :Create new session;
+  :Grant access;
+  stop
+else (false)
+  :Display login error;
+  stop
+endif
+@enduml

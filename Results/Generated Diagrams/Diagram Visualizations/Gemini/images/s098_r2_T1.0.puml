@@ -1,0 +1,16 @@
+@startuml
+start
+:Initiate new metadata entry;
+if (Use pre-populated template?) then (yes)
+  :Browse available templates;
+  :Select appropriate template;
+  :System auto-fills common metadata;
+else (no)
+  :System generates empty metadata form;
+  :Manually enter common metadata;
+endif
+:Review metadata fields;
+:Enter any remaining specific information;
+:Save metadata record;
+stop
+@enduml

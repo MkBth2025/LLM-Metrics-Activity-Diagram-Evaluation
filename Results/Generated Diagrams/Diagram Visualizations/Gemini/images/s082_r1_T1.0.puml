@@ -1,0 +1,21 @@
+@startuml
+start
+:Player launches game;
+:Game initiates hardware detection;
+if (Is hardware profile recognized?) then (yes)
+  :Analyze hardware capabilities;
+  :Calculate optimal graphics settings for best performance;
+else (no)
+  :Determine safe default graphics settings;
+endif
+:Suggest graphics settings to Player;
+if (Does Player accept suggestion?) then (yes)
+  :Apply optimal graphics settings;
+else (no)
+  :Open manual settings menu;
+  :Player adjusts graphics settings;
+  :Apply custom graphics settings;
+endif
+:Save configuration;
+stop
+@enduml

@@ -1,0 +1,52 @@
+```plantuml
+@startuml
+start
+
+:User opens fitness app;
+:User navigates to Workout Plan section;
+
+if (User is logged in?) then (yes)
+  :System retrieves user profile;
+  if (Weekly workout plan exists?) then (yes)
+    :System fetches weekly workout data;
+    :System displays weekly workout plan;
+    :User views workout schedule for each day;
+    if (User wants to see workout details?) then (yes)
+      :User selects a specific workout;
+      :System displays workout details;
+      :User reviews exercise details;
+    else (no)
+      :User continues viewing weekly overview;
+    endif
+    if (User wants to track progress?) then (yes)
+      :User marks workout as completed;
+      :System updates workout status;
+      :System displays updated progress;
+    else (no)
+      :User exits workout plan view;
+    endif
+  else (no)
+    :System displays message - No workout plan found;
+    if (User wants to create a plan?) then (yes)
+      :System redirects to Create Workout Plan;
+      :User creates new weekly workout plan;
+      :System saves workout plan;
+      :System displays new weekly workout plan;
+    else (no)
+      :User exits to main menu;
+    endif
+  endif
+else (no)
+  :System displays login prompt;
+  :User enters credentials;
+  if (Login successful?) then (yes)
+    :System redirects to Workout Plan section;
+  else (no)
+    :System displays error message;
+    :User exits app;
+  endif
+endif
+
+stop
+@enduml
+```

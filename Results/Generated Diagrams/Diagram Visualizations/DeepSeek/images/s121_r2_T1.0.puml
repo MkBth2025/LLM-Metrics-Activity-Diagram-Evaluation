@@ -1,0 +1,18 @@
+@startuml
+start
+:Define Pipeline Configuration;
+:Validate Dataset Compatibility;
+if (Datasets compatible?) then (yes)
+  :Create Pipeline;
+  stop
+else (no)
+  :Generate Detailed Incompatibility Error Messages\n(highlighting schema/configuration issues);
+  :Display Error Messages to Designer;
+  :Designer Analyzes and Fixes Configuration;
+  note right
+    Designer fixes issues and retries
+    until pipeline creation succeeds
+  end note
+  -> Validate Dataset Compatibility;
+endif
+@enduml

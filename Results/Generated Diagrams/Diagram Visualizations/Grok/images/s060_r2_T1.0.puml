@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Admin selects View User Error Logs;
+:System retrieves error logs;
+if (Logs found?) then (yes)
+  :Display error logs;
+  :Admin reviews logs;
+  :Identify issues;
+  if (Issues require action?) then (yes)
+    :Resolve issues;
+  else (no)
+  endif
+else (no)
+  :Display "No error logs available";
+endif
+stop
+@enduml
+```

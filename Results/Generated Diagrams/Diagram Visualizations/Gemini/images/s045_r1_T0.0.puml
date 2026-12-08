@@ -1,0 +1,15 @@
+@startuml
+start
+:View instructor's answer;
+:Select "Rate Answer" option;
+:Input rating value;
+:Validate rating;
+if (Is rating valid?) then (yes)
+  :Save rating;
+  :Update instructor feedback score;
+  :Display success message;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

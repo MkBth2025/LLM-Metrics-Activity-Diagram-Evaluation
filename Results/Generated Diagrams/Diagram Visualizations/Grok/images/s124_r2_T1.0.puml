@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Player adjusts graphics settings;
+:Analyze hardware capabilities;
+if (Settings exceed hardware limits?) then (yes)
+  :Display performance warning;
+  :Show recommended settings;
+  if (Player adjusts settings?) then (yes)
+    :Update graphics settings;
+    :Re-analyze hardware capabilities;
+  else (no)
+    :Apply current settings;
+  endif
+else (no)
+  :Apply graphics settings;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+@startuml
+start
+:Identify researcher;
+:Inform researcher about Cornell's repository system;
+:Explain funder compliance requirements;
+if (Does researcher need assistance archiving?) then (yes)
+  :Guide researcher through archiving process;
+else (no)
+  :Provide archiving documentation;
+endif
+if (Does researcher need assistance sharing?) then (yes)
+  :Guide researcher through sharing process;
+else (no)
+  :Provide sharing documentation;
+endif
+:Researcher archives research;
+:Researcher shares research;
+:Funder requirements are met;
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:User opens application;
+:Navigate to leaderboard section;
+if (User authenticated?) then (no)
+  :Show login screen;
+  :User logs in;
+endif
+:Fetch leaderboard data from server;
+if (Data available?) then (yes)
+  :Display leaderboard with rankings;
+else (no)
+  :Show error message;
+  stop
+endif
+:User views own ranking and compares with others;
+:User evaluates personal performance;
+stop
+@enduml

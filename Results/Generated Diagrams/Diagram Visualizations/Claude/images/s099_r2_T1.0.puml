@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:App Developer deploys application;
+
+:System identifies dataset instances created by the app;
+
+:System retrieves shared dataset types used by the app;
+
+if (Are there updated shared dataset types available?) then (yes)
+  :Fetch updated shared dataset type definitions;
+  
+  :Apply updated dataset types to app's dataset instances;
+  
+  if (Update applied successfully?) then (yes)
+    :Mark app's dataset instances as updated;
+    :Log successful update for app's instances;
+  else (no)
+    :Log update failure;
+    :Rollback to previous dataset type version for app's instances;
+    :Notify developer of update failure;
+  endif
+
+else (no)
+  :Keep existing dataset type definitions for app's instances;
+endif
+
+:Identify dataset instances created by other apps;
+
+:Check if other apps' dataset instances use shared dataset types;
+
+if (Do other apps' instances use the same shared dataset types?) then (yes)
+  :Preserve current dataset type version for other apps' instances;
+  :Ensure other apps' instances remain unchanged;
+  :Log that external instances were not affected;
+else (no)
+  :No action needed for other apps' instances;
+endif
+
+:Validate consistency of app's updated dataset instances;
+
+if (Consistency check passed?) then (yes)
+  :Deployment completed successfully;
+  :Notify developer of successful deployment;
+else (no)
+  :Raise consistency error;
+  :Notify developer of inconsistency issue;
+  :Request manual intervention;
+endif
+
+stop
+@enduml
+```

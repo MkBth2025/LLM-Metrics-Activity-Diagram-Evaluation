@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+|Patron|
+start
+:Initiate search;
+:Enter keywords or title;
+|System|
+:Perform search on reports/datasets;
+if (Results found?) then (yes)
+  :Retrieve matching items;
+  :Display results list;
+  |Patron|
+  :Browse and view information;
+else (no)
+  :Display "No results found";
+  |Patron|
+  :Review message;
+endif
+stop
+@enduml
+```

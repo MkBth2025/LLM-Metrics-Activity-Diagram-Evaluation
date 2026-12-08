@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Retrieve list of overdue loans;
+:Select an overdue loan record;
+:Calculate days late;
+:Calculate fine amount per policy;
+if (Fine amount > 0?) then (yes)
+  :Apply fine to user's account;
+  :Record fine transaction;
+  :Update loan status to fined;
+  :Notify user of fine;
+else (no)
+  :Log exemption or zero fine;
+endif
+:Save updated records;
+stop
+@enduml
+```

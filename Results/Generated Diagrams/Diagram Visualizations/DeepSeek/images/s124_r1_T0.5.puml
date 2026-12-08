@@ -1,0 +1,17 @@
+@startuml
+start
+:modify: Player modifies graphics settings;
+:Evaluate settings against hardware capabilities;
+if (Settings exceed hardware capabilities?) then (yes)
+  :Display warning;
+  if (Player choice?) then (Proceed)
+    :Apply settings;
+    stop
+  else (Adjust)
+    -> modify;
+  endif
+else (no)
+  :Apply settings;
+  stop
+endif
+@enduml

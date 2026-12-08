@@ -1,0 +1,18 @@
+@startuml
+|Customer|
+start
+:Provide feedback via app;
+|System|
+:Receive feedback;
+:Store feedback in database;
+:Send notification to developer;
+|Developer|
+:Open monitoring dashboard;
+if (Is the issue critical?) then (yes)
+  :Prioritize and fix immediately;
+else (no)
+  :Add to product backlog for future release;
+endif
+:Update feedback status;
+stop
+@enduml

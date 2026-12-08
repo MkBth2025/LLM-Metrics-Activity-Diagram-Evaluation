@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Player is in game session;
+
+:Game monitors player progress;
+
+if (Key moment reached?) then (yes)
+  :Trigger autosave event;
+  :Collect current game state data;
+  :Include player position, inventory, progress;
+  if (Save slot available?) then (yes)
+    :Write game state to autosave slot;
+    if (Save successful?) then (yes)
+      :Display autosave confirmation indicator;
+      :Log autosave timestamp and checkpoint;
+    else (no)
+      :Display save error notification;
+      :Retry save operation;
+      if (Retry successful?) then (yes)
+        :Display autosave confirmation indicator;
+      else (no)
+        :Notify player of save failure;
+      endif
+    endif
+  else (no)
+    :Overwrite oldest autosave slot;
+    :Write game state to slot;
+    :Display autosave confirmation indicator;
+  endif
+else (no)
+  :Continue monitoring game progress;
+endif
+
+:Player continues gameplay;
+
+if (Player wants to resume later?) then (yes)
+  :Player selects Load Game option;
+  :Display available autosave checkpoints;
+  :Player selects desired checkpoint;
+  :Load saved game state;
+  :Restore player position and progress;
+  :Player resumes from critical point;
+else (no)
+  :Player continues current session;
+endif
+
+stop
+@enduml
+```

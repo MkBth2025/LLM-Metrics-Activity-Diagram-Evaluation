@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+
+if (Authentication successful?) then (yes)
+  :Access admin dashboard;
+  :Select management option;
+  if (Manage Courses?) then (yes)
+    :Retrieve all courses from database;
+    :Display list of all courses;
+    if (Perform action on course?) then (yes)
+      :Select course;
+      :Choose action (view/edit/delete);
+      :Apply changes to course data;
+      :Save updated course information;
+    else (no)
+      :Return to dashboard;
+    endif
+  else (no)
+    if (Manage Instructors?) then (yes)
+      :Retrieve all instructor information from database;
+      :Display list of all instructors;
+      if (Perform action on instructor?) then (yes)
+        :Select instructor;
+        :Choose action (view/edit/delete);
+        :Apply changes to instructor data;
+        :Save updated instructor information;
+      else (no)
+        :Return to dashboard;
+      endif
+    else (no)
+      :Return to dashboard;
+    endif
+  endif
+  :Confirm changes saved successfully;
+  :Log admin activity;
+else (no)
+  :Display authentication error;
+  :Prompt to retry login;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,72 @@
+```plantuml
+@startuml
+start
+
+:Administrator logs into system;
+:Navigate to Schedule Management;
+:View current scheduled tasks and events;
+
+:Select task or event to modify;
+
+if (Task/Event exists?) then (yes)
+  :Open task/event details;
+  :Make desired modifications;
+  
+  if (Modify task details?) then (yes)
+    :Update task name, description, or instructions;
+  else (no)
+  endif
+  
+  if (Modify date/time?) then (yes)
+    :Select new date and time;
+    if (Time slot available?) then (yes)
+      :Update schedule with new date/time;
+    else (no)
+      :Display conflict warning;
+      :Choose alternative time or cancel;
+    endif
+  else (no)
+  endif
+  
+  if (Modify assigned staff or participants?) then (yes)
+    :Update assigned personnel;
+    if (Personnel available?) then (yes)
+      :Confirm assignment update;
+    else (no)
+      :Display availability conflict;
+      :Select different personnel;
+    endif
+  else (no)
+  endif
+  
+  if (Modify location?) then (yes)
+    :Select new location;
+    if (Location available?) then (yes)
+      :Update location;
+    else (no)
+      :Display location conflict;
+      :Choose alternative location;
+    endif
+  else (no)
+  endif
+  
+  :Review all modifications;
+  
+  if (Confirm changes?) then (yes)
+    :Save updated task/event;
+    :Send notifications to affected participants;
+    :Display success confirmation;
+  else (no)
+    :Discard changes;
+    :Return to schedule view;
+  endif
+
+else (no)
+  :Display error message - Task/Event not found;
+endif
+
+:Return to Schedule Management;
+
+stop
+@enduml
+```

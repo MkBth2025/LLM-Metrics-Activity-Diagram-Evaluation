@@ -1,0 +1,25 @@
+@startuml
+start
+:Admin selects a book;
+:System retrieves book availability;
+if (Book available?) then (yes)
+  :Display "Book is available,
+  no waiting list needed";
+  stop
+else (no)
+  :Display current waiting list for the book;
+  repeat
+    :Admin chooses an action;
+    if (Action?) then (Add patron)
+      :Enter patron details;
+      :Add patron to waiting list;
+    elseif (Remove patron)
+      :Select patron from list;
+      :Remove patron from waiting list;
+    else (Finish maintenance)
+      :End maintenance session;
+    endif
+  repeat while (Continue maintenance?) is (yes)
+  ->no;
+  stop
+@enduml

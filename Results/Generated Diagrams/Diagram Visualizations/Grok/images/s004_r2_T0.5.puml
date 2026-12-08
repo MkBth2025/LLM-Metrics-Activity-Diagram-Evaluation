@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Identify doubt to clarify;
+:Log in to course platform;
+:Select the course;
+:Navigate to ask instructor feature;
+:Compose the question;
+if (Is question clear?) then (yes)
+  :Submit question;
+  :Send notification to instructor;
+  :Wait for response;
+  :Receive instructor's answer;
+  :Review the answer;
+else (no)
+  :Revise the question;
+endif
+:Clarify doubts;
+stop
+@enduml
+```

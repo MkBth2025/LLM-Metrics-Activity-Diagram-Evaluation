@@ -1,0 +1,13 @@
+@startuml
+start
+:Manager logs in;
+:Navigate to message scheduling;
+repeat
+  :Enter message content and display period;
+  :Validate inputs;
+while (Inputs invalid?) is (true)
+-> Enter message content and display period;
+:Save scheduled message;
+:Show confirmation;
+stop
+@enduml

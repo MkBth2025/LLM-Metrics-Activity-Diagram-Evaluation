@@ -1,0 +1,13 @@
+@startuml
+start
+:Access Student Portal;
+:Navigate to View Grades;
+:System retrieves previous grades;
+if (Are grades available?) then (yes)
+  :Display previous grades;
+  :Review academic performance;
+else (no)
+  :Display "No previous grades found";
+endif
+stop
+@enduml

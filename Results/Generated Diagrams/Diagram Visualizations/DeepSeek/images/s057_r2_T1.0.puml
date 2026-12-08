@@ -1,0 +1,9 @@
+@startuml
+start
+if (Technical issue detected?) then (yes)
+  :Admin initiates notification;
+  :System broadcasts notifications to all users;
+else (no)
+endif
+stop
+@enduml

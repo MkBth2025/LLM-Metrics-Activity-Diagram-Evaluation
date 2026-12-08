@@ -1,0 +1,23 @@
+@startuml
+start
+:Receive Update Request for FABS Submission;
+:Validate Submission Data;
+if (Data valid?) then (yes)
+  :Save Updated Submission;
+  :Evaluate New Publish Status;
+  if (Submission complete and compliant?) then (yes)
+    :Set Publish Status = "Published";
+  else (no)
+    :Set Publish Status = "Draft";
+  endif
+  :Compare new status with previous status;
+  if (Status changed?) then (yes)
+    :Log State Change;
+  else (no)
+  endif
+  stop
+else (no)
+  :Return Validation Error;
+  stop
+endif
+@enduml

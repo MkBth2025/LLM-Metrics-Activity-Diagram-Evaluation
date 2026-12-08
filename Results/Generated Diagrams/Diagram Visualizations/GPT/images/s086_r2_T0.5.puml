@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Site admin opens performance results dashboard;
+:Select trainer or class performance view;
+:System retrieves trainer performance results;
+:System retrieves class average results;
+:System aggregates and compares results;
+
+if (Results available?) then (yes)
+  :Display each trainer's performance results;
+  :Display class averages;
+  :Highlight outliers or issues;
+  :Site admin reviews results;
+else (no)
+  :Display "No performance data available";
+endif
+
+stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+start
+:Prepare hearing materials and agenda;
+:Notify participants (email/calendar);
+:Verify hearing requirements;
+while (All requirements met?) is (no)
+  :Resolve missing items\n(e.g., book room, arrange tech);
+endwhile (yes)
+:Confirm participant readiness;
+while (All participants ready?) is (no)
+  :Contact participants to address issues;
+endwhile (yes)
+:Set up hearing environment\n(room/virtual);
+:Start hearing (execution);
+while (Hearing in progress?) is (yes)
+  :Monitor hearing;
+  if (Issue arises?) then (yes)
+    :Resolve issue\n(tech, procedural);
+  else (no)
+  endif
+endwhile (no)
+:Wrap up hearing;
+stop
+@enduml

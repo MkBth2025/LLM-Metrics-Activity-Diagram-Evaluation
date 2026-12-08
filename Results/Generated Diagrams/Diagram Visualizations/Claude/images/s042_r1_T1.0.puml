@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:Teacher receives student question;
+
+if (Is question valid/clear?) then (yes)
+  :Review the student question;
+  if (Does teacher know the answer?) then (yes)
+    :Formulate response;
+  else (no)
+    :Research the topic;
+    :Prepare informed response;
+  endif
+  :Post response to student;
+  if (Does student need further clarification?) then (yes)
+    :Provide additional explanation;
+    :Check if student understands;
+  else (no)
+    :Mark question as resolved;
+  endif
+  :Student learning is supported;
+else (no)
+  :Request clarification from student;
+  :Wait for student to rephrase question;
+  :Receive clarified question;
+  :Review the clarified question;
+  :Formulate response;
+  :Post response to student;
+endif
+
+:Log interaction for future reference;
+
+stop
+@enduml
+```

@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Admin defines GPA-based credit restriction policy;
+:Student requests course enrollment;
+:System retrieves student's GPA;
+
+if (Is GPA below threshold?) then (yes)
+  :Apply reduced maximum credit limit;
+  :Validate requested credits against reduced limit;
+  if (Requested credits exceed reduced limit?) then (yes)
+    :Reject enrollment request;
+    :Notify student of GPA-based credit restriction;
+  else (no)
+    :Approve enrollment within reduced limit;
+  endif
+else (no)
+  :Apply standard maximum credit limit;
+  :Validate requested credits against standard limit;
+  if (Requested credits exceed standard limit?) then (yes)
+    :Reject enrollment request;
+    :Notify student of standard credit limit exceeded;
+  else (no)
+    :Approve enrollment;
+  endif
+endif
+
+stop
+@enduml

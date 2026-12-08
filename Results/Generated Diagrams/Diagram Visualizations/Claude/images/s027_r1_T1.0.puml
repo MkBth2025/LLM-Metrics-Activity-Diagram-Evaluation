@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Publisher requests to restore deleted data package;
+
+:System retrieves list of deleted data packages;
+
+if (Deleted data packages exist?) then (yes)
+  :Display list of deleted data packages to publisher;
+  :Publisher selects data package to restore;
+  if (Publisher confirms restoration?) then (yes)
+    :System validates the selected data package;
+    if (Data package is valid for restoration?) then (yes)
+      :System restores the data package;
+      :System marks data package as active/visible;
+      :System updates metadata and timestamps;
+      :System notifies publisher of successful restoration;
+      :Data package becomes visible to users;
+    else (no)
+      :System displays error message to publisher;
+      :System logs restoration failure;
+    endif
+  else (no)
+    :System cancels restoration process;
+    :System returns publisher to previous screen;
+  endif
+else (no)
+  :System displays message that no deleted packages are available;
+endif
+
+stop
+@enduml
+```

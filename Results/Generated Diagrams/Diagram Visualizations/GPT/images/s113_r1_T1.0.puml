@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Student logs into the system;
+:Navigate to "Previous Grades";
+
+if (Is the student authenticated?) then (Yes)
+  :Request previous grades;
+  if (Are previous grades available?) then (Yes)
+    :Retrieve grades from database;
+    :Display previous grades;
+  else (No)
+    :Display "No grades available";
+  endif
+else (No)
+  :Display login error;
+endif
+
+stop
+@enduml

@@ -1,0 +1,61 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to News Video Management;
+:Admin selects a news video;
+:Video is loaded and displayed;
+
+:Admin plays/reviews the video;
+
+repeat
+  :Admin identifies a segment of interest;
+  :Admin marks the start time of the segment;
+  :Admin marks the end time of the segment;
+  :Segment is created;
+
+  :Admin adds annotation/description to the segment;
+
+  :Admin assigns a topic to the segment;
+
+  if (Topic exists in the system?) then (yes)
+    :Admin selects existing topic from list;
+  else (no)
+    :Admin creates a new topic;
+    :New topic is saved to the system;
+    :Admin assigns new topic to segment;
+  endif
+
+  if (Multiple topics needed?) then (yes)
+    :Admin assigns additional topics to segment;
+  else (no)
+  endif
+
+  :Segment annotation is saved;
+
+  if (Review another segment?) then (yes)
+  else (no)
+    break
+  endif
+repeat while (more segments to annotate?)
+
+:Admin reviews all annotated segments;
+
+if (All annotations are correct?) then (yes)
+  :Admin confirms and submits annotations;
+  :Annotations are saved to the database;
+  :Content is categorized and available for analysis;
+  :System confirms successful annotation;
+else (no)
+  :Admin selects segment to edit;
+  :Admin modifies annotation or topic;
+  :Updated annotation is saved;
+  :Admin resubmits annotations;
+  :Annotations are saved to the database;
+  :Content is categorized and available for analysis;
+endif
+
+stop
+@enduml
+```

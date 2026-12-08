@@ -1,0 +1,21 @@
+@startuml
+start
+:Log into account;
+:Access user profile;
+:Navigate to cryptocurrency section;
+:Select "Purchase Cryptocurrency";
+:Choose cryptocurrency type;
+:Enter purchase amount;
+:Review transaction details and fees;
+:Confirm purchase;
+:Process payment;
+if (Payment successful?) then (yes)
+  :Credit cryptocurrency to user wallet;
+  :Display success message;
+  :Send confirmation receipt;
+else (no)
+  :Display payment error message;
+  :Prompt to retry or use alternative payment method;
+endif
+stop
+@enduml

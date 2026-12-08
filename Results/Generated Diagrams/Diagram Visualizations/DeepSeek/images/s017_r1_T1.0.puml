@@ -1,0 +1,18 @@
+@startuml
+|Student|
+start
+:Ask question;
+|Teacher|
+:View question;
+if (Answer question?) then (yes)
+  :Provide answer;
+  |System|
+  :Save answer;
+  :Notify student;
+  |Student|
+  :Receive notification;
+else (no)
+  :Do nothing;
+endif
+stop
+@enduml

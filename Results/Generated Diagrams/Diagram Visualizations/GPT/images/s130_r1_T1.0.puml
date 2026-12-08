@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Admin checks book availability;
+
+if (Book unavailable?) then (yes)
+  :Open waiting list maintenance;
+  if (Waiting list exists?) then (yes)
+    :View current waiting list;
+  else (no)
+    :Create waiting list for book;
+  endif
+
+  :Add, update, or remove user entries;
+  :Save waiting list;
+  :Manage demand for unavailable book;
+else (no)
+  :No waiting list maintenance needed;
+endif
+
+stop
+@enduml

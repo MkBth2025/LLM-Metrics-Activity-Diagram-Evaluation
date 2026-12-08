@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Initialize game;
+if (Has existing autosave?) then (yes)
+  :Load last critical autosave;
+else (no)
+  :Start new game;
+endif
+repeat
+  :Player engages in gameplay;
+  if (Key moment reached?\n(checkpoint, level complete,\nstory event, etc.)) then (yes)
+    :Autosave game state at critical point;
+    :Update resume point;
+  else (no)
+    :Continue gameplay;
+  endif
+repeat while (Is game ongoing?) is (yes)
+:Game session ends;
+stop
+@enduml
+```

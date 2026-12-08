@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin selects course;
+:Retrieve students' grades for course;
+:Define criteria for top-performing (e.g., top 10%);
+:Rank students and identify top performers;
+if (Any top-performing students?) then (yes)
+  :Generate list of top-performing students;
+  :Notify instructors;
+else (no)
+  :Display "No top-performing students";
+endif
+stop
+@enduml

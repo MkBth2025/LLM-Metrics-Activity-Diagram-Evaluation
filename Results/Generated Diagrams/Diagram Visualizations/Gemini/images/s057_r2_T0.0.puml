@@ -1,0 +1,18 @@
+@startuml
+start
+:Detect technical issue;
+:Access Admin Portal;
+:Draft notification message;
+if (Affects all users?) then (yes)
+  :Select "All Users" recipient group;
+else (no)
+  :Select specific user groups;
+endif
+if (Confirm notification?) then (yes)
+  :Send notification;
+  :System delivers message to users;
+else (no)
+  :Discard or save draft;
+endif
+stop
+@enduml

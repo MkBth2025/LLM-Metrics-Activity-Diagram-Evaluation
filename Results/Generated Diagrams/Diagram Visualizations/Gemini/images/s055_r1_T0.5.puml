@@ -1,0 +1,23 @@
+@startuml
+start
+:Navigate to pending classes view;
+:Retrieve classes in pending state;
+:Display pending classes;
+if (Pending classes exist?) then (yes)
+  repeat
+    :Select a class for review;
+    :Review class details;
+    if (Is class approved?) then (yes)
+      :Approve class;
+      :Update class status to Approved;
+    else (no)
+      :Reject class;
+      :Update class status to Rejected;
+    endif
+  repeat while (Review more classes?) is (yes)
+  ->no;
+else (no)
+  :Display no pending classes message;
+endif
+stop
+@enduml

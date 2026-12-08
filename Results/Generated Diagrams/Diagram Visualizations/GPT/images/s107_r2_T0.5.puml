@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Student selects course to drop;
+:Submit drop course request;
+
+if (Within allowed drop period?) then (yes)
+  :System checks enrollment status;
+  if (Student is enrolled in the course?) then (yes)
+    :System drops the course;
+    :System updates student schedule;
+    :System updates course enrollment records;
+    :Notify student of successful drop;
+  else (no)
+    :Notify student that they are not enrolled in the course;
+  endif
+else (no)
+  :Notify student that drop period has ended;
+endif
+
+stop
+@enduml

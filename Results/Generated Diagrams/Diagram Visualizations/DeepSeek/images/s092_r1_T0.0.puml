@@ -1,0 +1,13 @@
+@startuml
+start
+:User requests content recommendations;
+:Automatically detect user's location;
+:Fetch news events for detected area;
+if (Relevant news events exist?) then (yes)
+  :Generate personalized content recommendations;
+  :Display recommendations to user;
+else (no)
+  :Show message "No local news events at this time";
+endif
+stop
+@enduml

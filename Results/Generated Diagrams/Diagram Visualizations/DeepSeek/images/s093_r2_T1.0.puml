@@ -1,0 +1,23 @@
+@startuml
+start
+:Open Profile;
+:Navigate to Crypto Purchase;
+:Select Cryptocurrency;
+:Enter Amount;
+:Choose Payment Method;
+:Review Order;
+if (Confirm Purchase?) then (yes)
+  :Process Payment;
+  if (Payment Successful?) then (yes)
+    :Update Balance;
+    :Show Confirmation;
+    stop
+  else (no)
+    :Display Error;
+    stop
+  endif
+else (no)
+  :Cancel Order;
+  stop
+endif
+@enduml

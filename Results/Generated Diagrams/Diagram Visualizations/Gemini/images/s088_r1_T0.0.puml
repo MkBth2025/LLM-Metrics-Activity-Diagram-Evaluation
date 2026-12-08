@@ -1,0 +1,19 @@
+@startuml
+start
+:Access student portal;
+:Enter login credentials;
+if (Credentials valid?) then (yes)
+  :Navigate to Courses section;
+  :Select current semester;
+  :System fetches course schedule;
+  if (Courses found?) then (yes)
+    :Display current semester courses;
+    :View and track schedule;
+  else (no)
+    :Display "No courses registered" message;
+  endif
+else (no)
+  :Display login error message;
+endif
+stop
+@enduml

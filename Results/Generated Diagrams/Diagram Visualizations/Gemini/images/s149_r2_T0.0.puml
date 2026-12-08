@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in as Admin;
+:Select news video for analysis;
+while (Unannotated segments remain?) is (yes)
+  :Define video segment boundaries;
+  :Enter segment annotation;
+  if (Does required topic exist?) then (yes)
+    :Select existing topic;
+  else (no)
+    :Create new topic;
+  endif
+  :Assign topic to segment;
+  :Save segment metadata;
+endwhile (no)
+:Mark video as categorized;
+stop
+@enduml

@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Identify dataset;
+:Analyze reproduction process;
+:Evaluate efficiency\n(time, resources, complexity);
+if (Can be reproduced\nefficiently?) then (yes)
+  :Decide minimal storage\n(store recipe/reference);
+else (no)
+  :Decide full storage\n(store complete dataset);
+endif
+:Apply chosen storage strategy;
+stop
+@enduml
+```

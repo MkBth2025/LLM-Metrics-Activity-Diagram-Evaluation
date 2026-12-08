@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Access UI SME Interface;
+:Initiate Schedule Design;
+:Add UI Improvement Tasks;
+:Assign Timelines and Milestones;
+if (Is schedule valid?) then (yes)
+  :Generate Expected Timeline;
+  :Review Timeline for UI Improvements;
+  if (Is timeline acceptable?) then (yes)
+    :Save Schedule;
+    stop
+  else (no)
+    :Modify Tasks or Timelines;
+  endif
+else (no)
+  :Show Validation Errors;
+  :Modify Tasks or Timelines;
+endif
+:Return to Assign Timelines and Milestones;
+@enduml
+```

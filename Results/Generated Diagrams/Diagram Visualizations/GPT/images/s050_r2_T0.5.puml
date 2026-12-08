@@ -1,0 +1,18 @@
+@startuml
+start
+
+:View upcoming appointments;
+
+if (Appointment scheduled?) then (yes)
+  :Set reminder preferences;
+  :System schedules reminder;
+  :Wait until reminder time;
+  :Send appointment reminder;
+  :Receive reminder;
+  :Check appointment details;
+else (no)
+  :No reminder needed;
+endif
+
+stop
+@enduml

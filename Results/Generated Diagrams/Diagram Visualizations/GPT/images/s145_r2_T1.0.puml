@@ -1,0 +1,32 @@
+@startuml
+start
+
+:User initiates password update;
+:System prompts for current password and new password;
+:User enters current password and new password;
+:System validates current password;
+
+if (Current password valid?) then (yes)
+  :System checks new password policy;
+  if (New password meets policy?) then (yes)
+    :System checks password history;
+    if (New password used recently?) then (yes)
+      :System rejects password change;
+      :Display error: recent passwords cannot be reused;
+    else (no)
+      :System updates password;
+      :System stores new password in password history;
+      :Display confirmation of successful password update;
+      stop
+    endif
+  else (no)
+    :System rejects password change;
+    :Display error: password does not meet security requirements;
+  endif
+else (no)
+  :System rejects password change;
+  :Display error: current password is incorrect;
+endif
+
+stop
+@enduml

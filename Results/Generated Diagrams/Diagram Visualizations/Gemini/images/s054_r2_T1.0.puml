@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests a visualization;
+:System retrieves data for the visualization;
+if (Does the data contain multiple years?) then (yes)
+  :System identifies the most recent year;
+  :System sets the most recent year as the default filter;
+else (no)
+  :System uses the available data without year filtering;
+endif
+:System renders the visualization\n(Treemap, Bubble Chart, Map, Pivot Table);
+:User views and interprets the data;
+stop
+@enduml

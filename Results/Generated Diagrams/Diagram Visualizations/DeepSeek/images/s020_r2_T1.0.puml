@@ -1,0 +1,16 @@
+@startuml
+start
+:Initialize list of excessive students to empty;
+:Retrieve all students;
+while (More students to process?) is (yes)
+  :Get next student;
+  :Count missing assignments for this student;
+  if (Missing assignments > threshold?) then (yes)
+    :Add student to excessive list;
+  else (no)
+  endif
+endwhile (no)
+:Generate report of excessive students;
+:Notify teacher of students with excessive missing assignments;
+stop
+@enduml

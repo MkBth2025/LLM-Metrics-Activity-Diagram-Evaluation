@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Select item in source collection;
+:Choose "Map to another collection";
+:Search for and select target collection;
+
+if (Target collection valid?) then (yes)
+  if (Item already mapped to target collection?) then (yes)
+    :Show message "Item already appears in target collection";
+  else (no)
+    :Create mapping between item and target collection;
+    :Update item to appear in both collections;
+    :Show confirmation of successful mapping;
+  endif
+else (no)
+  :Show error "Invalid target collection";
+endif
+
+stop
+@enduml

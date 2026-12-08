@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Select item in source collection;
+:Choose "Map Item to Another Collection";
+:Search or browse target collection;
+
+if (Target collection found?) then (yes)
+  :Confirm mapping action;
+  :Create mapping between item and target collection;
+  :Item appears in both collections;
+else (no)
+  :Show target collection not found message;
+endif
+
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Admin checks reserved books queue;
+:Identify reserved book that has become available;
+
+if (Book available for reserved user?) then (yes)
+  :Retrieve next user in reservation queue;
+  :Prepare availability notification;
+  :Send notification to user;
+  :Mark user as notified;
+  :Wait for user to proceed with borrowing;
+else (no)
+  :Keep reservation status unchanged;
+endif
+
+stop
+@enduml

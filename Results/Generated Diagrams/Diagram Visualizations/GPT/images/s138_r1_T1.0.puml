@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Player attempts to join server;
+
+if (Server has available slots?) then (yes)
+  :Allow player to join server;
+else (no)
+  :Notify player that server is full;
+  :Place player in queue;
+
+  while (Server still full?) is (yes)
+    :Keep player in queue;
+    :Update player on queue status;
+  endwhile (no)
+
+  :Allow next queued player to join server;
+endif
+
+stop
+@enduml

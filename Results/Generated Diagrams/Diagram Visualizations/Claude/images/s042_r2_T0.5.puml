@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Teacher receives student question;
+
+if (Is the question clear and understandable?) then (yes)
+  :Review the student's question;
+  if (Does teacher know the answer?) then (yes)
+    :Formulate a response;
+    if (Is additional resource needed?) then (yes)
+      :Gather supporting materials or references;
+      :Include resources in response;
+    else (no)
+      :Prepare direct answer;
+    endif
+    :Send response to student;
+    :Ask student if the answer was helpful;
+    if (Student is satisfied?) then (yes)
+      :Mark question as resolved;
+    else (no)
+      :Request more details from student;
+      :Provide further clarification;
+      :Send updated response;
+      :Mark question as resolved;
+    endif
+  else (no)
+    :Research the topic;
+    if (Answer found through research?) then (yes)
+      :Formulate response based on research;
+      :Send response to student;
+      :Mark question as resolved;
+    else (no)
+      :Refer student to appropriate expert or resource;
+      :Notify student of referral;
+      :Mark question as escalated;
+    endif
+  endif
+else (no)
+  :Request clarification from student;
+  :Wait for student to rephrase question;
+  :Review clarified question;
+  :Formulate and send response;
+  :Mark question as resolved;
+endif
+
+:Log interaction for future reference;
+
+stop
+@enduml
+```

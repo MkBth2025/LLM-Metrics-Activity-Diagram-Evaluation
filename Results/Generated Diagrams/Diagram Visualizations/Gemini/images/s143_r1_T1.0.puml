@@ -1,0 +1,18 @@
+@startuml
+start
+:Initiate navigation to objective;
+while (Is objective reached?) is (No)
+  :Determine current player position;
+  :Analyze environment and obstacles;
+  :Calculate optimal path to objective;
+  :Dynamically update path display;
+  :Player moves towards objective;
+  if (Path obstructed OR Player deviated?) then (Yes)
+    :Trigger path recalculation;
+  else (No)
+    :Continue efficient navigation;
+  endif
+endwhile (Yes)
+:Objective accomplished;
+stop
+@enduml

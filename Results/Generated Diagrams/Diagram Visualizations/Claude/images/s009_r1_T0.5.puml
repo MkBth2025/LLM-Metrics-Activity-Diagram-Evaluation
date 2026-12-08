@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:User opts in to weekly reports;
+:System schedules weekly report generation;
+
+repeat
+  :Wait until end of week;
+  :System collects workout data for the week;
+
+  if (Workout data available?) then (yes)
+    :System calculates performance metrics;
+    :System generates weekly report;
+    :System sends report to user;
+    :User receives weekly report;
+
+    if (User opens report?) then (yes)
+      :User reviews workout performance;
+
+      if (User satisfied with performance?) then (yes)
+        :User sets new goals or continues current plan;
+      else (no)
+        :User adjusts workout plan;
+      endif
+
+    else (no)
+      :Report remains unread;
+    endif
+
+  else (no)
+    :System sends notification - no workouts recorded this week;
+    :User receives no-activity notification;
+  endif
+
+repeat while (User subscription active?) is (yes)
+->no;
+
+:System stops sending weekly reports;
+
+stop
+@enduml
+```

@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+:Student navigates to grades section;
+:System retrieves student records;
+
+if (Student records found?) then (yes)
+  :System displays list of courses;
+  :Student selects a course or semester;
+  if (Grades available for selection?) then (yes)
+    :System displays grades for selected course/semester;
+    :Student reviews grades;
+    if (Student wants to view another course/semester?) then (yes)
+      :Student selects another course or semester;
+      :System displays grades for new selection;
+    else (no)
+    endif
+    :Student monitors academic performance;
+  else (no)
+    :System displays message "No grades available for this selection";
+  endif
+else (no)
+  :System displays error message "No records found";
+endif
+
+:Student exits grades section;
+
+stop
+@enduml
+```

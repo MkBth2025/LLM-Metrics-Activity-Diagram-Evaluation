@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Log into learning platform;
+:Navigate to My Courses;
+:Select a specific course;
+:View progress details;
+:Click "Share Progress";
+if (Sharing method?) then (Social Media)
+  :Select platform (Twitter/LinkedIn/etc.);
+  :Customize post with achievements;
+  :Authorize and publish;
+else (Generate Link)
+  :Choose visibility (public/private);
+  :Generate shareable link or image;
+  :Copy link or send directly;
+endif
+:View confirmation;
+stop
+@enduml
+```

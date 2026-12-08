@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open application;
+:Navigate to cryptocurrency trends section;
+:Select cryptocurrency or market segment;
+:Request growth trend data;
+:System retrieves historical and current market data;
+
+if (Data available?) then (yes)
+  :Display growth trends;
+  :Show charts, price changes, and key indicators;
+  :User reviews trends;
+  if (User wants to compare cryptocurrencies?) then (yes)
+    :Select additional cryptocurrencies;
+    :Display comparative growth trends;
+    :Review comparison results;
+  else (no)
+  endif
+  :Make informed investment decision;
+else (no)
+  :Display error or no data available message;
+endif
+
+stop
+@enduml

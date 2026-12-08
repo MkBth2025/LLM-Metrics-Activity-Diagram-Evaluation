@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin processes returned book;
+:Check book due date;
+if (Is the book returned late?) then (yes)
+  :Identify user who borrowed the book;
+  :Generate violation notice;
+  :Notify user of late return;
+else (no)
+  :Process standard return;
+endif
+stop
+@enduml

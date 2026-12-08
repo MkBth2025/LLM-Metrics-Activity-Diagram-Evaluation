@@ -1,0 +1,25 @@
+@startuml
+start
+:Player selects "Save Game";
+if (Is game savable now?) then (yes)
+  :Display save slots;
+  :Player selects slot;
+  if (Slot is empty?) then (yes)
+    :Create new save;
+  else (no)
+    :Confirm overwrite;
+    if (Confirmed?) then (yes)
+      :Overwrite save;
+    else (no)
+      :Cancel save;
+      stop
+    endif
+  endif
+  :Save game progress;
+  :Notify success;
+  stop
+else (no)
+  :Display "Cannot save now";
+  stop
+endif
+@enduml

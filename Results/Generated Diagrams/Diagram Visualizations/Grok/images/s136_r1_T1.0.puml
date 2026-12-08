@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Researcher initiates remote access;
+:Connect to secure network/VPN;
+:Authenticate credentials;
+if (Authentication successful?) then (yes)
+  :Access data repository;
+  :Retrieve and work on data;
+  :Synchronize changes;
+  :Disconnect from session;
+else (no)
+  :Access denied;
+  :Display error and retry option;
+endif
+stop
+@enduml
+```

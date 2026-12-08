@@ -1,0 +1,12 @@
+@startuml
+start
+:User submits help-wanted ad;
+:Admin reviews ad;
+if (Approved?) then (yes)
+  :Publish ad;
+  stop
+else (no)
+  :Reject ad;
+  stop
+endif
+@enduml

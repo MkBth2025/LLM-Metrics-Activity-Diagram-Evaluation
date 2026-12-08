@@ -1,0 +1,13 @@
+@startuml
+start
+:Engage with researcher;
+:Provide information on Cornell's repository system;
+if (Does the researcher have specific funder requirements?) then (yes)
+  :Explain compliance procedures for funder mandates;
+else (no)
+  :Explain general institutional archiving benefits;
+endif
+:Provide instructions on how to archive research;
+:Provide instructions on how to share research;
+stop
+@enduml

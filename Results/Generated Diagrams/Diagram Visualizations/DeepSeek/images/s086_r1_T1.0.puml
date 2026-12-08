@@ -1,0 +1,24 @@
+@startuml
+start
+:Admin requests to view performance results;
+:System presents options:
+- View Trainer Performance
+- View Class Averages;
+if (Selected option?) then (Trainer Performance)
+  :Retrieve list of trainers;
+  :Admin selects a specific trainer;
+  :Display selected trainer's performance metrics
+(e.g., scores, completion rates, feedback);
+  :Identify potential outliers
+(compare metrics to thresholds);
+else (Class Averages)
+  :Retrieve list of classes;
+  :Admin selects a specific class;
+  :Display class average performance
+(e.g., average score, pass rate, trend);
+  :Identify outlier classes
+(compare to overall averages);
+endif
+:Admin reviews results and takes action if needed;
+stop
+@enduml

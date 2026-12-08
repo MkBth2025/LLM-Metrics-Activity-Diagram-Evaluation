@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User logs into the system;
+:User navigates to account/profile section;
+:User selects "Borrowing History" option;
+
+:System retrieves borrowing records from database;
+
+if (Borrowing records found?) then (yes)
+  :System displays list of past borrowing activity;
+  :User views borrowing history;
+
+  if (User wants to filter history?) then (yes)
+    :User selects filter criteria (date range, item type, etc.);
+    :System filters and refreshes borrowing history list;
+    :User views filtered borrowing history;
+  else (no)
+    :User continues viewing full history;
+  endif
+
+  if (User wants to view details of a specific record?) then (yes)
+    :User selects a specific borrowing record;
+    :System displays detailed information for that record;
+    :User reviews record details;
+  else (no)
+    :User remains on history overview;
+  endif
+
+else (no)
+  :System displays "No borrowing history found" message;
+endif
+
+:User exits borrowing history section;
+
+stop
+@enduml
+```

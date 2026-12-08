@@ -1,0 +1,24 @@
+@startuml
+start
+:User requests content recommendations;
+if (User location available?) then (yes)
+  :Retrieve user's area;
+else (no)
+  :Prompt user to set location
+  or use default IP-based location;
+  :Store location;
+endif
+:Fetch local news events for the area;
+if (News events found?) then (yes)
+  if (User profile with interests exists?) then (yes)
+    :Filter news based on user interests;
+  else (no)
+    :Select trending/popular local news;
+  endif
+  :Generate content recommendations list;
+  :Present recommendations to user;
+else (no)
+  :Notify user that no relevant local news found;
+endif
+stop
+@enduml

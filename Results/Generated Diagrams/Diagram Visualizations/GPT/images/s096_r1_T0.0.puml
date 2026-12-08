@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Library staff member identifies researcher outreach opportunity;
+:Provide information about Cornell's repository system;
+:Explain repository archiving and sharing capabilities;
+:Discuss funder compliance requirements;
+
+if (Researcher has research outputs to archive?) then (yes)
+  :Describe submission process for archiving research;
+  :Explain how repository supports sharing and access;
+  
+  if (Researcher needs help with funder requirements?) then (yes)
+    :Provide guidance on meeting funder compliance requirements;
+  else (no)
+    :Confirm understanding of repository compliance features;
+  endif
+
+  :Encourage researcher to archive and share research in the repository;
+else (no)
+  :Provide general awareness information for future use;
+endif
+
+stop
+@enduml

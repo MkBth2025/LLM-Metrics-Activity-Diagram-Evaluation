@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Select item from repository;
+:Identify financially responsible party;
+
+:Enter contact details\n(name, email, phone, etc.);
+
+if (Are all required details complete?) then (yes)
+  :Assign financial responsibility to item;
+  :Update item record in system;
+else (no)
+  :Flag missing information;
+  :Request additional details from responsible party;
+  :Re-enter updated contact details;
+endif
+
+:Verify accountability is clearly defined;
+:Save tracking record;
+
+stop
+@enduml
+```

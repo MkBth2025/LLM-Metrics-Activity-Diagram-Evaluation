@@ -1,0 +1,24 @@
+@startuml
+start
+:User logs into profile;
+:Navigate to "Request New Books" section;
+:Fill in book details (title, author, etc.);
+:Submit request;
+:Validate input;
+if (Input valid?) then (yes)
+  :Check if book already exists in collection;
+  if (Book exists?) then (yes)
+    :Inform user that the book is available;
+    :Provide link to access content;
+    stop
+  else (no)
+    :Submit acquisition request;
+    :Notify user that request is under review;
+    stop
+  endif
+else (no)
+  :Display error messages;
+  :Return to form;
+  stop
+endif
+@enduml

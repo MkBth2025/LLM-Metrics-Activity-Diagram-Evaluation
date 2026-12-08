@@ -1,0 +1,16 @@
+@startuml
+start
+:Register New Bond;
+while (Is Bond ready for release?) is (No)
+  :Monitor Bond Status;
+  if (Does Bond need updating?) then (Yes)
+    :Update Bond Details;
+  else (No)
+    :Continue Tracking;
+  endif
+endwhile (Yes)
+:Initiate Release Process;
+:Set Bond Status to Released;
+:Archive Bond Record;
+stop
+@enduml

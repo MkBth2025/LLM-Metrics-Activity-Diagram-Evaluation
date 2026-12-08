@@ -1,0 +1,23 @@
+@startuml
+start
+:Login;
+:Navigate to Borrowing History;
+:System retrieves borrowing history
+for default period (e.g., all time);
+if (Borrowing history exists?) then (yes)
+  :Display borrowing history;
+  if (Want to filter by date range?) then (yes)
+    :Select start and end dates;
+    :System retrieves borrowing history
+    for the selected period;
+    if (Filtered history exists?) then (yes)
+      :Display filtered borrowing history;
+    else (no)
+      :Display "No history in this period" message;
+    endif
+  endif
+else (no)
+  :Display "No borrowing history" message;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Identify technical issue;
+:Compose notification message;
+:Select all users as recipients;
+if (Send notification?) then (yes)
+  :Broadcast message to all users;
+  :Log notification activity;
+  :Users receive update;
+else (no)
+  :Cancel or revise message;
+endif
+stop
+@enduml
+```

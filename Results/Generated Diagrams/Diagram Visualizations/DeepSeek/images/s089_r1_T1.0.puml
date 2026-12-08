@@ -1,0 +1,19 @@
+@startuml
+start
+:Enter search query (keyword or title);
+:Submit search;
+:Search system retrieves matching reports/datasets;
+if (Results found?) then (yes)
+  :Display list of results;
+  :Select a report/dataset;
+  :Display details;
+  stop
+else (no)
+  :Display "No results found.";
+  if (Search again?) then (yes)
+    -> Enter search query (keyword or title);
+  else (no)
+    stop
+  endif
+endif
+@enduml

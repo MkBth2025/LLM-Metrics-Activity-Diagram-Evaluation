@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Developer defines in-game items and associated tasks;
+:Player starts a task;
+
+repeat
+  :Player performs task activities;
+  :Check task progress;
+  if (Task completed?) then (yes)
+    :Mark task as completed;
+    :Check if item is associated with task;
+    if (Item associated?) then (yes)
+      :Unlock associated in-game item;
+      :Notify player of unlocked item;
+      :Display item in player inventory;
+      if (More items to unlock?) then (yes)
+        :Show progression status;
+      else (no)
+        :Display completion congratulations;
+      endif
+    else (no)
+      :Update task completion record;
+    endif
+  else (no)
+    :Update task progress;
+    :Display current progress to player;
+  endif
+  if (More tasks available?) then (yes)
+    :Player selects next task;
+  else (no)
+    :Display all tasks completed message;
+  endif
+repeat while (Player continues playing?) is (yes)
+->no;
+
+:Save player progression data;
+stop
+
+@enduml
+```

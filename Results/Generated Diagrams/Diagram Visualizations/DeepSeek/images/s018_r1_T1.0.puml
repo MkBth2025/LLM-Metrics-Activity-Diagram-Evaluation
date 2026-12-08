@@ -1,0 +1,10 @@
+@startuml
+start
+:Check milestone progress;
+if (Is the user progressing toward milestones?) then (no)
+  :Send reminder to adjust efforts;
+else (yes)
+  :No reminder needed;
+endif
+stop
+@enduml

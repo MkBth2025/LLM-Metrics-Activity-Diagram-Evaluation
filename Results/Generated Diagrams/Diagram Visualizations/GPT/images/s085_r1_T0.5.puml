@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Receive digital copy;
+:Store primary copy;
+:Create redundant copy;
+:Store redundant copy;
+
+if (Primary and redundant copies stored successfully?) then (yes)
+  :Verify integrity of both copies;
+  if (Integrity verified?) then (yes)
+    :Mark asset as redundantly stored;
+  else (no)
+    :Flag corruption issue;
+    :Recover from valid copy;
+    :Restore corrupted or missing copy;
+    :Re-verify integrity;
+    :Mark asset as redundantly stored;
+  endif
+else (no)
+  :Flag storage failure;
+  :Retry storage of missing copy;
+  :Verify integrity of both copies;
+  :Mark asset as redundantly stored;
+endif
+
+stop
+@enduml

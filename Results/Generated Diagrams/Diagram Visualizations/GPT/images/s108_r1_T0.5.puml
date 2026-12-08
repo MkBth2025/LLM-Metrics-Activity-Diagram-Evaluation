@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Faculty member identifies need for a digital collection;
+:Prepare recommendation for a new digital collection;
+:Submit recommendation to repository administrators;
+
+if (Recommendation complete?) then (yes)
+  :Repository administrators review recommendation;
+  if (Approved?) then (yes)
+    :Build digital collection in the repository;
+    :Faculty member uses collection to support research;
+  else (no)
+    :Notify faculty member of rejection;
+  endif
+else (no)
+  :Request additional information from faculty member;
+  :Faculty member updates recommendation;
+  :Resubmit recommendation;
+  :Repository administrators review recommendation;
+  if (Approved?) then (yes)
+    :Build digital collection in the repository;
+    :Faculty member uses collection to support research;
+  else (no)
+    :Notify faculty member of rejection;
+  endif
+endif
+
+stop
+@enduml

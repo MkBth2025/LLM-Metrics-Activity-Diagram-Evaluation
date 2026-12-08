@@ -1,0 +1,28 @@
+@startuml
+start
+:User sends request to combine datasets;
+:API receives request;
+:Validate request;
+if (Request valid?) then (yes)
+  :Identify required datasets;
+  fork
+    :Retrieve Data from Dataset 1;
+  fork again
+    :Retrieve Data from Dataset 2;
+  fork again
+    :Retrieve Data from Dataset N;
+  end fork
+  if (All datasets retrieved successfully?) then (yes)
+    :Combine data from datasets;
+    :Return combined data;
+    stop
+  else (no)
+    :Handle retrieval error;
+    :Return error response;
+    stop
+  endif
+else (no)
+  :Return validation error;
+  stop
+endif
+@enduml

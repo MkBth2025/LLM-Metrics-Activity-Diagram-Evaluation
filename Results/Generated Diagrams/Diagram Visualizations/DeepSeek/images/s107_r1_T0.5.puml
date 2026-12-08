@@ -1,0 +1,27 @@
+@startuml
+start
+:Student logs into student portal;
+:Navigate to "My Courses";
+:Select course to drop;
+if (Within drop period?) then (yes)
+  if (No active holds?) then (yes)
+    :Confirm drop request;
+    :System validates course eligibility;
+    if (Eligible?) then (yes)
+      :Process course drop;
+      :Update student schedule;
+      :Confirm drop and refund if applicable;
+      stop
+    else (no)
+      :Display error: Not eligible;
+      stop
+    endif
+  else (no)
+    :Display error: Account hold;
+    stop
+  endif
+else (no)
+  :Display error: Drop period closed;
+  stop
+endif
+@enduml

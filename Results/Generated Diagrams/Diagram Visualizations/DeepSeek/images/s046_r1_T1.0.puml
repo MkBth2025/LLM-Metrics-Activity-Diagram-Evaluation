@@ -1,0 +1,27 @@
+@startuml
+start
+:Researcher requests standardized metadata for a dataset;
+:System checks dataset existence;
+if (Dataset exists?) then (yes)
+  :Check if metadata exists;
+  if (Metadata exists?) then (yes)
+    :Check if metadata is standardized;
+    if (Standardized?) then (yes)
+      :System provides standardized metadata;
+    else (no)
+      :System transforms metadata to standard format;
+      :System provides standardized metadata;
+    endif
+  else (no)
+    :System generates metadata from dataset;
+    :System standardizes generated metadata;
+    :System provides standardized metadata;
+  endif
+else (no)
+  :System returns error: Dataset not found;
+  stop
+endif
+:Researcher receives standardized metadata;
+:Researcher uses metadata to better understand and share data;
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Initiate heart rate monitoring;
+:Read data from heart rate sensor;
+if (Is heart rate within normal range?) then (yes)
+  :Log normal heart rate data;
+else (no)
+  :Log abnormal heart rate data;
+  :Trigger health alert;
+endif
+:Update health tracking records;
+stop
+@enduml

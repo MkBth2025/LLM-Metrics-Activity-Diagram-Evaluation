@@ -1,0 +1,19 @@
+@startuml
+start
+:Begin Game;
+:Set initial difficulty level;
+while (Game is not over) is (true)
+  :Monitor player performance
+  (e.g., score, accuracy, deaths);
+  if (Player is outperforming?) then (yes)
+    :Increase difficulty;
+  elseif (Player is struggling?) then (yes)
+    :Decrease difficulty;
+  else (no)
+    :Keep difficulty unchanged;
+  endif
+  :Continue gameplay;
+endwhile (false)
+:Game Over;
+stop
+@enduml

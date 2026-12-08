@@ -1,0 +1,17 @@
+@startuml
+start
+:Player requests to save game;
+if (Is saving currently allowed?) then (yes)
+  :Capture current game state;
+  :Write game state to storage;
+  if (Storage write successful?) then (yes)
+    :Notify player of successful save;
+  else (no)
+    :Notify player of save failure;
+  endif
+else (no)
+  :Notify player that saving is disabled;
+endif
+:Return to game;
+stop
+@enduml

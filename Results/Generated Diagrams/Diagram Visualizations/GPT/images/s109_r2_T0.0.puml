@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Develop new app version;
+:Define dataset type in app;
+:Prepare deployment package;
+:Deploy new app version;
+
+if (Deployment includes dataset instances?) then (yes)
+  :Identify dataset instances in deployment;
+  :Apply dataset type defined in app\nto each dataset instance;
+  :Validate dataset instances match app dataset type;
+  if (Validation successful?) then (yes)
+    :Complete deployment;
+  else (no)
+    :Report dataset type inconsistency;
+    :Abort or roll back deployment;
+  endif
+else (no)
+  :Complete deployment;
+endif
+
+stop
+@enduml

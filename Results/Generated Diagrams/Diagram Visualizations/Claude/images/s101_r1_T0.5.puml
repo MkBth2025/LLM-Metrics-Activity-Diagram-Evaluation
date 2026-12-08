@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Data Manager identifies dataset;
+
+:Review current dataset description;
+
+if (Description exists?) then (yes)
+  :Assess accuracy and completeness;
+  if (Description is accurate and complete?) then (yes)
+    :Mark description as verified;
+  else (no)
+    :Identify gaps and inaccuracies;
+    :Update dataset description;
+    :Add missing metadata and details;
+  endif
+else (no)
+  :Create new dataset description;
+  :Add metadata, schema, and context;
+endif
+
+:Validate updated or new description;
+
+if (Description meets quality standards?) then (yes)
+  :Save and publish updated description;
+  :Log changes in version history;
+  :Notify relevant stakeholders;
+else (no)
+  :Return for further revision;
+  :Identify additional corrections needed;
+  :Update dataset description;
+  :Validate again;
+  :Save and publish updated description;
+  :Log changes in version history;
+endif
+
+:Schedule next review based on project lifecycle stage;
+
+if (Project lifecycle stage changed?) then (yes)
+  :Trigger immediate description review;
+  :Repeat maintenance process;
+else (no)
+  :Continue monitoring dataset;
+endif
+
+:Confirm dataset description is up-to-date;
+
+stop
+@enduml
+```

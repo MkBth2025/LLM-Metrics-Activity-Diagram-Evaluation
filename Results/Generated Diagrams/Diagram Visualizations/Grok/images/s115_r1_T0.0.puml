@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Specify research topic;
+:Search Cornell researcher database;
+if (Researchers found?) then (yes)
+  :Display list of researchers;
+  :Review profiles and publications;
+  if (Interested in pursuing?) then (yes)
+    :Decide to pursue studies or research at Cornell;
+  else (no)
+    :Decide not to pursue;
+  endif
+else (no)
+  :Display no matching researchers;
+  :Decide not to pursue or try new topic;
+endif
+stop
+@enduml
+```

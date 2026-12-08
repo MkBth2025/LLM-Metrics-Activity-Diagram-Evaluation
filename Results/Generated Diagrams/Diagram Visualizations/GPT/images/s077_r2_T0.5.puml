@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Open registration page;
+:Enter personal account details;
+:Submit registration form;
+
+if (Details valid?) then (yes)
+  :Create personal account;
+  :Set email notification preferences;
+  :Confirm registration;
+  :Receive account created message;
+else (no)
+  :Display validation errors;
+  :Correct account details;
+  :Resubmit registration form;
+  if (Details valid on resubmission?) then (yes)
+    :Create personal account;
+    :Set email notification preferences;
+    :Confirm registration;
+    :Receive account created message;
+  else (no)
+    :Registration failed;
+  endif
+endif
+
+stop
+@enduml

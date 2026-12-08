@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Identify dataset for potential reuse;
+:Review required information for data reuse;
+:Check availability of metadata;
+if (Metadata available?) then (yes)
+  :Verify data documentation;
+  if (Documentation complete?) then (yes)
+    :Confirm licensing and access conditions;
+    if (Licensing and access details available?) then (yes)
+      :Ensure provenance and quality information are present;
+      if (Provenance and quality information present?) then (yes)
+        :Determine that all necessary details are available;
+      else (no)
+        :Request missing provenance and quality details;
+      endif
+    else (no)
+      :Request missing licensing and access details;
+    endif
+  else (no)
+    :Request missing documentation;
+  endif
+else (no)
+  :Request missing metadata;
+endif
+
+stop
+@enduml

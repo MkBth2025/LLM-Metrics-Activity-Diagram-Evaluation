@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:User selects "View Borrowing History";
+:System validates user session;
+:System queries database for borrowing records;
+if (Records found?) then (yes)
+  :Sort records chronologically;
+  :Display history as timeline/list;
+  :User reviews past borrowing activity;
+else (no)
+  :Display "No borrowing history" message;
+endif
+stop
+@enduml
+```

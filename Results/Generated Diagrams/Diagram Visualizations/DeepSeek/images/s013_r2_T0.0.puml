@@ -1,0 +1,14 @@
+@startuml
+start
+:Log in as Site Editor;
+:Navigate to article list;
+:Select article;
+:Open edit mode;
+if (Set visibility to Public?) then (yes)
+  :Mark as Public;
+else (no)
+  :Mark as Members-only;
+endif
+:Save article;
+stop
+@enduml

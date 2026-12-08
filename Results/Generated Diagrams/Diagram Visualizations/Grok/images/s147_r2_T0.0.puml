@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Activate heart rate sensor;
+while (Monitoring active?) is (yes)
+  :Read sensor data;
+  :Calculate BPM;
+  :Record reading for health tracking;
+  if (Heart rate abnormal?) then (yes)
+    :Trigger alert;
+    :Notify user;
+  else (no)
+    :Update health status;
+  endif
+endwhile (no)
+:Deactivate sensor;
+stop
+@enduml
+```

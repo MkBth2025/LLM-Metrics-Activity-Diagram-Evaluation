@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:User opens health app;
+:User navigates to progress section;
+:User views health progress data;
+
+if (Does user have progress to share?) then (yes)
+  :User selects share option;
+  :User chooses sharing method;
+  if (Sharing method selected?) then (social media)
+    :User selects social media platform;
+    :App formats progress for social media;
+    :User reviews post preview;
+    if (User satisfied with preview?) then (yes)
+      :User confirms and posts to social media;
+      :Post published successfully;
+    else (no)
+      :User edits post content;
+      :User reviews updated preview;
+      :User confirms and posts;
+    endif
+  else (direct share)
+    :User selects contacts to share with;
+    :App generates shareable link or message;
+    :User sends progress to selected contacts;
+    :Notification sent to contacts;
+  endif
+  :User receives confirmation of sharing;
+  if (Contacts or friends respond?) then (yes)
+    :User receives motivational feedback;
+    :User feels motivated and connected;
+  else (no)
+    :User continues tracking progress;
+  endif
+else (no)
+  :App prompts user to log health data;
+  :User logs health activity or data;
+  :App updates progress dashboard;
+  :User views updated progress;
+endif
+
+:User returns to home screen;
+
+stop
+@enduml
+```

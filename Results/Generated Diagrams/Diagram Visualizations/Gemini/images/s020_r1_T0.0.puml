@@ -1,0 +1,16 @@
+@startuml
+start
+:Access student assignment records;
+while (More students to check?) is (Yes)
+  :Select next student;
+  :Calculate total missing assignments;
+  if (Are missing assignments excessive?) then (Yes)
+    :Add student to at-risk list;
+  else (No)
+    :Continue monitoring;
+  endif
+endwhile (No)
+:Review at-risk students;
+:Implement academic interventions;
+stop
+@enduml

@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:Library staff member initiates upload process;
+:Select supplementary file(s) to upload;
+:Enter file metadata (title, description, type);
+
+if (File type valid?) then (yes)
+  :Enter DOI for supplementary file;
+  if (DOI format valid?) then (yes)
+    if (DOI already exists in system?) then (yes)
+      :Display duplicate DOI warning;
+      if (Override or use different DOI?) then (override)
+        :Proceed with existing DOI;
+      else (new DOI)
+        :Enter new DOI;
+      endif
+    else (no)
+      :Accept new DOI;
+    endif
+    :Associate DOI with supplementary file;
+    :Link supplementary file to main work record;
+    if (File upload successful?) then (yes)
+      :Save supplementary file record;
+      :Display success confirmation;
+      :Notify relevant stakeholders;
+    else (no)
+      :Display upload error message;
+      :Log error details;
+      :Prompt staff to retry upload;
+    endif
+  else (no)
+    :Display invalid DOI format error;
+    :Prompt staff to correct DOI;
+  endif
+else (no)
+  :Display invalid file type error;
+  :Prompt staff to select valid file;
+endif
+
+if (Upload more supplementary files?) then (yes)
+  :Return to file selection;
+else (no)
+  :Finalize complete representation of work;
+endif
+
+stop
+@enduml
+```

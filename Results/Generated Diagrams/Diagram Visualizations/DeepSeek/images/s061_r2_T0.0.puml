@@ -1,0 +1,12 @@
+@startuml
+start
+:User initiates request for personalized diet plan;
+:User provides personal data (e.g., weight, height, dietary preferences, health goals);
+repeat
+  :System validates data;
+repeat while (data is invalid?)
+->data valid;
+:Generate personalized diet plan using AI-based engine;
+:Provide diet plan to user;
+stop
+@enduml

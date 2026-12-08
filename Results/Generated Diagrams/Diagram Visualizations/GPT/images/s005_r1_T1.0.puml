@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open application;
+:Select a specific file;
+
+if (File selected successfully?) then (yes)
+  :Enter a question about the file;
+  :Submit question;
+  :System analyzes the selected file;
+  :System generates answer based on file contents;
+  :Display answer to researcher;
+else (no)
+  :Show error or prompt to select a valid file;
+endif
+
+stop
+@enduml

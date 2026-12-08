@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Prepare to leave the house;
+:ALFRED detects departure intent;
+:Retrieve user's personalized item list;
+if (Any items to remind about?) then (yes)
+  :Generate reminder message;
+  :Deliver reminder (voice/display);
+  :User receives reminder;
+  :User collects required items;
+else (no)
+  :Proceed without reminder;
+endif
+:User leaves the house;
+stop
+@enduml
+```

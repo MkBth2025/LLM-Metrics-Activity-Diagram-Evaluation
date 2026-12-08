@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Start policy monitoring;
+:Retrieve objects/components with applied policies;
+:Evaluate expiration dates;
+if (Policy due to expire soon?) then (yes)
+:Generate expiration alert;
+:Notify DAMS manager;
+:Review policy details;
+:Determine and execute appropriate action;
+else (no)
+:Continue monitoring;
+endif
+stop
+@enduml
+```

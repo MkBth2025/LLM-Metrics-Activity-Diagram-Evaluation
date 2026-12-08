@@ -1,0 +1,15 @@
+@startuml
+start
+:Library staff enters search criteria;
+:System searches local collections;
+if (External trusted systems connected?) then (yes)
+  :Query external trusted systems;
+  :Retrieve external digital items;
+  :Merge external items with local results;
+else (no)
+  :Process local results only;
+endif
+:Format unified search results;
+:Display seamless access view to staff;
+stop
+@enduml

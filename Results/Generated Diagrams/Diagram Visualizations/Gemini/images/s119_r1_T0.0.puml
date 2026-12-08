@@ -1,0 +1,22 @@
+@startuml
+start
+:Authenticate as Camp Administrator;
+:Access Schedule Dashboard;
+:Select scheduled task or event to modify;
+:Input updated details;
+:Submit modifications;
+:Validate changes against current schedule;
+if (Are there scheduling conflicts?) then (yes)
+  :Display conflict warning;
+  if (Adjust changes?) then (yes)
+    :Apply adjustments;
+    :Save modified task or event;
+  else (no)
+    :Cancel modifications;
+  endif
+else (no)
+  :Save modified task or event;
+endif
+:Update schedule view;
+stop
+@enduml

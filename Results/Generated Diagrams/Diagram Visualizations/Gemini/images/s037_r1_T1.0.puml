@@ -1,0 +1,18 @@
+@startuml
+start
+:Initiate master file processing;
+if (Master file accessible?) then (yes)
+  :Determine checksum method;
+  :Generate checksum for master file;
+  if (Generation successful?) then (yes)
+    :Record checksum value in DAMS;
+    :Record checksum method in DAMS;
+    :Enable data integrity verification for preservation managers;
+  else (no)
+    :Alert DAMS manager of generation failure;
+  endif
+else (no)
+  :Log file access error;
+endif
+stop
+@enduml

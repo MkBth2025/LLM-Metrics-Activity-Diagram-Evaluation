@@ -1,0 +1,22 @@
+@startuml
+start
+:Open UI SME Interface;
+:Enter schedule details;
+repeat
+  :Add UI improvement task;
+  :Estimate effort and duration;
+repeat while (Add more tasks?) is (yes)
+->no;
+:Generate timeline;
+repeat
+  :Review timeline;
+  if (Timeline acceptable?) then (yes)
+    break
+  else (no)
+    :Adjust tasks/estimates;
+    :Regenerate timeline;
+  endif
+end
+:Approve and save schedule;
+stop
+@enduml

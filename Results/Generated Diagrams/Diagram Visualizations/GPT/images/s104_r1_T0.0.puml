@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Planning staff member initiates work item;
+if (Work type?) then (Plan amendment)
+  :Create plan amendment record;
+else (Planning study)
+  :Create planning study record;
+endif
+
+:Enter basic details;
+:Record ongoing work information;
+:Update status and progress;
+:Record outcomes;
+
+if (Location-based information available?) then (Yes)
+  :Capture location-based information;
+  :Associate location data with record;
+else (No)
+  :Continue without location data;
+endif
+
+:Save and track amendment/study record;
+
+stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:Login;
+if (Valid credentials?) then (no)
+  :Display login error;
+  stop
+else (yes)
+  :Display course list;
+  if (Courses available?) then (no)
+    :Show "No courses" message;
+    stop
+  else (yes)
+    :Select course;
+    :Show enrolled student list;
+    while (View student details?) is (yes)
+      :Select student name;
+      :Display detailed student information;
+    endwhile (no)
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Access Video Annotation Tool;
+:Select news video from library;
+:Load video and its segments;
+
+while (Unprocessed segments remaining?) is (yes)
+  :Select next segment;
+  :Annotate segment\n(description, notes, tags);
+  :Assign one or more topics\nfrom taxonomy;
+  if (Validation passed?) then (yes)
+    :Save segment metadata;
+  else (no)
+    :Show validation error;
+    :Correct annotation or topics;
+  endif
+endwhile (no)
+
+:Save all changes;
+:Update content categorization index;
+:Notify completion;
+
+stop
+@enduml
+```

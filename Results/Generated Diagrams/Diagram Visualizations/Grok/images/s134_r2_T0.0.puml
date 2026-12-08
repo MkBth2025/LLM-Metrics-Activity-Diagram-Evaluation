@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Monitor courses for discounts;
+if (New discount detected?) then (yes)
+  :Prepare notification;
+  :Send notification to user;
+  :User receives notification;
+  :User opens notification;
+  :View course details;
+  if (Take advantage of offer?) then (yes)
+    :Enroll in discounted course;
+  else (no)
+    :Dismiss notification;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

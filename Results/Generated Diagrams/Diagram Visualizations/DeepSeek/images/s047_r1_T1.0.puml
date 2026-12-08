@@ -1,0 +1,12 @@
+@startuml
+start
+:Complete course modules and assessments;
+if (All completion requirements met?) then (yes)
+  :Generate certificate;
+  :Deliver certificate to user (e.g., email, dashboard);
+  stop
+else (no)
+  :Display outstanding requirements to user;
+  stop
+endif
+@enduml

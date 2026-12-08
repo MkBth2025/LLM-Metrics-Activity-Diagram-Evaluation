@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Attempt to access account;
+if (Is profile blocked?) then (yes)
+  :Navigate to reactivation option;
+  :Provide reason/details;
+  :Submit reactivation request;
+  :Receive submission confirmation;
+else (no)
+  :Access account normally;
+endif
+stop
+@enduml
+```

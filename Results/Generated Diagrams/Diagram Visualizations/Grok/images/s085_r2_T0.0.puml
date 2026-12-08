@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Asset Manager uploads digital asset;
+:Generate primary and redundant copies;
+fork
+:Store primary copy;
+fork again
+:Store redundant copy in separate location;
+end fork
+:Verify integrity of all copies;
+if (All copies valid?) then (yes)
+  :Notify successful redundant storage;
+else (no)
+  :Recover from valid copy;
+  :Regenerate redundant copy;
+endif
+stop
+@enduml
+```

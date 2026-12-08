@@ -1,0 +1,12 @@
+@startuml
+start
+:Receive new weight and height data;
+:Calculate body mass index (BMI);
+:Retrieve previously stored BMI;
+:Compute absolute change in BMI;
+if (Change > threshold?) then (yes)
+  :Send notification to user;
+endif
+:Update BMI record with new value;
+stop
+@enduml

@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Access Admin View\n(Training Coordinator);
+:Select Training Event;
+:Retrieve Attendee Registrations;
+:Display List with Statuses;
+fork
+  :Monitor Attendance;
+fork again
+  :Monitor Refunds;
+fork again
+  :Monitor No-Shows;
+end fork
+if (Updates Needed?) then (yes)
+  :Update Attendee Status;
+  :Save Changes to Database;
+else (no)
+endif
+:View Summary Statistics;
+stop
+@enduml
+```

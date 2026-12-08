@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Open learning platform;
+:Navigate to "My Courses";
+:System retrieves enrolled courses;
+
+if (Enrolled courses found?) then (yes)
+  :Display list of enrolled courses;
+  :User views courses;
+else (no)
+  :Display message "No enrolled courses found";
+endif
+
+stop
+@enduml

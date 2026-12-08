@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Player opens Graphics Settings menu;
+:System loads current hardware capabilities;
+:Player adjusts graphics settings;
+:System detects new settings configuration;
+:System compares settings against hardware capabilities;
+
+if (Settings exceed hardware capabilities?) then (yes)
+  :System generates warning message;
+  :Display warning to player indicating performance issues;
+  if (Player wants to keep settings?) then (yes)
+    :Apply settings as chosen by player;
+    :Monitor performance in real-time;
+    if (Performance issues detected?) then (yes)
+      :Display in-game performance warning;
+      :Suggest recommended settings;
+      if (Player accepts recommended settings?) then (yes)
+        :Revert to recommended settings;
+        :Apply recommended settings;
+      else (no)
+        :Keep current settings;
+      endif
+    else (no)
+      :Continue with current settings;
+    endif
+  else (no)
+    :Revert to previous safe settings;
+    :Display confirmation of revert;
+  endif
+else (no)
+  :Apply settings without warning;
+endif
+
+:Save final graphics settings;
+:Player continues gaming experience;
+
+stop
+@enduml
+```

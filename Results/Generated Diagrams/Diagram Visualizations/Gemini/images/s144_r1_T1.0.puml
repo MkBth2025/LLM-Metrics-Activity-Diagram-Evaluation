@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :Player plays the game;
+  if (Key moment reached?) then (yes)
+    :Trigger Autosave;
+    :Capture current game state;
+    :Write save data to storage;
+    :Display autosave indicator;
+  else (no)
+  endif
+repeat while (Player quits game?) is (no)
+->yes;
+stop
+@enduml

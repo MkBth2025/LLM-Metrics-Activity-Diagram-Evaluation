@@ -1,0 +1,23 @@
+@startuml
+start
+:Book returned;
+:Admin checks waiting list;
+if (Waiting list exists?) then (yes)
+  while (Waiting list not empty?) is (yes)
+    :Get next patron from waiting list;
+    :Contact patron;
+    if (Patron wants book?) then (yes)
+      :Assign book to patron;
+      :Remove patron from waiting list;
+      stop
+    else (no)
+      :Remove patron from waiting list;
+    endif
+  endwhile (empty)
+  :Book becomes available;
+  stop
+else (no)
+  :Book becomes available;
+  stop
+endif
+@enduml

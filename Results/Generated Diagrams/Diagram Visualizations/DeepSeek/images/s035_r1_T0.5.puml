@@ -1,0 +1,11 @@
+@startuml
+start
+:Determine students who missed the deadline;
+if (Any missed?) then (yes)
+  while (More students to process?) is (yes)
+    :Send notification to student;
+  endwhile (no)
+else (no)
+endif
+stop
+@enduml

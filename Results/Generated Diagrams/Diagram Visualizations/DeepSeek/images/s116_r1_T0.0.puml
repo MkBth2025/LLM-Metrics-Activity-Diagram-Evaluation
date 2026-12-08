@@ -1,0 +1,22 @@
+@startuml
+start
+:Anonymous user requests dedicated class page;
+:System retrieves class details
+(title, trainers, location, schedule, skill level, availability);
+if (Seats available?) then (yes)
+  :Display class as "Available"
+  with registration link;
+else (no)
+  :Display class as "Full"
+  without registration link;
+endif
+:User evaluates details
+and decides;
+if (Register?) then (yes)
+  :Click registration link;
+  :Proceed to registration;
+  stop
+else (no)
+  stop
+endif
+@enduml

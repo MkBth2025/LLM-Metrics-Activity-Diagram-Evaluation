@@ -1,0 +1,25 @@
+@startuml
+start
+:Select component;
+:Retrieve statute list for the object;
+while (Statutes remaining?) is (yes)
+    :Check object-level applicability;
+    if (Statute applies to whole object?) then (yes)
+        :Prompt: Override for component?;
+        if (Override?) then (yes)
+            :Set component-specific applicability\n(Yes/No);
+        else (no)
+            :Inherit object-level applicability\n(no component record);
+        endif
+    else (no)
+        :Prompt: Indicate applicability to component?;
+        if (Indicate Yes?) then (yes)
+            :Mark statute as applicable to component;
+        else (no)
+            :Mark statute as not applicable to component;
+        endif
+    endif
+endwhile (no)
+:Update repository with component-specific statutes;
+stop
+@enduml

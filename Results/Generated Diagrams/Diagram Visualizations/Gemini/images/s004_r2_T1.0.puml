@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to course page;
+:Access Q&A section;
+:Type question for instructor;
+:Submit question;
+if (Is question valid?) then (yes)
+  :Save question to system;
+  :Send notification to instructor;
+  :Display success message;
+else (no)
+  :Display validation error;
+  :Prompt user to revise question;
+endif
+stop
+@enduml

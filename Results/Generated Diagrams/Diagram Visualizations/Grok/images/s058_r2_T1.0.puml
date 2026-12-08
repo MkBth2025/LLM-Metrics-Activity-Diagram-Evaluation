@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Authenticate as Admin;
+:Access Risk Management Settings;
+:Select target User/Account;
+
+:Input max simultaneous cryptos limit;
+
+if (Is limit valid?\n(> 0 and within policy range)) then (yes)
+  :Update user configuration;
+  :Persist limit to database;
+  :Log configuration change;
+  :Notify affected systems;
+else (no)
+  :Display validation error;
+  :Return to input step;
+endif
+
+stop
+@enduml
+```

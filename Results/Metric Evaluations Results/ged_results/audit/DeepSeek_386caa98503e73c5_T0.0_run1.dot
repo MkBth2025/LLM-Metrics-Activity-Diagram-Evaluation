@@ -1,0 +1,22 @@
+digraph G { label="As a developer, I want to determine how agencies generate and validate D Files f"; node [fontsize=10];
+  n0 [shape=circle label="0 start"];
+  n1 [shape=rect label="1 fork"];
+  n2 [shape=box label="2 action: retrieve fabs data"];
+  n3 [shape=box label="3 action: retrieve fpds data"];
+  n4 [shape=rect label="4 join"];
+  n5 [shape=box label="5 action: generate d files"];
+  n6 [shape=box label="6 action: validate d files"];
+  n7 [shape=diamond label="7 decision: validation errors?"];
+  n8 [shape=box label="8 action: resolve issues"];
+  n9 [shape=doublecircle label="9 stop"];
+  n0 -> n1 [label=""];
+  n1 -> n2 [label=""];
+  n1 -> n3 [label=""];
+  n2 -> n4 [label=""];
+  n3 -> n4 [label=""];
+  n4 -> n5 [label=""];
+  n5 -> n6 [label=""];
+  n6 -> n7 [label=""];
+  n7 -> n8 [label="yes"];
+  n7 -> n9 [label="no"];
+}

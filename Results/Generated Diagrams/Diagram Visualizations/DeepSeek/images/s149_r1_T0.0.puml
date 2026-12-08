@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin selects news video;
+:Video loaded;
+repeat
+  :Select a video segment;
+  :Enter annotation text;
+  :Assign topics from predefined list;
+repeat while (More segments to annotate?) is (yes)
+->no;
+:Save annotations and topics;
+stop
+@enduml

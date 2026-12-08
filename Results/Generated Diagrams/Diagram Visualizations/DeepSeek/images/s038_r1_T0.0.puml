@@ -1,0 +1,14 @@
+@startuml
+start
+:Receive API request with user identifier;
+:Extract user ID;
+:Query user permissions from system;
+if (User has publisher role?) then (yes)
+  :Set status = "publisher";
+  :Enable publisher-specific functionality;
+else (no)
+  :Set status = "non-publisher";
+  :Return access-denied response;
+endif
+stop
+@enduml

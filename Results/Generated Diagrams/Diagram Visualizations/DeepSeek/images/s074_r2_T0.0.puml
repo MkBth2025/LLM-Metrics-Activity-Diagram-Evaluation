@@ -1,0 +1,23 @@
+@startuml
+start
+:University IT Service Provider selects "Export All Data";
+:System displays available target systems;
+if (Target system selected?) then (yes)
+  :Initiate export process;
+  if (Authentication to target system succeeds?) then (yes)
+    :Convert all data to target system format;
+    :Transfer all data;
+    if (Transfer complete?) then (yes)
+      :Send confirmation notification;
+    else (no)
+      :Log partial transfer error;
+      :Notify of incomplete export;
+    endif
+  else (no)
+    :Show authentication failure;
+  endif
+else (no)
+  :Cancel operation;
+endif
+stop
+@enduml

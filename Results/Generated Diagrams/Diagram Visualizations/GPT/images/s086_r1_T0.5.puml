@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Site admin opens performance results dashboard;
+:Select trainer and reporting period;
+:System retrieves trainer performance results;
+:System retrieves class average results;
+
+if (Data available?) then (yes)
+  :Display trainer performance results;
+  :Display class averages;
+  :Compare trainer results with class averages;
+
+  if (Outliers or issues identified?) then (yes)
+    :Highlight outliers or issues;
+    :Enable admin to review affected trainers/classes;
+  else (no)
+    :Show normal performance status;
+  endif
+
+else (no)
+  :Display "No performance data available";
+endif
+
+stop
+@enduml

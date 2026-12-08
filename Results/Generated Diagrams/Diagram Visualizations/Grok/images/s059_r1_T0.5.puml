@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Log into account;
+:Access user profile;
+:Navigate to "Request New Books" section;
+:Enter book details\n(title, author, description);
+:Submit request;
+if (Request valid?) then (yes)
+  :Process request;
+  :Send confirmation\nand update status;
+else (no)
+  :Display error message;
+  :Return to edit details;
+endif
+stop
+@enduml
+```

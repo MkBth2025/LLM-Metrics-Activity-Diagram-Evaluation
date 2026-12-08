@@ -1,0 +1,14 @@
+@startuml
+start
+:Receive task completion event;
+:Validate task completion;
+if (All requirements met?) then (yes)
+  :Unlock in-game item;
+  :Add item to player inventory;
+  :Notify player of reward;
+  stop
+else (no)
+  :Log invalid completion;
+  stop
+endif
+@enduml

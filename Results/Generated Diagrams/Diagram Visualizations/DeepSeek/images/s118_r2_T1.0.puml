@@ -1,0 +1,16 @@
+@startuml
+start
+:Receive FABS data;
+:Receive FPDS data;
+:Combine and generate D File;
+:Validate D File;
+if (Data accurate\nand consistent?) then (yes)
+  :Finalize and submit D File;
+  stop
+else (no)
+  :Identify errors and inconsistencies;
+  :Correct source data\n(FABS/FPDS);
+  :Re-import corrected data;
+  -up-> "Combine and generate D File"
+endif
+@enduml

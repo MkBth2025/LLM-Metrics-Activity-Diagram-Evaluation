@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Monitor user progress towards milestones;
+:Collect progress data;
+:Analyze progress metrics;
+if (Progressing sufficiently?) then (yes)
+  :Continue monitoring;
+else (no)
+  :Generate reminder;
+  :Send reminder to user;
+  :User receives reminder;
+  :User reviews reminder;
+  :User adjusts efforts;
+  :Update progress records;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to User Profile;
+:Select "Change Account Type";
+:View available account types;
+:Select desired account type;
+:Submit account type change;
+if (Are requirements for new account type met?) then (yes)
+  :Update account type;
+  :Display success message;
+else (no)
+  :Display requirements error;
+  :Prompt to fulfill requirements;
+endif
+stop
+@enduml

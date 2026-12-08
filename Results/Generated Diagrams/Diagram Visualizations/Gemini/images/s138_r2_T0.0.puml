@@ -1,0 +1,11 @@
+@startuml
+start
+:Player requests server connection;
+if (Is server full?) then (yes)
+  :Notify player that server is full;
+  :Place player in queue;
+else (no)
+  :Connect player to server;
+endif
+stop
+@enduml

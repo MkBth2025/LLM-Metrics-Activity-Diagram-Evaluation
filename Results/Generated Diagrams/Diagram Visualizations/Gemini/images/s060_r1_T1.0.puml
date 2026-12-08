@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin requests to view user error logs;
+:System retrieves user error logs;
+:System displays user error logs;
+:Admin reviews the error logs;
+if (Issue identified?) then (yes)
+  :Admin investigates the root cause;
+  :Admin resolves the issue affecting users;
+else (no)
+  :No action required;
+endif
+stop
+@enduml

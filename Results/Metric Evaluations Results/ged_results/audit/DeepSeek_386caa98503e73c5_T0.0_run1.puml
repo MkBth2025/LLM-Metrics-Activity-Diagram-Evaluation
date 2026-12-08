@@ -1,0 +1,16 @@
+@startuml
+start
+fork
+  :Retrieve FABS Data;
+fork again
+  :Retrieve FPDS Data;
+end fork
+:Generate D Files;
+:Validate D Files;
+if (Validation Errors?) then (yes)
+  :Resolve Issues;
+  backward:Generate D Files;
+else (no)
+  stop
+endif
+@enduml

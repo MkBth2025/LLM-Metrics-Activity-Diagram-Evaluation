@@ -1,0 +1,13 @@
+```plantuml
+@startuml
+start
+:Select "View Weekly Workout Plan";
+if (User authenticated?) then (yes)
+else (no)
+  :Authenticate user;
+endif
+:Retrieve user's weekly workout plan;
+:Display weekly plan;
+stop
+@enduml
+```

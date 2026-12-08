@@ -1,0 +1,22 @@
+@startuml
+start
+:Student accesses grade portal;
+:Enter login credentials as login;
+if (Credentials valid?) then (yes)
+  :Select previous term/courses;
+  :System retrieves grades;
+  if (Grades available?) then (yes)
+    :Display grades;
+  else (no)
+    :Show message "No previous grades found";
+  endif
+  stop
+else (no)
+  :Show error message;
+  if (Retry?) then (yes)
+    ->login;
+  else (no)
+    stop
+  endif
+endif
+@enduml

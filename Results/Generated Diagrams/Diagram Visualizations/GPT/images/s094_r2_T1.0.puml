@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open fitness goals or milestones section;
+:Choose to create or update milestones;
+:Enter daily milestone;
+:Enter weekly milestone;
+
+if (Milestone values valid?) then (yes)
+  :Save daily and weekly milestones;
+  :Display confirmation;
+else (no)
+  :Show validation error;
+  :Prompt user to correct milestone values;
+endif
+
+stop
+@enduml

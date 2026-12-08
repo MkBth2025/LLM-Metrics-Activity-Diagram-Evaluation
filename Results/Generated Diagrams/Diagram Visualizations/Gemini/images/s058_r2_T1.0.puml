@@ -1,0 +1,15 @@
+@startuml
+start
+:User initiates simultaneous purchase of multiple cryptocurrencies;
+:System counts the number of cryptocurrencies in the request;
+:System retrieves the admin-configured concurrent purchase limit;
+if (Cryptocurrency count <= Admin limit?) then (yes)
+  :Process purchase request;
+  :Execute transactions;
+  :Display success message;
+else (no)
+  :Block purchase request;
+  :Display risk exposure limit error;
+endif
+stop
+@enduml

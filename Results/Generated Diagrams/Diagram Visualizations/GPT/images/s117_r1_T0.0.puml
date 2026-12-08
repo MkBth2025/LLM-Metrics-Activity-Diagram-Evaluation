@@ -1,0 +1,33 @@
+@startuml
+start
+
+:Library staff member accesses work record;
+:Choose to upload supplementary files;
+:Select supplementary file(s);
+:Enter file metadata;
+:Enter DOI for each supplementary file;
+
+if (DOI provided and valid?) then (yes)
+  :Associate DOI with supplementary file(s);
+  :Upload supplementary file(s);
+  :Link supplementary file(s) to the work;
+  :Save changes;
+  :Display confirmation of successful upload;
+else (no)
+  :Display validation error;
+  :Request corrected DOI;
+  :Re-enter DOI;
+  if (DOI corrected and valid?) then (yes)
+    :Associate DOI with supplementary file(s);
+    :Upload supplementary file(s);
+    :Link supplementary file(s) to the work;
+    :Save changes;
+    :Display confirmation of successful upload;
+  else (no)
+    :Cancel upload or leave files unlinked;
+    :Display failure/cancellation message;
+  endif
+endif
+
+stop
+@enduml

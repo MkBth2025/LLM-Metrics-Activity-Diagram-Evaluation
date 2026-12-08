@@ -1,0 +1,17 @@
+@startuml
+start
+:Access Admin Dashboard;
+:Load Attendee Registration List;
+if (Select tracking category?) then (Attendance)
+  :Review checked-in attendees;
+  :Verify attendance records;
+elseif (Refunds?) then (Yes)
+  :Review cancelled registrations;
+  :Monitor refund processing;
+else (No-shows)
+  :Review absent registered attendees;
+  :Log as no-show;
+endif
+:Update tracking status;
+stop
+@enduml

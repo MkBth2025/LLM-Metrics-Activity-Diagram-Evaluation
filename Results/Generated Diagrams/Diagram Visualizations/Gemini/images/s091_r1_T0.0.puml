@@ -1,0 +1,15 @@
+@startuml
+start
+:Teacher requests to view courses;
+:System displays assigned courses;
+:Teacher selects a course;
+:System retrieves enrolled students;
+if (Are students enrolled?) then (yes)
+  :System displays list of students;
+  :Teacher selects a student;
+  :System displays student information;
+else (no)
+  :System displays "No students enrolled" message;
+endif
+stop
+@enduml

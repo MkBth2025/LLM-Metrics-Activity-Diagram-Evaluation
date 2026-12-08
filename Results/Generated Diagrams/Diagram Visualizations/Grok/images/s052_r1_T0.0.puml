@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Start image input process;
+if (Choose to take picture?) then (yes)
+  :Capture photo using camera;
+else (no)
+  :Select and upload image from gallery;
+endif
+:Submit image for analysis;
+:Process image to identify content;
+:Generate related video recommendations;
+:Display video recommendations;
+stop
+@enduml
+```

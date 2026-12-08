@@ -1,0 +1,15 @@
+@startuml
+start
+:Select news video;
+:Play the video;
+repeat
+  :Pause video to define a segment;
+  :Mark segment start and end times;
+  :Enter annotation text for the segment;
+  :Assign one or more topics from the topic list;
+  :Save segment annotation;
+repeat while (Want to annotate another segment?) is (yes)
+-> no;
+:Review and finalize all annotations;
+stop
+@enduml

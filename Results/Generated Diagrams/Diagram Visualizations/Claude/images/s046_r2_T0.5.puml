@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Researcher requests data;
+
+:System retrieves data;
+
+if (Data has existing metadata?) then (yes)
+  :Load existing metadata;
+  if (Metadata follows standard schema?) then (yes)
+    :Use existing standardized metadata;
+  else (no)
+    :Convert metadata to standard schema;
+    :Validate converted metadata;
+  endif
+else (no)
+  :Generate metadata for data;
+  :Apply standardized metadata schema;
+  :Validate generated metadata;
+endif
+
+if (Metadata validation passed?) then (yes)
+  :Attach standardized metadata to data;
+  :Store standardized metadata in repository;
+  :Present data with standardized metadata to researcher;
+  if (Researcher wants to share data?) then (yes)
+    :Package data with standardized metadata;
+    :Share data package with other researchers;
+    :Notify recipients of shared data;
+  else (no)
+    :Researcher uses data for research purposes;
+  endif
+else (no)
+  :Log metadata validation error;
+  :Notify researcher of metadata issue;
+  :Request manual metadata input from researcher;
+  :Apply manual metadata to standard schema;
+  :Revalidate metadata;
+  if (Revalidation passed?) then (yes)
+    :Attach corrected metadata to data;
+  else (no)
+    :Escalate issue to system administrator;
+  endif
+endif
+
+stop
+@enduml
+```

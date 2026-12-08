@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Monitor player activity;
+:Analyze gameplay data;
+
+if (Suspicious activity detected?) then (yes)
+  :Flag player account;
+  :Conduct detailed investigation;
+  if (Cheating confirmed?) then (yes)
+    :Record violation details;
+    :Send notification to offender;
+    if (First offense?) then (yes)
+      :Issue warning to player;
+      :Apply temporary suspension;
+    else (no)
+      if (Repeat offender?) then (yes)
+        :Apply permanent account suspension;
+        :Log ban in system;
+      else (no)
+        :Apply extended suspension;
+        :Send final warning;
+      endif
+    endif
+    :Update violation records;
+    :Generate enforcement report;
+  else (no)
+    :Clear suspicious flag;
+    :Resume normal monitoring;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+
+:Update monitoring logs;
+
+stop
+@enduml
+```

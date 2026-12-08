@@ -1,0 +1,18 @@
+@startuml
+start
+:Monitor player position and objective state;
+
+repeat
+  if (Has player moved or objective changed?) then (yes)
+    :Calculate optimal path;
+    :Update displayed path;
+    if (Player reached objective?) then (yes)
+      stop
+    else (no)
+    endif
+  else (no)
+  endif
+repeat while (Game continues?) is (yes)
+->no;
+stop
+@enduml

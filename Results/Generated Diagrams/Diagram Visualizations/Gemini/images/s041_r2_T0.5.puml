@@ -1,0 +1,11 @@
+@startuml
+start
+:Access acquisitions roadmap;
+if (Is roadmap updated?) then (yes)
+else (no)
+  :Update acquisitions roadmap;
+endif
+:Review acquisitions roadmap;
+:Plan work effectively;
+stop
+@enduml

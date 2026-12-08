@@ -1,0 +1,14 @@
+@startuml
+start
+:User initiates purchase of multiple cryptocurrencies;
+:System retrieves admin-defined simultaneous purchase limit;
+:System calculates number of selected cryptocurrencies;
+if (Selected count <= Purchase limit?) then (yes)
+  :Process purchase transaction;
+  :Confirm purchase success;
+else (no)
+  :Reject purchase request;
+  :Display "Risk exposure limit exceeded" message;
+endif
+stop
+@enduml

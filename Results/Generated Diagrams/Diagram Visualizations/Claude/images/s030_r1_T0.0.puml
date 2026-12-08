@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:User logs food intake;
+:System calculates total calories consumed;
+:System retrieves user's daily calorie limit;
+
+if (Total calories exceed limit?) then (yes)
+  :System generates notification;
+  :System sends notification to user;
+  :User receives calorie limit exceeded alert;
+  if (User wants to adjust behavior?) then (yes)
+    :User reviews food log;
+    if (User wants to remove/replace food?) then (yes)
+      :User modifies food entries;
+      :System recalculates total calories;
+    else (no)
+      :User plans to reduce future intake;
+    endif
+  else (no)
+    :User acknowledges notification;
+  endif
+else (no)
+  :System updates calorie progress tracker;
+  :User continues normal food logging;
+endif
+
+:System saves updated calorie data;
+
+stop
+@enduml
+```

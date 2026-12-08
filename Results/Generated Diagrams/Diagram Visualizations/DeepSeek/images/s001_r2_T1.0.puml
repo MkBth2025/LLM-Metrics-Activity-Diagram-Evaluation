@@ -1,0 +1,13 @@
+@startuml
+start
+:Player requests "Reload from Checkpoint";
+if (Is there a saved checkpoint?) then (yes)
+  :Retrieve last checkpoint data;
+  :Restore player state and position;
+  :Resume game;
+  stop
+else (no)
+  :Show message "No checkpoint saved";
+  stop
+endif
+@enduml

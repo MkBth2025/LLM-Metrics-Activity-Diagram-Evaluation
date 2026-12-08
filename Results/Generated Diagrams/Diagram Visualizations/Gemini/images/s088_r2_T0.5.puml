@@ -1,0 +1,14 @@
+@startuml
+start
+:Log into student portal;
+:Navigate to "Courses" section;
+:Select "Current Semester";
+:System retrieves enrolled courses;
+if (Are courses found?) then (yes)
+  :Display current semester courses;
+  :View schedule details;
+else (no)
+  :Display "No courses enrolled" message;
+endif
+stop
+@enduml

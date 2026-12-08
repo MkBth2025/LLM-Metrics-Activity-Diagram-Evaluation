@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Admin initiates late return check;
+:System retrieves all borrowed books;
+:System checks due dates for each book;
+
+if (Are there any overdue books?) then (yes)
+  :Identify late returned books;
+  :Retrieve borrower information;
+  
+  while (More overdue books to process?) is (yes)
+    :Select next overdue book;
+    :Calculate overdue duration;
+    :Prepare late return notification;
+    
+    if (User has valid contact information?) then (yes)
+      :Send notification to user;
+      
+      if (Notification sent successfully?) then (yes)
+        :Log notification as sent;
+        :Update violation record for user;
+      else (no)
+        :Log notification failure;
+        :Flag for manual follow-up;
+      endif
+    else (no)
+      :Log missing contact information;
+      :Flag user account for review;
+    endif
+  endwhile (no)
+  
+  :Generate late return summary report;
+  :Admin reviews notification report;
+  
+  if (Are there unresolved violations?) then (yes)
+    :Escalate unresolved cases;
+    :Apply applicable penalties;
+  else (no)
+    :Mark all violations as notified;
+  endif
+else (no)
+  :Log that no overdue books found;
+  :No notifications required;
+endif
+
+:Process complete;
+stop
+@enduml
+```

@@ -1,0 +1,33 @@
+@startuml
+start
+
+:Open property information search;
+:Enter search criteria;
+:Submit search request;
+
+if (Matching property found?) then (yes)
+  :Display property summary;
+  :View current ownership information;
+  :View historical ownership information;
+  :View permits;
+  :View applications;
+else (no)
+  :Display no results found;
+  if (Refine search?) then (yes)
+    :Modify search criteria;
+    :Submit search request;
+    if (Matching property found?) then (yes)
+      :Display property summary;
+      :View current ownership information;
+      :View historical ownership information;
+      :View permits;
+      :View applications;
+    else (no)
+      :Display no results found;
+    endif
+  else (no)
+  endif
+endif
+
+stop
+@enduml

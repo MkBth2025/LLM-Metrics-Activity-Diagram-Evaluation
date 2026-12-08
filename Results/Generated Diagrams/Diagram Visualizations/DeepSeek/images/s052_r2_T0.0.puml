@@ -1,0 +1,14 @@
+@startuml
+start
+:User chooses input method;
+if (Take picture?) then (yes)
+  :Capture image using camera;
+else (no)
+  :Upload image from device;
+endif
+:Image obtained;
+:Process image;
+:Retrieve video recommendations;
+:Display recommendations;
+stop
+@enduml

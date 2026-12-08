@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Log in as Repository Support Team Member;
+:Navigate to source collection;
+:Select item to map;
+:Choose "Map to another collection" option;
+:Select target collection from list;
+
+if (Is target collection valid and different?) then (yes)
+  :Confirm mapping action;
+  :System creates mapping link;
+  :Update collection indexes;
+else (no)
+  :Display error message;
+  :Abort operation;
+  stop
+endif
+
+if (Mapping completed successfully?) then (yes)
+  :Item now appears in both collections;
+  :Notify user of successful mapping;
+else (no)
+  :Log error details;
+  :Display failure notification;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+@startuml
+start
+:Teacher logs in;
+:Navigate to "My Courses";
+if (Has courses?) then (yes)
+  :Select a course;
+  :Retrieve student list;
+  if (Students enrolled?) then (yes)
+    :Display student list;
+    :Select a student;
+    :View student details;
+  else (no)
+    :Show "No students enrolled" message;
+  endif
+else (no)
+  :Show "No courses available" message;
+endif
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:User opens visualization (treemap, bubble chart, map, pivot table);
+if (Are there multiple years in the data?) then (yes)
+    :Identify the most recent year;
+    :Set default filter to that year;
+else (no)
+    :Show all available data (single year or no year filter);
+endif
+:Display visualization with appropriate data;
+stop
+@enduml

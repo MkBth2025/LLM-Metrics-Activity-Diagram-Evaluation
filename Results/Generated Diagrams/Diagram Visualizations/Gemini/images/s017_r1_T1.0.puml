@@ -1,0 +1,14 @@
+@startuml
+start
+:Teacher selects a student question;
+:Teacher submits an answer;
+if (Is answer valid and not empty?) then (yes)
+  :System saves the answer;
+  :System identifies the student who asked the question;
+  :System generates a notification;
+  :System sends the notification to the student;
+else (no)
+  :System displays an error message to the teacher;
+endif
+stop
+@enduml

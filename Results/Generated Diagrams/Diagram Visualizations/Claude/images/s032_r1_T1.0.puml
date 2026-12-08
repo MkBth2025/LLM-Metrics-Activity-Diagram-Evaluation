@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Developer initiates update to FABS submission;
+
+:Retrieve existing FABS submission record;
+
+if (Submission record found?) then (yes)
+  :Load current publish status;
+  :Apply updates to submission;
+  if (Publish status changed?) then (yes)
+    :Validate new publish status;
+    if (New publish status is valid?) then (yes)
+      :Update publish status in submission record;
+      :Record timestamp of status change;
+      :Log status change event;
+      if (Submission is being published?) then (yes)
+        :Mark submission as published;
+        :Notify relevant stakeholders;
+      else (no)
+        if (Submission is being unpublished?) then (yes)
+          :Mark submission as unpublished;
+          :Revert associated records if needed;
+        else (no)
+          :Update to intermediate status;
+        endif
+      endif
+      :Save updated submission record;
+      :Return success response with updated status;
+    else (no)
+      :Return validation error for invalid status;
+      stop
+    endif
+  else (no)
+    :Update submission data without status change;
+    :Save updated submission record;
+    :Return success response;
+  endif
+else (no)
+  :Return error - submission not found;
+  stop
+endif
+
+:Developer receives confirmation of update;
+
+stop
+@enduml
+```

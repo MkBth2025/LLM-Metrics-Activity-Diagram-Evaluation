@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Open library account;
+:Navigate to borrowing history;
+
+if (User is authenticated?) then (yes)
+  :Retrieve borrowing history;
+  if (Borrowing history exists?) then (yes)
+    :Display borrowing history over time;
+    :Review past activity;
+  else (no)
+    :Display message "No borrowing history available";
+  endif
+else (no)
+  :Prompt user to log in;
+endif
+
+stop
+@enduml

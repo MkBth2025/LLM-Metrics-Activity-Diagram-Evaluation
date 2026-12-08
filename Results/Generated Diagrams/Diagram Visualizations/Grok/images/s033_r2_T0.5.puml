@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Configure online service\nwith repository connection;
+
+:Data update occurs\nin repository;
+
+:Service detects update;
+
+:Retrieve updated data;
+
+:Offload data to third-party\nvalidation service;
+
+if (Is data valid?) then (yes)
+  :Accept and commit update;
+else (no)
+  :Reject update;
+  :Notify developer of failure;
+endif
+
+:Log validation result;
+
+stop
+@enduml
+```

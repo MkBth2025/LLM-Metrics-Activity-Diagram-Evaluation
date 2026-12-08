@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Review late return reports;
+:Select a user;
+:Retrieve user's violation count;
+if (Violations >= threshold?) then (yes)
+  :Block user account;
+  :Update user status to blocked;
+  :Log blocking action;
+  :Notify user of block;
+else (no)
+  :No action required;
+endif
+stop
+@enduml
+```

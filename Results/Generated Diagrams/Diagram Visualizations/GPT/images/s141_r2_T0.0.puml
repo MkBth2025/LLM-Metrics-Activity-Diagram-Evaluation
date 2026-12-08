@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open admin view;
+:Select training session;
+:Load attendee registrations;
+
+if (Registrations found?) then (yes)
+  :Display attendee list with registration status;
+
+  fork
+    :Monitor attendance status;
+  fork again
+    :Monitor refund status;
+  fork again
+    :Monitor no-show status;
+  end fork
+
+  :Review attendee status summary;
+
+else (no)
+  :Display "No registrations found";
+endif
+
+stop
+@enduml

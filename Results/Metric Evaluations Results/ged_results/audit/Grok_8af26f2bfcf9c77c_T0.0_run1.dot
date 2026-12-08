@@ -1,0 +1,24 @@
+digraph G { label="As a publisher, I want to restore deleted data packages, so that they become vis"; node [fontsize=10];
+  n0 [shape=circle label="0 start"];
+  n1 [shape=box label="1 action: view list of deleted data packages"];
+  n2 [shape=box label="2 action: select a deleted data package"];
+  n3 [shape=box label="3 action: initiate restore action"];
+  n4 [shape=diamond label="4 decision: is package eligible for restore?"];
+  n5 [shape=box label="5 action: restore data package"];
+  n6 [shape=box label="6 action: update visibility to active"];
+  n7 [shape=box label="7 action: notify publisher of success"];
+  n8 [shape=box label="8 action: display error message"];
+  n9 [shape=diamond label="9 merge"];
+  n10 [shape=doublecircle label="10 stop"];
+  n0 -> n1 [label=""];
+  n1 -> n2 [label=""];
+  n2 -> n3 [label=""];
+  n3 -> n4 [label=""];
+  n4 -> n5 [label="yes"];
+  n5 -> n6 [label=""];
+  n6 -> n7 [label=""];
+  n4 -> n8 [label="no"];
+  n7 -> n9 [label=""];
+  n8 -> n9 [label=""];
+  n9 -> n10 [label=""];
+}

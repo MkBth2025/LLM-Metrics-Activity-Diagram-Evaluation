@@ -1,0 +1,67 @@
+```plantuml
+@startuml
+start
+
+:User logs into the system;
+:User navigates to Diet Plan section;
+:System prompts user to enter personal data;
+:User enters personal data
+(age, weight, height, gender);
+:User enters health goals
+(weight loss, muscle gain, maintenance);
+:User enters dietary preferences and restrictions
+(allergies, vegetarian, vegan, etc.);
+:User submits data;
+
+:System validates submitted data;
+
+if (Is data complete and valid?) then (yes)
+  :System analyzes user data;
+  :System calculates BMI and caloric needs;
+  :System applies dietary algorithms;
+  
+  if (Does user have specific health conditions?) then (yes)
+    :System applies health condition filters;
+    :System consults medical dietary guidelines;
+  else (no)
+    :System applies standard dietary guidelines;
+  endif
+  
+  :System generates personalized meal plan;
+  :System calculates nutritional breakdown
+  (calories, proteins, carbs, fats);
+  
+  if (Does plan meet user health goals?) then (yes)
+    :System prepares diet plan report;
+    :System displays personalized diet plan to user;
+    :User reviews diet plan;
+    
+    if (Is user satisfied with the plan?) then (yes)
+      :User saves diet plan;
+      :System stores plan in user profile;
+      :System schedules periodic reminders;
+      :User receives confirmation notification;
+    else (no)
+      :User requests modifications;
+      :User adjusts preferences or goals;
+      :System regenerates diet plan;
+      :System displays updated diet plan;
+      :User saves updated diet plan;
+    endif
+    
+  else (no)
+    :System adjusts plan parameters;
+    :System regenerates diet plan;
+  endif
+  
+else (no)
+  :System displays validation error message;
+  :System highlights missing or invalid fields;
+  :User corrects and resubmits data;
+endif
+
+:User follows personalized diet plan;
+stop
+
+@enduml
+```

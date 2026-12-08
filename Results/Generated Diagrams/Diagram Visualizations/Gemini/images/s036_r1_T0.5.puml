@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive enrollment request;
+:Check current class capacity;
+if (Is class capacity reached?) then (yes)
+  :Prevent enrollment;
+  :Display capacity limit reached message;
+else (no)
+  :Process enrollment;
+  :Update enrolled student count;
+endif
+stop
+@enduml

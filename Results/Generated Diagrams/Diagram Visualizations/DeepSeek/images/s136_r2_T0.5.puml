@@ -1,0 +1,22 @@
+@startuml
+|System|
+start
+:Prompt for authentication;
+|Researcher|
+:Enter credentials;
+|System|
+if (Credentials valid?) then (yes)
+  :Grant access to data;
+  |Researcher|
+  :Browse and work with data;
+  stop
+else (no)
+  :Display error;
+  |Researcher|
+  if (Retry?) then (yes)
+    -> Prompt for authentication;
+  else (no)
+    stop
+  endif
+endif
+@enduml

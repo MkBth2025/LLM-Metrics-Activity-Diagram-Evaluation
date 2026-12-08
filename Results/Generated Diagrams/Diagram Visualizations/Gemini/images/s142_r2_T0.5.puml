@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to upcoming courses page;
+:Retrieve list of upcoming courses;
+:Display list of upcoming courses;
+:Browse upcoming courses;
+if (Suitable course found?) then (yes)
+  :Choose suitable course;
+else (no)
+  :Exit or continue browsing;
+endif
+stop
+@enduml

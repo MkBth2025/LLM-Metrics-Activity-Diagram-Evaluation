@@ -1,0 +1,14 @@
+@startuml
+start
+:View list of deleted data packages;
+:Select deleted data package to restore;
+:Initiate restore action;
+if (Is package restorable?) then (yes)
+  :Update package status;
+  :Make data package visible again;
+  :Display success message;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

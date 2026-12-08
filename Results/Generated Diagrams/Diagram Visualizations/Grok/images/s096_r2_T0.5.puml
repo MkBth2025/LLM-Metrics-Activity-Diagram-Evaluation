@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+
+:Identify researchers with funder mandates;
+:Prepare materials on Cornell Repository;
+:Contact researchers (email/workshop/meeting);
+
+:Explain repository features and compliance benefits;
+
+if (Researcher needs hands-on help?) then (yes)
+  :Guide through deposit, metadata, and sharing steps;
+  :Verify upload meets funder requirements;
+else (no)
+  :Provide documentation and contact for future support;
+endif
+
+:Follow up on archiving status;
+stop
+@enduml
+```

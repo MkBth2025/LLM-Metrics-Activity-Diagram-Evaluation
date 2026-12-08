@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Complete level;
+:System calculates player's score and progress;
+:System updates leaderboard data;
+:System displays leaderboard after the level;
+
+if (Player wants to review ranking details?) then (yes)
+  :View position, score, and comparison with others;
+else (no)
+endif
+
+:Player tracks performance;
+stop
+
+@enduml

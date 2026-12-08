@@ -1,0 +1,15 @@
+@startuml
+start
+:Select item;
+if (Financial responsibility\nassigned?) then (yes)
+  :Display existing contact details;
+  if (Update needed?) then (yes)
+    :Enter new contact details;
+  else (no)
+  endif
+else (no)
+  :Enter responsible party and contact details;
+endif
+:Save;
+stop
+@enduml

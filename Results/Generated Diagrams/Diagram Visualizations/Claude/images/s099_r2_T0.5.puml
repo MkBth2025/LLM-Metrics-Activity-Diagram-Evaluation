@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:App Developer Initiates Deployment;
+
+:Identify Dataset Instances Created by App;
+
+:Check for Updated Shared Dataset Types;
+
+if (Updated Shared Dataset Types Available?) then (yes)
+  :Retrieve Updated Shared Dataset Type Definitions;
+  :Apply Updated Dataset Types to App's Dataset Instances;
+  :Validate Updated Dataset Instances;
+  if (Validation Successful?) then (yes)
+    :Confirm Dataset Instances Updated Successfully;
+  else (no)
+    :Log Validation Errors;
+    :Rollback Dataset Instance Updates;
+    stop
+  endif
+else (no)
+  :Keep App's Dataset Instances Unchanged;
+endif
+
+:Identify Dataset Instances from Other Apps;
+
+:Check if Other Apps' Instances Are Affected;
+
+if (Other Apps' Instances Affected?) then (yes)
+  :Isolate Changes to Current App Only;
+  :Revert Any Unintended Changes to Other Apps' Instances;
+  :Verify Other Apps' Instances Remain Unchanged;
+else (no)
+  :Confirm Other Apps' Instances Are Unaffected;
+endif
+
+:Deploy App with Updated Dataset Instances;
+
+:Verify Consistency Across App's Dataset Instances;
+
+if (Consistency Maintained?) then (yes)
+  :Deployment Successful;
+  :Notify App Developer of Successful Deployment;
+else (no)
+  :Log Consistency Errors;
+  :Rollback Deployment;
+  :Notify App Developer of Failure;
+endif
+
+stop
+@enduml
+```

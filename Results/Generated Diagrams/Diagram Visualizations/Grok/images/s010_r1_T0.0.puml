@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Complete current level;
+:Calculate score and metrics;
+:Update player progress;
+:Load leaderboard data;
+:Display leaderboard with player's rank and progress;
+if (Play next level?) then (yes)
+  :Proceed to next level;
+else (no)
+  :Return to main menu;
+endif
+stop
+@enduml
+```

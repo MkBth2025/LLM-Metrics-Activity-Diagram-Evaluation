@@ -1,0 +1,18 @@
+@startuml
+start
+:Deployment of app with updated
+shared dataset type is triggered;
+:Retrieve all dataset instances that
+reference the old shared dataset type;
+while (Unprocessed instances remain?) is (yes)
+  if (Is the instance created by this app?) then (yes)
+    :Update instance to use
+    the new shared dataset type;
+  else (no)
+    :Leave instance unchanged
+    (preserve existing type);
+  endif
+endwhile (no)
+:Deployment completed;
+stop
+@enduml

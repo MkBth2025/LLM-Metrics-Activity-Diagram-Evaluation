@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Initiate data export request;
+:Collect all university platform data;
+:Transform data into interoperable export format;
+
+if (Export format valid?) then (yes)
+  :Package exported data;
+  :Transmit data to external system(s);
+
+  if (Transmission successful?) then (yes)
+    :Confirm export completion;
+  else (no)
+    :Log transmission error;
+    :Notify IT service provider;
+  endif
+
+else (no)
+  :Log format/validation error;
+  :Notify IT service provider;
+endif
+
+stop
+@enduml

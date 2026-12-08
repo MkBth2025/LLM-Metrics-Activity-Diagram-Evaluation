@@ -1,0 +1,14 @@
+@startuml
+start
+:Detect hardware (CPU, GPU, RAM, etc.);
+if (Hardware detection successful?) then (yes)
+  :Analyze hardware specifications;
+  :Determine optimal graphics settings
+based on hardware tier;
+else (no)
+  :Set graphics settings to safe defaults
+(e.g., Low, 720p);
+endif
+:Suggest graphics settings to player;
+stop
+@enduml

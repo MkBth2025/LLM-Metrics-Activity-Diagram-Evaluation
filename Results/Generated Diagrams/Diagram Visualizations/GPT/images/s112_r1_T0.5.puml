@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Open ALFRED;
+:Select "Art Exhibitions / Museums";
+
+if (Choose content type?) then (Art Exhibition)
+  :Browse art exhibitions;
+  :View exhibition details;
+else (Museum)
+  :Browse museums;
+  :View museum details;
+endif
+
+:Read cultural content information;
+
+if (Want more details?) then (Yes)
+  :Explore additional descriptions,\nimages, or related content;
+else (No)
+endif
+
+:Gain understanding of cultural content;
+stop
+
+@enduml

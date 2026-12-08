@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Book returned by borrower;
+:Update book status to available;
+:Check for active reservations on the book;
+if (Has active reservations?) then (yes)
+  :Select highest priority reservation;
+  :Prepare availability notification;
+  :Send notification to user (email/SMS);
+  :Update reservation status to notified;
+else (no)
+  :Leave book available for general use;
+endif
+stop
+@enduml
+```

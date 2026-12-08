@@ -1,0 +1,14 @@
+@startuml
+start
+:Teacher selects a student's question;
+:Teacher writes an answer;
+:Teacher submits the answer;
+if (Is answer successfully submitted?) then (yes)
+  :System saves the answer;
+  :System identifies the student who asked the question;
+  :System sends notification to the student;
+else (no)
+  :System displays error message to Teacher;
+endif
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+start
+:Retrieve borrowed book records;
+if (Is return deadline approaching?) then (yes)
+  :Generate reminder notification;
+  :Send notification to user;
+else (no)
+endif
+stop
+@enduml

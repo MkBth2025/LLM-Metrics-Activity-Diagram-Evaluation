@@ -1,0 +1,70 @@
+```plantuml
+@startuml
+start
+
+:Developer initiates D File generation process;
+
+:Identify data source (FABS or FPDS);
+
+if (Data source is FABS?) then (yes)
+  :Retrieve FABS financial assistance data;
+  :Apply FABS-specific formatting rules;
+else (no)
+  :Retrieve FPDS procurement data;
+  :Apply FPDS-specific formatting rules;
+endif
+
+:Aggregate data for agency;
+
+:Generate D File from aggregated data;
+
+if (D File generated successfully?) then (yes)
+  :Proceed to validation;
+else (no)
+  :Log generation error;
+  :Notify developer of failure;
+  stop
+endif
+
+:Run schema validation on D File;
+
+if (Schema validation passed?) then (yes)
+  :Run data accuracy checks;
+else (no)
+  :Log schema validation errors;
+  :Return errors to developer;
+  stop
+endif
+
+if (Data accuracy checks passed?) then (yes)
+  :Run consistency checks against source data;
+else (no)
+  :Log data accuracy errors;
+  :Return errors to developer;
+  stop
+endif
+
+if (Consistency checks passed?) then (yes)
+  :Mark D File as valid;
+  :Store validated D File;
+  :Notify agency of successful validation;
+else (no)
+  :Log consistency errors;
+  :Return inconsistency report to developer;
+  stop
+endif
+
+:Developer reviews validation results;
+
+if (Developer approves D File?) then (yes)
+  :Submit D File for agency use;
+  :Update data accuracy and consistency records;
+else (no)
+  :Identify issues for correction;
+  :Reprocess data;
+  :Return to D File generation;
+endif
+
+stop
+@enduml
+```

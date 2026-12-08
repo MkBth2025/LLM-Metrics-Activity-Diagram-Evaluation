@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Course;
+:Create New Exercise;
+:Enter Exercise Details;
+:Set Deadline;
+if (Is Deadline Valid?) then (yes)
+  :Save Exercise;
+  :Assign to Students;
+  :Display Success Message;
+else (no)
+  :Display Error Message;
+  :Require New Deadline;
+endif
+stop
+@enduml

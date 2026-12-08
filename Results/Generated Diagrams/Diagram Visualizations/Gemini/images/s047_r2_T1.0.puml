@@ -1,0 +1,13 @@
+@startuml
+start
+:Check course progress;
+if (Is course completed?) then (yes)
+  :Generate certificate;
+  :Issue certificate;
+  :User receives certificate;
+  :Validate achievement;
+else (no)
+  :Continue course;
+endif
+stop
+@enduml

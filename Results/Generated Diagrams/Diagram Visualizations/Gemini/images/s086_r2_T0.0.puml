@@ -1,0 +1,17 @@
+@startuml
+start
+:Log in as Site Admin;
+:Navigate to Performance Dashboard;
+:Request performance results;
+:Retrieve trainer performance data;
+:Calculate class averages;
+:Display trainer results and class averages;
+:Review performance data;
+if (Are outliers or issues identified?) then (yes)
+  :Flag specific outliers;
+  :Document issues for investigation;
+else (no)
+  :Conclude performance review;
+endif
+stop
+@enduml

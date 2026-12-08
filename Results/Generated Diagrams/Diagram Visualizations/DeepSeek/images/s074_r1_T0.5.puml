@@ -1,0 +1,24 @@
+@startuml
+start
+:User initiates "Export All Data";
+:System presents export options
+(e.g., target system, format);
+:User selects options and confirms;
+:System validates export request;
+if (Validation successful?) then (yes)
+  :Begin export of all data;
+  :Gather all data entities;
+  :Transform data to selected format;
+  :Transfer data to target system;
+  if (Export completed successfully?) then (yes)
+    :Notify user of successful export;
+    stop
+  else (no)
+    :Notify user of export failure;
+    stop
+  endif
+else (no)
+  :Display validation error message;
+  stop
+endif
+@enduml

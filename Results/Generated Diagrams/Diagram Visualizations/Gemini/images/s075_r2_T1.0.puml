@@ -1,0 +1,15 @@
+@startuml
+start
+:DPC selects publication;
+if (Action?) then (Publish)
+  :Publish publication;
+  :Set event type to Publish;
+else (Unpublish)
+  :Unpublish publication;
+  :Set event type to Unpublish;
+endif
+:Identify user performing the action;
+:Capture comments (reason for action);
+:Record event (Event Type, User, Comments, Timestamp);
+stop
+@enduml

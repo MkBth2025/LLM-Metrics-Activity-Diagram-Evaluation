@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Start scheduled notification check;
+:Get current date;
+:Query database for active loans nearing return deadline;
+if (Any loans found?) then (yes)
+  while (More loans to process?) is (yes)
+    :Retrieve user contact info;
+    :Prepare reminder message;
+    :Send notification to user;
+    :Log notification as sent;
+  endwhile (no)
+else (no)
+  :No notifications needed;
+endif
+:Complete notification process;
+stop
+@enduml
+```

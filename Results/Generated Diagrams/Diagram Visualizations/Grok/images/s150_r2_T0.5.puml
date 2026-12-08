@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+:Access Bond Management;
+:Select Bond to Manage;
+if (New Bond?) then (yes)
+  :Create Bond Record;
+  :Enter Bond Details\n(principal, term, conditions);
+  if (Details Valid?) then (yes)
+    :Issue Bond;
+    :Set Initial Status\n("Active");
+  else (no)
+    :Reject & Notify;
+    stop
+  endif
+else (no)
+  :Search & Retrieve Bond;
+endif
+
+:Track Bond Lifecycle;
+
+repeat
+  :Monitor Events\n(payments, breaches, dates);
+  :Update Bond Status;
+  if (Release Conditions Met?) then (yes)
+    :Process Release;
+    :Set Status to "Released";
+    break
+  endif
+repeat while (Bond Active?) is (yes)
+
+:Record Final Release;
+stop
+@enduml
+```

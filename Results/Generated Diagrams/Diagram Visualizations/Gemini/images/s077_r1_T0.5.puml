@@ -1,0 +1,17 @@
+@startuml
+start
+:Patron initiates account creation;
+:Patron enters personal details and email address;
+:Patron opts to receive email notifications for new versions of reports or datasets;
+:Patron submits account creation request;
+:System validates account details;
+if (Are details valid?) then (yes)
+  :System creates personal account;
+  :System saves notification preferences;
+  :Patron is successfully registered to stay updated;
+else (no)
+  :System displays validation error;
+  :Patron is prompted to correct details;
+endif
+stop
+@enduml

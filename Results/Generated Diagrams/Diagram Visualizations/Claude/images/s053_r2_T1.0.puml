@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Library staff initiates search for digital items;
+:Enter search query in library system;
+:System receives search request;
+
+:Query local collection;
+
+fork
+  :Search local digital items;
+fork again
+  :Send query to external trusted systems;
+end fork
+
+:Collect results from local collection;
+
+if (External trusted systems available?) then (yes)
+  :Receive results from external systems;
+  if (External results returned successfully?) then (yes)
+    :Merge external results with local results;
+  else (no)
+    :Log external system error;
+    :Use only local results;
+  endif
+else (no)
+  :Use only local results;
+endif
+
+:Deduplicate and normalize results;
+
+if (Results found?) then (yes)
+  :Display unified search results to staff;
+  :Staff selects desired digital item;
+  if (Item is from external system?) then (yes)
+    :Redirect staff to external trusted system;
+    if (Access granted?) then (yes)
+      :Staff accesses digital item seamlessly;
+    else (no)
+      :Display access denied message;
+      :Provide alternative access options;
+    endif
+  else (no)
+    :Provide direct access to local digital item;
+    :Staff accesses digital item;
+  endif
+else (no)
+  :Display no results found message;
+  :Suggest alternative search terms;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+@startuml
+start
+:Player sets navigation objective;
+:System calculates initial optimal path;
+:Display path to player;
+repeat
+  :Monitor player position and game environment;
+  if (Is current path still optimal?) then (no)
+    :Calculate new optimal path;
+    :Update path display dynamically;
+  else (yes)
+    :Maintain current path display;
+  endif
+  :Player advances towards objective;
+repeat while (Is objective reached?) is (no)
+->yes;
+:Clear path display;
+:Navigation successful;
+stop
+@enduml

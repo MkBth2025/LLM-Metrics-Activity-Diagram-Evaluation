@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to profile;
+if (Authenticated?) then (no)
+  :Login;
+endif
+:Select "Request New Book";
+repeat
+  :Fill book details;
+  :Submit request;
+  if (Valid?) then (yes)
+    :Save request;
+    :Send confirmation;
+    stop
+  else (no)
+    :Display errors;
+  endif
+repeat while (Retry?) is (yes)
+-> [no];
+stop
+@enduml

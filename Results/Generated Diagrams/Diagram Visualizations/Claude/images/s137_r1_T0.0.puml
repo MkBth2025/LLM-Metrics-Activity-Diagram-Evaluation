@@ -1,0 +1,61 @@
+```plantuml
+@startuml
+start
+
+:Admin requests top-performing students report;
+:System retrieves list of all courses;
+
+if (Courses available?) then (yes)
+  :Select a course;
+  :Retrieve all enrolled students for the course;
+  
+  if (Students enrolled in course?) then (yes)
+    :Collect student performance data (grades, scores, assignments);
+    :Calculate overall performance score for each student;
+    :Sort students by performance score in descending order;
+    :Identify top-performing students (e.g., top 10% or above threshold);
+    
+    if (Top performers found?) then (yes)
+      :Generate top performers list for the course;
+      :Display top-performing students to admin;
+      
+      if (More courses to process?) then (yes)
+        :Select next course;
+        :Retrieve all enrolled students for the course;
+      else (no)
+        :Compile overall top performers report across all courses;
+        :Admin reviews the report;
+        
+        if (Admin wants to notify instructors?) then (yes)
+          :Send top performers list to respective instructors;
+          :Instructors receive achievement recognition report;
+          :Instructors recognize and reward top-performing students;
+        else (no)
+          :Save report for future reference;
+        endif
+      endif
+    else (no)
+      :Display message: No top performers identified for this course;
+      
+      if (More courses to process?) then (yes)
+        :Select next course;
+      else (no)
+        :End report generation;
+      endif
+    endif
+  else (no)
+    :Display message: No students enrolled in this course;
+    
+    if (More courses to process?) then (yes)
+      :Select next course;
+    else (no)
+      :End report generation;
+    endif
+  endif
+else (no)
+  :Display message: No courses available in the system;
+endif
+
+stop
+@enduml
+```

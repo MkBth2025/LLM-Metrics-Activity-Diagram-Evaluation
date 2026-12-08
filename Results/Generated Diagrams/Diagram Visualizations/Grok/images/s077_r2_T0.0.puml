@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Access platform;
+:Navigate to registration;
+:Enter personal details\n(name, email, password);
+:Opt-in for email notifications\non new report/dataset versions;
+:Submit registration form;
+if (Data valid?) then (yes)
+  :Create personal account;
+  :Send confirmation email;
+  :Account activated;
+  :Receive notifications for new versions;
+else (no)
+  :Show validation errors;
+  :Return to enter details;
+endif
+stop
+@enduml
+```

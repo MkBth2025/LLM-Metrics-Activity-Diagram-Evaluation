@@ -1,0 +1,39 @@
+@startuml
+start
+:Prepare for hearing;
+:Check hearing requirements;
+if (Requirements complete?) then (yes)
+  :Arrange hearing logistics (room, equipment);
+  :Notify all participants;
+  :Confirm participant readiness;
+  if (All participants confirmed?) then (yes)
+    :Proceed to hearing support;
+  else (no)
+    :Follow up with missing participants;
+    :Wait for confirmation;
+    :Re-check readiness;
+  endif
+else (no)
+  :Gather missing requirements;
+  :Re-evaluate requirements;
+  if (Requirements now complete?) then (yes)
+    :Arrange logistics;
+  else (no)
+    :Escalate / reschedule hearing;
+    stop
+  endif
+endif
+:Start hearing support;
+while (Hearing ongoing?) is (yes)
+  :Monitor hearing process;
+  :Assist participants as needed;
+  if (Issue detected?) then (yes)
+    :Address issue immediately;
+  else (no)
+    :Continue monitoring;
+  endif
+endwhile (no)
+:Hearing adjourned;
+:Collect documents and feedback;
+stop
+@enduml

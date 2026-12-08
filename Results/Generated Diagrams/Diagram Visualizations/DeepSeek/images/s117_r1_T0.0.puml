@@ -1,0 +1,19 @@
+@startuml
+title Upload Supplementary File with DOI
+start
+:Staff member logs in;
+:Navigate to supplementary file upload section;
+:Select the supplementary file;
+if (Staff provides DOI?) then (yes)
+  :Enter DOI string;
+  while (DOI format invalid?) is (yes)
+    :Display error message;
+    :Enter DOI again;
+  endwhile (no)
+else (no)
+  :System auto-generates DOI;
+endif
+:Upload file and associate with DOI;
+:Display success confirmation;
+stop
+@enduml

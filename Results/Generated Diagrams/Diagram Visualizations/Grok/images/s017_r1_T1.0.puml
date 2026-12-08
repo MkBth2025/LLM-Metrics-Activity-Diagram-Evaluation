@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Student submits question;
+:Teacher views pending questions;
+:Teacher composes answer;
+:Teacher submits answer;
+:System stores the answer;
+if (Notification preference enabled?) then (yes)
+  :System prepares notification;
+  :System delivers notification;
+  :Student receives notification;
+else (no)
+  :Log notification skipped;
+endif
+stop
+@enduml
+```

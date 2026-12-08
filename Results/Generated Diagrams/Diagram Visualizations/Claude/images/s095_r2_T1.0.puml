@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:User accesses asset management section;
+:User selects option to store assets;
+:User chooses target currency;
+
+if (Is currency supported?) then (yes)
+  :Display currency account/wallet;
+  if (Does account exist for this currency?) then (yes)
+    :Open existing currency account;
+  else (no)
+    :Create new currency account;
+  endif
+  :User enters asset amount;
+  if (Is amount valid?) then (yes)
+    :Convert/store assets in selected currency;
+    if (Multiple currencies selected?) then (yes)
+      :Repeat process for each currency;
+      :Allocate assets across currencies;
+    else (no)
+      :Store assets in single currency;
+    endif
+    :Update portfolio balance;
+    :Display updated multi-currency asset overview;
+    :Notify user of successful storage;
+  else (no)
+    :Display error message for invalid amount;
+    :Prompt user to re-enter amount;
+  endif
+else (no)
+  :Display unsupported currency message;
+  :Suggest available currencies;
+endif
+
+:User reviews multi-currency portfolio;
+
+stop
+@enduml
+```

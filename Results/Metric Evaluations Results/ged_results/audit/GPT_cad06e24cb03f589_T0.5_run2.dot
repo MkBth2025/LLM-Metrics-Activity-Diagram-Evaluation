@@ -1,0 +1,25 @@
+digraph G { label="As a developer, I want to restrict access to paid content unless payment is made"; node [fontsize=10];
+  n0 [shape=circle label="0 start"];
+  n1 [shape=box label="1 action: user requests content"];
+  n2 [shape=diamond label="2 decision: is content paid?"];
+  n3 [shape=diamond label="3 decision: has payment been made?"];
+  n4 [shape=box label="4 action: grant access to content"];
+  n5 [shape=box label="5 action: restrict access to content"];
+  n6 [shape=box label="6 action: prompt user to make payment"];
+  n7 [shape=diamond label="7 merge"];
+  n8 [shape=box label="8 action: grant access to content"];
+  n9 [shape=diamond label="9 merge"];
+  n10 [shape=doublecircle label="10 stop"];
+  n0 -> n1 [label=""];
+  n1 -> n2 [label=""];
+  n2 -> n3 [label="yes"];
+  n3 -> n4 [label="yes"];
+  n3 -> n5 [label="no"];
+  n5 -> n6 [label=""];
+  n4 -> n7 [label=""];
+  n6 -> n7 [label=""];
+  n2 -> n8 [label="no"];
+  n7 -> n9 [label=""];
+  n8 -> n9 [label=""];
+  n9 -> n10 [label=""];
+}

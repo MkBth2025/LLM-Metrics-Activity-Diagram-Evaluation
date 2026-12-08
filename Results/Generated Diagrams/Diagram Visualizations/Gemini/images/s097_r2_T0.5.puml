@@ -1,0 +1,16 @@
+@startuml
+start
+:Log in as Repository Support Team Member;
+:Locate item in the repository;
+:Select "Map Item" action;
+:Search and select target collection;
+if (Is item already mapped to target collection?) then (yes)
+  :Display warning message;
+else (no)
+  :Create mapping between item and target collection;
+  :Update repository database;
+  :Item appears in both original and target collections;
+  :Display success message;
+endif
+stop
+@enduml

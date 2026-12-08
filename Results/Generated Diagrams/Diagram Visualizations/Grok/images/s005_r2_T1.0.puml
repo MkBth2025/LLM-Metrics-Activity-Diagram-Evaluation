@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:Select specific file;
+:Formulate question about the file;
+:Submit question to system;
+
+if (File accessible and readable?) then (yes)
+  :Analyze file contents relevant to query;
+  :Generate contextual answer;
+  :Present answer to researcher;
+  :Review response;
+  
+  if (Understanding sufficient or more questions?) then (more questions)
+    :Formulate follow-up question;
+    --> [Loop] Submit question to system;
+  else (sufficient)
+    :Gain better understanding of file contents;
+    stop
+  endif
+else (no)
+  :Display error (file unavailable);
+  :Select different file;
+  --> [Retry] Select specific file;
+endif
+
+stop
+@enduml
+```

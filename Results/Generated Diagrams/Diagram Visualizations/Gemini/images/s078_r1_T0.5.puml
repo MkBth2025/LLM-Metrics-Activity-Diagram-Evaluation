@@ -1,0 +1,19 @@
+@startuml
+start
+:User initiates login;
+:System authenticates user credentials;
+if (Are credentials valid?) then (yes)
+  :System checks for existing active sessions;
+  if (Are there existing active sessions?) then (yes)
+    :Detect simultaneous login;
+    :Terminate existing sessions;
+    :Log security event;
+  else (no)
+  endif
+  :Create new session;
+  :Grant account access;
+else (no)
+  :Deny login request;
+endif
+stop
+@enduml

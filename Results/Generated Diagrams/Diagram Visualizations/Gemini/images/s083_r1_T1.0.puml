@@ -1,0 +1,16 @@
+@startuml
+start
+:Open Neurohub file browser;
+:Select multiple files;
+:Initiate move or rearrange operation;
+:Specify destination or new arrangement;
+if (Is destination valid?) then (yes)
+  :Update file metadata and paths;
+  :Resolve any path dependencies for ongoing processing;
+  :Display updated file organization;
+else (no)
+  :Display invalid destination error;
+  :Cancel move operation;
+endif
+stop
+@enduml

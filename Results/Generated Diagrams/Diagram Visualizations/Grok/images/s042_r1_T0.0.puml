@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Receive student question;
+:Review and analyze question;
+if (Is question clear?) then (yes)
+  if (Can answer directly?) then (yes)
+    :Prepare response;
+  else (no)
+    :Research topic or consult resources;
+    :Prepare response;
+  endif
+  :Send response to student;
+else (no)
+  :Request clarification from student;
+endif
+stop
+@enduml
+```

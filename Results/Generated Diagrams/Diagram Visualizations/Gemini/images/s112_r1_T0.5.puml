@@ -1,0 +1,12 @@
+@startuml
+start
+:Older person requests to learn about art exhibitions or museums;
+:ALFRED searches for relevant cultural content;
+if (Cultural content found?) then (yes)
+  :ALFRED displays information on art exhibitions and museums;
+  :Older person explores the cultural content easily;
+else (no)
+  :ALFRED notifies the older person that no matching content was found;
+endif
+stop
+@enduml

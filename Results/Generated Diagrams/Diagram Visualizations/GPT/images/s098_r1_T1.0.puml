@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Researcher starts creating or editing metadata;
+if (Pre-populated template available?) then (yes)
+  :Select pre-populated template;
+  :Load common metadata into form;
+  :Review pre-filled information;
+  if (Changes needed?) then (yes)
+    :Edit metadata fields;
+  else (no)
+  endif
+  :Continue with remaining metadata entry;
+else (no)
+  :Enter metadata manually;
+endif
+
+:Save metadata;
+stop
+
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects option to identify top-performing students;
+while (Unprocessed courses remain?) is (yes)
+  :Select next course;
+  :Retrieve list of enrolled students;
+  if (Are students enrolled in course?) then (yes)
+    :Calculate final grades for all students;
+    :Sort students by performance;
+    :Identify top-performing students;
+    :Generate recognition report;
+    :Send report to course instructors;
+  else (no)
+    :Log empty course;
+  endif
+endwhile (no)
+:Instructors receive reports to recognize achievement;
+stop
+@enduml

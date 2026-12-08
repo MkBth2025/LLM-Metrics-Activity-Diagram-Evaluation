@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Developer creates new app version;
+:Define dataset type in app;
+:Initiate deployment of new app version;
+
+:Check existing dataset instances;
+
+if (Dataset instances exist?) then (yes)
+  :Retrieve current dataset type from existing instances;
+  if (Existing dataset type matches app-defined type?) then (yes)
+    :Keep existing dataset instances as-is;
+  else (no)
+    :Update dataset instances to use app-defined dataset type;
+    if (Update successful?) then (yes)
+      :Dataset instances now use app-defined type;
+    else (no)
+      :Log error - dataset type mismatch;
+      :Rollback deployment;
+      stop
+    endif
+  endif
+else (no)
+  :Create new dataset instances using app-defined dataset type;
+  if (Creation successful?) then (yes)
+    :Dataset instances created with app-defined type;
+  else (no)
+    :Log error - failed to create dataset instances;
+    :Rollback deployment;
+    stop
+  endif
+endif
+
+:Validate all dataset instances use correct dataset type;
+
+if (Validation passed?) then (yes)
+  :Complete deployment of new app version;
+  :Ensure consistency across versions;
+  :Notify developer of successful deployment;
+else (no)
+  :Log validation failure;
+  :Rollback deployment;
+  :Notify developer of failure;
+  stop
+endif
+
+stop
+@enduml
+```

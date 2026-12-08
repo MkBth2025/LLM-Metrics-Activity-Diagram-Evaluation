@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Log in to learning platform;
+:Navigate to My Courses;
+:Select a specific course;
+:View course progress;
+:Click "Share Progress" button;
+:Choose what to share\n(completion %, badges, certificate);
+if (Share publicly?) then (yes)
+  :Select social platform\n(LinkedIn, Twitter, etc.);
+  :Customize message;
+  :Authenticate with platform (if needed);
+  :Post to platform;
+else (no)
+  :Generate private shareable link;
+  :Select recipients (email or users);
+  :Send link;
+endif
+:Display success confirmation;
+:Update activity feed;
+stop
+@enduml
+```

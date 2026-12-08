@@ -1,0 +1,14 @@
+@startuml
+start
+:User enrolls in course;
+:User completes coursework;
+:System checks completion requirements;
+if (All requirements met?) then (yes)
+  :Issue certificate;
+  :User receives certificate;
+  stop
+else (no)
+  :Notify user of incomplete requirements;
+  :User continues coursework;
+endif
+@enduml

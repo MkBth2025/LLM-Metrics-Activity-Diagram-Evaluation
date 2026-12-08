@@ -1,0 +1,16 @@
+@startuml
+start
+:Authenticate as IT Service Provider;
+:Initiate full data export;
+:Extract all data from current platform;
+:Format data for interoperability;
+:Transmit data to external systems;
+if (Export successful?) then (yes)
+  :Verify data integrity in target systems;
+  :Generate export success report;
+else (no)
+  :Log export failure;
+  :Alert IT administrator;
+endif
+stop
+@enduml

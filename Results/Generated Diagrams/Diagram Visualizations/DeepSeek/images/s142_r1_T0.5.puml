@@ -1,0 +1,23 @@
+@startuml
+start
+:User visits website;
+:System displays homepage;
+:User navigates to "Upcoming Courses";
+:System retrieves upcoming courses;
+:Display list of upcoming courses;
+repeat
+  :User browses courses (scroll, filter, sort);
+  if (Interested in a particular course?) then (yes)
+    :User clicks on course;
+    :System shows course details;
+    if (Course meets user's needs?) then (yes)
+      :User selects course (e.g., enroll);
+      stop
+    else (no)
+      :User returns to list;
+    endif
+  else (no)
+  endif
+repeat while (Continue browsing?) is (yes)
+stop
+@enduml

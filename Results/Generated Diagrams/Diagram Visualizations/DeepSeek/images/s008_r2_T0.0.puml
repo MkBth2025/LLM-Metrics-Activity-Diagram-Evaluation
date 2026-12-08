@@ -1,0 +1,17 @@
+@startuml
+start
+:User requests to view weight changes;
+if (User authenticated?) then (no)
+  :Redirect to login;
+  stop
+else (yes)
+  :Fetch weight entries from database;
+  if (Weight data available?) then (yes)
+    :Generate weight over time chart;
+    :Display chart to user;
+  else (no)
+    :Show "No weight data recorded" message;
+  endif
+  stop
+endif
+@enduml

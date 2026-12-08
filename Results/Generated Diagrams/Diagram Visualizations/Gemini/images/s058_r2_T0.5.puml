@@ -1,0 +1,15 @@
+@startuml
+start
+:User initiates cryptocurrency purchase;
+:User selects cryptocurrencies to buy;
+:System counts the number of selected cryptocurrencies;
+if (Count <= Admin-defined limit?) then (yes)
+  :Validate purchase details;
+  :Execute purchase transaction;
+  :Display success message;
+else (no)
+  :Block purchase request;
+  :Display risk exposure limit error;
+endif
+stop
+@enduml

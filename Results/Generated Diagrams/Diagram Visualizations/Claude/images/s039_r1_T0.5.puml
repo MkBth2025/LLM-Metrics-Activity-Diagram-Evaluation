@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:Admin reviews user return history;
+:System retrieves user's late return records;
+
+if (Has user returned books late?) then (yes)
+  :Count number of late returns;
+  if (Late returns exceed threshold?) then (yes)
+    :Flag user account for violation;
+    :Admin reviews flagged account;
+    if (Admin confirms blocking?) then (yes)
+      :System blocks user account;
+      :Send notification to user about block;
+      :Log blocking action in system;
+      :User is prevented from borrowing books;
+    else (no)
+      :Admin dismisses flag;
+      :Account remains active;
+      :Log review action;
+    endif
+  else (no)
+    :Issue warning to user;
+    :Send warning notification to user;
+    :Log warning in user record;
+  endif
+else (no)
+  :No action required;
+  :User account remains in good standing;
+endif
+
+:Update user violation report;
+stop
+@enduml
+```

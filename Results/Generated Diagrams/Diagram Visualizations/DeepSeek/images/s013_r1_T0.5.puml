@@ -1,0 +1,13 @@
+@startuml
+start
+:Site editor logs in;
+:Navigate to article management;
+:Select an article to edit;
+if (Set to public?) then (yes)
+  :Mark article as public;
+else (no)
+  :Mark article as members-only;
+endif
+:Save article;
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+|Teacher|
+start
+:View student question;
+:Write answer;
+if (Answer satisfactory?) then (yes)
+  :Submit answer;
+  |System|
+  :Notify student;
+  stop
+else (no)
+  :Revise answer;
+  -> Write answer;
+endif
+@enduml

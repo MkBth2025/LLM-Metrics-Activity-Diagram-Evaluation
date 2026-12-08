@@ -1,0 +1,18 @@
+@startuml
+start
+:System retrieves all classes with 'pending' status;
+:Display list of pending classes;
+while (Has pending classes?) is (yes)
+  :Admin selects a class to review;
+  :View class details;
+  if (Approve?) then (yes)
+    :Approve class;
+    :Update status to 'Approved';
+  else (no)
+    :Reject class;
+    :Update status to 'Rejected';
+  endif
+endwhile (no)
+:Review complete;
+stop
+@enduml

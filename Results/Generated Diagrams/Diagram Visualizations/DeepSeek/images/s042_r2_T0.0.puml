@@ -1,0 +1,13 @@
+@startuml
+start
+:Student asks question;
+:Teacher receives question;
+if (Does teacher know the answer?) then (yes)
+  :Provide immediate answer;
+  stop
+else (no)
+  :Research or consult resources;
+  :Provide answer later;
+  stop
+endif
+@enduml

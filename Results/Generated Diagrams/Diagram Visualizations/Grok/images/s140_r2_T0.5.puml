@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Access Camp Management System;
+:Navigate to Groups & Events View;
+:System retrieves all camp groups;
+if (Groups found?) then (yes)
+  :Display list of all camp groups;
+  :Retrieve scheduled events for each group;
+  if (Events found?) then (yes)
+    :Display events associated with each group;
+    :Review daily activities;
+    :Inform counselors;
+  else (no)
+    :Display "No scheduled events" message;
+    :Inform counselors of no activities;
+  endif
+else (no)
+  :Display "No camp groups available" message;
+endif
+stop
+@enduml
+```

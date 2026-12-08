@@ -1,0 +1,18 @@
+@startuml
+start
+:User requests to view borrowing history;
+if (User authenticated?) then (no)
+  :Redirect to login page;
+  :User logs in;
+endif
+:Retrieve borrowing history from system;
+:Display borrowing history;
+:User selects time range filter?;
+if (Filter selected?) then (yes)
+  :Apply time range filter;
+  :Update display with filtered history;
+else (no)
+  :Show all history;
+endif
+stop
+@enduml

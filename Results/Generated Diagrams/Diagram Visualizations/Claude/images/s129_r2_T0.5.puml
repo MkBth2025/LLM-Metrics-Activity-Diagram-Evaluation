@@ -1,0 +1,65 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates data reuse inquiry;
+:Access data management system;
+:Identify target dataset for reuse;
+
+if (Dataset exists?) then (yes)
+  :Retrieve dataset metadata;
+  :Review existing documentation;
+  if (Documentation complete?) then (yes)
+    :Check data format and structure;
+    if (Format is compatible?) then (yes)
+      :Verify data licensing and permissions;
+      if (License allows reuse?) then (yes)
+        :Check data quality indicators;
+        if (Data quality sufficient?) then (yes)
+          :Identify required contextual information;
+          :Compile list of required reuse information;
+          :Document methodology and collection process;
+          :Document variable definitions and codebook;
+          :Document data provenance and lineage;
+          :Document access and usage restrictions;
+          :Validate completeness of required information;
+          if (All required information available?) then (yes)
+            :Mark dataset as ready for reuse;
+            :Notify stakeholders of availability;
+          else (no)
+            :Identify missing information gaps;
+            :Request missing information from data owners;
+            :Update documentation with missing details;
+          endif
+        else (no)
+          :Flag data quality issues;
+          :Document quality concerns;
+          :Determine if data can be cleaned or improved;
+        endif
+      else (no)
+        :Document licensing restrictions;
+        :Contact data owner for permission;
+        :Seek alternative datasets;
+      endif
+    else (no)
+      :Document format incompatibilities;
+      :Determine data transformation requirements;
+      :Plan data conversion process;
+    endif
+  else (no)
+    :Identify documentation gaps;
+    :Create documentation template;
+    :Gather missing documentation details;
+    :Complete required documentation;
+  endif
+else (no)
+  :Log dataset not found;
+  :Search alternative data sources;
+endif
+
+:Generate reuse requirements report;
+:Store report in data management system;
+
+stop
+@enduml
+```

@@ -1,0 +1,25 @@
+@startuml
+start
+
+:User has a doubt;
+:User formulates a question;
+:User submits question to course instructor;
+
+if (Instructor available?) then (yes)
+  :Instructor receives question;
+  :Instructor reviews question;
+  :Instructor provides answer;
+  :User receives answer;
+  :User clarifies doubt;
+else (no)
+  :Question is queued or pending;
+  :Instructor becomes available;
+  :Instructor receives question;
+  :Instructor reviews question;
+  :Instructor provides answer;
+  :User receives answer;
+  :User clarifies doubt;
+endif
+
+stop
+@enduml

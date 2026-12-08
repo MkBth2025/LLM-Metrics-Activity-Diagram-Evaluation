@@ -1,0 +1,26 @@
+@startuml
+|Student|
+start
+:Log into student portal;
+:Navigate to academic dashboard;
+:Request to view previous grades;
+|System|
+:Verify student authentication;
+if (Is student authenticated?) then (yes)
+  :Query database for previous grades;
+  if (Do previous grades exist?) then (yes)
+    :Format and display previous grades;
+    |Student|
+    :View previous grades;
+    :Monitor academic performance;
+  else (no)
+    |System|
+    :Display "No previous grades found" message;
+  endif
+else (no)
+  |System|
+  :Redirect to login page;
+endif
+|Student|
+stop
+@enduml

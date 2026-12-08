@@ -1,0 +1,52 @@
+```plantuml
+@startuml
+start
+
+:Older person requests taxi booking support;
+
+:System prompts for destination details;
+
+:User provides destination and preferred travel time;
+
+:System calculates required departure time;
+
+if (Is preferred time valid?) then (yes)
+  :System searches for available taxis;
+  if (Taxi available?) then (yes)
+    :System presents taxi options to user;
+    :User selects preferred taxi;
+    :System confirms booking details with user;
+    if (User confirms booking?) then (yes)
+      :System books the taxi;
+      :System sends confirmation to user;
+      :System sets reminder notification;
+      if (Reminder time reached?) then (yes)
+        :System sends reminder to user;
+        :User is notified taxi is arriving soon;
+        :User travels to destination reliably;
+      else (no)
+        :System waits for reminder time;
+      endif
+    else (no)
+      :System returns to taxi options;
+      :User modifies preferences;
+    endif
+  else (no)
+    :System notifies no taxis available;
+    if (User wants alternative time?) then (yes)
+      :User provides new time preference;
+      :System searches again for available taxis;
+    else (no)
+      :Booking process cancelled;
+      stop
+    endif
+  endif
+else (no)
+  :System notifies invalid time;
+  :System prompts user to re-enter time;
+  :User provides new time;
+endif
+
+stop
+@enduml
+```

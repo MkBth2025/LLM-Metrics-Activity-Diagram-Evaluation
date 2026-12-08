@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects a course;
+repeat
+  :System retrieves student records and grades;
+  if (Custom criteria required?) then (yes)
+    :Admin defines top-performer criteria;
+  else (no)
+    :System applies default criteria;
+  endif
+  :System calculates and sorts grades;
+  :System identifies top-performing students;
+  :Admin reviews the generated list;
+repeat while (Adjust criteria?) is (yes)
+->no;
+:Admin forwards list to Instructor;
+:Instructor recognizes student achievement;
+stop
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Receive book request from patron;
+:Locate book in system;
+if (Is book available?) then (yes)
+  :Issue book to patron;
+else (no)
+  if (Does waiting list exist?) then (yes)
+    :Add patron to end of waiting list;
+  else (no)
+    :Create new waiting list for book;
+    :Add patron to waiting list;
+  endif
+  :Record request date and position;
+  :Notify patron of wait status;
+endif
+:Update system records;
+stop
+@enduml
+```

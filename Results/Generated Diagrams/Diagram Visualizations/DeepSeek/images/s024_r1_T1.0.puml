@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin initiates "Apply fines for late returns";
+:System retrieves all returned loans that are overdue and not yet fined;
+if (Any overdue returns?) then (yes)
+  :Calculate fine for each overdue loan
+  (days overdue × daily rate);
+  :Apply fines to respective member accounts;
+  :Notify members of fines;
+else (no)
+  :No fines applicable;
+endif
+stop
+@enduml

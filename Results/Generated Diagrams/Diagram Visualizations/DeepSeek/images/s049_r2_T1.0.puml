@@ -1,0 +1,20 @@
+@startuml
+start
+:Game session begins;
+repeat
+  :Monitor player performance\n(e.g., score, accuracy, speed);
+  :Evaluate player skill level;
+  if (Skill too high?) then (yes)
+    :Increase difficulty\n(e.g., faster enemies, fewer resources);
+  else if (Skill too low?) then (yes)
+    :Decrease difficulty\n(e.g., slower enemies, more power-ups);
+  else
+    :Maintain current difficulty;
+  endif
+  :Apply adjusted parameters\nto gameplay;
+  :Continue gameplay;
+repeat while (Game not over?) is (yes)
+-> no;
+:End game session;
+stop
+@enduml

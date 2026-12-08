@@ -1,0 +1,16 @@
+@startuml
+start
+:Define research scope and similarity criteria;
+:Identify similar organizations;
+:Collect data on content management practices;
+:Analyze collected data;
+if (Sufficient insights to make decisions?) then (yes)
+  :Compare practices with own;
+  :Identify effective practices;
+  :Make informed decisions;
+  stop
+else (no)
+  :Refine criteria;
+  -> Identify similar organizations;
+endif
+@enduml

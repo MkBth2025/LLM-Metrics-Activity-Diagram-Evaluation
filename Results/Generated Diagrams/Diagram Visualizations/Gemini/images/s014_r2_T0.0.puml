@@ -1,0 +1,10 @@
+@startuml
+start
+:Evaluate data reproducibility;
+if (Can data be reproduced efficiently?) then (yes)
+  :Decide storage method for efficiently reproducible data;
+else (no)
+  :Decide storage method for hard-to-reproduce data;
+endif
+stop
+@enduml

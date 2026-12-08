@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:User accesses visualization
+(treemap, bubble chart, map, pivot table);
+
+:System checks available data;
+
+if (Does data contain multiple years?) then (yes)
+  :System identifies the most recent year
+  in the dataset;
+  :System sets most recent year
+  as default selection;
+else (no)
+  :System uses the single
+  available year;
+endif
+
+:System loads visualization
+with default year applied;
+
+:System renders visualization
+(treemap / bubble chart / map / pivot table);
+
+:User views visualization
+with most recent year displayed;
+
+if (Does user want to change the year?) then (yes)
+  :User selects a different year
+  from available options;
+  :System updates visualization
+  with selected year;
+  :User interprets data
+  for selected year;
+else (no)
+  :User interprets data
+  for most recent year;
+endif
+
+stop
+@enduml
+```

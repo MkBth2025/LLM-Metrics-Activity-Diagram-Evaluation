@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:New login attempt;
+:Identify user account;
+:Check for active sessions;
+if (Active sessions exist?) then (yes)
+  :Detect simultaneous login;
+  :Terminate existing sessions;
+  :Log security event;
+  :Notify user (optional);
+else (no)
+  :No action required;
+endif
+:Create new session;
+:Grant access;
+stop
+@enduml
+```

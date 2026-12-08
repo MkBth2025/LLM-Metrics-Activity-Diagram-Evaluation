@@ -1,0 +1,23 @@
+@startuml
+start
+:Administrator logs in;
+:System displays list of scheduled tasks and events;
+:Administrator selects a task/event to modify;
+:System shows current details of the selected task/event;
+(edit_loop)
+:Administrator modifies details (time, date, etc.);
+if (Administrator action?) then (Cancel)
+  :Discard changes;
+  stop
+else (Save)
+  :System validates the changes;
+  if (Validation successful?) then (yes)
+    :System updates the schedule;
+    :System displays success confirmation;
+    stop
+  else (no)
+    :System displays validation error message;
+    (edit_loop)
+  endif
+endif
+@enduml

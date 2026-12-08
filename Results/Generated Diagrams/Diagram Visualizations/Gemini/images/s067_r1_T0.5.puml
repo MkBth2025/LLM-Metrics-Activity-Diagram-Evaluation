@@ -1,0 +1,15 @@
+@startuml
+start
+:Attempt to log in;
+if (Is profile blocked?) then (yes)
+  :Receive account blocked notification;
+  :Select option to request reactivation;
+  :Submit reactivation request;
+  :System records reactivation request;
+  :Display request confirmation;
+else (no)
+  :Log in successfully;
+  :Access user profile;
+endif
+stop
+@enduml

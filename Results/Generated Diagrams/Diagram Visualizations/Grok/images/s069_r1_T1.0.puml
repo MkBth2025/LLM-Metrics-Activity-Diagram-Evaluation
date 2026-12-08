@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Open Application;
+if (Authenticated?) then (no)
+  :Authenticate/Login;
+endif
+:Navigate to Leaderboard;
+:Request Leaderboard Data;
+if (Data Retrieved?) then (yes)
+  :Display Leaderboard;
+  :Highlight User's Rank/Progress;
+  :Compare with Other Users;
+  :Evaluate Performance;
+else (no)
+  :Show Error Message;
+endif
+stop
+@enduml
+```

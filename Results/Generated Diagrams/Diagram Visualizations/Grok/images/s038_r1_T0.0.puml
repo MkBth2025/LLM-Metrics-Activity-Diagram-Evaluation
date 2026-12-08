@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Receive API request with user identifier;
+:Retrieve user profile;
+if (Is user a publisher?) then (yes)
+  :Set publisher permissions;
+  :Enable publisher functionality;
+else (no)
+  :Set standard permissions;
+  :Disable publisher features;
+endif
+:Return permission status;
+stop
+@enduml
+```

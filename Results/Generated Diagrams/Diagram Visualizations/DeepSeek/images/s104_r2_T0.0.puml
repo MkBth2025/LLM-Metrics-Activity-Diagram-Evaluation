@@ -1,0 +1,16 @@
+@startuml
+start
+:Choose work type;
+if (Work type?) then ([Plan Amendment])
+  :Conduct Plan Amendment;
+else ([Planning Study])
+  :Conduct Planning Study;
+endif
+repeat
+  :Record ongoing work details;
+  :Track progress;
+repeat while (Work ongoing?) is (yes) not (no)
+:Record outcomes;
+:Record location-based information;
+stop
+@enduml

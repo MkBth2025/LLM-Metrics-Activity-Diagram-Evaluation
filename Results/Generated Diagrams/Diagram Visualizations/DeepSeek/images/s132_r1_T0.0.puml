@@ -1,0 +1,12 @@
+@startuml
+start
+:Detect player inactivity;
+if (Inactivity exceeds threshold?) then (yes)
+  :Return to main menu;
+  stop
+else (no)
+  :Reset inactivity timer;
+  :Continue monitoring;
+  -> Detect player inactivity;
+endif
+@enduml

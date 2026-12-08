@@ -1,0 +1,12 @@
+@startuml
+start
+:Student selects "View Previous Grades";
+if (Is student authenticated?) then (Yes)
+  :Retrieve student's grades from system;
+  :Display previous grades;
+  stop
+else (No)
+  :Display authentication required message;
+  stop
+endif
+@enduml

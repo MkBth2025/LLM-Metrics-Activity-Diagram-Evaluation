@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Identify potential workflow candidates;
+:Gather data on workflows;
+:Analyze workflow complexity and usage frequency;
+:Assess business impact of each workflow;
+:Evaluate user pain points per workflow;
+
+if (Sufficient data available?) then (yes)
+  :Score each workflow based on criteria;
+  :Rank workflows by priority score;
+  :Create prioritized list of workflow candidates;
+  if (List reviewed and approved by stakeholders?) then (yes)
+    :Finalize prioritized list;
+    :Share list with research team;
+    :Schedule testing sessions for top workflows;
+    :Begin user testing on prioritized workflows;
+  else (no)
+    :Incorporate stakeholder feedback;
+    :Adjust prioritization criteria;
+    :Re-rank workflows;
+    :Create updated prioritized list;
+    :Share updated list with research team;
+    :Schedule testing sessions for top workflows;
+    :Begin user testing on prioritized workflows;
+  endif
+else (no)
+  :Identify data gaps;
+  :Collect additional workflow data;
+  :Re-analyze workflow data;
+  :Score each workflow based on criteria;
+  :Rank workflows by priority score;
+  :Create prioritized list of workflow candidates;
+  :Share list with research team;
+  :Schedule testing sessions for top workflows;
+  :Begin user testing on prioritized workflows;
+endif
+
+:Document findings and insights;
+:Update prioritized list based on findings;
+
+stop
+@enduml
+```

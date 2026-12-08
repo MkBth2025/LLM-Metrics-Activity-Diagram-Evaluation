@@ -1,0 +1,15 @@
+@startuml
+start
+:Access Master File record in DAMS;
+:Initiate Checksum Recording;
+:Enter Checksum Value;
+:Select Checksum Method;
+:Save Record;
+if (Record saved successfully?) then (yes)
+  :Update Master File Metadata;
+  :Enable Data Integrity Verification;
+else (no)
+  :Display Error Message;
+endif
+stop
+@enduml

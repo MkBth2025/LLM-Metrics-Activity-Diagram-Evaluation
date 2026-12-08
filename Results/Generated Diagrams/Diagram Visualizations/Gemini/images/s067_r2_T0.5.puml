@@ -1,0 +1,14 @@
+@startuml
+start
+:Attempt to access account;
+if (Is profile blocked?) then (yes)
+  :Initiate account reactivation;
+  :Fill out reactivation request form;
+  :Submit request;
+  :Wait for system approval;
+else (no)
+  :Log in normally;
+endif
+:Regain access;
+stop
+@enduml

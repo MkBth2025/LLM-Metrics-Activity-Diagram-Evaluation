@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Open application;
+:Navigate to borrowing history;
+:System retrieves borrowing history;
+
+if (Borrowing history available?) then (yes)
+  :Display borrowing history over time;
+  :User reviews past activity;
+else (no)
+  :Display "No borrowing history found";
+endif
+
+stop
+@enduml

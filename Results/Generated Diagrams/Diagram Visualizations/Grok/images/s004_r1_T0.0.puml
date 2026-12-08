@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+|User|
+start
+:Identify doubt;
+if (Logged into platform?) then (no)
+  :Log into platform;
+endif
+:Select the course;
+:Navigate to Q&A or instructor messaging;
+:Compose question;
+:Submit question;
+|Instructor|
+:Receive and review question;
+:Prepare response;
+:Send response;
+|User|
+:Receive response;
+:Review instructor's answer;
+if (Doubts clarified?) then (yes)
+  :Mark as resolved;
+  stop
+else (no)
+  :Compose follow-up question;
+  :Submit follow-up;
+  stop
+endif
+@enduml
+```

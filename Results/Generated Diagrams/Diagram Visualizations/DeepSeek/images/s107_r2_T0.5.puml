@@ -1,0 +1,21 @@
+@startuml
+start
+:Student logs into system;
+:Selects course to drop;
+if (Is within drop period?) then (yes)
+  if (Is course eligible to drop?) then (yes)
+    :System presents drop confirmation;
+    :Student confirms drop;
+    :System processes course withdrawal;
+    :Update student enrollment and workload;
+    :Notify student of successful drop;
+    stop
+  else (no)
+    :Display error: Course cannot be dropped;
+    stop
+  endif
+else (no)
+  :Display error: Drop period has ended;
+  stop
+endif
+@enduml

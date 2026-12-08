@@ -1,0 +1,16 @@
+@startuml
+start
+:User navigates to My Courses section;
+if (Is User Authenticated?) then (yes)
+  :System retrieves enrolled courses for User;
+  if (Are courses found?) then (yes)
+    :System displays list of enrolled courses;
+    :User manages learning activities;
+  else (no)
+    :System displays "No enrolled courses" message;
+  endif
+else (no)
+  :System redirects to Login page;
+endif
+stop
+@enduml

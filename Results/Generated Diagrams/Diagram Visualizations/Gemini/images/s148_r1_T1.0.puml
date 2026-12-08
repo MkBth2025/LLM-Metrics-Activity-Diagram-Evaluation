@@ -1,0 +1,15 @@
+@startuml
+start
+:Enter destination and desired arrival time;
+:Calculate travel time and required departure time;
+:Display recommended taxi booking time;
+if (Accept recommended time?) then (yes)
+  :Confirm booking time;
+else (no)
+  :Manually adjust booking time;
+endif
+:Process taxi booking;
+:Set reminder for the departure;
+:Send booking confirmation;
+stop
+@enduml

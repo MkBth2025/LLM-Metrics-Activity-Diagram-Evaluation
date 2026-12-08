@@ -1,0 +1,13 @@
+@startuml
+start
+:DPC selects a publication;
+if (Action to perform?) then (Publish)
+  :Change status to Published;
+else (Unpublish)
+  :Change status to Unpublished;
+endif
+:Input comments regarding the action;
+:System captures DPC user identity;
+:Record event log including action type, user, and comments;
+stop
+@enduml

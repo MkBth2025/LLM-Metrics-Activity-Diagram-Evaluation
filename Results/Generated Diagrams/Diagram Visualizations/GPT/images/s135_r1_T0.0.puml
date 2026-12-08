@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Moderator opens estimation session;
+:Choose "Invite Estimators";
+:Enter estimator details;
+
+if (Number of invited estimators < 15?) then (yes)
+  :Send invitation;
+  :Add estimator to invited list;
+  if (Invite another estimator?) then (yes)
+    :Enter estimator details;
+    while (Number of invited estimators < 15?) is (yes)
+      :Send invitation;
+      :Add estimator to invited list;
+      if (Invite another estimator?) then (yes)
+        :Enter estimator details;
+      else (no)
+        break
+      endif
+    endwhile (no)
+  else (no)
+  endif
+else (no)
+  :Display message "Maximum of 15 estimators reached";
+endif
+
+:Review invited estimators;
+stop
+
+@enduml

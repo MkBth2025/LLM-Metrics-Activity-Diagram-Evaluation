@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into system;
+:Access Admin Dashboard;
+:Navigate to Risk Management;
+:Select User Account;
+
+:Enter max simultaneous crypto purchases limit;
+
+if (Is input valid\n(positive integer)?) then (yes)
+  :Update user's purchase limit in database;
+  :Log configuration change;
+  :Display success confirmation;
+else (no)
+  :Show validation error;
+  :Prompt to re-enter value;
+endif
+
+:Return to dashboard;
+stop
+@enduml
+```

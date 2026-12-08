@@ -1,0 +1,16 @@
+@startuml
+start
+:Agency User requests historical data load;
+:System collects historical financial assistance data;
+:System validates data;
+if (Data valid?) then (yes)
+  :System transforms data to FABS format;
+  :System loads data into FABS database;
+  :System verifies loading completeness;
+  :System notifies Agency User of successful load;
+else (no)
+  :System logs error details;
+  :System notifies Agency User of errors;
+endif
+stop
+@enduml

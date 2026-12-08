@@ -1,0 +1,9 @@
+@startuml
+start
+repeat
+  :Moderator selects estimators to invite;
+repeat while (Number of selected estimators > 15?) is (yes)
+  -> no;
+  :Send invitations;
+stop
+@enduml

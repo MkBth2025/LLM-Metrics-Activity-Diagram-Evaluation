@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin requests monthly report;
+:Retrieve borrowing data for previous month;
+if (Any books borrowed?) then (yes)
+  :Compile list of borrowed books;
+  :Generate report document;
+  :Send report to admin via email;
+else (no)
+  :Compile "no borrowings" notification;
+  :Send notification to admin via email;
+endif
+stop
+@enduml

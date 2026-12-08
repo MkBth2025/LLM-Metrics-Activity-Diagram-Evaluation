@@ -1,0 +1,17 @@
+@startuml
+start
+:Teacher initiates "Check missed deadlines";
+:System retrieves relevant course, assignments, and deadlines;
+:Fetch list of enrolled students;
+while (Has more students?) is (yes)
+  :Get next student;
+  while (Has more assignments for this student?) is (yes)
+    :Get next assignment;
+    if (Deadline passed and no submission?) then (yes)
+      :Notify student about missed deadline;
+    else (no)
+    endif
+  endwhile (no more assignments)
+endwhile (no more students)
+stop
+@enduml

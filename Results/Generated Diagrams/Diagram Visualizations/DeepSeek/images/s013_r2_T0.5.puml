@@ -1,0 +1,19 @@
+@startuml
+start
+:Login as site editor;
+if (Authenticated?) then (yes)
+  :Select article to edit;
+  :Edit visibility settings;
+  if (Visibility choice?) then (Public)
+    :Mark as public;
+  else (Members-only)
+    :Mark as members-only;
+  endif
+  :Save article;
+  :System updates article visibility;
+  stop
+else (no)
+  :Display access denied;
+  stop
+endif
+@enduml

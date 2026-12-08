@@ -1,0 +1,15 @@
+@startuml
+start
+:Access ALFRED device settings;
+:Navigate to accessibility options;
+if (Visual adaptation needed?) then (yes)
+  :Select visual impairment mode;
+  :System increases font size;
+  :System enables high contrast display;
+  :System activates voice feedback;
+else (no)
+  :Maintain default display settings;
+endif
+:Use ALFRED device comfortably;
+stop
+@enduml

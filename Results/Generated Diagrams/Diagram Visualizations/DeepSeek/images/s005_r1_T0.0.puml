@@ -1,0 +1,20 @@
+@startuml
+start
+:Select specific file;
+if (File is valid?) then (yes)
+  :Process file content;
+  while (Researcher wants to ask a question?) is (yes)
+    :Ask question about file;
+    if (Question understood?) then (yes)
+      :Search answer in file content;
+      :Display answer;
+    else (no)
+      :Request clarification;
+    endif
+  endwhile (no)
+  stop
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

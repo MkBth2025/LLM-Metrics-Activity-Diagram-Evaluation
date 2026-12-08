@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive student question;
+:Read and understand question;
+while (Is question unclear?) is (yes)
+  :Ask student for clarification;
+  :Receive student's clarification;
+  :Read and reassess question;
+endwhile (no)
+:Formulate answer;
+:Provide answer;
+stop
+@enduml

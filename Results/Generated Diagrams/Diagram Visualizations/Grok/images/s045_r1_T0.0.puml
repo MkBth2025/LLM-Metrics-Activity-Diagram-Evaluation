@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Navigate to instructor's answer;
+:Read the instructor's answer;
+:Select quality rating (e.g. 1-5 stars);
+if (Add comments?) then (yes)
+  :Enter optional feedback text;
+else (no)
+endif
+:Submit feedback;
+:System validates submission;
+if (Submission valid?) then (yes)
+  :Store rating and feedback;
+  :Show confirmation;
+else (no)
+  :Display error;
+  :Return to rating selection;
+endif
+stop
+@enduml
+```

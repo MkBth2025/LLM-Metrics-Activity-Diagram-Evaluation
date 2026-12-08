@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Prepare to leave the house;
+:ALFRED is triggered by departure event;
+:ALFRED retrieves personalized reminder list;
+if (Any items to remind about?) then (yes)
+  :Deliver reminder\n(voice, display or notification);
+  :User reviews and gathers items;
+else (no)
+  :No reminders needed;
+endif
+:User leaves the house;
+stop
+@enduml
+```

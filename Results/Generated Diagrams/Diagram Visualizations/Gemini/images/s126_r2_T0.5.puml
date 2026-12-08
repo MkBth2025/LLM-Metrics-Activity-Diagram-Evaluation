@@ -1,0 +1,19 @@
+@startuml
+start
+:Access Scan Management System;
+if (Choose action) then (Upload New Scan)
+  :Upload scan of archival material;
+  :Add educational metadata and tags;
+  :Save scan to repository;
+else (Search and Reuse Scan)
+  :Enter search criteria;
+  :View search results;
+  if (Is desired scan found?) then (Yes)
+    :Select scan;
+    :Link scan to upcoming educational visit;
+  else (No)
+    :Adjust search criteria or upload new;
+  endif
+endif
+stop
+@enduml

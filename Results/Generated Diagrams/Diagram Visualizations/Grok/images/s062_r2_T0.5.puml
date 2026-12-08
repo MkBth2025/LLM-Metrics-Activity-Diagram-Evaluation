@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access Application;
+if (User authenticated?) then (yes)
+else (no)
+  :Login with credentials;
+  :Authenticate user;
+endif
+:Navigate to Profile;
+:System retrieves account balance;
+:Display balance in profile;
+:View account balance;
+stop
+@enduml
+```

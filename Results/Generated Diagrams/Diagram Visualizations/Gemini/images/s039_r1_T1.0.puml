@@ -1,0 +1,10 @@
+@startuml
+start
+:Review user return history;
+if (Has user repeatedly returned books late?) then (yes)
+  :Block user account;
+else (no)
+  :Take no action;
+endif
+stop
+@enduml

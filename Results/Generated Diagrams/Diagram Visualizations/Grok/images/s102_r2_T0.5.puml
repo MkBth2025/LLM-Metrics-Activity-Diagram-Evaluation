@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Select repository item;
+
+if (Has financial responsibility assigned?) then (yes)
+  :Review existing contact details;
+else (no)
+  :Assign responsible party;
+  :Enter contact details\n(name, email, phone, etc.);
+endif
+
+:Validate accountability information;
+
+if (Information complete and valid?) then (yes)
+  :Update item record with responsibility;
+  :Log tracking event;
+else (no)
+  :Flag for correction;
+  :Enter contact details;
+endif
+
+:Confirm accountability defined;
+stop
+@enduml
+```

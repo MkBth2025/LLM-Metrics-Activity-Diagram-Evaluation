@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to Book Catalog;
+:Request to view categories;
+:System displays available categories;
+:Select a category;
+:System retrieves books for selected category;
+if (Books exist in category?) then (yes)
+  :Display list of books;
+else (no)
+  :Display "No books found" message;
+endif
+stop
+@enduml

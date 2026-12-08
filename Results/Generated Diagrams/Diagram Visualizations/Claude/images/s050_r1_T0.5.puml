@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:User registers/logs into the system;
+:User navigates to appointments section;
+
+if (Does user have upcoming appointments?) then (yes)
+  :System retrieves list of upcoming appointments;
+  :System checks reminder preferences;
+  if (Are reminder preferences set?) then (yes)
+    :Use existing reminder preferences;
+  else (no)
+    :Set default reminder preferences;
+    :User configures reminder settings (time, method);
+  endif
+  :System schedules reminders for appointments;
+  :System sends reminder notification to user;
+  if (Reminder delivery method?) then (SMS)
+    :Send SMS reminder;
+  else if (Email) then (Email)
+    :Send Email reminder;
+  else (Push Notification)
+    :Send Push Notification reminder;
+  endif
+  :User receives reminder;
+  if (Does user acknowledge the reminder?) then (yes)
+    :Mark reminder as acknowledged;
+    if (Does user want to confirm appointment?) then (yes)
+      :Confirm appointment;
+      :Update appointment status to confirmed;
+    else (no)
+      :Keep appointment status as pending;
+    endif
+  else (no)
+    :System resends reminder after interval;
+  endif
+else (no)
+  :Display message - No upcoming appointments;
+endif
+
+:User views appointment details;
+stop
+@enduml
+```

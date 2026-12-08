@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Open book catalog;
+:Browse categories;
+:Select a category;
+if (Books available?) then (yes)
+  :Retrieve books for category;
+  :Display book list;
+  :View books;
+else (no)
+  :Show "No books found";
+endif
+stop
+@enduml
+```

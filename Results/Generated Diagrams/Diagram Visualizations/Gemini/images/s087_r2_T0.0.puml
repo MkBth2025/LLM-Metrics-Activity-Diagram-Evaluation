@@ -1,0 +1,20 @@
+@startuml
+start
+:Open trading platform;
+:Navigate to cryptocurrency section;
+:Select specific cryptocurrency;
+:Request growth trends;
+if (Trend data available?) then (yes)
+  :System generates growth trend charts;
+  :View growth trends;
+  :Analyze data for investment potential;
+  if (Does trend indicate favorable investment?) then (yes)
+    :Make decision to invest (Buy);
+  else (no)
+    :Make decision to avoid or divest (Hold/Sell);
+  endif
+else (no)
+  :Display "Data unavailable" message;
+endif
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Log into Training Admin Portal;
+:Access Attendee Registration Status View;
+:System retrieves all attendee records;
+if (Select monitoring filter?) then (Attendance)
+  :Display checked-in and registered attendees;
+elseif (Select monitoring filter?) then (Refunds)
+  :Display cancelled and refunded attendees;
+else (No-shows)
+  :Display absent attendees;
+endif
+:Review attendee status details;
+stop
+@enduml

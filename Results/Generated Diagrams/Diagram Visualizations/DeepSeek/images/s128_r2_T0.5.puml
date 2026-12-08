@@ -1,0 +1,25 @@
+@startuml
+start
+:User navigates to course progress page;
+:User clicks "Share Progress";
+if (Has progress data?) then (yes)
+  :System generates share preview;
+  :User selects sharing channel;
+  if (Channel selected?) then (social media)
+    :System requests social media authorization;
+    if (Authorization successful?) then (yes)
+      :System posts progress update;
+      :Show success message;
+    else (no)
+      :Show authorization error;
+    endif
+  else (copy link)
+    :System generates shareable link;
+    :Copy link to clipboard;
+    :Show "Link copied" message;
+  endif
+else (no)
+  :Display "No progress to share yet.\nStart learning to share!";
+endif
+stop
+@enduml

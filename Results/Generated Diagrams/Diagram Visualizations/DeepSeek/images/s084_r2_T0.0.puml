@@ -1,0 +1,11 @@
+@startuml
+start
+:Detect that user is leaving the house;
+:Retrieve list of items needed;
+if (Items list is not empty?) then (yes)
+  :Send reminder to user;
+else (no)
+  :Do nothing;
+endif
+stop
+@enduml

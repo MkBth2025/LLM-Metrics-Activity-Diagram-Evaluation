@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Initiate dataset description maintenance;
+:Identify datasets in current project phase;
+:Retrieve current descriptions;
+if (Are descriptions up-to-date, accurate\nand complete?) then (yes)
+  :Log review;
+  :Schedule next lifecycle review;
+else (no)
+  :Collect latest dataset information\nfrom project artifacts;
+  :Update dataset descriptions;
+  :Validate accuracy;
+  :Validate completeness;
+  :Approve updates;
+endif
+:Save descriptions to repository;
+:Notify stakeholders of changes;
+stop
+@enduml
+```

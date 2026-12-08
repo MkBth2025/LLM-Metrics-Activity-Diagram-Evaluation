@@ -1,0 +1,19 @@
+@startuml
+start
+:Student selects elective course;
+:System retrieves current total credits and course credit value;
+:Calculate projected total credits;
+if (Projected total > credit limit?) then (yes)
+  :Request advisor approval for overload;
+  if (Advisor approves?) then (yes)
+    :Enroll student in course\n(marked as overload);
+    stop
+  else (no)
+    :Notify student: enrollment denied\ndue to credit limit;
+    stop
+  endif
+else (no)
+  :Enroll student in course;
+  stop
+endif
+@enduml

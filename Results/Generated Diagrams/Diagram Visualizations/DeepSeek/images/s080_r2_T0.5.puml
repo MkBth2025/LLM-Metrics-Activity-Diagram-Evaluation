@@ -1,0 +1,22 @@
+@startuml
+start
+:User opens application;
+if (Is user authenticated?) then (no)
+  :Redirect to login;
+  :User enters credentials;
+  if (Credentials valid?) then (yes)
+  else (no)
+    :Show error message;
+    stop
+  endif
+else (yes)
+endif
+:Retrieve list of enrolled courses;
+:Display course list;
+:User views the list;
+if (Want to manage learning activities?) then (yes)
+  :Manage learning activities;
+else (no)
+endif
+stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open application;
+:Choose image source;
+
+if (Take a picture?) then (yes)
+  :Launch camera;
+  :Capture picture;
+else (no)
+  :Open image picker;
+  :Select image from device;
+endif
+
+:Upload image;
+:System analyzes image;
+:System finds related videos;
+:Display video recommendations to user;
+
+stop
+@enduml

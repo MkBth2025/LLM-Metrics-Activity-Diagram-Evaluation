@@ -1,0 +1,13 @@
+@startuml
+start
+:Select search function;
+:Enter keywords or title;
+:Execute search;
+if (Are reports or datasets found?) then (yes)
+  :Display matching reports and datasets;
+  :Locate desired information;
+else (no)
+  :Display "No results found";
+endif
+stop
+@enduml

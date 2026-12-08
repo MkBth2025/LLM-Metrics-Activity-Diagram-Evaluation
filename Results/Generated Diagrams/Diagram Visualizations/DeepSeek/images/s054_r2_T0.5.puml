@@ -1,0 +1,16 @@
+@startuml
+start
+:User selects visualization type
+(treemap, bubble chart, map, pivot table);
+:System retrieves data for the visualization;
+if (Data contains year dimension?) then (yes)
+  :Determine distinct years in data;
+  if (Multiple years exist?) then (yes)
+    :Filter data to only the most recent year;
+  else (no)
+  endif
+else (no)
+endif
+:Display visualization with selected data;
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:View instructor's answer;
+if (Decide to provide feedback?) then (yes)
+  :Select rating for the answer;
+  :Submit rating;
+  :Record rating in system;
+  :Display confirmation message;
+else (no)
+endif
+stop
+@enduml

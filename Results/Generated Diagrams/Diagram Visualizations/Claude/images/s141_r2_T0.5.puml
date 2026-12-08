@@ -1,0 +1,67 @@
+```plantuml
+@startuml
+start
+
+:Training Coordinator accesses Admin View;
+:System loads Attendee Registration Dashboard;
+
+:Display list of registered attendees;
+
+fork
+  :View Attendance Status;
+fork again
+  :View Refund Status;
+fork again
+  :View No-Show Status;
+end fork
+
+:Select specific attendee or filter by status;
+
+if (Filter applied?) then (yes)
+  :Apply filter criteria;
+  :Display filtered attendee list;
+else (no)
+  :Display all attendees;
+endif
+
+:Select attendee record;
+
+:View attendee registration details;
+
+if (Attendee attended?) then (yes)
+  :Mark as Attended;
+  :Update attendance record;
+else (no)
+  if (Attendee cancelled?) then (yes)
+    if (Refund requested?) then (yes)
+      :Process Refund;
+      :Update refund status;
+      :Notify attendee of refund;
+    else (no)
+      :Mark as Cancelled without refund;
+    endif
+  else (no)
+    :Mark as No-Show;
+    :Update no-show record;
+    if (No-show notification needed?) then (yes)
+      :Send no-show notification;
+    else (no)
+    endif
+  endif
+endif
+
+:Save updated registration status;
+:Refresh Admin Dashboard;
+
+if (Generate report?) then (yes)
+  :Select report type;
+  :Generate attendance/refund/no-show report;
+  :Export or display report;
+else (no)
+endif
+
+:Admin view updated successfully;
+
+stop
+@enduml
+```

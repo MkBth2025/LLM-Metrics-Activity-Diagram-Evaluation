@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Initiate collection composition;
+if (Composition method?) then (shared provenance)
+  :Define provenance criteria;
+  :Query repository for matching objects;
+  :Review and select results;
+else (combining existing)
+  :Browse existing collections;
+  :Select collections and objects;
+  :Combine selected items;
+endif
+:Assign name and metadata;
+:Validate collection;
+:Save collection;
+stop
+@enduml
+```

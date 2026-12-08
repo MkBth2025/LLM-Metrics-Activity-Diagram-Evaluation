@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Anonymous user navigates to class page;
+:System loads class details;
+
+if (Class exists?) then (yes)
+  :Display class title;
+  :Display trainers;
+  :Display location;
+  :Display schedule;
+  :Display skill level;
+  :Display availability;
+  
+  if (Registration available?) then (yes)
+    :Display registration link;
+  else (no)
+    :Display registration unavailable message;
+  endif
+
+  :User evaluates class details;
+  :User decides whether the class is suitable;
+else (no)
+  :Display class not found message;
+endif
+
+stop
+@enduml

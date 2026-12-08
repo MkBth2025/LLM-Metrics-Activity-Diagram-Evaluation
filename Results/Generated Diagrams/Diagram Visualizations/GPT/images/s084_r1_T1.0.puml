@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Prepare to leave the house;
+:ALFRED detects leaving-home context;
+:Retrieve checklist of required items;
+
+if (Are there required items to check?) then (yes)
+  :Check presence/status of each required item;
+  if (Are any required items missing?) then (yes)
+    :Generate reminder about missing items;
+    :Notify older person with reminder;
+    :Older person reviews reminder;
+    :Collect missing items;
+  else (no)
+    :No reminder needed;
+  endif
+else (no)
+  :No reminder needed;
+endif
+
+:Older person leaves the house;
+stop
+@enduml

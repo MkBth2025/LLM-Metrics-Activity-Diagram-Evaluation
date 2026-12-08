@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Review assignments and deadlines;
+:Check for missed deadlines;
+if (Any deadlines missed?) then (yes)
+  :Identify affected students;
+  :Prepare notification message\n(including status details);
+  :Send notification to students;
+else (no)
+  :No action required;
+endif
+stop
+@enduml
+```

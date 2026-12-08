@@ -1,0 +1,12 @@
+@startuml
+start
+:Turn on ALFRED device;
+:Access Accessibility Settings;
+if (Is vision assistance needed?) then (yes)
+  :Enable Vision Impaired Mode\n-Large fonts\n-High contrast\n-Voice feedback;
+else (no)
+  :Use default display settings;
+endif
+:Interact with device comfortably;
+stop
+@enduml

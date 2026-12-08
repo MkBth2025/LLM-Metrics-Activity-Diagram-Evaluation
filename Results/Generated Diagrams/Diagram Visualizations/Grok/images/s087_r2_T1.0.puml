@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access cryptocurrency platform;
+:Navigate to Growth Trends section;
+:Select cryptocurrency;
+:Choose time range (1D/7D/30D/1Y);
+:Request historical data;
+if (Data available?) then (yes)
+  :Calculate growth metrics;
+  :Render trend chart;
+  :Display growth visualization\n(with percentages and insights);
+  :Analyze trends;
+  :Make informed investment decision;
+else (no)
+  :Show error message;
+  :Suggest alternatives;
+endif
+stop
+@enduml
+```

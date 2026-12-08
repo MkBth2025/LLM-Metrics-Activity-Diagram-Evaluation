@@ -1,0 +1,27 @@
+@startuml
+start
+:Prepare data package off-line;
+:Login to CKAN
+(use API key);
+if (Is this a new dataset?) then (yes)
+  :Create new dataset
+  in organization;
+else (no)
+  :Select existing dataset
+  to update;
+endif
+:Edit metadata
+(title, description, tags);
+:Upload resource files;
+:Submit dataset;
+if (Validation passed?) then (no)
+  :Display errors;
+  detach
+  :Edit metadata
+  and resources;
+else (yes)
+  :Package published
+  (discoverable & accessible via API);
+  stop
+endif
+@enduml

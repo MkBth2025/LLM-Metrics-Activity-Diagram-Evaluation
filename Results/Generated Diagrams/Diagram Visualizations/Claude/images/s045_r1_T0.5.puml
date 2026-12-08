@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:User views instructor's answer;
+
+if (Is user logged in?) then (yes)
+  :User selects a rating for the answer;
+  :User submits the rating;
+  if (Has user already rated this answer?) then (yes)
+    :System updates existing rating;
+  else (no)
+    :System saves new rating;
+  endif
+  :System recalculates instructor's average rating;
+  :System displays confirmation message to user;
+else (no)
+  :System prompts user to log in;
+  if (User logs in successfully?) then (yes)
+    :User selects a rating for the answer;
+    :User submits the rating;
+    :System saves new rating;
+    :System recalculates instructor's average rating;
+    :System displays confirmation message to user;
+  else (no)
+    :System displays access denied message;
+  endif
+endif
+
+stop
+@enduml
+```

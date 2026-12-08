@@ -1,0 +1,13 @@
+@startuml
+start
+repeat
+  :User performs activity;
+  :System logs progress;
+  :Evaluate milestone achievements;
+  if (Milestone achieved?) then (yes)
+    :Award badge;
+    :Notify user;
+  endif
+repeat while (Continue?)
+stop
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access invitation feature as Moderator;
+:Prepare list of estimators;
+if (Number of estimators <= 15?) then (yes)
+  :Send invitations;
+  :Display success confirmation;
+else (no)
+  :Show error: Maximum 15 estimators allowed;
+  :Revise list to respect limit;
+endif
+:Complete invitation process;
+stop
+@enduml
+```

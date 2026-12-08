@@ -1,0 +1,20 @@
+@startuml
+start
+:User initiates transaction;
+:System evaluates transaction risk profile;
+if (Is transaction uncontrolled?) then (yes)
+  :Retrieve user's uncontrolled transaction count;
+  :Check configured admin limit;
+  if (Is limit exceeded?) then (yes)
+    :Block transaction;
+    :Log security event to reduce system risk;
+    :Notify user of transaction denial;
+  else (no)
+    :Increment user's uncontrolled transaction count;
+    :Process transaction;
+  endif
+else (no)
+  :Process transaction;
+endif
+stop
+@enduml

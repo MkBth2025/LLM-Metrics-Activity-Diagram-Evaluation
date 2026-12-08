@@ -1,0 +1,13 @@
+@startuml
+start
+:DPC selects a publication;
+:Perform publish or unpublish action;
+:System requests optional comment;
+if (Comment given?) then (yes)
+  :Include comment in event details;
+else (no)
+  :Proceed without comment;
+endif
+:Record event (performer, action, comment);
+stop
+@enduml

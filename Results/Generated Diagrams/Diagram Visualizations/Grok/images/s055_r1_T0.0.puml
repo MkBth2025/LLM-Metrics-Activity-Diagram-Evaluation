@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Site Admin;
+:Navigate to Pending Classes section;
+:System retrieves all classes where status = 'pending';
+if (Pending classes found?) then (yes)
+  :Display list of pending classes;
+  :Select a class from the list;
+  :Review class details and content;
+  :Approve the class;
+  :Update class status to 'approved';
+  :Notify class owner of approval;
+else (no)
+  :Display message "No pending classes to review";
+endif
+stop
+@enduml
+```

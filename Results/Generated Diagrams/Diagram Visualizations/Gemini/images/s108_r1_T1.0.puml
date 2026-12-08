@@ -1,0 +1,17 @@
+@startuml
+start
+:Access repository portal;
+:Select "Recommend Digital Collection";
+:Enter details for the proposed digital collection;
+:Provide rationale on how it supports research;
+:Submit recommendation;
+if (Are recommendation details complete?) then (yes)
+  :Log recommendation in the system;
+  :Notify repository administrators;
+  :Display submission success message;
+else (no)
+  :Display missing information errors;
+  :Prompt faculty member to update details;
+endif
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Learn about Cornell repository system and funder requirements;
+:Identify researchers who have funder mandates;
+if (Researcher already aware?) then (yes)
+  :Reinforce repository benefits and compliance reminders;
+else (no)
+  :Provide detailed information about the repository;
+  :Explain archiving and sharing process;
+endif
+:Offer assistance for archiving;
+if (Researcher archives research?) then (yes)
+  :Confirm successful archiving and compliance;
+else (no)
+  :Set follow-up reminder;
+endif
+stop
+@enduml

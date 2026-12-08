@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Teacher accesses the system;
+:System checks all assignment deadlines;
+
+repeat
+  :Retrieve next student submission record;
+  if (Has student submitted assignment?) then (yes)
+    :Mark submission as completed;
+  else (no)
+    if (Has deadline passed?) then (yes)
+      :Flag student as missed deadline;
+      :Generate notification message;
+      if (Student has valid email/contact?) then (yes)
+        :Send notification to student;
+        :Log notification sent;
+        if (Student acknowledges notification?) then (yes)
+          :Mark notification as acknowledged;
+        else (no)
+          :Schedule follow-up reminder;
+        endif
+      else (no)
+        :Alert teacher of missing contact info;
+        :Teacher manually contacts student;
+      endif
+    else (no)
+      :No action required yet;
+    endif
+  endif
+repeat while (More students to check?) is (yes)
+->no;
+
+:Generate summary report for teacher;
+:Teacher reviews notified students;
+
+if (Any students need additional support?) then (yes)
+  :Teacher schedules meeting with students;
+  :Provide guidance and resources;
+else (no)
+  :Process complete;
+endif
+
+stop
+@enduml
+```

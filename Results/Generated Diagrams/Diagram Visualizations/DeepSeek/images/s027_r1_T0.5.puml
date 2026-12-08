@@ -1,0 +1,19 @@
+@startuml
+start
+:Publisher requests to restore deleted data packages;
+:System displays list of deleted packages;
+if (Any deleted packages?) then (yes)
+  :Publisher selects a package to restore;
+  :System prompts for confirmation;
+  if (Confirm restore?) then (yes)
+    :System restores the package\n(set visibility to true);
+    :System displays success message;
+  else (no)
+    :Restoration cancelled;
+  endif
+else (no)
+  :System displays "No deleted packages found";
+endif
+stop
+@enduml
+```

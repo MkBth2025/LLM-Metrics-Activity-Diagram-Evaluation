@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access portfolio;
+:Initiate add asset;
+while (Add more assets?) is (yes)
+  :Select currency;
+  :Enter amount;
+  if (Valid input?) then (yes)
+    :Store asset in selected currency;
+    :Update portfolio balance;
+  else (no)
+    :Display error;
+  endif
+endwhile (no)
+:View multi-currency portfolio;
+stop
+@enduml
+```

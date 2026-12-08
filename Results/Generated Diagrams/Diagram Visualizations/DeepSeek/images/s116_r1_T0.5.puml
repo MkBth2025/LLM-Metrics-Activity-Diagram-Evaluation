@@ -1,0 +1,21 @@
+@startuml
+|User|
+start
+:Navigate to dedicated class page;
+|System|
+:Retrieve class details (e.g., title, trainers,
+location, schedule, skill level,
+availability, registration link);
+:Display class details page;
+|User|
+:Review details and evaluate;
+if (Class is suitable?) then (yes)
+  :Click registration link;
+  |System|
+  :Redirect to registration process;
+  stop
+else (no)
+  :Leave page / search other classes;
+  stop
+endif
+@enduml

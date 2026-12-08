@@ -1,0 +1,66 @@
+```plantuml
+@startuml
+start
+
+:Student logs into academic portal;
+:Student views available elective courses;
+:Student selects desired elective course;
+:System checks current credit load;
+
+if (Is student at or above credit limit?) then (yes)
+  :System displays credit limit warning;
+  :Student requests enrollment override;
+  :System forwards request to academic advisor;
+  
+  if (Does advisor approve override?) then (yes)
+    :Advisor grants credit limit exception;
+    :System checks course prerequisites;
+    
+    if (Are prerequisites met?) then (yes)
+      :System checks course availability;
+      
+      if (Is seat available in course?) then (yes)
+        :Student is enrolled in elective course;
+        :System updates student credit load;
+        :Confirmation sent to student;
+      else (no)
+        :System adds student to waitlist;
+        :Student notified of waitlist status;
+      endif
+      
+    else (no)
+      :System denies enrollment;
+      :Student notified of missing prerequisites;
+    endif
+    
+  else (no)
+    :Advisor denies override request;
+    :Student notified of denial;
+    :Student advised to reconsider course load;
+  endif
+  
+else (no)
+  :System checks course prerequisites;
+  
+  if (Are prerequisites met?) then (yes)
+    :System checks course availability;
+    
+    if (Is seat available in course?) then (yes)
+      :Student is enrolled in elective course;
+      :System updates student credit load;
+      :Confirmation sent to student;
+    else (no)
+      :System adds student to waitlist;
+      :Student notified of waitlist status;
+    endif
+    
+  else (no)
+    :System denies enrollment;
+    :Student notified of missing prerequisites;
+  endif
+  
+endif
+
+stop
+@enduml
+```

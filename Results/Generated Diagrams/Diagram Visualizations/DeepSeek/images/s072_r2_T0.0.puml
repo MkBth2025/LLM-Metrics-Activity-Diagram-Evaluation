@@ -1,0 +1,20 @@
+@startuml
+start
+:Collect incoming research output;
+:Extract affiliation information;
+if (Is our institution affiliation present?) then (yes)
+  :Attribute to our institution;
+else (no)
+  :Identify potential variations;
+  :Attempt auto-correction;
+  if (Auto-correction successful?) then (yes)
+    :Attribute to our institution;
+  else (no)
+    :Flag for manual review;
+    :Manual reviewer assigns affiliation;
+    :Attribute to our institution;
+  endif
+endif
+:Update citation metrics;
+stop
+@enduml

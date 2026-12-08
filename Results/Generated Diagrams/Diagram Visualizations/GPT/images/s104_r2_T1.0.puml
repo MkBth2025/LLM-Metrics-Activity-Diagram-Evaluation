@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Planning staff member identifies need for work;
+if (Work type?) then (Plan Amendment)
+  :Create plan amendment record;
+else (Planning Study)
+  :Create planning study record;
+endif
+
+:Enter work details;
+:Record objectives and scope;
+:Associate related plan information;
+:Enter location-based information;
+:Save ongoing status and progress updates;
+
+if (Outcome available?) then (Yes)
+  :Record outcomes and findings;
+  :Update final status;
+else (No)
+  :Keep work item in progress;
+endif
+
+:Track and maintain amendment/study record;
+stop
+
+@enduml

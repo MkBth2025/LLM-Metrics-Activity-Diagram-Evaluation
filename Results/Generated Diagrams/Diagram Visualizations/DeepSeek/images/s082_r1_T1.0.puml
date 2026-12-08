@@ -1,0 +1,42 @@
+@startuml
+start
+:Launch Game;
+:Detect Hardware\n(CPU, GPU, RAM, VRAM);
+
+if (Detection successful?) then (No)
+    :Log detection error;
+    :Apply default safe settings;
+    :Notify player of detection failure;
+else (Yes)
+    :Analyze hardware benchmarks\nand capabilities;
+    
+    if (Meets minimum\nrequirements?) then (No)
+        :Warn player about\ninsufficient hardware;
+        :Apply minimum settings;
+    else (Yes)
+        :Classify hardware tier;
+        
+        if (Tier == Low) then (Low-end)
+            :Suggest Low graphics preset;
+        elseif (Tier == Medium) then (Mid-range)
+            :Suggest Medium graphics preset;
+        elseif (Tier == High) then (High-end)
+            :Suggest High graphics preset;
+        else (Ultra)
+            :Suggest Ultra graphics preset;
+        endif
+        
+        :Display suggested optimal settings\nwith performance preview;
+        
+        if (Player confirms?) then (Yes)
+            :Apply optimal settings;
+        else (No)
+            :Player customizes individual settings;
+            :Apply customized settings;
+        endif
+    endif
+endif
+
+:Start game with applied settings;
+stop
+@enduml

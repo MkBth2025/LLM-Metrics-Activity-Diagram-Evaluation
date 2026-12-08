@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Player enters game screen;
+:Start inactivity timer;
+repeat
+  :Monitor for input or timeout;
+  if (User input received?) then (yes)
+    :Reset inactivity timer;
+  else (no)
+    if (Inactivity exceeds threshold?) then (yes)
+      :Return to main menu;
+      break
+    else (no)
+      :Continue monitoring;
+    endif
+  endif
+repeat while (still in game?) is (yes)
+:End game session;
+stop
+@enduml
+```

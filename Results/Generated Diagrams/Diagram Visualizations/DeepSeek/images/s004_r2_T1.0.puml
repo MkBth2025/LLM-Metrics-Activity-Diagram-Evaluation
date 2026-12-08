@@ -1,0 +1,18 @@
+@startuml
+|User|
+|Instructor|
+start
+repeat
+  |User|
+  :Compose Question;
+  :Submit Question;
+  |Instructor|
+  :Receive Notification;
+  :Review Question;
+  :Provide Answer;
+  |User|
+  :Receive Notification;
+  :View Answer;
+repeat while (Doubts not clarified?)
+stop
+@enduml

@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Admin configures GPA threshold and maximum credit limits;
+:Student submits enrollment request with desired credits;
+:System retrieves student GPA from academic records;
+
+if (Student GPA meets minimum threshold?) then (yes)
+  :Allow student to enroll in maximum credits;
+  :System registers student for requested credits;
+  :Send confirmation notification to student;
+else (no)
+  :Restrict student to reduced credit limit;
+  if (Requested credits exceed restricted limit?) then (yes)
+    :Reject enrollment request;
+    :Notify student of GPA-based credit restriction;
+    if (Student wants to appeal?) then (yes)
+      :Student submits appeal to admin;
+      if (Admin approves appeal?) then (yes)
+        :Grant exception and allow enrollment;
+        :System registers student for requested credits;
+        :Send approval notification to student;
+      else (no)
+        :Deny appeal;
+        :Notify student of denied appeal;
+        :Student enrolls within restricted credit limit;
+        :System registers student for allowed credits;
+      endif
+    else (no)
+      :Student enrolls within restricted credit limit;
+      :System registers student for allowed credits;
+    endif
+  else (no)
+    :Allow enrollment within restricted limit;
+    :System registers student for requested credits;
+    :Send confirmation notification to student;
+  endif
+endif
+
+:Update enrollment records;
+stop
+@enduml
+```

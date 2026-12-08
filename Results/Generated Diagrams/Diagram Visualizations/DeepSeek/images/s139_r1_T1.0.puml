@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :Monitor redundant copies for changes;
+  if (Change detected?) then (yes)
+    :Detect issue and alert asset manager;
+    if (Restore required?) then (yes)
+      :Restore original data from redundant copy;
+    else (no)
+    endif
+  else (no)
+  endif
+repeat while (Monitoring is active?) is (yes)
+stop
+@enduml

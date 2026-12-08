@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Collect all research outputs and datasets;
+
+while (More items to process?) is (yes)
+  :Review item for affiliation metadata;
+  if (Properly attributed to our organization?) then (yes)
+    :Mark as verified;
+  else (no)
+    :Update record with correct affiliation;
+    :Submit updated metadata to source systems;
+    :Validate update acceptance;
+  endif
+endwhile (no)
+
+:Verify records in citation databases\n(Scopus, Web of Science, etc.);
+:Confirm attribution contributes to\norganizational citation metrics;
+stop
+@enduml
+```

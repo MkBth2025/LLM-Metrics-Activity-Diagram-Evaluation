@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Student logs into portal;
+:Navigate to "My Current Courses";
+
+:System retrieves current semester;
+if (Current semester active?) then (yes)
+  :Fetch enrolled courses;
+  :Display course list\nand schedule;
+else (no)
+  :Display "No active semester"\nmessage;
+endif
+
+:Student reviews schedule;
+stop
+
+@enduml
+```

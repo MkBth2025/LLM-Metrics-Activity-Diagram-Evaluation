@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Initialize heart rate monitor;
+:Connect to sensor/device;
+:Read heart rate data;
+if (Data valid?) then (yes)
+  :Calculate BPM;
+  if (BPM within normal range?) then (yes)
+    :Log normal reading;
+  else (no)
+    :Generate health alert;
+    :Notify user;
+  endif
+  :Store reading in health record;
+  :Update health dashboard;
+else (no)
+  :Log sensor error;
+  :Retry connection;
+endif
+:Continue monitoring;
+stop
+@enduml
+```

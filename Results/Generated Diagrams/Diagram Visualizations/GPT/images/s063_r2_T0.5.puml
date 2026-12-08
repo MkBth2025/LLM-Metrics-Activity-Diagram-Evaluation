@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Access application portal;
+:Begin application;
+
+:Enter personal and transaction information;
+:Upload required documents;
+
+if (All required information\nand documents provided?) then (yes)
+  :Review application;
+  :Submit application;
+  :Receive submission confirmation;
+  stop
+else (no)
+  :Display missing or incomplete items;
+  :Complete missing information\nand upload missing documents;
+  :Review application;
+  :Submit application;
+  :Receive submission confirmation;
+  stop
+endif
+
+@enduml

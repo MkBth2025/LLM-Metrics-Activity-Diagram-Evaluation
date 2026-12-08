@@ -1,0 +1,14 @@
+@startuml
+start
+:Game session begins;
+while (Game is running?) is (true)
+  :Player interacts with game;
+  if (Key event triggered?) then (yes)
+    :Execute autosave;
+    :Save progression checkpoint;
+  else (no)
+  endif
+endwhile (false)
+:Game quits;
+stop
+@enduml

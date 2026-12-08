@@ -1,0 +1,14 @@
+@startuml
+start
+:Monitor Player Performance;
+:Calculate Player Skill Metric;
+if (Is Skill Metric > Upper Threshold?) then (yes)
+  :Increase Game Difficulty;
+elseif (Is Skill Metric < Lower Threshold?) then (yes)
+  :Decrease Game Difficulty;
+else (within balanced range)
+  :Maintain Current Difficulty;
+endif
+:Apply Difficulty Settings;
+stop
+@enduml

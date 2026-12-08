@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Staff member opens property search;
+:Enter search criteria
+(address, parcel number, owner name, etc.);
+:Submit search request;
+
+if (Matching property found?) then (yes)
+  :Display property information;
+  :View current ownership;
+  :View historical ownership;
+  :View permits;
+  :View applications;
+else (no)
+  :Display "No property found";
+  :Refine search criteria;
+  :Submit search request again;
+  if (Matching property found?) then (yes)
+    :Display property information;
+    :View current ownership;
+    :View historical ownership;
+    :View permits;
+    :View applications;
+  else (no)
+    :Display "No property found";
+  endif
+endif
+
+stop
+@enduml

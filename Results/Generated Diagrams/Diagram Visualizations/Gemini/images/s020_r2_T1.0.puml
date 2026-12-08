@@ -1,0 +1,18 @@
+@startuml
+start
+:Access course management system;
+:Retrieve list of students;
+while (Are there unreviewed students?) is (yes)
+  :Select next student;
+  :Calculate total missing assignments;
+  if (Is missing assignments count excessive?) then (yes)
+    :Flag student for review;
+    :Add student to academic warning list;
+  else (no)
+    :Mark student as satisfactory;
+  endif
+endwhile (no)
+:Review identified students;
+:Apply academic standard interventions;
+stop
+@enduml

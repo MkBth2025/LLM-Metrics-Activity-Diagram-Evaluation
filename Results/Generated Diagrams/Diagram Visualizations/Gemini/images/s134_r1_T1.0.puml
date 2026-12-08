@@ -1,0 +1,17 @@
+@startuml
+start
+:System checks for available courses;
+if (Are there discounted courses?) then (yes)
+  :System generates discount notification;
+  :System sends notification to User;
+  :User receives notification;
+  if (Does User want to take advantage of offer?) then (yes)
+    :User views discounted course offer;
+    :User purchases or enrolls in course;
+  else (no)
+    :User ignores notification;
+  endif
+else (no)
+endif
+stop
+@enduml

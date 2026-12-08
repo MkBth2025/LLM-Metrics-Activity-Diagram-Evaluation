@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to profile;
+if (Authenticated?) then (no)
+  :Log in;
+endif
+:Select "Buy Cryptocurrency";
+:Choose cryptocurrency;
+:Enter amount;
+:Select payment method;
+:Confirm transaction;
+:Validate payment;
+if (Payment successful?) then (yes)
+  :Deduct payment amount from account;
+  :Add cryptocurrency to portfolio;
+  :Display transaction confirmation;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

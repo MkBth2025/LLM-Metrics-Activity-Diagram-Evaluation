@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Admin reviews student performance;
+if (Student is high-performing?) then (yes)
+  :Approve credit limit override;
+  :Update student's maximum allowed credits;
+  :Notify student of increased credit limit;
+else (no)
+  :Keep standard credit limit;
+  :Notify student that standard limit applies;
+endif
+
+stop
+@enduml

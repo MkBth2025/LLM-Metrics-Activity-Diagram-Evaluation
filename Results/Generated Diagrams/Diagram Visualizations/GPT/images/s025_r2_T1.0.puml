@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Site admin logs into the system;
+:Open pending help-wanted ads queue;
+:Select a help-wanted ad;
+:Review ad content and quality;
+
+if (Ad meets quality standards?) then (yes)
+  :Approve help-wanted ad;
+  :Publish ad;
+else (no)
+  :Reject help-wanted ad;
+  :Notify submitter of rejection;
+endif
+
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Initiate "Identify Top Performers";
+:Get list of all active courses;
+while (Courses remaining?) is (yes)
+  :Select next course;
+  :Retrieve student enrollments and grades;
+  if (Sufficient performance data?) then (yes)
+    :Calculate final scores;
+    :Rank students by score;
+    :Identify top performers\n(top 10% or threshold);
+    :Record top students for course;
+  else (no)
+    :Log "No data available";
+  endif
+endwhile (no)
+:Compile summary report\n(top students per course);
+:Notify instructors for recognition;
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:Select file;
+repeat
+  :Ask question about the file;
+  if (File and question are valid?) then (yes)
+    :Analyze file and generate answer;
+    :Display answer;
+  else (no)
+    :Display error message;
+  endif
+repeat while (Ask another question?)
+stop
+@enduml

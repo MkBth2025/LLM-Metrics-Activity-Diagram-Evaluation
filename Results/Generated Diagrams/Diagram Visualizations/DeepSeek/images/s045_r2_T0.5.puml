@@ -1,0 +1,12 @@
+@startuml
+start
+:View instructor's answer;
+:Choose rating (1-5 stars);
+if (Add optional comment?) then (yes)
+  :Write comment;
+else (no)
+endif
+:Submit rating;
+:Show confirmation;
+stop
+@enduml

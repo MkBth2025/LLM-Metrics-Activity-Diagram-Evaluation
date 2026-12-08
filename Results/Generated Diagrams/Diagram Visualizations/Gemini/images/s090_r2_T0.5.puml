@@ -1,0 +1,19 @@
+@startuml
+start
+:Staff member enters property search criteria;
+:System searches for property records;
+if (Property found?) then (yes)
+  :System displays property information;
+  :Staff member selects information category;
+  if (Category?) then (Ownership)
+    :Access current and historical ownership;
+  elseif (Category?) then (Permits)
+    :Access permits;
+  else (Applications)
+    :Access applications;
+  endif
+else (no)
+  :Display "Property not found" message;
+endif
+stop
+@enduml

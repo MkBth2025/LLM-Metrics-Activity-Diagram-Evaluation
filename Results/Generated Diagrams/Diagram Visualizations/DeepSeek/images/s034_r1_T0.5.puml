@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin logs into system;
+:Admin selects student;
+:System retrieves student performance data;
+if (Is student high-performing?) then (yes)
+  :Admin grants permission to exceed credit limit;
+  :System updates credit limit;
+else (no)
+  :Display message: Student not eligible;
+endif
+stop
+@enduml

@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:Teacher receives student question;
+:Teacher reviews the question;
+
+if (Teacher has an answer?) then (yes)
+  :Teacher writes answer/response;
+  :Teacher submits the answer;
+  :System records the answer;
+  :System sends notification to student;
+  :Student receives notification;
+  :Student views the answer;
+  if (Student satisfied with answer?) then (yes)
+    :Student marks question as resolved;
+  else (no)
+    :Student submits follow-up question;
+    :Teacher receives follow-up question;
+  endif
+else (no)
+  :Teacher marks question for later;
+  if (Teacher revisits the question?) then (yes)
+    :Teacher writes answer/response;
+    :Teacher submits the answer;
+    :System records the answer;
+    :System sends notification to student;
+    :Student receives notification;
+    :Student views the answer;
+  else (no)
+    :Question remains unanswered;
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,22 @@
+@startuml
+start
+:Student accesses the academic portal;
+if (Is student authenticated?) then (yes)
+else (no)
+  :Prompt for credentials;
+  if (Are credentials valid?) then (yes)
+  else (no)
+    :Display login error;
+    stop
+  endif
+endif
+:Navigate to "Previous Grades" section;
+:System fetches academic records;
+if (Are grades found?) then (yes)
+  :Display previous grades;
+  :Student reviews academic performance;
+else (no)
+  :Display "No grades available" message;
+endif
+stop
+@enduml

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access Top Performers Module;
+:Retrieve list of active courses;
+while (More courses to process?) is (yes)
+  :Select next course;
+  :Fetch enrolled students and performance data;
+  if (Students with valid grades?) then (yes)
+    :Calculate scores and rank students;
+    :Identify top performers\n(top 10% or highest scores);
+    :Generate recognition report;
+    :Notify course instructor;
+  else (no)
+    :Log "No eligible students";
+  endif
+endwhile (no)
+:Compile summary for admin review;
+stop
+@enduml
+```

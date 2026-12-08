@@ -1,0 +1,19 @@
+@startuml
+start
+:Navigate to Health Progress Dashboard;
+:Select "Share Progress" option;
+:Choose progress metrics to share;
+:Select sharing method (Social Media, Email, App Community);
+if (Is platform connected?) then (yes)
+  :Generate content preview;
+  if (User confirms sharing?) then (yes)
+    :Publish health progress;
+    :Show success message;
+  else (no)
+    :Cancel sharing;
+  endif
+else (no)
+  :Prompt user to connect platform;
+endif
+stop
+@enduml

@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+|Data Reuser|
+:Access web archive interface;
+:Enter search criteria\n(keywords, filters, date range);
+:Submit search query;
+
+|System|
+:Validate input;
+:Query the data archive;
+
+if (Results found?) then (yes)
+  :Retrieve matching records;
+  :Return results list;
+  
+  |Data Reuser|
+  :Review displayed results;
+  :Examine data details;
+  stop
+else (no)
+  :Return "No results" message;
+  
+  |Data Reuser|
+  :Refine search criteria;
+endif
+
+stop
+@enduml
+```

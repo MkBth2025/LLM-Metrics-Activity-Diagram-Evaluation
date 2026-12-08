@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Older person has an appointment scheduled;
+
+if (Reminder configured?) then (yes)
+  :System monitors appointment date and time;
+  :System sends appointment reminder;
+  :Older person receives reminder;
+else (no)
+  :No reminder is sent;
+endif
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:User researcher initiates\ngeneration of prioritized\nworkflow list;
+if (Custom prioritization\ncriteria requested?) then (yes)
+  :Collect custom criteria\nfrom researcher;
+else (no)
+  :Load default criteria;
+endif
+:Gather all workflow candidates;
+while (More candidates?) is (yes)
+  :Compute priority score\nfor next candidate;
+endwhile (no)
+:Sort candidates by priority score;
+:Display prioritized list\nto user researcher;
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Site admin opens class management;
+:Request pending classes list;
+:System retrieves classes with status = "Pending";
+
+if (Pending classes found?) then (yes)
+  :Display all pending classes;
+  :Site admin reviews class details;
+  :Approve selected class(es);
+  :System updates class status to "Approved";
+else (no)
+  :Display "No pending classes found";
+endif
+
+stop
+@enduml

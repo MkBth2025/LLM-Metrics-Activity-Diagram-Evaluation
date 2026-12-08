@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Review hearing schedule and case details;
+:Identify hearing requirements;
+:Prepare required documents and materials;
+:Verify participant list and contact information;
+
+if (Are all required documents available?) then (yes)
+  :Confirm hearing logistics;
+else (no)
+  :Request missing documents;
+  :Follow up on outstanding items;
+endif
+
+if (Are all participants informed and ready?) then (yes)
+  :Provide support instructions and guidance;
+else (no)
+  :Contact participants;
+  :Resolve readiness issues;
+endif
+
+:Support hearing execution;
+:Monitor compliance with requirements;
+:Address last-minute issues during hearing;
+
+stop
+@enduml

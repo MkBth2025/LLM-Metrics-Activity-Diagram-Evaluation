@@ -1,0 +1,17 @@
+@startuml
+start
+:Prepare Data Package;
+:Upload Data Package to CKAN;
+if (Is Data Package Valid?) then (yes)
+  :Publish Data Package;
+  fork
+    :Index Data for Discoverability;
+  fork again
+    :Expose Data via API;
+  end fork
+  :Notify Successful Publication;
+else (no)
+  :Display Validation Errors;
+endif
+stop
+@enduml

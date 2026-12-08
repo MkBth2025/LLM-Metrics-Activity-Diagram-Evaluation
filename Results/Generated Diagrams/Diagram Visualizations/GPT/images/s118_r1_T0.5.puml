@@ -1,0 +1,43 @@
+@startuml
+start
+
+:Identify source data from FABS and FPDS;
+:Extract relevant agency data;
+:Generate D Files from extracted data;
+
+if (D Files generated successfully?) then (yes)
+  :Validate D Files against FABS data;
+  :Validate D Files against FPDS data;
+
+  if (Data matches and is consistent?) then (yes)
+    :Confirm data accuracy and consistency;
+  else (no)
+    :Identify discrepancies;
+    :Analyze source data and generation logic;
+    :Correct data or transformation issues;
+    :Regenerate D Files;
+    :Revalidate D Files;
+    :Confirm data accuracy and consistency;
+  endif
+
+else (no)
+  :Investigate generation errors;
+  :Fix extraction or generation issues;
+  :Regenerate D Files;
+  :Validate D Files against FABS data;
+  :Validate D Files against FPDS data;
+
+  if (Data matches and is consistent?) then (yes)
+    :Confirm data accuracy and consistency;
+  else (no)
+    :Identify discrepancies;
+    :Analyze source data and generation logic;
+    :Correct data or transformation issues;
+    :Regenerate D Files;
+    :Revalidate D Files;
+    :Confirm data accuracy and consistency;
+  endif
+endif
+
+stop
+@enduml

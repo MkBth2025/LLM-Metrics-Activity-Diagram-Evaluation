@@ -1,0 +1,54 @@
+@startuml
+start
+:Backup trigger\n(Scheduled or manual admin request);
+:Check storage destination availability;
+if (Storage available?) then (yes)
+  :Identify data sources;
+  if (System data consistent?) then (yes)
+  else (no)
+    :Attempt to quiesce system;
+    if (Quiesce successful?) then (yes)
+    else (no)
+      :Log error: Quiesce impossible;
+      :Notify admin;
+      stop
+    endif
+  endif
+  :Initialize retry counter = 0;
+  :Perform backup operation;
+  if (Backup completed successfully?) then (yes)
+    :Verify backup integrity\n(checksum/restore test);
+    if (Backup valid?) then (yes)
+      :Update backup catalog and logs;
+      :Notify admin: Backup successful;
+      stop
+    else (no)
+      :Log verification failure;
+      if (Retry count < max retries?) then (yes)
+        :Increment retry counter;
+        :Wait retry interval;
+        -> [Perform backup operation];
+      else (no)
+        :Escalate failure to admin;
+        :Notify admin: Backup failed;
+        stop
+      endif
+    endif
+  else (no)
+    :Log backup failure;
+    if (Retry count < max retries?) then (yes)
+      :Increment retry counter;
+      :Wait retry interval;
+      -> [Perform backup operation];
+    else (no)
+      :Escalate failure to admin;
+      :Notify admin: Backup failed;
+      stop
+    endif
+  endif
+else (no)
+  :Log error: Storage unavailable;
+  :Notify admin;
+  stop
+endif
+@enduml

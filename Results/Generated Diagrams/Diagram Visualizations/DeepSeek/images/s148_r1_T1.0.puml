@@ -1,0 +1,39 @@
+@startuml
+start
+:User opens taxi booking support app;
+:App asks for travel details
+(date, time, pickup, destination);
+:User enters details;
+if (Is the pickup time now?) then (yes)
+  :Search for available taxi nearby;
+  if (Taxi found?) then (yes)
+    :Book taxi and confirm;
+    :Notify driver;
+    stop
+  else (no)
+    :Alert user: no taxi available;
+    :Suggest retry or change pickup time;
+    stop
+  endif
+else (no, scheduled later)
+  if (Taxi service supports pre-booking?) then (yes)
+    :Pre-book taxi for the requested time;
+    if (Booking successful?) then (yes)
+      :Send confirmation to user;
+      :Set reminder for day of trip;
+      stop
+    else (no)
+      :Notify user of failure;
+      :Suggest alternative time or manual booking later;
+      stop
+    endif
+  else (no, pre-booking not supported)
+    :Calculate optimal booking time
+    (e.g., 15 min before pickup);
+    :Set a reminder for the user
+    to book manually at that time;
+    :Notify user that a reminder will be sent;
+    stop
+  endif
+endif
+@enduml

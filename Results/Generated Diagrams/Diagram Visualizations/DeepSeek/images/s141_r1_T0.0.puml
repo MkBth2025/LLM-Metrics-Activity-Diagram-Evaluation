@@ -1,0 +1,48 @@
+@startuml
+start
+:Coordinator logs in;
+:Navigates to Registration Tracking Admin View;
+:System fetches and displays list of attendee registrations
+with statuses (Registered, Attended, No-show, Refund Requested, Refunded);
+while (More registrations to review?) is (yes)
+  :Select a registration;
+  :View details and current status;
+  if (Status?) then (Registered)
+    :Check if attendee actually attended;
+    if (Did attend?) then (yes)
+      :Update status to Attended;
+    else (no)
+      :Update status to No-show;
+      :Determine refund eligibility;
+      if (Eligible for refund?) then (yes)
+        :Initiate refund process;
+        :Change status to Refund Requested;
+      else (no)
+        :No further refund action;
+      endif
+    endif
+  elseif (Status == "Refund Requested") then (Refund Requested)
+    :Review refund request details;
+    if (Approve refund?) then (yes)
+      :Process refund;
+      :Update status to Refunded;
+    else (no)
+      :Deny refund;
+      :Update status to Refund Denied;
+    endif
+  elseif (Status == "No-show") then (No-show)
+    :Check if refund already handled;
+    if (Refund action needed?) then (yes)
+      :Initiate manual refund consideration;
+    else (no)
+      :No further action;
+    endif
+  elseif (Status == "Attended" or "Refunded" or "Refund Denied") then
+    :No action required;
+  else
+    :Logged status, monitor accordingly;
+  endif
+endwhile (no)
+:Monitoring session ended;
+stop
+@enduml

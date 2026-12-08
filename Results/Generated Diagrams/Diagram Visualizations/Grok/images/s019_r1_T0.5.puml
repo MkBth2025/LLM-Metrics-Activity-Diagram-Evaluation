@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Trigger monthly report generation;
+:Fetch borrowing records for the month;
+if (Records found?) then (yes)
+  :Calculate usage metrics;
+  :Compile statistics and charts;
+  :Generate formatted report;
+  :Deliver report to admin;
+else (no)
+  :Create no-activity notification;
+  :Send notification to admin;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,11 @@
+@startuml
+start
+:Process returned book;
+if (Is the book returned late?) then (yes)
+  :Identify user who borrowed the book;
+  :Send late return notification to user;
+else (no)
+  :Process standard return;
+endif
+stop
+@enduml

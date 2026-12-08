@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:System checks current date;
+
+if (Is it the first day of the month?) then (yes)
+  :Retrieve borrowed books data for the previous month;
+  if (Is data available?) then (yes)
+    :Compile list of borrowed books;
+    :Calculate borrowing statistics;
+    :Generate monthly report;
+    :Format report for delivery;
+    if (Admin email configured?) then (yes)
+      :Send report to admin via email;
+      :Log report delivery success;
+    else (no)
+      :Store report in admin dashboard;
+      :Log report storage;
+    endif
+    :Mark report as generated for the month;
+  else (no)
+    :Generate empty report with no activity note;
+    :Send empty report to admin;
+    :Log empty report delivery;
+  endif
+else (no)
+  :Skip report generation;
+endif
+
+:Admin receives/views monthly report;
+
+if (Admin reviews the report?) then (yes)
+  :Admin monitors library usage statistics;
+  if (Unusual borrowing patterns detected?) then (yes)
+    :Admin takes necessary action;
+  else (no)
+    :No action required;
+  endif
+else (no)
+  :Report remains available for later review;
+endif
+
+stop
+@enduml
+```

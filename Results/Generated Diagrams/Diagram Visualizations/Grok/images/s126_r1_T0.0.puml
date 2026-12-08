@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Scan archival material\nfor educational visit;
+:Upload digital scan to system;
+:Add metadata (description, date, topics, visit ID);
+:Add searchable keywords and tags;
+
+if (Is scan quality and metadata complete?) then (yes)
+  :Store in centralized digital repository;
+  :Index in search catalog;
+else (no)
+  :Correct scan or metadata issues;
+  :Return to upload step;
+endif
+
+:Scan management completed;
+
+:Search repository for future visits\n(by keywords, topics or visit type);
+if (Relevant scans found?) then (yes)
+  :Retrieve selected scans;
+  :Reuse in new educational visit;
+  :Update usage metadata;
+else (no)
+  :Create new scans for the visit;
+endif
+
+stop
+@enduml
+```

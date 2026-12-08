@@ -1,0 +1,15 @@
+@startuml
+start
+:IT Provider initiates "Export All Data" request;
+:System checks user authorization;
+if (Authorized?) then (yes)
+  :Retrieve all data from university systems;
+  :Format data for target systems;
+  :Transfer data to external system;
+  :Confirm successful export;
+  stop
+else (no)
+  :Reject request and log attempt;
+  stop
+endif
+@enduml

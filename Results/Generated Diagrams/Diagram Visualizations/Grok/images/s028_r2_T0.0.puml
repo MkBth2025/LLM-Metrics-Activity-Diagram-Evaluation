@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+|Admin|
+start
+:Navigate to Teacher Rankings;
+:Request ranked list by student ratings;
+|System|
+:Retrieve all student ratings;
+if (Ratings available?) then (yes)
+  :Calculate average rating per teacher;
+  :Rank teachers by average rating (descending);
+  :Prepare ranked list view;
+  :Display ranked list;
+else (no)
+  :Display "No ratings available" message;
+endif
+|Admin|
+:Review ranked list for performance evaluation;
+stop
+@enduml
+```

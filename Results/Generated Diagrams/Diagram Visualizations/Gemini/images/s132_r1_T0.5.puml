@@ -1,0 +1,18 @@
+@startuml
+start
+:Start Inactivity Timer;
+while (Is Player in Game?) is (yes)
+  :Monitor Player Input;
+  if (Player Input Detected?) then (yes)
+    :Reset Inactivity Timer;
+  else (no)
+    if (Extended Inactivity Reached?) then (yes)
+      :Return to Main Menu;
+      :Preserve System Resources;
+      stop
+    else (no)
+    endif
+  endif
+endwhile (no)
+stop
+@enduml

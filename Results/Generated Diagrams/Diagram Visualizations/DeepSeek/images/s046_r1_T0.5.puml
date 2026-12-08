@@ -1,0 +1,14 @@
+@startuml
+start
+:Researcher requests metadata for a dataset;
+:System identifies dataset type;
+if (Is a domain-specific metadata standard available?) then (yes)
+  :Apply domain-specific standard\n(e.g., Dublin Core, ISO 19115);
+else (no)
+  :Apply a generic metadata standard\n(e.g., Schema.org);
+endif
+:System extracts and transforms metadata;
+:System provides standardized metadata;
+:Researcher comprehends and shares data;
+stop
+@enduml

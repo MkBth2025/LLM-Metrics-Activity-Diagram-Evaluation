@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Access search feature;
+:Enter keywords or title;
+:Submit search;
+
+:System performs search;
+
+if (Results found?) then (yes)
+  :Display matching reports/datasets;
+  :Browse and locate results;
+else (no)
+  :Show "No results found" message;
+endif
+
+stop
+@enduml
+```

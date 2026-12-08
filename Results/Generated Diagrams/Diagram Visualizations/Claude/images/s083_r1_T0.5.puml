@@ -1,0 +1,74 @@
+```plantuml
+@startuml
+start
+
+:Open Neurohub File Browser;
+:Navigate to File Directory;
+:View Available Files;
+
+:Select Multiple Files;
+
+if (Files Selected?) then (yes)
+  :Choose Move/Rearrange Action;
+  
+  if (Action is Move?) then (yes)
+    :Select Destination Folder;
+    
+    if (Destination Folder Valid?) then (yes)
+      :Initiate File Move Operation;
+      
+      if (Files Currently Being Processed?) then (yes)
+        :Check Processing Status;
+        
+        if (Move Allowed During Processing?) then (yes)
+          :Move Files to Destination;
+          :Update File Paths in System;
+          :Confirm Move Successful;
+        else (no)
+          :Display Warning Message;
+          :Wait for Processing to Complete;
+          :Retry Move Operation;
+        endif
+        
+      else (no)
+        :Move Files to Destination;
+        :Update File Paths in System;
+        :Confirm Move Successful;
+      endif
+      
+    else (no)
+      :Display Invalid Destination Error;
+      :Prompt User to Select Valid Destination;
+    endif
+    
+  else (rearrange)
+    :Drag and Drop Files to New Positions;
+    :Update File Order/Organization;
+    
+    if (Rearrangement Successful?) then (yes)
+      :Save New File Organization;
+      :Refresh File Browser View;
+      :Confirm Rearrangement Successful;
+    else (no)
+      :Display Rearrangement Error;
+      :Revert to Previous Organization;
+    endif
+    
+  endif
+  
+  :View Updated File Organization;
+  
+  if (Further Organization Needed?) then (yes)
+    :Select Additional Files;
+  else (no)
+    :Complete File Organization;
+  endif
+  
+else (no)
+  :Display No Files Selected Warning;
+  :Prompt User to Select Files;
+endif
+
+stop
+@enduml
+```

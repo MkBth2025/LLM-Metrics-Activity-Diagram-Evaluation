@@ -1,0 +1,15 @@
+@startuml
+start
+:Log into the system;
+:Navigate to course management dashboard;
+:Select a specific course;
+if (Are students enrolled in the course?) then (yes)
+  :Retrieve list of enrolled students;
+  :Display student list;
+  :Select a specific student;
+  :Display detailed student information;
+else (no)
+  :Display "No students enrolled" message;
+endif
+stop
+@enduml

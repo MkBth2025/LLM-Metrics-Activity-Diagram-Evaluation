@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Open article in editor;
+:Choose article visibility;
+
+if (Visibility set to Public?) then (yes)
+  :Mark article as Public;
+  :Save article;
+  :Publish article for all visitors;
+else (no)
+  :Mark article as Members-only;
+  :Save article;
+  :Restrict article access to members;
+  :Show non-members a membership prompt;
+endif
+
+stop
+@enduml

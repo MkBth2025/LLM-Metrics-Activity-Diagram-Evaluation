@@ -1,0 +1,21 @@
+@startuml
+start
+:User requests access to paid content;
+if (Has user paid?) then (yes)
+  :Grant access to content;
+  stop
+else (no)
+  :Display payment prompt;
+  :User provides payment details;
+  :Process payment;
+  if (Payment successful?) then (yes)
+    :Update access rights;
+    :Grant access to content;
+    stop
+  else (no)
+    :Deny access;
+    :Show error message;
+    stop
+  endif
+endif
+@enduml

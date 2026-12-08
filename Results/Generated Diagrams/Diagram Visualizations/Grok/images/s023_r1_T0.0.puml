@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Repository Manager selects object;
+:Select statute;
+if (Applies to specific component?) then (yes)
+  :Select specific component;
+  :Indicate statute applies to component;
+else (no)
+  :Indicate statute applies to object as whole;
+endif
+:Save changes;
+stop
+@enduml
+```

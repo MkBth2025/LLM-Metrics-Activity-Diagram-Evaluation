@@ -1,0 +1,12 @@
+@startuml
+start
+:Moderator selects to invite an estimator;
+if (Current invited estimators < 15?) then (yes)
+  :Input estimator details;
+  :Send invitation;
+  :Update invited estimators count;
+else (no)
+  :Display "Maximum limit of 15 estimators reached" message;
+endif
+stop
+@enduml

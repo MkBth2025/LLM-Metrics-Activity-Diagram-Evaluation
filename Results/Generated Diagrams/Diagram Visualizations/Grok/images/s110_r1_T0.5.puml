@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+:Receive login attempt;
+if (Account already locked?) then (yes)
+  :Deny access;
+  :Show account locked message;
+  stop
+else (no)
+  :Validate credentials;
+  if (Credentials valid?) then (yes)
+    :Grant access;
+    :Reset failed attempts counter;
+    stop
+  else (no)
+    :Increment failed attempts;
+    if (Failed attempts >= threshold?) then (yes)
+      :Temporarily lock account;
+      :Notify user of lockout;
+      stop
+    else (no)
+      :Deny access;
+      :Show invalid credentials;
+      stop
+    endif
+  endif
+endif
+@enduml
+```

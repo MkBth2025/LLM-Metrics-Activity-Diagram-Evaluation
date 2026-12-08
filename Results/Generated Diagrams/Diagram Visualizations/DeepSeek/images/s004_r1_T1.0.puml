@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :User writes question;
+  :System validates input;
+repeat while (Question is empty?) is (yes)
+  -> [User writes question];
+
+:System sends question to instructor;
+:Instructor receives notification;
+:Instructor composes answer;
+:System delivers answer to user;
+:User reads answer;
+stop
+@enduml

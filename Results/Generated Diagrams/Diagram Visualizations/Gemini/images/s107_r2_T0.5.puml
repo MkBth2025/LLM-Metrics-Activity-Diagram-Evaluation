@@ -1,0 +1,15 @@
+@startuml
+start
+:Log into student portal;
+:Navigate to enrolled courses;
+:Select course to drop;
+if (Is within drop deadline?) then (yes)
+  :Confirm course drop;
+  :Remove course from schedule;
+  :Update student workload;
+  :Display success message;
+else (no)
+  :Display deadline passed error;
+endif
+stop
+@enduml

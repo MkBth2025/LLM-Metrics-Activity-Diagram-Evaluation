@@ -1,0 +1,7 @@
+@startuml
+start
+:Technical issue detected;
+:Admin prepares notification message;
+:System sends notification to all users;
+stop
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+start
+
+:Repository manager identifies repository item;
+:Enter or update financial responsibility details for the item;
+:Enter responsible party information;
+:Enter contact details;
+
+if (Are financial responsibility details complete?) then (yes)
+  :Validate entered information;
+  if (Is information valid?) then (yes)
+    :Save financial responsibility and contact details;
+    :Associate details with the repository item;
+    :Accountability is clearly defined;
+  else (no)
+    :Display validation errors;
+    :Correct financial responsibility or contact details;
+    :Re-validate information;
+    :Save financial responsibility and contact details;
+    :Associate details with the repository item;
+    :Accountability is clearly defined;
+  endif
+else (no)
+  :Prompt for missing financial responsibility or contact details;
+  :Complete missing information;
+  :Validate entered information;
+  :Save financial responsibility and contact details;
+  :Associate details with the repository item;
+  :Accountability is clearly defined;
+endif
+
+stop
+@enduml

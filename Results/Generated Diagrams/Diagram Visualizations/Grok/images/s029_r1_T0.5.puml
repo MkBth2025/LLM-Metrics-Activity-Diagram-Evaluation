@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Review returned books;
+:Identify late returns;
+if (Late returns found?) then (yes)
+  :Select affected users;
+  :Prepare violation notice;
+  :Send notification;
+  :Log the notification;
+else (no)
+  :No notifications needed;
+endif
+stop
+@enduml
+```

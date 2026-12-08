@@ -1,0 +1,12 @@
+@startuml
+start
+:Receive data update request;
+:Sends data to third-party validation service;
+if (Validation passed?) then (yes)
+  :Update data in repository;
+  stop
+else (no)
+  :Reject update / Return error;
+  stop
+endif
+@enduml

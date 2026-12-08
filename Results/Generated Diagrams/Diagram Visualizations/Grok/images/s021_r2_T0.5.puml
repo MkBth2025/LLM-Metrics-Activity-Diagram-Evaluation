@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Authenticate as Admin;
+:Access Academic Management Module;
+:Retrieve and Display All Courses;
+:Retrieve and Display All Instructors;
+if (Management Required?) then (yes)
+  if (Course Operation?) then (yes)
+    :Manage Course Data\n(add/edit/delete);
+  else (no)
+    :Manage Instructor Data\n(add/edit/delete);
+  endif
+  :Save Changes to Database;
+else (no)
+  :View Information Only;
+endif
+:Log Management Activity;
+stop
+@enduml
+```

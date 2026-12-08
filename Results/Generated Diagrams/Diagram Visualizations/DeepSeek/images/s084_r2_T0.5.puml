@@ -1,0 +1,14 @@
+@startuml
+start
+:Detect user leaving house
+(geofence, manual activation, or sensor);
+:Retrieve personalized list of essential items;
+if (Are there items to remind about?) then (yes)
+  :Send reminder to user
+(notification/voice listing items);
+  :User acknowledges reminder;
+else (no)
+  :No reminders needed;
+endif
+stop
+@enduml

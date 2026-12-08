@@ -1,0 +1,16 @@
+@startuml
+start
+:User navigates to "My Progress" page;
+if (User authenticated?) then (yes)
+else (no)
+  :Redirect to login page;
+  :User logs in;
+endif
+:Retrieve enrolled courses and progress data;
+if (Any enrolled courses?) then (yes)
+  :Display progress summary for each course;
+else (no)
+  :Inform user "No courses found";
+endif
+stop
+@enduml

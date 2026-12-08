@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Repository support team member selects an item;
+:Choose source collection;
+:Choose target collection;
+
+if (Item exists in source collection?) then (yes)
+  if (Target collection is different from source?) then (yes)
+    if (Item is already mapped to target collection?) then (yes)
+      :Display message that item already appears in target collection;
+    else (no)
+      :Create mapping from item to target collection;
+      :Save updated collection mapping;
+      :Item appears in both collections;
+      :Display confirmation;
+    endif
+  else (no)
+    :Display error that source and target collections must be different;
+  endif
+else (no)
+  :Display error that item is not in source collection;
+endif
+
+stop
+@enduml

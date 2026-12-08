@@ -1,0 +1,14 @@
+@startuml
+start
+:Student accesses the student portal;
+:Navigate to Course Schedule;
+:Request current semester courses;
+if (Are courses available?) then (yes)
+  :Fetch course details;
+  :Display current semester courses;
+  :Student tracks schedule;
+else (no)
+  :Display "No courses found for current semester";
+endif
+stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Admin defines GPA threshold;
+:Admin defines maximum allowed credits for low-GPA students;
+:System stores restriction policy;
+
+:Student attempts course enrollment;
+:System retrieves student's GPA;
+
+if (GPA below threshold?) then (Yes)
+  :System checks requested credits;
+  if (Requested credits exceed allowed limit?) then (Yes)
+    :System restricts enrollment;
+    :Notify student that maximum credits are not allowed due to low GPA;
+  else (No)
+    :Allow enrollment request to proceed;
+  endif
+else (No)
+  :Allow enrollment request to proceed;
+endif
+
+stop
+@enduml

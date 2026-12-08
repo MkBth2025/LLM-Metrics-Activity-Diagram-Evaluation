@@ -1,0 +1,21 @@
+@startuml
+start
+:User identifies a doubt;
+:User navigates to Q&A section;
+:User drafts a question;
+:User submits the question;
+:Instructor receives the question;
+if (Can instructor answer immediately?) then (yes)
+  :Instructor provides the answer;
+  :User reads the answer;
+  if (Is the doubt clarified?) then (yes)
+    :User marks the question as resolved;
+  else (no)
+    :User asks a follow-up question;
+  endif
+else (no)
+  :Instructor asks for clarification;
+  :User provides more details;
+endif
+stop
+@enduml

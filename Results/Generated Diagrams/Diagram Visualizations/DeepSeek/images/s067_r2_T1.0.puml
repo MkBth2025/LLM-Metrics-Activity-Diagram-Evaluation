@@ -1,0 +1,26 @@
+@startuml
+|User|
+|System|
+start
+:User attempts to log in;
+:System checks profile status;
+if (Profile blocked?) then (yes)
+  :Display blocked message\nwith reactivation option;
+  :User chooses to request reactivation;
+  :User fills reactivation request form\n(reason);
+  :Submits request;
+  :System receives request;
+  if (Request approved?) then (yes)
+    :System unblocks profile;
+    :Notify user (email/in-app);
+    :User can now log in;
+    stop
+  else (no)
+    :Notify user of rejection;
+    stop
+  endif
+else (no)
+  :User gains access;
+  stop
+endif
+@enduml

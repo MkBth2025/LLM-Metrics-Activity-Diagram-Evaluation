@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to Error Logs section;
+:System retrieves user error logs from database;
+
+if (Error logs available?) then (yes)
+  :Display list of user error logs;
+  :Admin reviews error log entries;
+  if (Admin wants to filter logs?) then (yes)
+    :Admin applies filter criteria (date, user, error type);
+    :System filters and displays filtered logs;
+  else (no)
+    :Display all error logs;
+  endif
+  :Admin selects a specific error log entry;
+  :System displays detailed error information;
+  if (Issue identified?) then (yes)
+    :Admin investigates root cause;
+    if (Admin can resolve issue?) then (yes)
+      :Admin applies fix or takes corrective action;
+      :System records resolution action;
+      :Mark error log as resolved;
+    else (no)
+      :Admin escalates issue to development team;
+      :Log escalation details;
+    endif
+    :Admin adds notes to error log entry;
+  else (no)
+    :Admin continues reviewing other logs;
+  endif
+else (no)
+  :Display "No error logs found" message;
+endif
+
+:Admin exits Error Logs section;
+
+stop
+@enduml
+```

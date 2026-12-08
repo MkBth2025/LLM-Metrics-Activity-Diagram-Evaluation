@@ -1,0 +1,27 @@
+@startuml
+start
+:Researcher prepares data package;
+:Connect to CKAN instance;
+if (Connection successful?) then (yes)
+  :Authenticate with API key or credentials;
+  if (Credentials valid?) then (yes)
+    :Create/update package metadata;
+    :Upload resources (files) to package;
+    :Set package visibility (public/private);
+    :Submit package for publishing;
+    if (Publishing successful?) then (yes)
+      :Package is now discoverable via API;
+      stop
+    else (no)
+      :Log error and notify user;
+      stop
+    endif
+  else (no)
+    :Display authentication failure;
+    stop
+  endif
+else (no)
+  :Display connection error;
+  stop
+endif
+@enduml

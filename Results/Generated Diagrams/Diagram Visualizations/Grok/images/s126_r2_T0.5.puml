@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+
+:Create digital scan of archival material;
+:Review scan for quality;
+if (Quality acceptable?) then (yes)
+  :Add metadata\n(keywords, topics, educational objectives, visit date);
+  :Store scan in digital repository;
+  :Index for searchability;
+else (no)
+  :Rescan material;
+  detach
+endif
+
+:Plan new educational visit;
+:Search repository\n(by keywords, topics or filters);
+if (Relevant scans found?) then (yes)
+  :Retrieve selected scans;
+else (no)
+  :Create new scans;
+  :Add metadata and store;
+  :Retrieve new scans;
+endif
+
+:Prepare and use scans\nfor educational visit;
+:Update usage metadata\nin repository;
+stop
+
+@enduml
+```

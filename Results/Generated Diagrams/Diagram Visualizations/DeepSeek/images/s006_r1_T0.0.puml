@@ -1,0 +1,18 @@
+@startuml
+start
+:Login;
+if (Authentication successful?) then (yes)
+  :Navigate to My Collection;
+  if (Scanned images present?) then (yes)
+    :Display scanned images;
+    :View image(s);
+    stop
+  else (no)
+    :Show "No scanned images available";
+    stop
+  endif
+else (no)
+  :Show login error;
+  stop
+endif
+@enduml

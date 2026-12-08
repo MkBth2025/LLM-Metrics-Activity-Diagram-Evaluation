@@ -1,0 +1,13 @@
+@startuml
+start
+:Discount applied to course;
+:Find users who opted in for discount notifications;
+if (Any users found?) then (yes)
+  repeat
+    :Send notification to next user;
+  repeat while (More users?) is (yes)
+  ->no;
+else (no)
+endif
+stop
+@enduml

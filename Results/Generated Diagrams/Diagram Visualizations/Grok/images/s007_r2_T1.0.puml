@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Navigate to My Progress;
+:Retrieve enrolled courses;
+if (Has enrolled courses?) then (yes)
+  :Fetch progress data for each course;
+  :Calculate completion percentages;
+  :Display list of courses with progress bars;
+  :Optionally view course details;
+else (no)
+  :Display "No enrolled courses yet";
+endif
+stop
+@enduml
+```

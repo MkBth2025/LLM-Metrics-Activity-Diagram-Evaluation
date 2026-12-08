@@ -1,0 +1,16 @@
+@startuml
+start
+:Check if acquisitions roadmap is current;
+if (Is roadmap up-to-date?) then (yes)
+  :Plan work based on existing roadmap;
+  stop
+else (no)
+  :Request roadmap update;
+  :Collect latest acquisition data;
+  :Update roadmap document;
+  :Review and approve roadmap;
+  :Publish updated roadmap;
+  :Plan work using updated roadmap;
+  stop
+endif
+@enduml

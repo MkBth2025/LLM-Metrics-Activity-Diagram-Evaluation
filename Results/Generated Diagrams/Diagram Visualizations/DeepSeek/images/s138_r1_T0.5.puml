@@ -1,0 +1,13 @@
+@startuml
+start
+:Player attempts to join server;
+:Check server capacity;
+if (Server is full?) then (Yes)
+  :Notify player "Server is full.\nYou have been placed in queue.";
+  :Add player to queue;
+  stop
+else (No)
+  :Player joins server;
+  stop
+endif
+@enduml

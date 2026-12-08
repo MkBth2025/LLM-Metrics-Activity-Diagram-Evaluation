@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Admin checks reserved book status;
+if (Reserved book becomes available?) then (Yes)
+  :Identify users with reservations for the book;
+  :Prepare availability notification;
+  :Send notification to reserved users;
+  :Users receive notification;
+  :Users proceed with borrowing process;
+else (No)
+  :Wait until book becomes available;
+endif
+
+stop
+@enduml

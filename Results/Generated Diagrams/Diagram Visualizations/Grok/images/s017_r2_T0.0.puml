@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Teacher views student's question;
+:Teacher composes answer;
+:Teacher submits answer;
+if (Is notification enabled for student?) then (yes)
+  :System sends notification to student;
+  :Student receives notification;
+else (no)
+  :Answer saved without notification;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Identify master file;
+:Select checksum method;
+:Generate checksum for master file;
+:Record checksum method;
+:Record checksum value;
+
+if (Checksum recorded successfully?) then (yes)
+  :Store checksum metadata with master file;
+  :Enable preservation managers to verify data integrity;
+else (no)
+  :Review file and checksum process;
+  :Retry checksum generation and recording;
+endif
+
+stop
+@enduml

@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:Open health tracking app;
+:Navigate to Progress Dashboard;
+:Review current health metrics;
+
+if (Decide to share?) then (yes)
+  :Select specific metrics\nto share (steps, weight, etc.);
+  :Choose sharing method\n(social media, contacts, link);
+  
+  if (Add personal message?) then (yes)
+    :Enter motivational note;
+  else (no)
+  endif
+  
+  :Set visibility (public/private);
+  :Preview shared content;
+  
+  if (Preview approved?) then (yes)
+    :Confirm and publish;
+    :System distributes to selected channels;
+    :Receive confirmation and engagement;
+  else (no)
+    :Revise selection;
+    -> "Return to select metrics";
+  endif
+else (no)
+  :Continue tracking privately;
+endif
+
+stop
+@enduml
+@enduml
+```

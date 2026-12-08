@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin sets transaction limits per user;
+:User initiates a transaction;
+:System retrieves user's current transaction count;
+if (Count exceeds limit?) then (yes)
+  :Block the transaction;
+  :Log incident and notify admin;
+  stop
+else (no)
+  :Process the transaction;
+  :Increment user's transaction count;
+  stop
+endif
+@enduml

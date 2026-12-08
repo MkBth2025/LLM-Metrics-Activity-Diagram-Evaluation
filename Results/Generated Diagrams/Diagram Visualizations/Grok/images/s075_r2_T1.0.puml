@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+title Record Publication Event
+
+start
+
+:DPC selects a publication;
+:Chooses action (publish or unpublish);
+
+if (Action?) then (publish)
+  :Set publication to published;
+else (unpublish)
+  :Set publication to unpublished;
+endif
+
+:Enter optional comments;
+:Capture performer identity;
+:Capture timestamp;
+
+:Record event;
+note right
+  Event includes:
+  • Who (DPC)
+  • Action (publish/unpublish)
+  • Timestamp
+  • Comments
+end note
+
+:Update publication status;
+:Log event for audit;
+
+stop
+
+@enduml
+```

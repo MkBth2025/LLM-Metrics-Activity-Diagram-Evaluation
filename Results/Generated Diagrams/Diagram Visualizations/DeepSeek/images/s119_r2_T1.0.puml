@@ -1,0 +1,27 @@
+@startuml
+start
+:Administrator views scheduled tasks and events;
+:Selects a task or event to modify;
+if (Cancel operation?) then (yes)
+  :Cancel modification;
+  stop
+else (no)
+endif
+:System displays current task/event details;
+(A)
+:Administrator makes modifications (edit, reschedule, etc.);
+:Submits changes;
+:System validates changes for conflicts;
+if (Conflict detected?) then (yes)
+  :System displays conflict warning;
+  if (Override and ignore conflict?) then (yes)
+  else (no)
+    :Resolve conflicts by adjusting modifications;
+    -> (A);
+  endif
+else (no)
+endif
+:Save changes to schedule;
+:Show confirmation message;
+stop
+@enduml

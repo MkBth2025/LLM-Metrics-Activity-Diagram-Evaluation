@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open application;
+:Navigate to leaderboard;
+:Request leaderboard data;
+if (Leaderboard data available?) then (yes)
+  :Display leaderboard rankings;
+  :Locate user's position;
+  if (User found on leaderboard?) then (yes)
+    :Compare user's progress with others;
+    :Evaluate performance;
+  else (no)
+    :Show message "User not ranked yet";
+  endif
+else (no)
+  :Show error message;
+endif
+
+stop
+@enduml

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Moderator forgets password;
+:Requests password reminder;
+:Enters registered email address;
+:Submits request;
+if (Email valid?) then (yes)
+  :System generates reminder token;
+  :System sends password reminder email;
+  :Moderator receives email;
+  :Follows instructions in email;
+  :Resets password;
+  :Regains access;
+else (no)
+  :Display error - account not found;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Log into health app;
+:Navigate to progress section;
+:View current health progress;
+:Select share button;
+:Choose progress data to share;
+if (Share publicly?) then (yes)
+  :Post to public feed;
+else (no)
+  :Select specific users or groups;
+endif
+:Add optional message;
+:Review share content;
+:Confirm and publish;
+:System notifies connections;
+:Receive feedback and encouragement;
+stop
+@enduml
+```

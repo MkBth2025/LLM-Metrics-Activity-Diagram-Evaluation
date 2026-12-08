@@ -1,0 +1,22 @@
+@startuml
+start
+:Login as training coordinator;
+:Navigate to admin attendance tracking view;
+:Select a training event;
+:System retrieves registration data and computes summary;
+:Display summary:
+- Attended count
+- Refunded count
+- No-show count;
+if (Drill down into details?) then (yes)
+  if (Select status type?) then (Attendance)
+    :Display list of attendees and details;
+  elseif (Refunds)
+    :Display list of refunded registrations and details;
+  else (No-shows)
+    :Display list of no-show attendees and details;
+  endif
+else (no)
+endif
+stop
+@enduml

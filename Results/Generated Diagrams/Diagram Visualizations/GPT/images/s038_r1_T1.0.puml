@@ -1,0 +1,17 @@
+@startuml
+start
+
+:API user requests to determine\nwhether a user is a publisher;
+:Receive target user identifier;
+:Fetch user permissions/roles;
+
+if (Publisher role present?) then (yes)
+  :Identify user as publisher;
+  :Return publisher = true;
+else (no)
+  :Identify user as not publisher;
+  :Return publisher = false;
+endif
+
+stop
+@enduml

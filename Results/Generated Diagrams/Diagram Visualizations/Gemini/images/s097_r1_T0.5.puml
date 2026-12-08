@@ -1,0 +1,15 @@
+@startuml
+start
+:Locate item in source collection;
+:Select target collection;
+:Initiate mapping action;
+if (Is item already in target collection?) then (yes)
+  :Display "Item already mapped" message;
+else (no)
+  :Create mapping link to target collection;
+  :Update repository database;
+  :Item now appears in both collections;
+  :Display success message;
+endif
+stop
+@enduml

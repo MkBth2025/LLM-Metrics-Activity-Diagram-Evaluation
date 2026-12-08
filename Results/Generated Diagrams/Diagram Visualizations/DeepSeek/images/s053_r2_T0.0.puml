@@ -1,0 +1,12 @@
+@startuml
+start
+:Enter search query;
+:Search local collection;
+if (External trusted sources configured?) then (yes)
+  :Query each external system;
+else (no)
+endif
+:Merge local and external results;
+:Display results to staff member;
+stop
+@enduml

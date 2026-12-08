@@ -1,0 +1,15 @@
+@startuml
+start
+:Receive digital asset;
+:Store primary digital copy;
+:Store redundant digital copy;
+:Monitor data integrity;
+if (Is primary copy lost or corrupted?) then (yes)
+  :Retrieve redundant copy;
+  :Recover data;
+  :Restore primary copy;
+else (no)
+  :Maintain data availability;
+endif
+stop
+@enduml

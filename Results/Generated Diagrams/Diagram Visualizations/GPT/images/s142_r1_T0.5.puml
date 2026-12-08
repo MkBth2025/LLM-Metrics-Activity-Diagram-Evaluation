@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Visit courses page;
+:System retrieves list of upcoming courses;
+:Display upcoming courses list;
+
+while (Browse more courses?) is (yes)
+  :View course summaries;
+  if (Apply filters or sorting?) then (yes)
+    :Select filters/sort options;
+    :System updates course list;
+    :Display filtered/sorted courses;
+  else (no)
+  endif
+
+  if (View course details?) then (yes)
+    :Select a course;
+    :System displays course details;
+  else (no)
+  endif
+endwhile (no)
+
+:Choose the most suitable course;
+stop
+
+@enduml

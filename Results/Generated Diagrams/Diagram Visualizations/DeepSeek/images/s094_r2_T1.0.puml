@@ -1,0 +1,13 @@
+@startuml
+start
+repeat
+  if (Select milestone frequency\nDaily or Weekly?) then (Daily)
+    :Enter daily milestone details;
+  else (Weekly)
+    :Enter weekly milestone details;
+  endif
+  :Validate and save milestone;
+repeatwhile (Add another milestone?) is (yes)
+->no;
+stop
+@enduml

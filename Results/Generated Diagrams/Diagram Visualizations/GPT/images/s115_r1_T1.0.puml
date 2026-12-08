@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Student identifies a specific topic of interest;
+:Open Cornell researcher search resource;
+:Enter topic keywords;
+:Submit search;
+
+if (Are matching researchers found?) then (yes)
+  :View list of researchers;
+  :Review researcher profiles, departments,\nand research areas;
+  :Assess whether Cornell aligns with\nstudy or research interests;
+else (no)
+  :Refine or change topic keywords;
+  :Submit search again;
+  if (Are matching researchers found after refinement?) then (yes)
+    :View list of researchers;
+    :Review researcher profiles, departments,\nand research areas;
+    :Assess whether Cornell aligns with\nstudy or research interests;
+  else (no)
+    :Conclude insufficient match information\nfor the topic at Cornell;
+  endif
+endif
+
+stop
+@enduml

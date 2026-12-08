@@ -1,0 +1,10 @@
+@startuml
+start
+:Admin triggers notification process;
+:Retrieve borrowers with books due within reminder period;
+if (Borrowers found?) then (yes)
+  :Send reminder notifications;
+else (no)
+endif
+stop
+@enduml

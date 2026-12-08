@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+:Student navigates to course management;
+:Student selects the course to drop;
+:System retrieves course and enrollment details;
+
+if (Is the drop deadline passed?) then (yes)
+  :System displays error message\n"Drop deadline has passed";
+  stop
+else (no)
+  if (Is the student enrolled in the course?) then (no)
+    :System displays error message\n"Not enrolled in this course";
+    stop
+  else (yes)
+    if (Is this the last required course?) then (yes)
+      :System displays warning\n"This is a required course";
+      if (Does student confirm to proceed?) then (no)
+        :Student cancels drop request;
+        stop
+      else (yes)
+      endif
+    else (no)
+    endif
+    :Student submits drop request;
+    :System processes the drop request;
+    :System removes student from course roster;
+    :System updates student's schedule;
+    if (Is a refund applicable?) then (yes)
+      :System calculates and processes refund;
+    else (no)
+    endif
+    :System sends confirmation notification to student;
+    :Student receives drop confirmation;
+    stop
+  endif
+endif
+
+@enduml
+```

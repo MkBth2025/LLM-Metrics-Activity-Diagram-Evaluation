@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin processes returned or newly available book;
+:System checks reservation queue for the book;
+if (Is the book reserved?) then (yes)
+  :Retrieve contact details of next user in queue;
+  :Send availability notification to user;
+  :Update book status to 'Awaiting Pickup';
+else (no)
+  :Update book status to 'Available';
+  :Place book on general shelf;
+endif
+stop
+@enduml

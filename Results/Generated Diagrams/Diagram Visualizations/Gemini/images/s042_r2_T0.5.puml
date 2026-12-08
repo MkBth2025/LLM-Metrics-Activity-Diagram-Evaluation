@@ -1,0 +1,17 @@
+@startuml
+start
+:View student questions;
+if (Are there unanswered questions?) then (yes)
+  :Select a question;
+  :Read student question;
+  if (Is the answer known?) then (yes)
+    :Draft response;
+  else (no)
+    :Research topic;
+    :Draft response;
+  endif
+  :Submit response to student;
+else (no)
+endif
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate deadline check;
+:Retrieve list of borrowed books;
+repeat
+  :Check return deadline;
+  if (Is deadline approaching?) then (yes)
+    :Retrieve user contact information;
+    :Send return reminder notification;
+  else (no)
+  endif
+repeat while (More borrowed books to check?) is (yes)
+->no;
+stop
+@enduml

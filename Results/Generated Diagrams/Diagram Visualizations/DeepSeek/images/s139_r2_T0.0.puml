@@ -1,0 +1,20 @@
+@startuml
+start
+:Start monitoring;
+label merge
+:Check for changes in redundant copies;
+if (Change detected?) then (yes)
+  :Analyze issue;
+  if (Restore needed?) then (yes)
+    :Restore original data;
+  else (no)
+  endif
+else (no)
+endif
+if (Shutdown commanded?) then (yes)
+  :Stop monitoring;
+  stop
+else (no)
+  -> merge;
+endif
+@enduml

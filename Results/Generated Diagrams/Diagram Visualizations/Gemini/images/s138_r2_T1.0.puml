@@ -1,0 +1,14 @@
+@startuml
+start
+:Player requests to join server;
+:Check server capacity;
+if (Is server full?) then (yes)
+  :Notify player that server is full;
+  :Place player in queue;
+  :Wait for available server slot;
+  :Connect player to server;
+else (no)
+  :Connect player to server;
+endif
+stop
+@enduml

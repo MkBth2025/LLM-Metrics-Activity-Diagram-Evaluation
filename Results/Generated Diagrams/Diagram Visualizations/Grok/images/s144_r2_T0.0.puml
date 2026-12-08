@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Start/Resume Game;
+:Load last autosave (if exists);
+:Begin gameplay;
+:Monitor player progress;
+if (Key moment reached?) then (yes)
+  :Autosave current game state;
+  :Update critical resume point;
+else (no)
+  :Continue gameplay;
+endif
+if (Player quits or game ends?) then (yes)
+  :Save final state;
+  stop
+else (no)
+  :Return to monitor progress;
+endif
+@enduml
+```

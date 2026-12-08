@@ -1,0 +1,25 @@
+@startuml
+|User|
+start
+:Enter Credentials;
+|System|
+:Validate Credentials;
+if (Valid?) then (yes)
+  |User|
+  :Search for Book;
+  :Select Desired Book;
+  |System|
+  :Check Availability;
+  if (Available?) then (yes)
+    :Reserve Book;
+    :Confirm Reservation;
+    stop
+  else (no)
+    :Notify Unavailable;
+    stop
+  endif
+else (no)
+  :Display Error;
+  stop
+endif
+@enduml

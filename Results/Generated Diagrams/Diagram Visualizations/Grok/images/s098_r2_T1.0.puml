@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Initiate new metadata record;
+if (Use pre-populated\ntemplate?) then (yes)
+  :Select template\nfrom available list;
+  :Load template with\ncommon metadata;
+else (no)
+  :Enter all metadata\nmanually;
+endif
+:Enter specific\nresearch details;
+:Review complete metadata;
+:Save metadata record;
+stop
+@enduml
+```

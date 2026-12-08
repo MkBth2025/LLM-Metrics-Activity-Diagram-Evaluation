@@ -1,0 +1,17 @@
+@startuml
+start
+:User initiates heart rate monitoring;
+repeat
+  :Device captures heart rate reading;
+  :System analyzes reading;
+  if (Is heart rate normal?) then (yes)
+    :Log normal reading to health record;
+  else (no)
+    :Send alert to user;
+    :Log abnormal reading with alert flag;
+  endif
+  :Wait for next monitoring interval;
+repeat while (Continue monitoring?) is (yes)
+-> no;
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive new health data;
+:Calculate current BMI;
+:Retrieve previous BMI;
+:Compare current BMI with previous BMI;
+if (Is BMI change significant?) then (yes)
+  :Generate BMI change notification;
+  :Send notification to user;
+else (no)
+endif
+stop
+@enduml

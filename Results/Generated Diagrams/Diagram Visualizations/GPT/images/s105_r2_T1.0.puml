@@ -1,0 +1,19 @@
+@startuml
+start
+
+:User requests paid content;
+if (Has valid payment?) then (yes)
+  :Grant access to paid content;
+else (no)
+  :Restrict access to paid content;
+  :Prompt user to make payment;
+  if (Payment completed?) then (yes)
+    :Validate payment;
+    :Grant access to paid content;
+  else (no)
+    :Keep content restricted;
+  endif
+endif
+
+stop
+@enduml

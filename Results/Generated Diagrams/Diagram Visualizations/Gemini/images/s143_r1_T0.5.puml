@@ -1,0 +1,17 @@
+@startuml
+start
+:Player selects objective;
+:System calculates initial optimal path;
+:System displays path to Player;
+while (Has Player reached objective?) is (No)
+  :Monitor Player position and environment;
+  if (Is current path obstructed OR did Player deviate?) then (Yes)
+    :System dynamically recalculates optimal path;
+    :System updates path display;
+  else (No)
+    :Maintain current path;
+  endif
+endwhile (Yes)
+:Player successfully navigates to objective;
+stop
+@enduml

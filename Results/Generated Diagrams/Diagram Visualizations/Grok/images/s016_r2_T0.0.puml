@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Log in as Site Administrator;
+:Access Benchmarking & Insights Module;
+:Define criteria for similar organizations\n(industry, size, region);
+:Query and retrieve content management data\nfrom similar organizations;
+if (Sufficient relevant data found?) then (yes)
+  :Analyze content management practices;
+  :Evaluate effectiveness and outcomes;
+  :Compare with current site practices;
+  :Identify applicable best practices;
+else (no)
+  :Log data gap and notify for future sourcing;
+  :Fall back to general industry reports;
+  :Identify applicable best practices;
+endif
+:Document insights and decisions;
+:Apply selected practices to site content strategy;
+stop
+@enduml
+```

@@ -1,0 +1,61 @@
+```plantuml
+@startuml
+start
+
+:Pipeline Designer initiates pipeline creation;
+:System validates pipeline configuration;
+
+if (Configuration syntax valid?) then (yes)
+  :Load dataset definitions;
+  :Check dataset schema compatibility;
+  if (Schemas are compatible?) then (yes)
+    :Validate data types across datasets;
+    if (Data types match?) then (yes)
+      :Check dataset connection configurations;
+      if (Connections are valid?) then (yes)
+        :Verify pipeline stage dependencies;
+        if (Dependencies resolved?) then (yes)
+          :Create pipeline successfully;
+          :Display success confirmation to designer;
+        else (no)
+          :Identify unresolved dependencies;
+          :Generate error message with dependency details;
+          :Suggest resolution steps for dependencies;
+          :Display meaningful error to pipeline designer;
+        endif
+      else (no)
+        :Identify invalid connection settings;
+        :Generate error message with connection details;
+        :Highlight specific misconfigured fields;
+        :Display meaningful error to pipeline designer;
+      endif
+    else (no)
+      :Identify mismatched data type fields;
+      :Generate error message with field names and types;
+      :Suggest compatible data type conversions;
+      :Display meaningful error to pipeline designer;
+    endif
+  else (no)
+    :Identify incompatible schema fields;
+    :Generate error message with schema differences;
+    :Highlight conflicting columns or structures;
+    :Suggest schema alignment fixes;
+    :Display meaningful error to pipeline designer;
+  endif
+else (no)
+  :Identify configuration syntax errors;
+  :Generate error message with line and error details;
+  :Display meaningful error to pipeline designer;
+endif
+
+if (Error displayed?) then (yes)
+  :Pipeline designer reviews error message;
+  :Pipeline designer fixes identified issues;
+  :Retry pipeline creation;
+else (no)
+  stop
+endif
+
+stop
+@enduml
+```

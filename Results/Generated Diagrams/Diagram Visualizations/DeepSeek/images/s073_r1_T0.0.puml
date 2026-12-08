@@ -1,0 +1,9 @@
+@startuml
+start
+repeat
+  :Enter exercise details;
+  :Set deadline;
+repeat while (Deadline valid and details complete?) is (no) -> yes
+:Assign exercise with deadline;
+stop
+@enduml

@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:Admin reviews user return history;
+:System retrieves user's late return records;
+
+if (Has user returned books late?) then (yes)
+  :Count number of late returns;
+  if (Late returns exceed threshold?) then (yes)
+    :Flag user account for review;
+    :Admin confirms blocking decision;
+    if (Admin confirms block?) then (yes)
+      :System blocks user account;
+      :Send notification to user about account block;
+      :Log blocking action in system;
+      :Display success message to admin;
+    else (no)
+      :Cancel blocking action;
+      :Return to user review page;
+    endif
+  else (no)
+    :Issue warning to user;
+    :Record warning in user profile;
+    :Notify user of warning via email;
+    :Display warning issued message to admin;
+  endif
+else (no)
+  :Display no violations found message;
+  :No action required;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,18 @@
+@startuml
+start
+:Retrieve new publication data;
+:Extract author affiliations;
+if (Affiliation matches our institution?) then (yes)
+  :Add publication to citation metrics;
+  stop
+else (no)
+  if (Affiliation has known synonyms?) then (yes)
+    :Map to correct affiliation;
+  else (no)
+    :Flag for manual review;
+    :Reviewer corrects affiliation;
+  endif
+  :Add publication to citation metrics;
+  stop
+endif
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Patron requests account creation;
+:System displays registration form;
+repeat
+  :Patron enters email and desired password;
+  :System checks if email is already registered;
+repeat while (Email already registered?)
+:Account created successfully;
+:System subscribes user to notifications\nfor new versions of reports and datasets;
+stop
+@enduml

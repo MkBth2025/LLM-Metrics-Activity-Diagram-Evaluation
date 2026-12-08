@@ -1,0 +1,18 @@
+@startuml
+start
+:Student selects elective courses;
+:System calculates total credits including selected courses;
+if (Exceeds credit limit?) then (yes)
+  :Initiate credit limit override request;
+  :Advisor reviews override request;
+  if (Override approved?) then (yes)
+    :Enroll student in elective courses;
+  else (no)
+    :Enrollment denied;
+    stop
+  endif
+else (no)
+  :Enroll student in elective courses;
+endif
+stop
+@enduml

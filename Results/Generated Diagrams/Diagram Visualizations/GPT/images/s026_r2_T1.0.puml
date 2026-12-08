@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Check returned/reserved book status;
+if (Reserved book becomes available?) then (yes)
+  :Identify next user in reservation queue;
+  :Prepare availability notification;
+  :Send notification to user;
+  :Update reservation status to "Notified";
+else (no)
+  :Wait until book becomes available;
+endif
+
+stop
+@enduml

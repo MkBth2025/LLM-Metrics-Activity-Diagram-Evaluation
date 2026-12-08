@@ -1,0 +1,12 @@
+@startuml
+start
+:Researcher requests standardized metadata;
+if (Is metadata already standardized?) then (yes)
+  :Provide existing standardized metadata;
+else (no)
+  :Apply standardization rules to metadata;
+  :Store and provide standardized metadata;
+endif
+:Researcher uses metadata to understand and share data;
+stop
+@enduml

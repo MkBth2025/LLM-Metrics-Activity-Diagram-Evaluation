@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Archivist logs into the system;
+:Navigate to Educational Visits section;
+:Select "Manage Scans" option;
+
+if (Is this a new scan upload?) then (yes)
+  :Select archival material to scan;
+  :Perform scanning of archival material;
+  :Upload scan to the system;
+  :Enter metadata for the scan;
+  :Tag scan with educational visit details;
+  :Categorize scan by topic/period/type;
+  :Save scan to the repository;
+else (no)
+  :Search existing scans;
+  if (Search by keyword or filter?) then (keyword)
+    :Enter search keywords;
+  else (filter)
+    :Apply filters (date, category, visit type);
+  endif
+  :View search results;
+  if (Desired scan found?) then (yes)
+    if (Reuse scan for future visit?) then (yes)
+      :Select scan for reuse;
+      :Associate scan with new educational visit;
+      :Update metadata if needed;
+      :Save updated association;
+    else (no)
+      if (Edit scan metadata?) then (yes)
+        :Modify scan metadata;
+        :Save changes;
+      else (no)
+        if (Delete scan?) then (yes)
+          :Confirm deletion;
+          :Remove scan from repository;
+        else (no)
+          :View scan details;
+        endif
+      endif
+    endif
+  else (no)
+    :Refine search criteria;
+    :Search again;
+  endif
+endif
+
+:Confirm action completed;
+:Return to Educational Visits section;
+
+stop
+@enduml
+```

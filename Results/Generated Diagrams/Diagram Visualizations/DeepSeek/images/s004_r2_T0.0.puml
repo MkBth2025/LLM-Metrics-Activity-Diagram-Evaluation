@@ -1,0 +1,16 @@
+@startuml
+start
+:User opens course Q&A;
+repeat
+  if (Instructor already selected?) then (yes)
+  else (no)
+    :User selects instructor;
+  endif
+  :User writes question;
+  :User submits question;
+  :System notifies instructor;
+  :Instructor answers question;
+  :User receives answer;
+repeat while (Doubts not clarified?)
+stop
+@enduml

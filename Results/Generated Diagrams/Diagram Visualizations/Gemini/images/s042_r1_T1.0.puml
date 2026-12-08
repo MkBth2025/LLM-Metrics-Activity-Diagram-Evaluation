@@ -1,0 +1,17 @@
+@startuml
+start
+:View pending student questions;
+if (Are there pending questions?) then (yes)
+  :Select a question;
+  :Read the question;
+  if (Is the question clear?) then (yes)
+    :Draft answer;
+  else (no)
+    :Draft request for clarification;
+  endif
+  :Submit response;
+  :Notify student;
+else (no)
+endif
+stop
+@enduml

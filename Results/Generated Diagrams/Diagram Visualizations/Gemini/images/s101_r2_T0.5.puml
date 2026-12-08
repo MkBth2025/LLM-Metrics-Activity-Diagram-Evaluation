@@ -1,0 +1,14 @@
+@startuml
+start
+while (Is project active?) is (yes)
+  :Select dataset for review;
+  :Review dataset description;
+  if (Is description accurate and complete?) then (yes)
+    :Mark dataset as up-to-date;
+  else (no)
+    :Update dataset description;
+    :Save changes to dataset;
+  endif
+endwhile (no)
+stop
+@enduml

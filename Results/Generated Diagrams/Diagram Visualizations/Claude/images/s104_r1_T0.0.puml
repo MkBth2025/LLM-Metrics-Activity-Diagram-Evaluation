@@ -1,0 +1,65 @@
+```plantuml
+@startuml
+start
+
+:Planning staff member initiates\nplan amendment or planning study;
+
+if (Is this a new record or existing?) then (New Record)
+  :Create new plan amendment\nor planning study record;
+  :Enter basic information\n(title, type, description);
+else (Existing Record)
+  :Search for existing\nplan amendment or study;
+  :Retrieve existing record;
+endif
+
+:Enter or update location-based\ninformation (geographic area, parcels);
+
+if (Is location data available?) then (Yes)
+  :Attach spatial/map data\nto the record;
+  :Validate location information;
+else (No)
+  :Flag record for\nlocation data entry later;
+endif
+
+:Record ongoing work details\n(tasks, milestones, responsible staff);
+
+:Update current status\nof amendment or study;
+
+if (Are there outcomes to record?) then (Yes)
+  :Document outcomes and findings;
+  :Attach supporting documents\nor reports;
+else (No)
+  :Mark record as\nin-progress;
+endif
+
+if (Is public engagement required?) then (Yes)
+  :Schedule and record\npublic engagement activities;
+  :Document public feedback\nand responses;
+else (No)
+  :Proceed without\npublic engagement step;
+endif
+
+:Review and validate\nall entered information;
+
+if (Is information complete and accurate?) then (Yes)
+  :Save and finalize record;
+  :Generate tracking report\nor summary;
+else (No)
+  :Identify missing or\nincorrect information;
+  :Return to update\nrecord details;
+  :Save and finalize record;
+endif
+
+:Monitor and track progress\nover time;
+
+if (Is the amendment or study complete?) then (Yes)
+  :Mark record as completed;
+  :Archive final outcomes\nand documentation;
+else (No)
+  :Schedule follow-up\nactions or reviews;
+  :Continue tracking\nongoing work;
+endif
+
+stop
+@enduml
+```

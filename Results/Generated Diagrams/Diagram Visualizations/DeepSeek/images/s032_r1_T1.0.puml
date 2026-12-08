@@ -1,0 +1,12 @@
+@startuml
+start
+:Receive request to update publish status;
+if (Is transition allowed?) then (yes)
+  :Update submission's publish status;
+  :Record state change in tracking log;
+  :Notify developer of state change;
+else (no)
+  :Return invalid transition error;
+endif
+stop
+@enduml

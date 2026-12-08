@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Navigate to Profile;
+if (Authenticated?) then (yes)
+else (no)
+  :Perform Login;
+  if (Login successful?) then (yes)
+  else (no)
+    :Show error message;
+    stop
+  endif
+endif
+:Retrieve account balance;
+:Display balance in profile;
+stop
+@enduml
+```

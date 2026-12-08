@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin reviews user account;
+:Check book return history;
+if (Has user repeatedly returned books late?) then (yes)
+  :Block user;
+  :Prevent future borrowing;
+else (no)
+  :Take no action;
+endif
+stop
+@enduml

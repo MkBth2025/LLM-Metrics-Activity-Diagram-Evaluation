@@ -1,0 +1,17 @@
+@startuml
+start
+fork
+  :Receive FABS data;
+fork again
+  :Receive FPDS data;
+end fork
+:Merge data;
+:Generate D Files;
+:Validate D Files;
+if (Validation passed?) then (yes)
+  stop
+else (no)
+  :Handle errors;
+  stop
+endif
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Identify research materials\nneeding digital collection;
+:Prepare recommendation details\n(title, description, scope,\nresearch justification);
+:Access repository system;
+:Navigate to "Recommend Collection" section;
+:Enter recommendation information;
+if (Is all required information provided?) then (yes)
+  :Submit recommendation;
+  :Receive confirmation;
+  :System notifies repository team;
+else (no)
+  :Review validation errors;
+  :Update recommendation information;
+endif
+stop
+@enduml
+```

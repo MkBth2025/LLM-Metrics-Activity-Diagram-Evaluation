@@ -1,0 +1,19 @@
+@startuml
+start
+:Student selects courses for enrollment;
+:Calculate total requested credits;
+:Retrieve student GPA;
+if (Is GPA below required threshold?) then (yes)
+  :Set maximum allowed credits to restricted limit;
+else (no)
+  :Set maximum allowed credits to standard limit;
+endif
+if (Total requested credits <= Maximum allowed credits?) then (yes)
+  :Approve enrollment;
+  :Update student schedule;
+else (no)
+  :Reject enrollment request;
+  :Display credit restriction warning;
+endif
+stop
+@enduml

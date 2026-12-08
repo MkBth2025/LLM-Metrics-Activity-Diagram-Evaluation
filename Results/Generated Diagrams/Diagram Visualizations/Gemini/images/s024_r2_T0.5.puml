@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin reviews returned item;
+:System compares return date with due date;
+if (Is return late?) then (yes)
+  :Calculate fine based on late days;
+  :Apply fine to user account;
+else (no)
+  :No fine applied;
+endif
+stop
+@enduml

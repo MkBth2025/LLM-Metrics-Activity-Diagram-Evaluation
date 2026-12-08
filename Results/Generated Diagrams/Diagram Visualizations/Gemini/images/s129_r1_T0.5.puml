@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify dataset intended for reuse;
+:Determine information required for data reuse;
+:Review existing dataset details;
+if (Are all necessary details available?) then (yes)
+  :Verify data is ready for reuse;
+else (no)
+  :Identify missing information;
+  :Gather required details;
+  :Append details to dataset documentation;
+endif
+:Ensure data meets all reuse requirements;
+stop
+@enduml

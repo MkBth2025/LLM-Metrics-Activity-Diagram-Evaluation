@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Player is in the game/session;
+:Monitor player activity;
+
+if (Player inactive for extended period?) then (yes)
+  :Trigger inactivity timeout;
+  :Save or release session resources;
+  :Return player to main menu;
+else (no)
+  :Continue current session;
+endif
+
+stop
+@enduml

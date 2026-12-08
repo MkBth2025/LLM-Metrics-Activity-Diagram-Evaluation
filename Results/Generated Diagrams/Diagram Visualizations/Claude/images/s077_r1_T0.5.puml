@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:Patron visits the website;
+:Patron clicks on "Create Account";
+:Patron fills in personal information
+(name, email, password);
+
+if (All required fields filled?) then (yes)
+  :System validates email format;
+  if (Email format valid?) then (yes)
+    :System checks if email already registered;
+    if (Email already exists?) then (yes)
+      :System displays error message
+      "Email already registered";
+      :Prompt patron to login or
+      use different email;
+      stop
+    else (no)
+      :System creates personal account;
+      :System sends verification email
+      to patron;
+      :Patron opens verification email;
+      if (Patron clicks verification link?) then (yes)
+        :Account is activated;
+        :Patron logs into account;
+        :Patron navigates to
+        notification preferences;
+        :Patron selects reports or datasets
+        to follow;
+        :System saves notification preferences;
+        :System sends email notification
+        when new versions are available;
+        :Patron receives email updates;
+        stop
+      else (no)
+        :System displays message
+        "Please verify your email";
+        :Account remains inactive;
+        stop
+      endif
+    endif
+  else (no)
+    :System displays error message
+    "Invalid email format";
+    :Prompt patron to correct email;
+    stop
+  endif
+else (no)
+  :System displays error message
+  "Please fill in all required fields";
+  :Prompt patron to complete the form;
+  stop
+endif
+
+@enduml
+```

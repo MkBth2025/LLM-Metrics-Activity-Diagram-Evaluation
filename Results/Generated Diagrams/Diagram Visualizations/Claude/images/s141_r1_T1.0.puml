@@ -1,0 +1,71 @@
+```plantuml
+@startuml
+start
+
+:Training Coordinator accesses Admin View;
+:System displays Training Events List;
+:Select Training Event;
+:System loads Attendee Registration Data;
+
+:Display Attendee List with Status;
+
+fork
+  :View Registration Status;
+fork again
+  :View Attendance Status;
+fork again
+  :View Refund Status;
+fork again
+  :View No-Show Status;
+end fork
+
+:Apply Filter or Search;
+
+if (Filter by Status?) then (yes)
+  if (Filter Type?) then (Registered)
+    :Display Registered Attendees;
+  else if (Filter Type?) then (Attended)
+    :Display Attended Attendees;
+  else if (Filter Type?) then (Refunded)
+    :Display Refunded Attendees;
+  else (No-Show)
+    :Display No-Show Attendees;
+  endif
+else (no)
+  :Display All Attendees;
+endif
+
+:Review Attendee Details;
+
+if (Action Required?) then (yes)
+  if (Action Type?) then (Mark Attendance)
+    :Update Attendance Status;
+    :Save Attendance Record;
+  else if (Action Type?) then (Process Refund)
+    :Initiate Refund Process;
+    :Update Refund Status;
+    :Notify Attendee of Refund;
+    :Save Refund Record;
+  else (Mark No-Show)
+    :Update No-Show Status;
+    :Save No-Show Record;
+  endif
+  :System Confirms Update;
+else (no)
+  :No Action Taken;
+endif
+
+:Generate Summary Report;
+
+if (Export Report?) then (yes)
+  :Export Report to File;
+  :Download/Send Report;
+else (no)
+  :View Report on Screen;
+endif
+
+:Session Complete;
+
+stop
+@enduml
+```

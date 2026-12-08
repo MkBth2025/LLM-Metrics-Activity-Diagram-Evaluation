@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into system;
+:Navigate to Reports section;
+:Select Monthly Borrowed Books report;
+:System retrieves borrowing records for the period;
+
+if (Records found?) then (yes)
+  :Compile borrowing statistics;
+  :Include book titles and borrower details;
+  :Generate detailed report;
+else (no)
+  :Generate summary report;
+  :Include note "No borrowings this month";
+endif
+
+:System delivers report to Admin;
+:Admin reviews report;
+:Admin monitors library usage;
+
+stop
+@enduml
+```

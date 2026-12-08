@@ -1,0 +1,25 @@
+@startuml
+start
+:Initiate Managed Backup Protocol;
+:Verify Storage Availability;
+if (Sufficient Space?) then (yes)
+  :Execute Data Backup;
+  if (Backup Completed?) then (yes)
+    :Verify Backup Integrity;
+    if (Data is Recoverable?) then (yes)
+      :Log Successful Backup;
+      :Notify System Administrator;
+    else (no)
+      :Log Integrity Check Failure;
+      :Alert System Administrator;
+    endif
+  else (no)
+    :Log Backup Process Error;
+    :Alert System Administrator;
+  endif
+else (no)
+  :Log Insufficient Storage Error;
+  :Alert System Administrator;
+endif
+stop
+@enduml

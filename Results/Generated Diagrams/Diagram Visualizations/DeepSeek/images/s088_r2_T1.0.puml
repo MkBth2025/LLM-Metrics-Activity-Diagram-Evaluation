@@ -1,0 +1,19 @@
+@startuml
+start
+:Student requests to view current semester courses;
+if (Is student authenticated?) then (no)
+  :Show login form;
+  repeat
+    :Enter credentials;
+    :System validates credentials;
+  repeat while (Credentials invalid?)
+  :Authentication successful;
+endif
+:Retrieve courses for current semester;
+if (Courses exist?) then (yes)
+  :Display list of courses;
+else (no)
+  :Show message "No courses found.";
+endif
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Researcher requests remote access to data;
+:Authenticate researcher;
+
+if (Authentication successful?) then (yes)
+  :Authorize access to requested data;
+  if (Authorization granted?) then (yes)
+    :Establish remote connection;
+    :Access and work with data off-site;
+  else (no)
+    :Deny access to data;
+  endif
+else (no)
+  :Reject remote access request;
+endif
+
+stop
+@enduml

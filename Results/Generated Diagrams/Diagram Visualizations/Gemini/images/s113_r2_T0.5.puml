@@ -1,0 +1,13 @@
+@startuml
+start
+:Student accesses the student portal;
+:Student selects "View Previous Grades";
+:System queries database for student's academic records;
+if (Are previous grades available?) then (yes)
+  :System displays list of previous grades;
+  :Student reviews grades to monitor academic performance;
+else (no)
+  :System displays "No previous grades found" message;
+endif
+stop
+@enduml

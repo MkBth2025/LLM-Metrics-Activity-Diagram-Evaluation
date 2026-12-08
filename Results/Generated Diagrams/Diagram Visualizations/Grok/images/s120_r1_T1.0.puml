@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:API User sends request to access multiple datasets;
+:Authenticate and validate API request;
+if (Access permitted for all datasets?) then (yes)
+  :Fetch data from Dataset 1;
+  :Fetch data from Dataset 2;
+  :Combine retrieved datasets;
+  :Return combined data to user;
+else (no)
+  :Return access error;
+endif
+stop
+@enduml
+```

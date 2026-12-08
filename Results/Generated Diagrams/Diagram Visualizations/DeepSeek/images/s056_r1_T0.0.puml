@@ -1,0 +1,28 @@
+@startuml
+start
+partition Customer {
+  :Use the App;
+  if (Want to provide feedback?) then (yes)
+    :Provide feedback;
+    :Submit feedback;
+  else (no)
+    stop
+  endif
+}
+partition System {
+  :Store feedback in database;
+}
+partition Developer {
+  :Access feedback dashboard;
+  :Review feedback;
+  if (Action required?) then (yes)
+    :Plan improvement;
+    :Implement changes;
+    :Deploy update;
+    stop
+  else (no)
+    :No action needed;
+    stop
+  endif
+}
+@enduml

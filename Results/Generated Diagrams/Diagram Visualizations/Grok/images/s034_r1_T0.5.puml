@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Admin selects student;
+:Retrieve student performance data;
+if (High-performing\n(GPA > 3.5)?) then (yes)
+  :Grant permission to exceed\ncredit limit;
+  :Set new maximum credits;
+  :Update student record;
+  :Notify student of reward;
+else (no)
+  :Maintain standard credit limit;
+  :Notify student of decision;
+endif
+:Log administrative action;
+stop
+@enduml
+```

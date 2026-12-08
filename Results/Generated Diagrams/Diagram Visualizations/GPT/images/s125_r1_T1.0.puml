@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Researcher/Publisher prepares data package;
+:Provide metadata and resources;
+:Submit data package to CKAN;
+
+if (Metadata and resources valid?) then (yes)
+  :CKAN creates dataset entry;
+  :CKAN stores resources and metadata;
+  :CKAN indexes dataset for search and discovery;
+  :CKAN exposes dataset via API;
+  :Data package is published;
+else (no)
+  :CKAN returns validation errors;
+  :Researcher/Publisher corrects metadata/resources;
+  :Resubmit data package to CKAN;
+  if (Resubmission valid?) then (yes)
+    :CKAN creates dataset entry;
+    :CKAN stores resources and metadata;
+    :CKAN indexes dataset for search and discovery;
+    :CKAN exposes dataset via API;
+    :Data package is published;
+  else (no)
+    :Publication failed;
+  endif
+endif
+
+stop
+@enduml

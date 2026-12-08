@@ -1,0 +1,21 @@
+@startuml
+start
+:Retrieve all workflow candidates;
+if (Are there any candidates?) then (no)
+  :Display "No workflow candidates found";
+  stop
+else (yes)
+  :Initialize empty priority list;
+  repeat
+    :For each candidate;
+    :Calculate priority score based on
+    impact, frequency, and risk;
+    :Add candidate with score to list;
+  repeat while (More candidates?) is (yes)
+  -> no;
+  :Sort list by score descending;
+  :Present prioritized list of workflow candidates
+  to researcher;
+  stop
+endif
+@enduml

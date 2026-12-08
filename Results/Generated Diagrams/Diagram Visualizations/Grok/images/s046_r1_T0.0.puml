@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Researcher requests dataset access;
+:System retrieves raw dataset;
+if (Metadata standardized?) then (yes)
+else (no)
+  :Apply standardized metadata schema;
+endif
+:System attaches standardized metadata;
+:System delivers dataset with metadata;
+:Researcher reviews metadata for understanding;
+:Researcher shares data using metadata;
+stop
+@enduml
+```

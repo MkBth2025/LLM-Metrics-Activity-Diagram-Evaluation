@@ -1,0 +1,14 @@
+@startuml
+start
+:Open fitness application;
+:Navigate to Workout Plan section;
+if (Does a weekly workout plan exist?) then (yes)
+  :Retrieve weekly workout plan;
+  :Display weekly workout plan;
+  :View plan to track routine;
+else (no)
+  :Display "No workout plan found" message;
+  :Prompt user to create a new weekly plan;
+endif
+stop
+@enduml

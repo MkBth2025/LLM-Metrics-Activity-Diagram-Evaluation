@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Complete current level;
+:Calculate score and metrics;
+:Submit results to server;
+:Update leaderboard rankings;
+if (Player in top ranks?) then (yes)
+  :Highlight player's position\nand achievements;
+else (no)
+  :Show player's rank\nand proximity to top;
+endif
+:Display full leaderboard;
+:Player views progress\nand performance details;
+stop
+@enduml
+```

@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin accesses teacher performance evaluation system;
+if (Admin authenticated?) then (no)
+  :Redirect to login;
+  :Admin logs in;
+endif
+:Select "View Teacher Ranking" option;
+:System retrieves all teacher records and aggregated student ratings;
+if (Student rating data exists?) then (yes)
+  :Compute ranking (e.g., descending by average rating);
+  :Display ranked list of teachers;
+else (no)
+  :Display message "No student rating data available";
+endif
+stop
+@enduml

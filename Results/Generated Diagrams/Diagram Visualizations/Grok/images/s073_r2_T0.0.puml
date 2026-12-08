@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access course management;
+:Select course/class;
+:Create new assignment;
+if (Use existing exercise?) then (yes)
+  :Select exercise from library;
+else (no)
+  :Create new exercise;
+endif
+:Set deadline;
+:Configure visibility/settings;
+:Assign to students;
+:Publish assignment;
+stop
+@enduml
+```

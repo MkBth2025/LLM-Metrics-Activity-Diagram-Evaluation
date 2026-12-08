@@ -1,0 +1,30 @@
+@startuml
+start
+:Identify hearing requirements
+(date, participants, venue,
+agenda, technology);
+repeat
+  :Check if all requirements are met;
+  if (All requirements met?) then (no)
+    :Gather missing requirements;
+  else (yes)
+    break
+  endif
+repeat while (More requirements needed?)
+-> [requirements met];
+:Prepare hearing materials and schedule;
+:Notify participants;
+repeat
+  :Confirm participant readiness;
+  if (Participants ready?) then (no)
+    :Resolve readiness issues;
+  else (yes)
+    break
+  endif
+repeat while (Not all ready?)
+-> [all ready];
+:Support hearing execution
+(facilitate, monitor protocol,
+manage logistics);
+stop
+@enduml

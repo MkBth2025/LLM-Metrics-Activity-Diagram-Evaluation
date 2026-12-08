@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Researcher requests data access;
+:System retrieves raw dataset;
+if (Standardized metadata exists?) then (yes)
+  :Fetch existing standardized metadata;
+else (no)
+  :Generate standardized metadata\n(e.g. using Dublin Core or DataCite);
+  :Validate metadata compliance;
+endif
+:System packages data with metadata;
+:System delivers standardized metadata to researcher;
+:Researcher uses metadata to\nunderstand and share data;
+stop
+@enduml
+```

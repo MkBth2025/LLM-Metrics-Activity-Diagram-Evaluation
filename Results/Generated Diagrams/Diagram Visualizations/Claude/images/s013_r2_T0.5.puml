@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:Site editor logs into CMS;
+:Site editor selects an article to edit;
+:Article editor interface opens;
+
+:Site editor locates visibility/access settings;
+
+if (Article already has access setting?) then (yes)
+  :Display current access setting;
+else (no)
+  :Display default access setting;
+endif
+
+:Site editor chooses access level;
+
+if (Access level selected?) then (Public)
+  :Mark article as Public;
+  :Article visible to all visitors;
+else (Members-Only)
+  :Mark article as Members-Only;
+  :Article restricted to members;
+endif
+
+:Site editor saves the article;
+
+if (Save successful?) then (yes)
+  :Display success confirmation;
+  if (Article is Members-Only?) then (yes)
+    :Show membership prompt to non-members when accessed;
+    :Encourage visitors to register/become members;
+  else (no)
+    :Article published and accessible to all;
+  endif
+else (no)
+  :Display error message;
+  :Prompt site editor to retry;
+  :Site editor retries saving;
+endif
+
+stop
+@enduml
+```

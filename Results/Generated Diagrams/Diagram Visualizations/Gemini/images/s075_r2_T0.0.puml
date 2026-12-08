@@ -1,0 +1,14 @@
+@startuml
+start
+:Select publication;
+if (Action type?) then (Publish)
+  :Initiate publish process;
+else (Unpublish)
+  :Initiate unpublish process;
+endif
+:Input comments regarding the action;
+:Identify current user;
+:Execute publication status change;
+:Record event log with action, user, and comments;
+stop
+@enduml

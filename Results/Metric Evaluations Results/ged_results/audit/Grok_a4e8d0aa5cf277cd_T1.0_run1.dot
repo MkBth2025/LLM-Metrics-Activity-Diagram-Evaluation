@@ -1,0 +1,22 @@
+digraph G { label="As a user, I want to view my borrowing history over time, so that I can review p"; node [fontsize=10];
+  n0 [shape=circle label="0 start"];
+  n1 [shape=box label="1 action: select view borrowing history"];
+  n2 [shape=box label="2 action: system retrieves user's borrowing records"];
+  n3 [shape=diamond label="3 decision: records found?"];
+  n4 [shape=box label="4 action: sort by borrow date (chronological)"];
+  n5 [shape=box label="5 action: display history list (book, dates, status)"];
+  n6 [shape=box label="6 action: user reviews past activity"];
+  n7 [shape=box label="7 action: display no borrowing history"];
+  n8 [shape=diamond label="8 merge"];
+  n9 [shape=doublecircle label="9 stop"];
+  n0 -> n1 [label=""];
+  n1 -> n2 [label=""];
+  n2 -> n3 [label=""];
+  n3 -> n4 [label="yes"];
+  n4 -> n5 [label=""];
+  n5 -> n6 [label=""];
+  n3 -> n7 [label="no"];
+  n6 -> n8 [label=""];
+  n7 -> n8 [label=""];
+  n8 -> n9 [label=""];
+}

@@ -1,0 +1,22 @@
+@startuml
+start
+:Initiate data export process;
+:Select "All Data" scope;
+:Choose export format and target system;
+:Submit export request;
+if (Is request valid?) then (yes)
+  :Extract all data from current platform;
+  :Format data for target system;
+  :Transfer data to target system;
+  if (Is transfer successful?) then (yes)
+    :Log successful export;
+    :Notify IT service provider;
+  else (no)
+    :Log transfer error;
+    :Notify IT service provider of failure;
+  endif
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:User logs into online system;
+:User searches for desired book;
+:Selects book and requests reservation;
+if (Is the book available?) then (yes)
+  :System reserves the book;
+  :Reservation confirmation sent;
+  stop
+else (no)
+  :System notifies that book is unavailable;
+  stop
+endif
+@enduml

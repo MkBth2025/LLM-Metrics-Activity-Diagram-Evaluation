@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:User logs into the system;
+:User navigates to "My Courses" section;
+
+:System checks user authentication;
+
+if (Is user authenticated?) then (yes)
+  :System retrieves enrolled courses from database;
+  
+  if (Are there enrolled courses?) then (yes)
+    :System displays list of enrolled courses;
+    :User views course list;
+    
+    if (Does user want to manage a course?) then (yes)
+      :User selects a course;
+      :System displays course details and options;
+      :User manages learning activities;
+    else (no)
+      :User exits course list;
+    endif
+    
+  else (no)
+    :System displays "No courses enrolled" message;
+    :System suggests available courses to enroll;
+    
+    if (Does user want to browse courses?) then (yes)
+      :System redirects to course catalog;
+    else (no)
+      :User exits the section;
+    endif
+    
+  endif
+
+else (no)
+  :System displays authentication error;
+  :System redirects user to login page;
+  :User re-enters credentials;
+endif
+
+stop
+@enduml
+```

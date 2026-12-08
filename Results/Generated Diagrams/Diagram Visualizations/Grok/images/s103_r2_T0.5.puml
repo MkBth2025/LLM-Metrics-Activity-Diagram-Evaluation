@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Authenticate as Admin;
+:Navigate to Risk Management;
+:Select Target User;
+:Retrieve Current Limits;
+:Input Max Uncontrolled Transactions;
+if (Is limit valid\n(> 0 and reasonable)?) then (yes)
+  :Save Limit Configuration;
+  :Update User Risk Profile;
+  :Log Configuration Change;
+  :Notify Admin of Success;
+else (no)
+  :Display Validation Error;
+  :Return to Input Limit;
+endif
+stop
+@enduml
+```

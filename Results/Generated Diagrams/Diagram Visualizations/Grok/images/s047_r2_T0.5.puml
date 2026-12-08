@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Complete all course modules;
+:Submit final assessment;
+if (All requirements met?) then (yes)
+  :Generate certificate;
+  :Issue certificate to user;
+  :User receives certificate;
+  :Validate achievement;
+else (no)
+  :Notify user of incomplete status;
+  :Recommend additional actions;
+endif
+stop
+@enduml
+```

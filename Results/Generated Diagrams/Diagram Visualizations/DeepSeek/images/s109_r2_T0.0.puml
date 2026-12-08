@@ -1,0 +1,14 @@
+@startuml
+start
+:Retrieve dataset type from app;
+:Get all dataset instances belonging to app;
+while (More dataset instances?) is (yes)
+  :Get next dataset instance;
+  if (Instance dataset type matches app's dataset type?) then (yes)
+    :No action needed;
+  else (no)
+    :Update instance dataset type to match app's type;
+  endif
+endwhile (no)
+stop
+@enduml

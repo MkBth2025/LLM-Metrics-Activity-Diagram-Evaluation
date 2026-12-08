@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Visit website;
+:Navigate to Courses section;
+:System loads upcoming courses list;
+
+if (Courses available?) then (yes)
+  :Display list of upcoming courses;
+  :Browse courses;
+  
+  if (Apply filters or search?) then (yes)
+    :Enter search criteria or select filters;
+    :System filters course list;
+    :Display filtered results;
+  else (no)
+  endif
+  
+  if (Courses found matching criteria?) then (yes)
+    :View course listings;
+    :Select a course to view details;
+    :Display course details (date, time, description, instructor);
+    
+    if (Course suitable?) then (yes)
+      :Mark or save course of interest;
+      if (Ready to enroll?) then (yes)
+        :Proceed to enrollment;
+      else (no)
+        :Continue browsing other courses;
+      endif
+    else (no)
+      :Go back to course list;
+      :Browse other courses;
+    endif
+  else (no)
+    :Display no results message;
+    :Suggest clearing filters or modifying search;
+  endif
+
+else (no)
+  :Display no upcoming courses message;
+  :Suggest checking back later;
+endif
+
+stop
+@enduml
+```

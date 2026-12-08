@@ -1,0 +1,68 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Navigate to Performance Dashboard;
+
+if (Authentication successful?) then (yes)
+  :Select Performance Results View;
+  
+  fork
+    :Load Trainer Performance Results;
+    :Display individual trainer metrics;
+    :Calculate trainer averages and scores;
+  fork again
+    :Load Class Performance Results;
+    :Display class average metrics;
+    :Calculate class averages and scores;
+  end fork
+  
+  :Display combined performance dashboard;
+  
+  if (Filter by specific trainer or class?) then (yes)
+    :Apply selected filters;
+    :Refresh performance data view;
+  else (no)
+    :Display all trainers and classes;
+  endif
+  
+  :Analyze performance data;
+  
+  if (Outliers or issues detected?) then (yes)
+    :Highlight outliers in dashboard;
+    :Flag trainers or classes with issues;
+    
+    if (Admin wants to investigate further?) then (yes)
+      :Drill down into specific trainer or class details;
+      :View detailed performance breakdown;
+      
+      if (Action required?) then (yes)
+        :Generate performance report;
+        :Send notification or take corrective action;
+      else (no)
+        :Document observation for monitoring;
+      endif
+    else (no)
+      :Note outliers for future reference;
+    endif
+  else (no)
+    :Confirm performance is within acceptable range;
+    :Log review activity;
+  endif
+  
+  if (Export report needed?) then (yes)
+    :Export performance report;
+    :Download or share report;
+  else (no)
+    :Close performance dashboard;
+  endif
+
+else (no)
+  :Display authentication error;
+  :Redirect to login page;
+endif
+
+stop
+@enduml
+```

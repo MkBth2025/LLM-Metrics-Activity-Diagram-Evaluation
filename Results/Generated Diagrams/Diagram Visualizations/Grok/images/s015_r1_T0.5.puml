@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Identify candidate workflows;
+:Gather usage, impact and criticality metrics;
+:Calculate priority scores;
+:Rank workflows by score;
+if (Enough high-priority candidates?) then (yes)
+  :Select top ranked workflows;
+else (no)
+  :Expand candidate pool;
+  :Recalculate scores and re-rank;
+endif
+:Generate prioritized list of workflows to test;
+stop
+@enduml
+```

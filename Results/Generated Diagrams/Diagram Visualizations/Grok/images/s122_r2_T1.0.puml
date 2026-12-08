@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Open health tracking app;
+:Navigate to Progress Dashboard;
+:View health metrics and achievements;
+:Select "Share Progress" option;
+:Choose specific progress items\n(steps, weight, goals achieved);
+if (Share to social media?) then (yes)
+  :Select platform (Twitter, Facebook, etc.);
+  :Authenticate with platform (if needed);
+else (no)
+  :Select in-app connections or groups;
+endif
+:Add optional personal message;
+:Preview share content;
+:Confirm and publish;
+:Receive confirmation;
+:View initial responses/motivation;
+stop
+@enduml
+@enduml
+```

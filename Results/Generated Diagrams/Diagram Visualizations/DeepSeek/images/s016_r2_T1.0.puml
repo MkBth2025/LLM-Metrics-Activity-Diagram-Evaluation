@@ -1,0 +1,28 @@
+@startuml
+start
+:Identify similar organizations;
+:Select sample organizations for study;
+:Define criteria for evaluation;
+repeat
+  :Collect information on content
+  management practices;
+  :Assess completeness and reliability;
+  if (Is the data sufficient?) then (yes)
+    break
+  else (no)
+    :Refine collection approach;
+  endif
+repeat while (More data needed?)
+:Analyze collected data;
+:Identify common patterns;
+:Identify effective practices;
+:Compare with own content management;
+:Evaluate potential improvements;
+if (Are improvements identified?) then (yes)
+  :Plan adoption of effective practices;
+else (no)
+  :Document findings and rationale;
+endif
+:Make informed decisions;
+stop
+@enduml

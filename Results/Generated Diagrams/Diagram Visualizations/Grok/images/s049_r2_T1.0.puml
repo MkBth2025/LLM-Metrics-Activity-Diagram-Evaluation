@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Collect player performance data;
+:Calculate skill level;
+if (Skill vs current difficulty) then (below)
+  :Decrease difficulty;
+elseif (above) then
+  :Increase difficulty;
+else (matches)
+  :Maintain difficulty;
+endif
+:Apply difficulty adjustments;
+:Update game mechanics;
+:Continue balanced gameplay;
+stop
+@enduml
+```

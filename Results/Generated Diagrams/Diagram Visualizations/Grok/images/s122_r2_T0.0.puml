@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access health progress dashboard;
+:Review current metrics and achievements;
+:Select specific progress to share;
+:Choose sharing method\n(in-app friends / social media / email);
+if (Add personal message?) then (yes)
+  :Compose motivational note;
+else (no)
+endif
+:Configure privacy settings;
+:Preview shared content;
+:Confirm and publish;
+:Receive confirmation;
+:View initial responses\n(to stay motivated);
+stop
+@enduml
+```

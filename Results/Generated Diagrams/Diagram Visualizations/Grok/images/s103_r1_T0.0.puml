@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Authenticate as Admin;
+:Access Risk Management;
+:Select target User;
+
+:Set limit for uncontrolled transactions;
+
+if (Is limit valid?) then (yes)
+  :Save limit to user profile;
+  :Update transaction controls;
+  :Log configuration change;
+  :Notify user of updated limits;
+else (no)
+  :Display validation error;
+  :Prompt admin to adjust limit;
+endif
+
+:Confirm system risk controls updated;
+
+stop
+@enduml
+```

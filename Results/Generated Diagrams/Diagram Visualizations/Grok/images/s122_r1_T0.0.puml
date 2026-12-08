@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Open Health App;
+:Navigate to Progress Dashboard;
+:View Health Metrics;
+
+:Select Progress to Share;
+
+if (Add personal note?) then (yes)
+  :Compose motivational message;
+else (no)
+  :Use default summary;
+endif
+
+:Choose sharing method;
+if (Share to Social Media?) then (yes)
+  :Select platform;
+  :Set visibility;
+else (no)
+  :Select contacts;
+  :Set privacy level;
+endif
+
+:Preview shared content;
+
+if (Confirm share?) then (yes)
+  :Publish progress;
+  :Notify selected audience;
+  :Update user feed;
+else (no)
+  :Cancel operation;
+endif
+
+stop
+@enduml
+```

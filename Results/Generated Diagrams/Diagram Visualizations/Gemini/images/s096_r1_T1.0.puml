@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify researcher with data archiving needs;
+:Introduce Cornell's repository system;
+if (Does researcher have specific funder requirements?) then (yes)
+  :Explain how repository meets funder compliance;
+else (no)
+  :Explain general benefits of sharing research;
+endif
+:Demonstrate how to archive research;
+:Demonstrate how to share research;
+:Provide access and documentation for repository;
+stop
+@enduml

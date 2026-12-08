@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Track daily calorie intake;
+:Update total calories;
+if (Exceeds limit?) then (yes)
+  :Generate notification;
+  :Deliver notification to user;
+  :User adjusts behavior;
+else (no)
+  :Continue tracking;
+endif
+stop
+@enduml
+```

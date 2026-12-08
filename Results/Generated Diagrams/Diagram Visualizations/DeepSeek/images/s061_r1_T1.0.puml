@@ -1,0 +1,10 @@
+@startuml
+start
+while (Data incomplete or invalid?) is (yes)
+  :User enters personal data (age, weight, height, dietary preferences);
+  :System validates data;
+endwhile (no)
+:System analyzes data and generates personalized diet plan;
+:Display diet plan to user;
+stop
+@enduml

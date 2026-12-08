@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+:Repository Manager selects operation;
+if (Operation) then (Create)
+  :Enter archival description details;
+  :Validate input;
+  :Save to repository;
+  :Confirm creation;
+elseif (Update) then
+  :Search for existing description;
+  :Select and modify details;
+  :Validate changes;
+  :Update repository record;
+  :Confirm update;
+else (Delete)
+  :Search for description;
+  :Select record;
+  :Confirm deletion intent;
+  :Delete from repository;
+  :Confirm deletion;
+endif
+:Repository records updated;
+stop
+@enduml
+```

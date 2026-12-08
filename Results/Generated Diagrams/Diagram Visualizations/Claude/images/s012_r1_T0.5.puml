@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Player opens game;
+
+:System checks for new shop items;
+
+if (New shop items available?) then (yes)
+  :Generate notification for new shop items;
+  :Send notification to player;
+  :Player receives notification;
+  if (Player wants to view new items?) then (yes)
+    :Open shop;
+    :Display new shop items;
+    :Player browses new items;
+    if (Player wants to purchase an item?) then (yes)
+      :Player selects item to purchase;
+      :Process purchase;
+    else (no)
+      :Player exits shop;
+    endif
+  else (no)
+    :Player dismisses notification;
+  endif
+else (no)
+  :No notification sent;
+endif
+
+:Player continues playing game;
+
+stop
+@enduml
+```

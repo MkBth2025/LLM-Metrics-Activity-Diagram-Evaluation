@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Player encounters failure or gets stuck;
+
+:System detects player needs to reload;
+
+if (Last safe checkpoint exists?) then (yes)
+  :Load last safe checkpoint data;
+  :Restore player position;
+  :Restore player health and inventory;
+  :Restore game state at checkpoint;
+  if (Checkpoint data valid?) then (yes)
+    :Resume game from checkpoint;
+    :Display checkpoint reload message to player;
+  else (no)
+    :Log checkpoint data error;
+    :Notify player of reload failure;
+    if (Previous checkpoint available?) then (yes)
+      :Load previous checkpoint;
+      :Resume game from previous checkpoint;
+    else (no)
+      :Restart game from beginning;
+    endif
+  endif
+else (no)
+  :Notify player no checkpoint found;
+  :Offer option to restart game from beginning;
+  if (Player chooses to restart?) then (yes)
+    :Restart game from beginning;
+  else (no)
+    :Return to main menu;
+  endif
+endif
+
+:Player continues gameplay;
+
+stop
+@enduml
+```

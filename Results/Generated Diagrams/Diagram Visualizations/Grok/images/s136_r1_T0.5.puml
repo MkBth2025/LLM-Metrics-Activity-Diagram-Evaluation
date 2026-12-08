@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Researcher initiates remote session;
+:Establish secure connection (VPN);
+:Authenticate credentials;
+if (Authentication successful?) then (yes)
+  :Access research data;
+  :Perform work off-site;
+  :Synchronize any changes;
+else (no)
+  :Access denied;
+  :Notify administrator;
+endif
+:End remote session;
+stop
+@enduml
+```

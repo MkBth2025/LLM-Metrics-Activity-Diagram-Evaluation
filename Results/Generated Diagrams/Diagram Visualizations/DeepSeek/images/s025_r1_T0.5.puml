@@ -1,0 +1,15 @@
+@startuml
+start
+:Ad submitted by user;
+:Ad enters pending review queue;
+:Admin reviews ad;
+if (Ad meets quality standards?) then (yes)
+  :Approve ad;
+  :Publish ad;
+  stop
+else (no)
+  :Reject ad;
+  :Notify author with rejection reason;
+  stop
+endif
+@enduml

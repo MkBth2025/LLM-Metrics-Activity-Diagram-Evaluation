@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access Message Management;
+:Create new system-wide message;
+:Enter message content\n(e.g. downtime notice);
+:Set display start time;
+:Set display end time;
+if (start time before end time?) then (yes)
+  :Configure message options\n(priority, target users);
+  :Review scheduled message;
+  :Submit schedule;
+  :System stores message\nwith time period;
+  :Display confirmation;
+else (no)
+  :Show validation error;
+  :Return to adjust times;
+endif
+stop
+@enduml
+```

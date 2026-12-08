@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Admin accesses waiting list management;
+
+if (Book unavailable?) then (yes)
+  :View waiting list for selected book;
+
+  if (Waiting list exists?) then (yes)
+    :Add user to waiting list;
+    :Update waiting list order;
+  else (no)
+    :Create waiting list for book;
+    :Add user as first entry;
+  endif
+
+  :Save waiting list changes;
+else (no)
+  :No waiting list maintenance needed;
+endif
+
+stop
+@enduml

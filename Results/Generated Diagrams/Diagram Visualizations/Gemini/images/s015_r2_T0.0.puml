@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate workflow candidate analysis;
+:Retrieve all workflow candidates;
+if (Are candidates available?) then (yes)
+  :Apply prioritization criteria;
+  :Rank candidates by importance;
+  :Generate prioritized list;
+  :Present prioritized list to User Researcher;
+  :Select top-priority workflows for testing;
+else (no)
+  :Notify User Researcher no candidates exist;
+endif
+stop
+@enduml

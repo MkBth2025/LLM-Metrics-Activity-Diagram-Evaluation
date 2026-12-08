@@ -1,0 +1,27 @@
+@startuml
+title Admin View User Error Logs
+
+start
+:Admin requests to view error logs;
+:System checks authentication status;
+if (Is authenticated?) then (yes)
+  :Retrieve error logs from store;
+  :Display error logs in dashboard;
+  :Admin examines logs to identify issues;
+  stop
+else (no)
+  :Redirect to login page;
+  :Admin enters credentials;
+  :System validates credentials;
+  if (Credentials valid?) then (yes)
+    :Load error logs view;
+    :Retrieve error logs from store;
+    :Display error logs in dashboard;
+    :Admin examines logs to identify issues;
+    stop
+  else (no)
+    :Show error message;
+    stop
+  endif
+endif
+@enduml

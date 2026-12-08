@@ -1,0 +1,12 @@
+@startuml
+start
+:Monitor player activity;
+if (Has extended inactivity occurred?) then (yes)
+  :Terminate current session;
+  :Preserve system resources;
+  :Return player to main menu;
+else (no)
+  :Continue current session;
+endif
+stop
+@enduml

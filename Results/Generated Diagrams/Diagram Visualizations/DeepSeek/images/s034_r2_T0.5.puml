@@ -1,0 +1,14 @@
+@startuml
+|Admin|
+start
+:Select student;
+:Retrieve student performance data;
+if (High-performing?) then (yes)
+  :Approve credit limit increase;
+  :Update system with new limit;
+  stop
+else (no)
+  :Keep standard credit limits;
+  stop
+endif
+@enduml

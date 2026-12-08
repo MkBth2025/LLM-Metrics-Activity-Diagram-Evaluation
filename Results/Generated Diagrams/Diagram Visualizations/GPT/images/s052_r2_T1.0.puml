@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open image recommendation feature;
+
+if (Choose image source?) then (Take picture)
+  :Launch camera;
+  :Capture picture;
+else (Upload image)
+  :Open file picker;
+  :Select image;
+endif
+
+:Validate image;
+
+if (Image is valid?) then (Yes)
+  :Upload image to server;
+  :Analyze image content;
+  :Find related videos;
+  :Display video recommendations;
+else (No)
+  :Show invalid image error;
+endif
+
+stop
+@enduml

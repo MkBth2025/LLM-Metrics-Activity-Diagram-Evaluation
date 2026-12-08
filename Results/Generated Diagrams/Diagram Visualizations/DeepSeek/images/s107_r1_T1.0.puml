@@ -1,0 +1,29 @@
+@startuml
+start
+:Student logs in;
+:Select "Drop Course";
+:System displays currently enrolled courses;
+:Student selects a course to drop;
+:System checks drop eligibility;
+if (Is drop deadline passed?) then (yes)
+  :Display error: Drop deadline has passed;
+  stop
+else (no)
+  if (Are there any holds or restrictions?) then (yes)
+    :Display error: Cannot drop due to holds;
+    stop
+  else (no)
+    :Display drop confirmation prompt;
+    if (Student confirms drop?) then (yes)
+      :Process drop;
+      :Remove course from enrollment;
+      :Update student record;
+      :Notify student of successful drop;
+      stop
+    else (no)
+      :Cancel drop;
+      stop
+    endif
+  endif
+endif
+@enduml

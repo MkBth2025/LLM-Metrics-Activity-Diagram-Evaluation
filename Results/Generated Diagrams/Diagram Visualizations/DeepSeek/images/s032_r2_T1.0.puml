@@ -1,0 +1,20 @@
+@startuml
+start
+:Receive update for FABS submission
+with new publish status;
+:Validate input;
+if (Submission exists?) then (yes)
+  :Retrieve current submission;
+  :Check if new status is a valid publish status;
+  if (New status == current status?) then (yes)
+    :No change needed;
+  else (no)
+    :Update submission with new status;
+    :Record state change\n(track publish status transition);
+  endif
+else (no)
+  :Handle error:\nSubmission not found;
+  :Return error response;
+endif
+stop
+@enduml

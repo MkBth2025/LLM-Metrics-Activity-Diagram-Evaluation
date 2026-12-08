@@ -1,0 +1,15 @@
+@startuml
+start
+:User views or completes a course;
+:System identifies the course subject area;
+:System searches for related courses in the same area;
+if (Are related courses found?) then (yes)
+  :System generates a list of recommended courses;
+  :System displays recommendations to the User;
+  :User reviews recommendations to continue learning;
+else (no)
+  :System displays general course catalog;
+  :User explores other areas;
+endif
+stop
+@enduml

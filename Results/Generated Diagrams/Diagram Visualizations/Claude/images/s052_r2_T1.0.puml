@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User selects image input option;
+
+if (Input method?) then (Take a picture)
+  :Launch camera;
+  :User captures photo;
+else (Upload an image)
+  :Open file browser / gallery;
+  :User selects image file;
+endif
+
+if (Image captured/selected successfully?) then (Yes)
+  :Process and upload image to server;
+  :Analyze image content using AI/ML;
+  if (Image analysis successful?) then (Yes)
+    :Extract tags, objects, and context from image;
+    :Query video recommendation engine;
+    if (Recommendations found?) then (Yes)
+      :Display video recommendations to user;
+      :User browses recommended videos;
+      if (User selects a video?) then (Yes)
+        :Play selected video;
+      else (No)
+        :User exits recommendations;
+      endif
+    else (No)
+      :Display "No recommendations found" message;
+    endif
+  else (No)
+    :Display image analysis error message;
+  endif
+else (No)
+  :Display error message;
+  :Prompt user to try again;
+endif
+
+stop
+@enduml
+```

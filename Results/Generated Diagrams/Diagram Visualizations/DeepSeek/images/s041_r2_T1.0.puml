@@ -1,0 +1,16 @@
+@startuml
+|Team Member|
+start
+:Request Updated Acquisitions Roadmap;
+|System|
+:Retrieve stored roadmap data;
+if (Is roadmap up-to-date?) then (no)
+  :Update roadmap;
+else (yes)
+endif
+:Display roadmap;
+|Team Member|
+:Review roadmap;
+:Plan work;
+stop
+@enduml

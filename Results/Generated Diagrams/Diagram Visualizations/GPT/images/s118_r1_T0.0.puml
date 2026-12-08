@@ -1,0 +1,36 @@
+@startuml
+start
+
+:Developer analyzes agency process for D File generation and validation;
+
+:Collect FABS data;
+:Collect FPDS data;
+
+if (Required source data available?) then (yes)
+  :Generate D Files from FABS and FPDS data;
+  :Apply agency validation rules;
+  
+  if (D Files pass validation?) then (yes)
+    :Confirm data accuracy and consistency;
+    :Document generation and validation process;
+  else (no)
+    :Identify data errors or inconsistencies;
+    :Trace issues to FABS or FPDS source data;
+    :Correct source data or transformation logic;
+    :Regenerate D Files;
+    :Revalidate D Files;
+    
+    if (D Files pass validation after rework?) then (yes)
+      :Confirm data accuracy and consistency;
+      :Document generation and validation process;
+    else (no)
+      :Escalate unresolved validation issues;
+    endif
+  endif
+
+else (no)
+  :Request missing or incomplete FABS/FPDS data;
+endif
+
+stop
+@enduml

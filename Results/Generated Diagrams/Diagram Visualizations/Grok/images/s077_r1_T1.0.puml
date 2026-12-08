@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Patron accesses registration page;
+:Fill in personal details\n(name, email, password);
+:Opt-in for email notifications\non new report/dataset versions;
+:Submit registration form;
+
+if (Data valid?) then (yes)
+  :Create personal account;
+  :Activate email notifications;
+  :Send confirmation email;
+else (no)
+  :Display validation errors;
+  :Return to correct details;
+endif
+
+:Account created successfully\n- ready to receive updates;
+stop
+@enduml
+```

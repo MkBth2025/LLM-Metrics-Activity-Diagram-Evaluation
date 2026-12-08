@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open fitness goals feature;
+:Set milestone type;
+
+if (Daily milestone?) then (yes)
+  :Enter daily milestone details;
+  :Save daily milestone;
+else (no)
+  :Enter weekly milestone details;
+  :Save weekly milestone;
+endif
+
+:Confirm milestone is set;
+stop
+
+@enduml

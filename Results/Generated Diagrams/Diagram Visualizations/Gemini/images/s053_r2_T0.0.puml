@@ -1,0 +1,24 @@
+@startuml
+start
+:Enter search query;
+fork
+  :Search local collections;
+fork again
+  :Query external trusted systems;
+end fork
+:Aggregate and deduplicate results;
+:Display unified search results;
+:Select digital item from results;
+if (Is item from external trusted system?) then (yes)
+  :Initiate connection to external system;
+  if (Requires authentication?) then (yes)
+    :Authenticate via trusted integration (SSO);
+  else (no)
+  endif
+  :Fetch external digital item;
+else (no)
+  :Fetch local digital item;
+endif
+:Provide seamless access to user;
+stop
+@enduml

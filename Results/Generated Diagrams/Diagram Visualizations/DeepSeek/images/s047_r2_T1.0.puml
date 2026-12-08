@@ -1,0 +1,12 @@
+@startuml
+start
+:User completes course content;
+if (All requirements met?) then (yes)
+  :Generate certificate;
+  :Provide certificate to user;
+else (no)
+  :Notify user of missing requirements;
+  :Provide guidance to complete;
+endif
+stop
+@enduml

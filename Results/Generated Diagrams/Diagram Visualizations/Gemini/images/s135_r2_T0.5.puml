@@ -1,0 +1,11 @@
+@startuml
+start
+:Moderator selects estimators to invite;
+if (Total invited estimators <= 15?) then (yes)
+  :Send invitations to estimators;
+  :Collaborate effectively in manageable team;
+else (no)
+  :Display error: Maximum of 15 estimators allowed;
+endif
+stop
+@enduml

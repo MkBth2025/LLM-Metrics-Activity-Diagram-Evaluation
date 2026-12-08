@@ -1,0 +1,20 @@
+@startuml
+start
+:Archivist prepares for educational visit;
+if (Is a new scan needed?) then (yes)
+  :Scan archival material;
+  :Enter metadata (visit name, date, description);
+  :Store scan in digital archive;
+  stop
+else (no)
+  :Search archive for existing scans;
+  if (Matching scans found?) then (yes)
+    :Select relevant scan(s);
+    :Reuse for visit;
+    stop
+  else (no)
+    :No suitable scans found;
+    stop
+  endif
+endif
+@enduml

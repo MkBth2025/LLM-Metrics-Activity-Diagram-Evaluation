@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:DPC initiates publish/unpublish action on publication;
+
+if (Action type?) then (Publish)
+  :Set publication status to Published;
+else (Unpublish)
+  :Set publication status to Unpublished;
+endif
+
+:Prompt user to enter comments for the action;
+
+if (Comments provided?) then (Yes)
+  :Record provided comments;
+else (No)
+  :Record empty/default comment;
+endif
+
+:Capture identity of user performing the action;
+:Capture timestamp of the action;
+
+:Create event record with:
+- Action type (published/unpublished)
+- Publication identifier
+- User who performed the action
+- Timestamp
+- Comments;
+
+:Save event record to audit log;
+
+if (Event record saved successfully?) then (Yes)
+  :Confirm action and event recorded to DPC;
+else (No)
+  :Log error in system;
+  :Notify DPC of recording failure;
+  :Rollback publication status change;
+  stop
+endif
+
+:DPC can query audit log to track
+publication history, reasons, and actors;
+
+stop
+@enduml
+```

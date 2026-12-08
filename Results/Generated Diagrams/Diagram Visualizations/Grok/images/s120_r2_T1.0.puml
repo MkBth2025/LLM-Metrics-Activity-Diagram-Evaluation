@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Submit API authentication;
+if (Authenticated?) then (yes)
+  :Select multiple datasets;
+  fork
+    :Access Dataset 1;
+    :Retrieve data;
+  fork again
+    :Access Dataset 2;
+    :Retrieve data;
+  end fork
+  :Combine datasets;
+  :Return combined data;
+  :Build richer user experiences;
+else (no)
+  :Return authentication error;
+endif
+stop
+@enduml
+```

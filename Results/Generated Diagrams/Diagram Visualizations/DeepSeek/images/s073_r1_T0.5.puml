@@ -1,0 +1,12 @@
+@startuml
+start
+:Teacher initiates exercise assignment;
+:Provide exercise details (title, description, etc.);
+repeat
+  :Set deadline date and time;
+  :System validates deadline;
+repeat while (Deadline is invalid?)
+:Submit assignment;
+:Publish assignment to students;
+stop
+@enduml

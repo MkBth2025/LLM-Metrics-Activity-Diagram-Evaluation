@@ -1,0 +1,18 @@
+@startuml
+start
+:Authenticate as Donor Representative;
+:Navigate to "My Collection";
+:Browse or search for collection items;
+:Select an item to view;
+if (Is scanned image available?) then (yes)
+  :Display scanned image;
+  if (Use for exhibit or report?) then (yes)
+    :Download or export high-resolution image;
+  else (no)
+    :Close image viewer;
+  endif
+else (no)
+  :Display "Image not available" message;
+endif
+stop
+@enduml

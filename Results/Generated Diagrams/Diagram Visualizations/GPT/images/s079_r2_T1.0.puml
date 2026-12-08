@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open archive website;
+:Enter search criteria;
+:Submit search request;
+:System searches archive;
+:System displays search results;
+
+if (Relevant data found?) then (yes)
+  :Review matching datasets;
+  :Select relevant data;
+else (no)
+  :Refine search criteria;
+  :Submit search request again;
+  :System searches archive;
+  :System displays updated results;
+endif
+
+stop
+@enduml

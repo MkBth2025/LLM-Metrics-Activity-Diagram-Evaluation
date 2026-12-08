@@ -1,0 +1,17 @@
+@startuml
+start
+:Authenticate as Admin;
+:Navigate to Risk Management;
+:Select user or global settings;
+:Enter maximum simultaneous cryptocurrencies limit;
+if (Is limit valid?\n(positive integer)) then (yes)
+  :Save limit to configuration;
+  :Apply to user accounts;
+  :Log the change;
+  :Show success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to re-enter valid limit;
+endif
+stop
+@enduml

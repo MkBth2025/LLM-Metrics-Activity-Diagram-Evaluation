@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to view progress;
+if (User has enrolled courses?) then (yes)
+  :System retrieves list of courses with progress overview;
+  :Display course list;
+  :User selects a course;
+  :System retrieves detailed progress for selected course;
+  :Display progress details (completion %, scores, etc.);
+else (no)
+  :Display message: "No courses available";
+endif
+stop
+@enduml

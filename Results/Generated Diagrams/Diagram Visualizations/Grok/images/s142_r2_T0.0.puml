@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Access the website;
+:Navigate to upcoming courses section;
+:Load and display list of upcoming courses;
+repeat
+  :Browse the course list;
+  if (Select a course?) then (yes)
+    :View course details;
+    if (Is this the most suitable course?) then (yes)
+      :Choose the course;
+      break
+    endif
+  endif
+repeat while (Continue browsing?) is (yes)
+:End session;
+stop
+@enduml
+```

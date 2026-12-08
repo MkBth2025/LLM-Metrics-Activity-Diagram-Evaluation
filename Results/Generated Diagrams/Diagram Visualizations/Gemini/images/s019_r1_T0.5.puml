@@ -1,0 +1,14 @@
+@startuml
+start
+:Monthly schedule triggered;
+:Retrieve borrowed books data for the past month;
+if (Are there borrowed books?) then (yes)
+  :Format data into report structure;
+  :Generate monthly borrowed books report;
+else (no)
+  :Generate report indicating zero borrowed books;
+endif
+:Send report to Admin;
+:Admin receives and reviews report to monitor library usage;
+stop
+@enduml

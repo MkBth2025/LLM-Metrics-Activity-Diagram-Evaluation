@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Player sets objective;
+:System receives objective location;
+:System calculates initial optimal path;
+:Display optimal path to player;
+
+repeat
+  :Player moves along path;
+  :System monitors player position;
+  :System monitors environment changes;
+
+  if (Environment or conditions changed?) then (yes)
+    :Detect changes (obstacles, enemies, terrain);
+    :Recalculate optimal path;
+    if (New path found?) then (yes)
+      :Update displayed path;
+      :Notify player of path update;
+    else (no)
+      :Notify player no viable path available;
+      :Wait for conditions to change;
+    endif
+  else (no)
+    :Continue on current path;
+  endif
+
+  if (Player deviated from path?) then (yes)
+    :Recalculate path from current position;
+    :Update displayed path;
+  else (no)
+    :Maintain current optimal path;
+  endif
+
+repeat while (Objective reached?) is (no)
+->yes;
+
+:Notify player that objective is reached;
+:Clear path display;
+
+stop
+@enduml
+```

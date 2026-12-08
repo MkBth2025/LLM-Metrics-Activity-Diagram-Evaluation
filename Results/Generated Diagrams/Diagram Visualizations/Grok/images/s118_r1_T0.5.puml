@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Collect data from FABS;
+:Collect data from FPDS;
+:Transform and map source data;
+:Generate D Files;
+:Validate D Files\n(consistency, format, business rules);
+if (Data accurate\nand consistent?) then (yes)
+  :Document generation\nand validation process;
+  :Archive approved D Files;
+else (no)
+  :Log validation errors;
+  :Correct source data\nin FABS or FPDS;
+  :Regenerate D Files;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Receive Update to FABS Submission;
+:Apply Changes to Submission;
+if (Update Valid?) then (yes)
+  :Evaluate Impact on Publish Status;
+  if (Publish Status Changed?) then (yes)
+    :Update Publish Status;
+    :Record State Change;
+    :Log Audit Trail;
+  else (no)
+    :Maintain Current Publish Status;
+  endif
+  :Persist Updated Submission;
+  :Enable Tracking of State Changes;
+else (no)
+  :Reject Update;
+  :Return Validation Errors;
+endif
+stop
+@enduml
+```

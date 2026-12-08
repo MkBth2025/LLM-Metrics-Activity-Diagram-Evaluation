@@ -1,0 +1,14 @@
+@startuml
+start
+:Meet with researcher;
+:Inform researcher about Cornell's repository system;
+if (Has specific funder requirements?) then (yes)
+  :Review specific funder policies;
+  :Demonstrate how repository meets funder compliance;
+else (no)
+  :Explain general best practices for open access compliance;
+endif
+:Provide instructions to archive research;
+:Provide instructions to share research;
+stop
+@enduml

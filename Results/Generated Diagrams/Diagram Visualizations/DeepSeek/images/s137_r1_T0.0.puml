@@ -1,0 +1,20 @@
+@startuml
+start
+:Admin selects a course;
+:Retrieve performance data for all enrolled students in the course;
+if (Data available?) then (yes)
+  :Sort students by performance metric (e.g., grade, score);
+  :Apply top-performer criteria (e.g., top 10% or score >= 90%);
+  if (Any students match criteria?) then (yes)
+    :Create list of top-performing students;
+    :Share list with course instructors;
+    stop
+  else (no)
+    :Notify admin: No students meet criteria;
+    stop
+  endif
+else (no)
+  :Notify admin: No performance data found;
+  stop
+endif
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access portfolio management;
+repeat
+  :Select currency;
+  :Enter asset amount and details;
+  if (Input valid?) then (yes)
+    :Store asset in selected currency;
+    :Update portfolio balance;
+  else (no)
+    :Display validation error;
+  endif
+repeat while (Add more currencies?) is (yes)
+:Review multi-currency portfolio;
+:Manage funds flexibly;
+stop
+@enduml
+```

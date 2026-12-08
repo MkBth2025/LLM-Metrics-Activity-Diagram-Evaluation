@@ -1,0 +1,62 @@
+```plantuml
+@startuml
+start
+
+:User prepares to leave the house;
+:ALFRED detects departure intent;
+
+:ALFRED checks user's checklist/profile
+for required items;
+
+if (Does user have a predefined checklist?) then (yes)
+  :Retrieve checklist of required items;
+else (no)
+  :Use default essential items list;
+endif
+
+:ALFRED compiles list of items to remind user;
+
+if (Are there items to remind about?) then (yes)
+  :ALFRED sends reminder notification to user;
+  :Display list of required items;
+
+  if (Does user acknowledge the reminder?) then (yes)
+    :User reviews the list of items;
+
+    repeat
+      :User checks each item;
+      if (Is item ready/collected?) then (yes)
+        :Mark item as collected;
+      else (no)
+        :Remind user to collect the item;
+        :User retrieves the item;
+        :Mark item as collected;
+      endif
+    repeat while (Are there unchecked items?) is (yes)
+    ->no;
+
+    :All items confirmed collected;
+    :ALFRED confirms user is ready to leave;
+
+  else (no)
+    :ALFRED resends reminder after short delay;
+    :User acknowledges reminder;
+    :User reviews items;
+  endif
+
+else (no)
+  :ALFRED notifies user no reminders needed;
+endif
+
+if (Does user want to update checklist?) then (yes)
+  :User updates personal checklist in ALFRED;
+  :ALFRED saves updated checklist;
+else (no)
+  :Proceed without changes;
+endif
+
+:User leaves the house;
+
+stop
+@enduml
+```

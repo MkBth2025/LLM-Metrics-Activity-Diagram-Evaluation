@@ -1,0 +1,17 @@
+@startuml
+start
+:Choose composition approach;
+if (Use shared provenance?) then (yes)
+  :Search by provenance attribute;
+  :Select objects matching the provenance;
+  :Create collection from selected objects;
+else (no)
+  :Combine existing collections and objects;
+  :Select existing collections;
+  :Select individual objects;
+  :Merge items into new collection;
+endif
+:Review and edit collection metadata;
+:Save new collection;
+stop
+@enduml

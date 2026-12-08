@@ -1,0 +1,17 @@
+@startuml
+start
+:Access Cornell University research directory;
+:Search for a specific research topic;
+:View search results;
+if (Are researchers found for the topic?) then (yes)
+  :Review researcher profiles and current work;
+  if (Does the research align with interests?) then (yes)
+    :Decide to pursue studies or research at Cornell;
+  else (no)
+    :Decide not to pursue studies or research at Cornell;
+  endif
+else (no)
+  :Decide not to pursue studies or research at Cornell;
+endif
+stop
+@enduml

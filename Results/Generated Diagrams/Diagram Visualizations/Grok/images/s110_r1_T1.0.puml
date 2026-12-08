@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Enter username and password;
+:Submit login request;
+if (Credentials correct?) then (yes)
+  :Login successful;
+  :Reset failed login counter;
+else (no)
+  :Increment failed login attempts;
+  if (Failed attempts >= 5?) then (yes)
+    :Temporarily lock the account;
+    :Notify user about temporary lock;
+  else (no)
+    :Display invalid credentials message;
+  endif
+endif
+stop
+@enduml
+```

@@ -1,0 +1,63 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User navigates to Diet Plan section;
+
+if (User is logged in?) then (yes)
+  :System retrieves user profile;
+  if (User profile is complete?) then (yes)
+    :System collects user health data;
+    :System analyzes age, weight, height, and BMI;
+    :System checks dietary preferences and restrictions;
+    if (User has specific health conditions?) then (yes)
+      :System applies medical dietary guidelines;
+    else (no)
+      :System applies general dietary guidelines;
+    endif
+    :System calculates daily caloric needs;
+    :System generates personalized meal plan;
+    :System includes breakfast, lunch, dinner, and snacks;
+    if (User has food allergies?) then (yes)
+      :System filters out allergen-containing foods;
+    else (no)
+      :System includes all suitable foods;
+    endif
+    :System presents personalized diet plan to user;
+    :User reviews the diet plan;
+    if (User accepts the diet plan?) then (yes)
+      :System saves diet plan to user profile;
+      :System sets up reminders and notifications;
+      :User starts following the diet plan;
+    else (no)
+      :User requests modifications;
+      :System adjusts diet plan based on feedback;
+      :System presents updated diet plan;
+      :User accepts updated diet plan;
+      :System saves updated diet plan;
+    endif
+    :System tracks user progress;
+  else (no)
+    :System prompts user to complete profile;
+    :User fills in missing health information;
+    :System validates entered data;
+    :System updates user profile;
+    :System generates personalized diet plan;
+  endif
+else (no)
+  :System prompts user to log in or register;
+  if (User has an account?) then (yes)
+    :User logs in;
+  else (no)
+    :User registers a new account;
+    :User enters personal health data;
+  endif
+  :System authenticates user;
+  :System retrieves or creates user profile;
+  :System generates personalized diet plan;
+endif
+
+stop
+@enduml
+```

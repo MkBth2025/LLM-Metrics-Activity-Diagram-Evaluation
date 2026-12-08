@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate collection composition;
+if (Choose composition method?) then (Shared provenance)
+  :Identify items with shared provenance;
+  :Group items by provenance;
+else (Combine existing items)
+  :Select existing collections;
+  :Select existing objects;
+  :Combine selected collections and objects;
+endif
+:Create new composed collection;
+:Save collection to organize content meaningfully;
+stop
+@enduml

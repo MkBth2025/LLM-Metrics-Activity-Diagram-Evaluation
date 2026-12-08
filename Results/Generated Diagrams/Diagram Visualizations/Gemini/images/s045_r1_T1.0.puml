@@ -1,0 +1,14 @@
+@startuml
+start
+:View instructor's answer;
+:Select rating for answer;
+if (Is rating valid?) then (yes)
+  :Submit rating;
+  :Save feedback;
+  :Update instructor's answer score;
+  :Display success message;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

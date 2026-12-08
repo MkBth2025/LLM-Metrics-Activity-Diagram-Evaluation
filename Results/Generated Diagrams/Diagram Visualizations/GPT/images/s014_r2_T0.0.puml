@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Identify dataset to evaluate;
+:Review data generation and processing steps;
+:Assess availability of source data, code, and documentation;
+:Estimate effort, time, and cost to reproduce data;
+
+if (Can data be reproduced efficiently?) then (yes)
+  :Classify data as reproducible;
+  :Decide on lighter or reproducibility-based storage approach;
+else (no)
+  :Classify data as not efficiently reproducible;
+  :Decide on durable or long-term storage approach;
+endif
+
+:Record storage decision and rationale;
+stop
+
+@enduml

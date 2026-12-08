@@ -1,0 +1,20 @@
+@startuml
+start
+:Researcher requests remote access;
+:Display login page;
+:Enter credentials;
+:System validates credentials;
+if (Valid credentials?) then (yes)
+  :Access granted;
+  :Researcher works on remote data;
+  :Logout / session timeout;
+  stop
+else (no)
+  :Display error message;
+  if (Retry?) then (yes)
+    -> back to :Enter credentials;
+  else (no)
+    stop
+  endif
+endif
+@enduml

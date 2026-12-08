@@ -1,0 +1,19 @@
+@startuml
+start
+:Player adjusts graphics settings;
+:Player selects "Apply";
+:System evaluates if settings exceed hardware capabilities;
+if (Settings exceed capabilities?) then (yes)
+  :Display warning message to player;
+  if (Player's choice) then (Ignore and Apply)
+    :Apply settings with performance risk;
+    stop
+  else (Cancel)
+    :Revert to previous settings;
+    stop
+  endif
+else (no)
+  :Apply settings;
+  stop
+endif
+@enduml

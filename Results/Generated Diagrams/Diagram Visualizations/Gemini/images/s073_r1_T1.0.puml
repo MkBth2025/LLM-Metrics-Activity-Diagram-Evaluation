@@ -1,0 +1,18 @@
+@startuml
+start
+:Log into educational platform;
+:Navigate to Coursework Management;
+:Select "Assign New Exercise";
+:Enter exercise description and materials;
+:Set exercise deadline;
+if (Is deadline valid and in the future?) then (yes)
+  :Select students to assign;
+  :Confirm assignment;
+  :System saves exercise;
+  :System adds deadline to coursework calendar;
+else (no)
+  :System displays "Invalid Deadline" error;
+  :Abort assignment creation;
+endif
+stop
+@enduml

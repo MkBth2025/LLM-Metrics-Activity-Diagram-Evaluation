@@ -1,0 +1,17 @@
+@startuml
+start
+:Asset manager stores digital asset;
+:Primary copy created and stored locally;
+:Redundant copy created and stored in cloud;
+:Schedule integrity check (e.g., checksum);
+if (Copy lost or corrupted?) then (yes)
+  :Identify faulty copy;
+  :Retrieve intact redundant copy;
+  :Restore faulty copy from intact copy;
+  :Log recovery action;
+  stop
+else (no)
+  :All copies validated;
+  stop
+endif
+@enduml

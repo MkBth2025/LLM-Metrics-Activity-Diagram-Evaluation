@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Select Class;
+:Load Student Roster;
+:Load Assignment Records;
+while (More students?) is (yes)
+  :Count missing assignments;
+  if (Exceeds threshold?) then (yes)
+    :Add to flagged list;
+  else (no)
+  endif
+endwhile (no)
+:Display flagged students;
+stop
+@enduml
+```

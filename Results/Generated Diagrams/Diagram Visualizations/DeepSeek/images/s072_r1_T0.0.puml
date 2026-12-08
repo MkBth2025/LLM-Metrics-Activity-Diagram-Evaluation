@@ -1,0 +1,18 @@
+@startuml
+start
+:Collect all research output data;
+repeat
+  :Select next record;
+  :Check current affiliation;
+  if (Is affiliation correctly attributed?) then (yes)
+    :No change needed;
+  else (no)
+    :Assign correct institution affiliation;
+    :Log correction for audit;
+  endif
+  :Mark record as verified;
+repeat while (More records to process?) is (yes)
+:Update citation metrics;
+:Generate attribution report;
+stop
+@enduml

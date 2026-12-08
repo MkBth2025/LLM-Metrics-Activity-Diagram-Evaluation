@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Log into admin dashboard;
+:Access notification system;
+:Create new notification;
+:Input message about technical issue;
+:Select all users as recipients;
+if (Ready to send?) then (yes)
+  :Send notification to all users;
+  :Confirm successful delivery;
+else (no)
+  :Revise notification;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Review book return records;
+:Identify overdue returns;
+if (Late returns found?) then (yes)
+  :Select affected users;
+  :Prepare violation notification;
+  :Send notification to user(s);
+  :Log notification and violation;
+else (no)
+  :No notifications required;
+endif
+stop
+@enduml
+```

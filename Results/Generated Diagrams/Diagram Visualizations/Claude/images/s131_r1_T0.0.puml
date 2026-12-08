@@ -1,0 +1,63 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager accesses system;
+:Select action for archival description;
+
+if (Action selected?) then (Create)
+  :Enter archival description details;
+  :Validate input data;
+  if (Data valid?) then (yes)
+    :Save new archival description;
+    :Display success message;
+  else (no)
+    :Display validation errors;
+    :Prompt to correct input;
+    :Re-enter archival description details;
+    :Save new archival description;
+    :Display success message;
+  endif
+elseif (Action selected?) then (Update)
+  :Search for existing archival description;
+  if (Record found?) then (yes)
+    :Display current archival description;
+    :Modify archival description details;
+    :Validate updated data;
+    if (Data valid?) then (yes)
+      :Save updated archival description;
+      :Display success message;
+    else (no)
+      :Display validation errors;
+      :Prompt to correct input;
+      :Re-enter corrected details;
+      :Save updated archival description;
+      :Display success message;
+    endif
+  else (no)
+    :Display record not found message;
+  endif
+elseif (Action selected?) then (Delete)
+  :Search for existing archival description;
+  if (Record found?) then (yes)
+    :Display archival description details;
+    :Prompt for deletion confirmation;
+    if (Confirmed?) then (yes)
+      :Delete archival description;
+      :Display deletion success message;
+    else (no)
+      :Cancel deletion;
+      :Return to main menu;
+    endif
+  else (no)
+    :Display record not found message;
+  endif
+else (Cancel)
+  :Return to main menu;
+endif
+
+:Repository records updated;
+
+stop
+@enduml
+```

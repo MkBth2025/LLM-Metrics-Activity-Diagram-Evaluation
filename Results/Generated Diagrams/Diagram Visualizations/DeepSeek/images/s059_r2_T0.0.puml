@@ -1,0 +1,46 @@
+Here's a PlantUML activity diagram for the "Request New Books" user story:
+
+```plantuml
+@startuml
+|User|
+start
+:Login to profile;
+|System|
+if (Authentication successful?) then (no)
+  :Display error message;
+  stop
+else (yes)
+  |User|
+  :Navigate to "Request New Books" section;
+  :Search for desired book(s);
+  |System|
+  :Display search results;
+  if (Book found?) then (no)
+    |User|
+    :Refine search or suggest a title;
+    |System|
+    :Log suggestion for review;
+    stop
+  else (yes)
+    |User|
+    :Select book(s) to request;
+    :Submit request;
+    |System|
+    if (Request within limit?) then (no)
+      :Notify user of request limit reached;
+      stop
+    else (yes)
+      if (Book available?) then (yes)
+        :Reserve book for user;
+        :Send confirmation with pickup/delivery details;
+      else (no)
+        :Add to waitlist or backorder queue;
+        :Notify user of estimated availability;
+      endif
+      :Update user profile with request status;
+      stop
+    endif
+  endif
+endif
+@enduml
+```

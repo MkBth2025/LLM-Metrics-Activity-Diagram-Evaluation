@@ -1,0 +1,18 @@
+@startuml
+start
+:New educational visit is scheduled;
+:Archivist reviews material requirements;
+if (Are suitable scans already in repository?) then (yes)
+  :Retrieve existing scans;
+else (no)
+  :Select archival material to scan;
+  repeat
+    :Scan material;
+    :Check scan quality;
+  repeat while (Quality not acceptable?)
+  :Add metadata (tags, visit details);
+  :Store scan in repository;
+endif
+:Use scans for visit;
+stop
+@enduml

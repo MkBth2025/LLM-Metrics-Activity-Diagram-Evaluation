@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Trigger hardware detection;
+:Scan system for CPU, GPU, RAM\nand display specs;
+if (Detection successful?) then (yes)
+  :Analyze hardware capabilities;
+  :Calculate optimal graphics settings;
+  :Suggest recommended settings to player;
+else (no)
+  :Load safe default settings;
+  :Notify player of limited detection;
+endif
+:Apply selected settings;
+stop
+@enduml
+```

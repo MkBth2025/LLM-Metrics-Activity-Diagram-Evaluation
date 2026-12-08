@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate asset storage;
+:Select desired currency;
+if (Is currency supported?) then (yes)
+  :Enter asset amount;
+  :Process deposit transaction;
+  :Store assets in selected currency wallet;
+  :Update multi-currency portfolio balances;
+  :Display flexible funds overview;
+else (no)
+  :Display unsupported currency error;
+endif
+stop
+@enduml

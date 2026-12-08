@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Admin sets GPA threshold;
+:Student requests max credit enrollment;
+:Get student's GPA;
+if (GPA below threshold?) then (yes)
+  :Restrict to reduced credit limit;
+  :Notify student of restriction;
+else (no)
+  :Allow maximum credits;
+endif
+:Process enrollment;
+:Update academic records;
+stop
+@enduml
+```

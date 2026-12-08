@@ -1,0 +1,59 @@
+```plantuml
+@startuml
+start
+
+:User logs into the system;
+:User navigates to Asset Management;
+:User selects "Add/Manage Assets";
+
+if (Does user have existing assets?) then (yes)
+  :Display existing assets with currencies;
+else (no)
+  :Display empty asset portfolio;
+endif
+
+:User selects option to add new asset;
+:User enters asset details (name, amount);
+:User selects currency for the asset;
+
+if (Is selected currency supported?) then (yes)
+  :System validates asset details;
+  if (Are asset details valid?) then (yes)
+    :System stores asset in selected currency;
+    :System updates portfolio with new asset;
+    :Display success confirmation;
+  else (no)
+    :Display validation error message;
+    :Prompt user to correct details;
+    stop
+  endif
+else (no)
+  :Display unsupported currency message;
+  :Prompt user to select another currency;
+  stop
+endif
+
+:User views portfolio with multiple currencies;
+
+if (Does user want to add another asset in different currency?) then (yes)
+  :User repeats asset addition process;
+  :System stores asset in new currency;
+  :System updates portfolio;
+else (no)
+  :Display final multi-currency portfolio summary;
+endif
+
+if (Does user want to convert currency?) then (yes)
+  :User selects asset and target currency;
+  :System fetches current exchange rate;
+  :System calculates converted amount;
+  :Display converted value to user;
+else (no)
+  :User manages assets as is;
+endif
+
+:User exits Asset Management;
+
+stop
+@enduml
+```

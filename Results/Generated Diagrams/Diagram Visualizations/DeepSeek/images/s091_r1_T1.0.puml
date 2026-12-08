@@ -1,0 +1,24 @@
+@startuml
+start
+
+if (Is teacher authenticated?) then (no)
+  :Redirect to login;
+  :Authenticate;
+else (yes)
+endif
+
+:Display list of courses taught;
+:Teacher selects a course;
+:Retrieve student enrollments for selected course;
+
+if (Students enrolled?) then (yes)
+  :Display list of students;
+  :Teacher selects a student;
+  :Display student details;
+  stop
+else (no)
+  :Display "No students enrolled";
+  stop
+endif
+
+@enduml

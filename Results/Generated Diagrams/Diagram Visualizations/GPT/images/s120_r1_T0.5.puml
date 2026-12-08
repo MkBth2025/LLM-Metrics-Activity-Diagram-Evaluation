@@ -1,0 +1,25 @@
+@startuml
+start
+
+:API user identifies required datasets;
+:Authenticate and authorize API access;
+
+if (Access granted?) then (yes)
+  :Request data from Dataset A;
+  :Request data from Dataset B;
+  :Validate responses from datasets;
+
+  if (All dataset responses valid?) then (yes)
+    :Transform and normalize data;
+    :Combine data from multiple datasets;
+    :Build richer user experience using combined data;
+  else (no)
+    :Handle invalid or incomplete dataset response;
+  endif
+
+else (no)
+  :Return access denied error;
+endif
+
+stop
+@enduml

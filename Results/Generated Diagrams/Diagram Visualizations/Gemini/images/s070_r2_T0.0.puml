@@ -1,0 +1,24 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Change Account Type";
+:View available account types;
+:Select new account type;
+if (Is new type different from current?) then (yes)
+  if (Is paid account type?) then (yes)
+    :Process payment;
+    if (Payment successful?) then (yes)
+      :Update account type;
+      :Show success message;
+    else (no)
+      :Show payment error;
+    endif
+  else (no)
+    :Update account type;
+    :Show success message;
+  endif
+else (no)
+  :Show "No change needed" message;
+endif
+stop
+@enduml

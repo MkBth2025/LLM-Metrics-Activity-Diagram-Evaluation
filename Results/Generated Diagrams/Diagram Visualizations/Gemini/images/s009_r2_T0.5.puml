@@ -1,0 +1,14 @@
+@startuml
+start
+:Trigger: Weekly Schedule;
+:System retrieves user workout data for the past week;
+if (Are there logged workouts?) then (yes)
+  :System generates weekly performance report;
+else (no)
+  :System generates 'no activity' report;
+endif
+:System sends report to user;
+:User receives weekly report;
+:User reviews performance;
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+:Admin requests access to Academic Data;
+if (Is Admin authorized?) then (yes)
+  :System displays Academic Management Dashboard;
+  :Admin selects data type to manage;
+  if (Manage Courses?) then (yes)
+    :System retrieves all courses;
+    :Admin views and manages course data;
+  else (no)
+    if (Manage Instructors?) then (yes)
+      :System retrieves instructor information;
+      :Admin views and manages instructor data;
+    else (no)
+      :Return to Dashboard;
+    endif
+  endif
+  :System saves academic data updates;
+else (no)
+  :Display Access Denied;
+endif
+stop
+@enduml

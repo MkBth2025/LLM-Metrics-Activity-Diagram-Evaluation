@@ -1,0 +1,31 @@
+@startuml
+start
+:User navigates to "Change Password";
+:System requests current password;
+:User enters current password;
+if (Current password correct?) then (yes)
+  label new_password_prompt
+  :System prompts for new password;
+  :User enters new password;
+  :System asks to confirm new password;
+  :User enters password confirmation;
+  if (New passwords match?) then (yes)
+    :System checks if new password\nis among recent passwords;
+    if (Recently used?) then (yes)
+      :Display error: "Cannot reuse a recent password.";
+      -> new_password_prompt;
+    else (no)
+      :Save new password;\nAdd old password to password history;
+      :Display success message;
+      stop
+    endif
+  else (no)
+    :Display error: "Passwords do not match.";
+    -> new_password_prompt;
+  endif
+else (no)
+  :Display error: "Incorrect current password.";
+  stop
+endif
+@enduml
+```

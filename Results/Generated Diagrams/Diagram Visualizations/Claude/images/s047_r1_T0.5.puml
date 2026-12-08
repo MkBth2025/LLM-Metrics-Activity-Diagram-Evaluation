@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:User enrolls in course;
+:User completes course modules;
+
+if (All modules completed?) then (yes)
+  :System checks completion status;
+  if (Completion criteria met?) then (yes)
+    :System generates certificate;
+    :System sends certificate to user;
+    :User receives certificate;
+    if (User wants to download certificate?) then (yes)
+      :User downloads certificate;
+    else (no)
+      :User views certificate online;
+    endif
+    :User validates achievement;
+  else (no)
+    :System notifies user of incomplete requirements;
+    :User reviews remaining requirements;
+    :User completes remaining modules;
+  endif
+else (no)
+  :System displays progress status;
+  :User continues course modules;
+endif
+
+stop
+@enduml
+```

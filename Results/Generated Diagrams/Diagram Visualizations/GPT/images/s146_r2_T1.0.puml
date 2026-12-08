@@ -1,0 +1,49 @@
+@startuml
+start
+
+:Define backup policy and schedule;
+:Identify systems, data, and configurations to back up;
+:Select backup storage location and retention rules;
+:Configure managed backup protocol;
+
+if (Is backup configuration valid?) then (yes)
+  :Initiate scheduled backup;
+  :Capture system data, databases, and configurations;
+  :Encrypt and transfer backup to managed storage;
+  
+  if (Did backup complete successfully?) then (yes)
+    :Verify backup integrity;
+    
+    if (Is backup integrity valid?) then (yes)
+      :Record backup status and timestamp in logs;
+      :Monitor retention and backup health;
+      :Perform periodic recovery test;
+      
+      if (Is recovery test successful?) then (yes)
+        :Confirm data is protected and recoverable;
+      else (no)
+        :Investigate recovery failure;
+        :Correct backup or restore configuration;
+        :Repeat backup and recovery test;
+      endif
+      
+    else (no)
+      :Mark backup as invalid;
+      :Alert system administrator;
+      :Re-run backup job;
+    endif
+    
+  else (no)
+    :Log backup failure;
+    :Alert system administrator;
+    :Diagnose cause of failure;
+    :Retry backup job;
+  endif
+
+else (no)
+  :Review and correct backup configuration;
+  :Revalidate backup settings;
+endif
+
+stop
+@enduml

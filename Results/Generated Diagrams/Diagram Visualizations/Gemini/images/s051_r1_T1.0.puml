@@ -1,0 +1,18 @@
+@startuml
+start
+:User navigates to Weekly Workout Plan section;
+if (Is user logged in?) then (yes)
+else (no)
+  :Prompt for login;
+  :User logs in;
+endif
+:System retrieves weekly workout plan;
+if (Does plan exist?) then (yes)
+  :Display weekly workout plan;
+  :User views routine to track progress;
+else (no)
+  :Display "No workout plan found" message;
+  :Prompt user to create a new routine;
+endif
+stop
+@enduml

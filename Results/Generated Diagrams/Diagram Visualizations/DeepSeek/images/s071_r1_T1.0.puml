@@ -1,0 +1,24 @@
+@startuml
+start
+:User selects "Extend Return Deadline" for a borrowed book;
+:System retrieves loan details;
+if (Is the book overdue?) then (yes)
+  :Display error: "Cannot extend – book is overdue";
+  stop
+else (no)
+  if (Has the maximum number of extensions been reached?) then (yes)
+    :Display error: "Cannot extend – maximum extensions reached";
+    stop
+  else (no)
+    if (Is the book requested by another user?) then (yes)
+      :Display error: "Cannot extend – another user has a hold";
+      stop
+    else (no)
+      :Calculate new due date (current due date + standard loan period);
+      :Update loan record with new due date;
+      :Display confirmation message with new due date;
+      stop
+    endif
+  endif
+endif
+@enduml

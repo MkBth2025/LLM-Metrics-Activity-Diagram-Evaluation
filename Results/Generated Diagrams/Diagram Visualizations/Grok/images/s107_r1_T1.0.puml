@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Log into Student Portal;
+:Navigate to My Courses;
+:Select course to drop;
+:Confirm drop request;
+
+if (Within drop deadline\nand no holds?) then (yes)
+  :Remove course from enrollment;
+  :Update academic records;
+  :Adjust workload/view schedule;
+  :Send confirmation;
+else (no)
+  :Display error message;
+  :Show denial reason;
+endif
+
+stop
+@enduml
+```

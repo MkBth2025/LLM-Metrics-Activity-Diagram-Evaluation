@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Start game session;
+:Begin monitoring inactivity;
+repeat
+  :Check for user activity;
+  if (Activity detected?) then (yes)
+    :Reset inactivity timer;
+  else (no)
+    :Increment inactivity timer;
+    if (Inactivity threshold reached?) then (yes)
+      :Return to main menu;
+      :Release system resources;
+      break
+    endif
+  endif
+repeat while (Session active)
+stop
+@enduml
+```

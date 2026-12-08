@@ -1,0 +1,12 @@
+@startuml
+start
+:User enrolls in course;
+while (Course not complete?) is (yes)
+  :Study course content;
+  note right: User progresses through modules
+endwhile (no)
+:Generate certificate of completion;
+:Notify user via email;
+:User receives and downloads certificate;
+stop
+@enduml

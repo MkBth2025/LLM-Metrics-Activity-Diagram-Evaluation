@@ -1,0 +1,15 @@
+@startuml
+start
+:Retrieve FABS data;
+:Retrieve FPDS data;
+:Transform and merge data;
+label gen
+:Generate D File;
+:Validate D File;
+if (Data accurate and consistent?) then (yes)
+  stop
+else (no)
+  :Fix errors and inconsistencies;
+  -> gen;
+endif
+@enduml

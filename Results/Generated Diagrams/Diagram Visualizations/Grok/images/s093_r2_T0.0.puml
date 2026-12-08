@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Access Profile;
+:Select Buy Cryptocurrency;
+:Choose Cryptocurrency;
+:Enter Purchase Amount;
+:Select Payment Method;
+:Review Order Details;
+if (Details correct and\nsufficient funds?) then (yes)
+  :Confirm Purchase;
+  :Process Transaction;
+  if (Transaction successful?) then (yes)
+    :Add Cryptocurrency to Wallet;
+    :Show Success Confirmation;
+  else (no)
+    :Display Transaction Error;
+  endif
+else (no)
+  :Show Error or Edit Option;
+endif
+stop
+@enduml
+```

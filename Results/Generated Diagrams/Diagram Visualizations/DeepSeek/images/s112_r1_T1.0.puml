@@ -1,0 +1,25 @@
+@startuml
+|User|
+start
+:Initiate interaction with ALFRED;
+|ALFRED|
+:Greet user;
+:Ask what user wants to learn about; as "askTopic"
+|User|
+:Respond with "art exhibitions" or "museums";
+|ALFRED|
+if (Topic?) then (exhibitions)
+  :Retrieve data about art exhibitions;
+  :Display exhibition details;
+else (museums)
+  :Retrieve data about museums;
+  :Display museum details;
+endif
+:Prompt user if they want to explore more;
+|User|
+if (Want to explore more?) then (yes)
+  -> (askTopic)
+else (no)
+  stop
+endif
+@enduml

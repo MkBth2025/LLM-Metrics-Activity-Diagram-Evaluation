@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Admin attempts to enroll a student in a class;
+:Check current class enrollment against capacity;
+
+if (Class capacity reached?) then (yes)
+  :Prevent enrollment;
+  :Notify admin that class is full;
+else (no)
+  :Proceed with enrollment;
+  :Update class enrollment count;
+endif
+
+stop
+@enduml

@@ -1,0 +1,39 @@
+@startuml
+start
+:Prepare data package;
+:Validate package;
+if (Package valid?) then (no)
+  :Display validation errors;
+  stop
+else (yes)
+endif
+:Authenticate to CKAN;
+if (Auth success?) then (no)
+  :Auth error;
+  stop
+else (yes)
+endif
+if (Package targets existing dataset?) then (yes)
+  :Retrieve dataset;
+  :Update metadata from package;
+  :Update resources (replace/add files);
+else (no)
+  :Create new dataset;
+  :Set metadata from package;
+  :Upload resource files;
+endif
+if (Resource operation successful?) then (no)
+  :Handle resource error;
+  stop
+else (yes)
+endif
+:Set dataset visibility;
+:Publish dataset;
+if (Publication successful?) then (no)
+  :Show publication failure;
+  stop
+else (yes)
+endif
+:Notify user of publication success;
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+:Library staff inputs search query;
+:System validates query;
+fork
+  :Search local system index;
+fork again
+  :Send query via API to external trusted systems;
+  if (External system responds successfully?) then (yes)
+    :Fetch external digital item metadata;
+  else (no)
+    :Return empty external result set;
+  endif
+end fork
+:Merge local and external search results;
+:Format combined results for seamless access;
+if (Any digital items found?) then (yes)
+  :Display unified results list to staff;
+else (no)
+  :Display "No items found" message;
+endif
+stop
+@enduml

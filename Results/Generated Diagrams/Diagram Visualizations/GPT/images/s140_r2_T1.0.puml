@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Camp administrator opens camp management system;
+:Navigate to "Camp Groups";
+:System retrieves all camp groups;
+
+if (Camp groups found?) then (yes)
+  :Display list of camp groups;
+  :Select a camp group;
+  :System retrieves scheduled events for selected group;
+
+  if (Scheduled events found?) then (yes)
+    :Display scheduled events for the camp group;
+    :Review daily activities;
+    :Inform counselors about daily activities;
+  else (no)
+    :Display "No scheduled events" message;
+  endif
+
+else (no)
+  :Display "No camp groups available" message;
+endif
+
+stop
+@enduml

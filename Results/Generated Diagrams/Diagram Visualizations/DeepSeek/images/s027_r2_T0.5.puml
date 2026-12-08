@@ -1,0 +1,13 @@
+@startuml
+start
+:Publisher views deleted data packages;
+:Publisher selects data packages to restore;
+if (Confirm restoration?) then (yes)
+  :System restores selected data packages;
+  :Data packages become visible;
+  stop
+else (no)
+  :Cancel restoration;
+  stop
+endif
+@enduml

@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Access Application Portal;
+
+:Create or Log In to Account;
+
+if (Has Account?) then (yes)
+  :Log In with Credentials;
+else (no)
+  :Register New Account;
+endif
+
+:Select Application Type;
+
+:Fill in Personal Information;
+
+:Fill in Required Details for Transaction;
+
+:Upload Required Documents;
+
+if (All Required Documents Uploaded?) then (no)
+  :Return to Document Upload;
+  :Upload Missing Documents;
+else (yes)
+  :Review Application Summary;
+endif
+
+if (Information Correct?) then (no)
+  :Edit Application Details;
+  :Review Application Summary;
+else (yes)
+  :Submit Application;
+endif
+
+if (Submission Successful?) then (yes)
+  :Receive Confirmation Number;
+  :Receive Confirmation Email;
+  :Application Forwarded to County;
+else (no)
+  :Display Error Message;
+  :Retry Submission;
+endif
+
+stop
+@enduml
+```

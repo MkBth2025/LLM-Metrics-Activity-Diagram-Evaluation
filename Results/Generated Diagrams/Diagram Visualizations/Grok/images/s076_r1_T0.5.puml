@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access Message Management Section;
+:Create New System Message;
+:Enter Message Content;
+:Set Start Time;
+:Set End Time;
+if (End Time > Start Time?) then (yes)
+  :Select Message Type\n(e.g. Downtime, Maintenance);
+  :Review Scheduled Period;
+  :Submit Schedule;
+  :System Validates and Stores Schedule;
+  :Display Success Confirmation;
+else (no)
+  :Show Validation Error;
+  :Return to Adjust Times;
+endif
+stop
+@enduml
+```

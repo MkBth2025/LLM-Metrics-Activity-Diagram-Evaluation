@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Repository support team member initiates mapping process;
+:Select source collection;
+:Browse/Search for item in source collection;
+
+if (Item found in source collection?) then (yes)
+  :Select item to map;
+  :Select target collection;
+  if (Target collection exists?) then (yes)
+    if (Item already mapped to target collection?) then (yes)
+      :Display message: Item already mapped;
+    else (no)
+      :Create mapping between item and target collection;
+      if (Mapping successful?) then (yes)
+        :Item now appears in both collections;
+        :Display success confirmation;
+      else (no)
+        :Display error message;
+        :Log mapping failure;
+      endif
+    endif
+  else (no)
+    :Display error: Target collection not found;
+    :Prompt to select a valid target collection;
+  endif
+else (no)
+  :Display error: Item not found;
+  :Prompt to search again or select different source collection;
+endif
+
+:End mapping process;
+
+stop
+@enduml
+```

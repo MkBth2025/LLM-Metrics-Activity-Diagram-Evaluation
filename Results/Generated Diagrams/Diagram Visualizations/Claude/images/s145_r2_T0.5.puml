@@ -1,0 +1,77 @@
+```plantuml
+@startuml
+start
+
+:User navigates to Change Password page;
+:User enters current password;
+
+if (Current password is correct?) then (yes)
+  :User enters new password;
+  :System checks password strength;
+  
+  if (Password meets strength requirements?) then (yes)
+    :System checks password history;
+    
+    if (Password was recently used?) then (yes)
+      :Display error message\n"Password was recently used.\nPlease choose a different password.";
+      :User enters a different new password;
+      :System checks password strength;
+      
+      if (Password meets strength requirements?) then (yes)
+        :System checks password history again;
+        
+        if (Password was recently used?) then (yes)
+          :Display error message\n"Please choose a unique password.";
+          stop
+        else (no)
+          :User confirms new password;
+          
+          if (Passwords match?) then (yes)
+            :System updates password;
+            :System adds old password to history;
+            :System sends confirmation email to user;
+            :Display success message\n"Password updated successfully.";
+          else (no)
+            :Display error message\n"Passwords do not match.";
+            stop
+          endif
+        endif
+      else (no)
+        :Display error message\n"Password does not meet strength requirements.";
+        stop
+      endif
+    else (no)
+      :User confirms new password;
+      
+      if (Passwords match?) then (yes)
+        :System updates password;
+        :System adds old password to history;
+        :System sends confirmation email to user;
+        :Display success message\n"Password updated successfully.";
+      else (no)
+        :Display error message\n"Passwords do not match.";
+        stop
+      endif
+    endif
+  else (no)
+    :Display error message\n"Password does not meet strength requirements.\nPlease try again.";
+    stop
+  endif
+else (no)
+  :Display error message\n"Current password is incorrect.";
+  
+  if (Max attempts reached?) then (yes)
+    :Lock account temporarily;
+    :Send security alert email to user;
+    stop
+  else (no)
+    :Prompt user to try again;
+    stop
+  endif
+endif
+
+:User is redirected to account dashboard;
+
+stop
+@enduml
+```

@@ -1,0 +1,76 @@
+```plantuml
+@startuml
+start
+
+:Initialize Backup Protocol;
+:Check System Status;
+
+if (System is operational?) then (yes)
+  :Identify Data to Backup;
+  :Select Backup Type;
+  
+  if (Backup Type?) then (Full Backup)
+    :Perform Full System Backup;
+  else (Incremental Backup)
+    :Identify Changed Data Since Last Backup;
+    :Perform Incremental Backup;
+  endif
+  
+  :Compress Backup Data;
+  :Encrypt Backup Data;
+  
+  if (Backup Storage Available?) then (yes)
+    :Transfer Backup to Storage Location;
+    
+    if (Remote Backup Enabled?) then (yes)
+      :Replicate Backup to Remote Location;
+      
+      if (Remote Transfer Successful?) then (yes)
+        :Confirm Remote Backup;
+      else (no)
+        :Log Remote Transfer Error;
+        :Retry Remote Transfer;
+      endif
+    else (no)
+      :Store Backup Locally Only;
+    endif
+    
+    :Verify Backup Integrity;
+    
+    if (Integrity Check Passed?) then (yes)
+      :Log Successful Backup;
+      :Update Backup Catalog;
+      :Send Success Notification to Administrator;
+    else (no)
+      :Log Integrity Failure;
+      :Alert Administrator of Corruption;
+      :Initiate Backup Retry;
+    endif
+    
+    :Apply Retention Policy;
+    
+    if (Old Backups Exceed Retention Period?) then (yes)
+      :Delete Expired Backups;
+      :Update Backup Catalog;
+    else (no)
+      :Retain All Current Backups;
+    endif
+    
+  else (no)
+    :Log Storage Unavailable Error;
+    :Alert Administrator;
+    :Pause Backup Protocol;
+  endif
+  
+else (no)
+  :Log System Unavailable;
+  :Notify Administrator;
+  :Schedule Backup Retry;
+endif
+
+:Generate Backup Report;
+:Archive Backup Logs;
+
+stop
+@enduml
+```

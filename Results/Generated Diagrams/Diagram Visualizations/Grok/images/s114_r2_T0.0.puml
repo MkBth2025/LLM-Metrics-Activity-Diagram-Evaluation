@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Review case file and hearing requirements;
+:Prepare hearing materials and exhibits;
+if (All requirements met?) then (yes)
+  :Notify all participants of details;
+  :Distribute preparation instructions and materials;
+  if (All participants confirmed ready?) then (yes)
+    :Setup hearing logistics and technology;
+    :Support hearing execution\n(manage flow, exhibits, recording);
+    :Document outcomes and next actions;
+    stop
+  else (no)
+    :Follow up with unprepared participants;
+    stop
+  endif
+else (no)
+  :Fulfill missing requirements;
+  stop
+endif
+@enduml
+```

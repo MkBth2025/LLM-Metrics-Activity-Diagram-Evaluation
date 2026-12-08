@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify similar organizations;
+:Research their content management practices;
+if (Is public documentation available?) then (yes)
+  :Review public content guidelines and structures;
+else (no)
+  :Reach out to organization administrators;
+  :Conduct informational interviews;
+endif
+:Analyze gathered information;
+:Identify effective content management practices;
+:Make informed decisions for site content strategy;
+stop
+@enduml

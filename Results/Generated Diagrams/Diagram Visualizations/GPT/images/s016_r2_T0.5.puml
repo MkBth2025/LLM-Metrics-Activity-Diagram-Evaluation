@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Site administrator identifies need to understand content management practices;
+:Identify similar organizations;
+:Research how similar organizations manage content;
+:Collect examples, methods, and practices;
+:Analyze gathered information;
+
+if (Relevant effective practices found?) then (yes)
+  :Compare practices with own organization's needs;
+  :Determine applicable effective practices;
+  :Make informed decisions about content management;
+else (no)
+  :Refine research criteria;
+  :Seek additional organizations or sources;
+  :Analyze newly gathered information;
+  :Make informed decisions based on available insights;
+endif
+
+stop
+@enduml

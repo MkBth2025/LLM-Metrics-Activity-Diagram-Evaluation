@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Select a specific file;
+:Open question interface for the file;
+:Enter a question about the file;
+:Submit question;
+
+if (Is the file accessible and readable?) then (yes)
+  :System analyzes file contents;
+  :System generates answer based on the file;
+  :Display answer to researcher;
+else (no)
+  :Display error message;
+endif
+
+stop
+@enduml

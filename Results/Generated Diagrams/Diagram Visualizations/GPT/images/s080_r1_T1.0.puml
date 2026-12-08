@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open learning platform;
+:Navigate to "My Courses";
+
+if (User is authenticated?) then (Yes)
+  :Retrieve enrolled courses;
+  if (Any enrolled courses?) then (Yes)
+    :Display list of enrolled courses;
+    :User reviews courses;
+    :Manage learning activities;
+  else (No)
+    :Display message "No enrolled courses found";
+  endif
+else (No)
+  :Prompt user to log in;
+endif
+
+stop
+@enduml

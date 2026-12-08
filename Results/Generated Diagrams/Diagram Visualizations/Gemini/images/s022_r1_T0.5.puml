@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to login page;
+:Select "Forgot Password" option;
+:Enter registered email address;
+:Submit password reminder request;
+if (Is email registered to a Moderator?) then (yes)
+  :Generate password reminder;
+  :Send password reminder via email;
+  :Receive password reminder email;
+  :Use reminder to regain access;
+else (no)
+  :Display generic confirmation message;
+endif
+stop
+@enduml

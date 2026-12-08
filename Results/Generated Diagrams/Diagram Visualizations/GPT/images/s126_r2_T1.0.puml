@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Open archival scan management;
+:View list of scans for educational visits;
+
+if (Need to add a new scan?) then (yes)
+  :Upload or create scan record;
+  :Enter metadata for archival material;
+  :Associate scan with educational visit themes or topics;
+  :Save scan record;
+else (no)
+endif
+
+:Search or browse existing scans;
+:Select relevant scan;
+
+if (Need to update scan details?) then (yes)
+  :Edit metadata or associations;
+  :Save changes;
+else (no)
+endif
+
+if (Need to reuse scan for a future visit?) then (yes)
+  :Retrieve scan;
+  :Link or assign scan to future educational visit;
+else (no)
+endif
+
+:Confirm scan is available for future use;
+stop
+@enduml

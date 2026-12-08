@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Identify potential workflow candidates;
+:Collect usage, error, and impact data;
+if (Sufficient data collected?) then (yes)
+  :Assign priority scores based on criteria;
+  :Rank and sort candidates by score;
+  :Generate prioritized list;
+else (no)
+  :Gather additional metrics or stakeholder input;
+endif
+:Review and validate prioritized list;
+stop
+@enduml
+```

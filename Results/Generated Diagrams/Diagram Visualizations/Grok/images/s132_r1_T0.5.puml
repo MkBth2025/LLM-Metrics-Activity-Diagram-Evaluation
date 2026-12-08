@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Start game session;
+repeat
+  :Monitor player activity and timer;
+  if (Player input detected?) then (yes)
+    :Reset inactivity timer;
+  else (no)
+    if (Extended inactivity detected?) then (yes)
+      :Return to main menu;
+      break
+    else (no)
+      :Continue game session;
+    endif
+  endif
+repeat while (Session active?) is (yes)
+stop
+@enduml
+```

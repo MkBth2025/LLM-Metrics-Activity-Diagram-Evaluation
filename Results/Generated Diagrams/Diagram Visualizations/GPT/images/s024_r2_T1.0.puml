@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Admin reviews returned borrow records;
+if (Item returned late?) then (yes)
+  :Calculate fine based on overdue period and borrowing rules;
+  :Apply fine to member account;
+  :Update borrowing record with fine details;
+  :Notify member about the fine;
+else (no)
+  :No fine applied;
+endif
+
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Student selects "View Current Semester Courses";
+:Retrieve current semester;
+:Fetch enrolled courses for student in that semester;
+if (Courses found?) then (yes)
+  :Display list of courses with details;
+else (no)
+  :Display message: "No courses enrolled for this semester";
+endif
+stop
+@enduml

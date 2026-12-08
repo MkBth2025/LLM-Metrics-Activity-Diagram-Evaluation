@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin processes returned book;
+if (Is the book returned late?) then (yes)
+  :Identify user;
+  :Send late return violation notification;
+else (no)
+  :Process standard return;
+endif
+stop
+@enduml

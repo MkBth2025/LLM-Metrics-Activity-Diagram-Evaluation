@@ -1,0 +1,77 @@
+```plantuml
+@startuml
+start
+
+:Player is playing the game;
+
+repeat
+  :Game monitors player progress;
+  
+  if (Key moment reached?) then (yes)
+    :Identify autosave trigger;
+    :Collect current game state data;
+    :Serialize game state;
+    
+    if (Storage space available?) then (yes)
+      :Save game state to storage;
+      
+      if (Save successful?) then (yes)
+        :Display autosave notification to player;
+        :Update autosave checkpoint record;
+      else (no)
+        :Log save error;
+        :Display save failure warning to player;
+      endif
+      
+    else (no)
+      :Display storage full warning;
+      :Prompt player to free up space;
+      
+      if (Player frees up space?) then (yes)
+        :Retry saving game state;
+      else (no)
+        :Skip autosave;
+        :Warn player progress may be lost;
+      endif
+    endif
+    
+  else (no)
+    :Continue gameplay without saving;
+  endif
+  
+  if (Player wants to resume later?) then (yes)
+    :Player exits game;
+    :Player relaunches game;
+    :Display available autosave checkpoints;
+    
+    if (Autosave checkpoint exists?) then (yes)
+      :Player selects checkpoint to resume;
+      :Load saved game state;
+      
+      if (Load successful?) then (yes)
+        :Restore game to saved state;
+        :Player resumes gameplay from checkpoint;
+      else (no)
+        :Display load error message;
+        :Offer to start new game;
+        stop
+      endif
+      
+    else (no)
+      :Notify player no autosave found;
+      :Offer to start new game;
+      stop
+    endif
+    
+  else (no)
+    :Player continues current session;
+  endif
+
+repeat while (Player continues playing?) is (yes)
+->no;
+
+:Player ends game session;
+
+stop
+@enduml
+```

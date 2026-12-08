@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Review hearing case details\nand requirements;
+:Prepare documents, agenda\nand evidence packets;
+:Notify all participants\n(with instructions and links);
+:Verify technical/logistical setup;
+if (All requirements met\nand participants ready?) then (yes)
+  :Conduct pre-hearing briefing;
+  :Support hearing execution\n(facilitate, troubleshoot, record);
+else (no)
+  :Follow up on gaps\n(request missing items or confirm attendance);
+  -[dotted]-> "Re-verify readiness";
+endif
+:Document hearing outcomes\nand compliance;
+stop
+@enduml
+```

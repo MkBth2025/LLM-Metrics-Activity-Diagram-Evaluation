@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Receive API request to check user permissions;
+:Retrieve user information from system;
+
+if (User exists?) then (yes)
+  :Fetch user roles and permissions;
+  if (User has publisher role?) then (yes)
+    :Set publisher flag to true;
+    :Enable publisher functionality;
+    :Return response: User is a publisher;
+  else (no)
+    :Set publisher flag to false;
+    :Restrict publisher functionality;
+    :Return response: User is not a publisher;
+  endif
+else (no)
+  :Return error: User not found;
+endif
+
+stop
+@enduml
+```

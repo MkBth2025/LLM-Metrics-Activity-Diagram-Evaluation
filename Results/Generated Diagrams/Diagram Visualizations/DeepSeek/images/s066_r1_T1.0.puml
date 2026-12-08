@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to add dataset;
+:Check user permissions;
+if (Has publishing rights?) then (yes)
+    :Fill in dataset details;
+    :Submit dataset for creation;
+    :System creates dataset in hidden state;
+    stop
+else (no)
+    :Display error: Insufficient permissions;
+    stop
+endif
+@enduml

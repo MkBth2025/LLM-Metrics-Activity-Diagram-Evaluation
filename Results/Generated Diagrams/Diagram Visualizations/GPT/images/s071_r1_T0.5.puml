@@ -1,0 +1,27 @@
+@startuml
+start
+
+:User identifies a borrowed book;
+:User requests return deadline extension;
+
+if (Book is eligible for extension?) then (yes)
+  if (Maximum number of extensions reached?) then (yes)
+    :System denies extension request;
+    :System notifies user that no more extensions are allowed;
+  else (no)
+    if (Book is reserved by another user?) then (yes)
+      :System denies extension request;
+      :System notifies user that the book is reserved;
+    else (no)
+      :System calculates new return deadline;
+      :System updates loan record;
+      :System confirms new return deadline to user;
+    endif
+  endif
+else (no)
+  :System denies extension request;
+  :System notifies user that the book is not eligible for extension;
+endif
+
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Identify researcher needing repository information;
+:Assess researcher's funder requirements;
+if (Are there specific funder requirements?) then (yes)
+  :Compile compliance guidelines for specific funder;
+else (no)
+  :Compile general archiving guidelines;
+endif
+:Inform researcher about Cornell's repository system;
+:Guide researcher on how to archive and share research;
+stop
+@enduml

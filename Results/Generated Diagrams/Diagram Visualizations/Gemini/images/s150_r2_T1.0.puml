@@ -1,0 +1,17 @@
+@startuml
+start
+:Register new bond;
+:Review bond details;
+if (Is bond valid?) then (yes)
+  :Activate bond;
+  while (Are release conditions met?) is (no)
+    :Track bond lifecycle;
+    :Update bond status;
+  endwhile (yes)
+  :Process bond release;
+  :Close bond record;
+else (no)
+  :Reject bond;
+endif
+stop
+@enduml

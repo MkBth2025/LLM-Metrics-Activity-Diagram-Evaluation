@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to Login Page;
+:Select "Forgot Password";
+:Enter email address;
+if (Is email registered?) then (yes)
+  :Generate password reminder token;
+  :Send password reminder via email;
+  :Receive email;
+  :Use reminder to regain access;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

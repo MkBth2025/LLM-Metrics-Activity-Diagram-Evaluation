@@ -1,0 +1,38 @@
+@startuml
+start
+
+:Repository manager accesses archival descriptions;
+
+if (Select action?) then (Create)
+  :Enter new archival description details;
+  :Validate input;
+  if (Input valid?) then (Yes)
+    :Save archival description;
+    :Repository records updated;
+  else (No)
+    :Show validation errors;
+  endif
+
+elseif (Update)
+  :Select existing archival description;
+  :Modify archival description details;
+  :Validate input;
+  if (Input valid?) then (Yes)
+    :Save updated archival description;
+    :Repository records updated;
+  else (No)
+    :Show validation errors;
+  endif
+
+else (Delete)
+  :Select existing archival description;
+  if (Confirm deletion?) then (Yes)
+    :Delete archival description;
+    :Repository records updated;
+  else (No)
+    :Cancel deletion;
+  endif
+endif
+
+stop
+@enduml

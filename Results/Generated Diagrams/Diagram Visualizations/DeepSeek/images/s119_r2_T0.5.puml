@@ -1,0 +1,22 @@
+@startuml
+start
+:Access schedule management system;
+:View scheduled tasks/events;
+:Select a task/event to modify;
+:Display current details;
+repeat
+  :Edit details (time, date, etc.);
+  :Validate changes;
+  if (Changes invalid?) then (yes)
+    :Show error message;
+  endif
+repeat while (Changes invalid?) is (yes)
+->yes;
+:Save changes;
+:Update schedule;
+if (Modify another?) then (yes)
+  -> View scheduled tasks/events;
+else (no)
+  stop
+endif
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Student logs into academic portal;
+:Navigate to "My Grades" section;
+:Request previous grades;
+if (Grades available?) then (yes)
+  :Retrieve grades from database;
+  :Display grades and performance summary;
+  :Student reviews and monitors academic performance;
+else (no)
+  :Display "No previous grades found" message;
+endif
+stop
+@enduml
+```

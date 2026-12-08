@@ -1,0 +1,14 @@
+@startuml
+start
+:Access class catalog;
+:Select a specific class;
+:System displays dedicated class page;
+:Review class details (title, trainers, location, schedule, skill level, availability);
+:Evaluate class suitability;
+if (Is this the right class?) then (yes)
+  :Click registration link;
+else (no)
+  :Return to class catalog;
+endif
+stop
+@enduml

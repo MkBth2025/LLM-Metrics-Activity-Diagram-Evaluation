@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Customer uses the app;
+:Customer is prompted to provide feedback;
+
+if (Customer agrees to provide feedback?) then (yes)
+  :Customer fills out feedback form;
+  :Customer submits feedback;
+  :Feedback is stored in the system;
+  :Developer receives notification of new feedback;
+  :Developer opens feedback monitoring dashboard;
+  :Developer reviews submitted feedback;
+
+  if (Feedback requires action?) then (yes)
+    :Developer categorizes feedback (bug, feature request, improvement);
+
+    if (Is it a bug?) then (yes)
+      :Developer logs bug in issue tracker;
+      :Developer prioritizes and fixes the bug;
+      :Developer releases updated app version;
+    else (no)
+      if (Is it a feature request or improvement?) then (yes)
+        :Developer adds to product backlog;
+        :Developer plans implementation in future sprint;
+        :Developer implements improvement or feature;
+        :Developer releases updated app version;
+      else (no)
+        :Developer marks feedback as reviewed;
+      endif
+    endif
+
+    :Developer notifies customer of action taken;
+  else (no)
+    :Developer marks feedback as reviewed;
+  endif
+
+  :Developer analyzes feedback trends;
+  :Developer updates app roadmap based on insights;
+else (no)
+  :Customer continues using the app;
+endif
+
+stop
+@enduml
+```

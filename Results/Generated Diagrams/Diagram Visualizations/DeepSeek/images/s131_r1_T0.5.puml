@@ -1,0 +1,35 @@
+@startuml
+start
+:User selects action;
+if (Action?) then (Create)
+    :Enter archival description details;
+    :Validate details;
+    if (Valid?) then (Yes)
+        :Save new description;
+    else (No)
+        :Show validation error;
+        :Re-enter details;
+    endif
+    stop
+elseif (Update)
+    :Select an existing archival description;
+    :Modify details;
+    :Validate changes;
+    if (Valid?) then (Yes)
+        :Save updated description;
+    else (No)
+        :Show validation error;
+        :Correct details;
+    endif
+    stop
+elseif (Delete)
+    :Select an archival description;
+    :Confirm deletion;
+    if (Confirmed?) then (Yes)
+        :Delete description;
+    else (No)
+        :Cancel deletion;
+    endif
+    stop
+endif
+@enduml

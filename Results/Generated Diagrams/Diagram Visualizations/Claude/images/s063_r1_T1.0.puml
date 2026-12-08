@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Access Application Portal;
+:Fill in Personal Information;
+:Fill in Required Details;
+
+if (All Required Fields Completed?) then (yes)
+  :Attach Required Documents;
+  if (All Required Documents Uploaded?) then (yes)
+    :Review Application Summary;
+    if (Information Correct?) then (yes)
+      :Submit Application;
+      :Receive Confirmation Notice;
+      :Application Assigned Reference Number;
+      :County Receives Application;
+      stop
+    else (no)
+      :Edit Application Information;
+      :Review Application Summary;
+    endif
+  else (no)
+    :Receive Missing Documents Notification;
+    :Upload Missing Documents;
+  endif
+else (no)
+  :Receive Incomplete Form Warning;
+  :Complete Missing Fields;
+endif
+
+stop
+@enduml
+```

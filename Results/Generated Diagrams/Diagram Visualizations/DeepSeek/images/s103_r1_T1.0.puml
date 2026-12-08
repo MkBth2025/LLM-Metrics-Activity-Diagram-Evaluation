@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests a transaction;
+:Retrieve user's transaction limit and current usage;
+if (Is transaction limit exceeded? ) then (yes)
+  :Block transaction;
+  :Alert administrator and log attempt;
+  stop
+else (no)
+  :Process transaction;
+  :Update user's usage counters;
+  stop
+endif
+@enduml

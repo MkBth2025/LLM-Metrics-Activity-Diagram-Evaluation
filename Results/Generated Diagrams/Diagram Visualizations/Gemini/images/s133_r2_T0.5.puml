@@ -1,0 +1,16 @@
+@startuml
+start
+:Turn on ALFRED device;
+:Navigate to Settings;
+if (Experience vision difficulties?) then (yes)
+  :Open Visual Accessibility Menu;
+  :Increase text size;
+  :Adjust screen contrast;
+  :Save adaptation settings;
+else (no)
+  :Use standard display settings;
+endif
+:Read and interact with ALFRED interface;
+:Use device comfortably;
+stop
+@enduml

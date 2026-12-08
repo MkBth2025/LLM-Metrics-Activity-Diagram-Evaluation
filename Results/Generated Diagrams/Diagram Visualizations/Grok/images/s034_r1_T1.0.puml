@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access Admin Panel;
+:Select Student;
+:Review Performance (GPA, etc.);
+if (High-performing?) then (yes)
+  :Grant permission to exceed credit limit;
+  :Set increased credit limit;
+  :Update student record;
+else (no)
+  :Maintain standard credit limit;
+endif
+:Save changes;
+:Notify student;
+stop
+@enduml
+```

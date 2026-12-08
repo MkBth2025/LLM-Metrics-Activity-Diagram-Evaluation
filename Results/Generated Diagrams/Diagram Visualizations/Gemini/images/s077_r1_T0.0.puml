@@ -1,0 +1,21 @@
+@startuml
+start
+:Patron requests to create a personal account;
+:Patron enters account details and email address;
+if (Are account details valid?) then (yes)
+  :System creates personal account;
+  :Patron opts-in to email notifications;
+  :Patron selects specific reports and datasets to track;
+  if (Is a new version of a tracked report or dataset available?) then (yes)
+    :System generates email notification;
+    :System sends email to Patron;
+    :Patron reads email and stays updated;
+  else (no)
+    :System monitors for future updates;
+  endif
+else (no)
+  :System displays validation error;
+  :Patron is prompted to correct information;
+endif
+stop
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Researcher is off-site;
+:Initiate remote connection;
+:Authenticate credentials;
+if (Authentication successful?) then (yes)
+  :Access data repository;
+  :Retrieve required datasets;
+  :Perform research work;
+  :Synchronize changes;
+else (no)
+  :Access denied;
+  :Show error message;
+endif
+:Log out / terminate session;
+stop
+@enduml
+```

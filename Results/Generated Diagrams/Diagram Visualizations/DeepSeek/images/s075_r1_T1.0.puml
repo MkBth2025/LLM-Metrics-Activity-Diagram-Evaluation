@@ -1,0 +1,20 @@
+@startuml
+start
+:User publishes or unpublishes a publication,
+providing comments;
+if (Action?) then (Publish)
+  :Record Event:
+  - Performer: User
+  - Action: Published
+  - Comments: provided comments
+  - Timestamp: now;
+else (Unpublish)
+  :Record Event:
+  - Performer: User
+  - Action: Unpublished
+  - Comments: provided comments
+  - Timestamp: now;
+endif
+:Event recorded;
+stop
+@enduml

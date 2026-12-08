@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Initialize game with default difficulty;
+:Begin gameplay loop;
+while (Game session active?) is (yes)
+  :Collect player performance metrics\n(success rate, completion time, errors);
+  :Calculate current skill level;
+  if (Skill level > current difficulty?) then (yes)
+    :Increase difficulty\n(more challenges, faster pace);
+  elseif (Skill level < current difficulty?) then (yes)
+    :Decrease difficulty\n(fewer obstacles, more hints);
+  else (balanced)
+    :Maintain current difficulty;
+  endif
+  :Apply updated difficulty settings;
+  :Update game elements\n(enemies, levels, timers);
+endwhile (no)
+:End game session;
+stop
+@enduml
+```

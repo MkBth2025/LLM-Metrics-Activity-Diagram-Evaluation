@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Launch Game;
+:Detect Hardware\n(GPU, CPU, RAM, etc.);
+:Analyze Hardware Performance;
+if (Hardware Level?) then (High)
+  :Recommend Ultra/High Settings;
+elseif (Medium) then
+  :Recommend Medium Settings;
+else (Low)
+  :Recommend Low Settings;
+endif
+:Present Recommended Settings to Player;
+stop
+@enduml
+```

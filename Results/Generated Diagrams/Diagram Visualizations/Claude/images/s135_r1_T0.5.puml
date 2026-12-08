@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Moderator initiates invitation process;
+:Moderator opens team management panel;
+:Moderator enters estimator details (name/email);
+
+if (Is estimator already in the session?) then (yes)
+  :Display "Estimator already added" message;
+else (no)
+  :Check current number of invited estimators;
+  if (Has 15 estimators been reached?) then (yes)
+    :Display "Maximum limit of 15 estimators reached" message;
+    :Prevent additional invitations;
+  else (no)
+    :Add estimator to the invitation list;
+    :Send invitation to estimator;
+    :Estimator count incremented;
+    if (Does moderator want to invite more estimators?) then (yes)
+      :Moderator enters next estimator details;
+      if (Has 15 estimators been reached?) then (yes)
+        :Display "Maximum limit of 15 estimators reached" message;
+        :Prevent additional invitations;
+      else (no)
+        :Add estimator to the invitation list;
+        :Send invitation to estimator;
+        :Estimator count incremented;
+      endif
+    else (no)
+      :Finalize invitation list;
+    endif
+  endif
+endif
+
+:Display summary of invited estimators;
+:Session ready for collaboration;
+
+stop
+@enduml
+```

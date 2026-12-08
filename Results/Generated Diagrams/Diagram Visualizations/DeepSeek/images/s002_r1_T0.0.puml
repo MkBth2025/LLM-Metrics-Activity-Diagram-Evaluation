@@ -1,0 +1,11 @@
+@startuml
+start
+:User selects "Browse Books by Category";
+:Choose a category from list;
+if (Books exist for selected category?) then (yes)
+  :Display books in that category;
+else (no)
+  :Display "No books found" message;
+endif
+stop
+@enduml

@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:User identifies a doubt or question;
+:User navigates to course page;
+:User locates instructor contact or Q&A section;
+
+if (Is Q&A section available?) then (yes)
+  :User types question in Q&A section;
+  :User submits question;
+  if (Question submitted successfully?) then (yes)
+    :System notifies instructor of new question;
+    if (Instructor responds?) then (yes)
+      :User receives notification of response;
+      :User reads instructor's answer;
+      if (Doubt clarified?) then (yes)
+        :User marks question as resolved;
+      else (no)
+        :User asks follow-up question;
+        :User submits follow-up question;
+        :System notifies instructor of follow-up;
+      endif
+    else (no)
+      :User waits for response;
+      :User receives delayed notification;
+    endif
+  else (no)
+    :System displays error message;
+    :User retries submission;
+  endif
+else (no)
+  :User looks for direct messaging option;
+  if (Direct messaging available?) then (yes)
+    :User composes message to instructor;
+    :User sends message;
+    :Instructor receives message;
+    :Instructor replies to user;
+    :User reads reply;
+  else (no)
+    :User contacts support for assistance;
+  endif
+endif
+
+stop
+@enduml
+```

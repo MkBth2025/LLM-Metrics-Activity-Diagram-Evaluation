@@ -1,0 +1,62 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User navigates to Diet Plan section;
+
+if (User is logged in?) then (yes)
+  :System retrieves user profile;
+  if (User profile is complete?) then (yes)
+    :System collects user health data;
+    :System analyzes age, weight, height, and BMI;
+    :System checks dietary preferences and restrictions;
+    if (User has specific health conditions?) then (yes)
+      :System applies health condition filters;
+    else (no)
+      :System uses standard dietary guidelines;
+    endif
+    :System calculates daily caloric needs;
+    :System generates personalized meal plan;
+    if (User has food allergies?) then (yes)
+      :System removes allergen-containing foods;
+      :System substitutes with safe alternatives;
+    else (no)
+      :System finalizes meal plan;
+    endif
+    :System creates weekly diet schedule;
+    :System displays personalized diet plan to user;
+    :User reviews the diet plan;
+    if (User accepts the diet plan?) then (yes)
+      :System saves diet plan to user profile;
+      :System sets up meal reminders;
+      :User receives confirmation notification;
+    else (no)
+      :System prompts user to adjust preferences;
+      :User updates dietary preferences;
+      :System regenerates diet plan;
+      :System displays updated diet plan;
+      :System saves updated diet plan;
+    endif
+  else (no)
+    :System prompts user to complete profile;
+    :User fills in missing health information;
+    :System validates entered data;
+    :System saves completed profile;
+    :System generates personalized diet plan;
+  endif
+else (no)
+  :System redirects user to login page;
+  :User enters credentials;
+  if (Authentication successful?) then (yes)
+    :System retrieves user profile;
+    :System generates personalized diet plan;
+  else (no)
+    :System displays error message;
+    :User is prompted to register or retry;
+  endif
+endif
+
+stop
+@enduml
+```

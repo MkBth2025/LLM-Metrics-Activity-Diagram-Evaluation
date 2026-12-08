@@ -1,0 +1,26 @@
+@startuml
+start
+label login_loop
+:Check if account is locked;
+if (Account locked?) then (yes)
+  :Display "Account temporarily locked" message;
+  stop
+else (no)
+  :Enter username and password;
+  :Validate credentials;
+  if (Valid?) then (yes)
+    :Grant access;
+    stop
+  else (no)
+    :Increment failed attempt counter;
+    if (Failed attempts >= max?) then (yes)
+      :Lock account;
+      :Notify user about lock;
+      stop
+    else (no)
+      :Display error message;
+      -> login_loop;
+    endif
+  endif
+endif
+@enduml

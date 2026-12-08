@@ -1,0 +1,27 @@
+@startuml
+start
+:Publisher requests to restore deleted data packages;
+:System retrieves list of deleted packages;
+if (Deleted packages exist?) then (yes)
+  :Display list of deleted packages;
+  :Publisher selects data packages to restore;
+  if (Publisher has permission?) then (yes)
+    :Show confirmation prompt;
+    :Publisher confirms restoration;
+    :Execute restoration of selected packages;
+    if (Restoration successful?) then (yes)
+      :Update package status to visible;
+      stop
+    else (no)
+      :Display restoration failure message;
+      stop
+    endif
+  else (no)
+    :Display insufficient permissions error;
+    stop
+  endif
+else (no)
+  :Display no deleted packages message;
+  stop
+endif
+@enduml

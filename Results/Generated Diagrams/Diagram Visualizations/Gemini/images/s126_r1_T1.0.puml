@@ -1,0 +1,19 @@
+@startuml
+start
+:Access Educational Visits Dashboard;
+if (Select Action) then (Add New Scan)
+  :Upload scan of archival material;
+  :Add metadata and tags;
+  :Save to repository;
+else (Find and Reuse Scan)
+  :Search repository for existing scans;
+  :Review search results;
+  if (Suitable scan found?) then (Yes)
+    :Select scan;
+    :Reuse scan for future educational visit;
+  else (No)
+    :Initiate new scan process;
+  endif
+endif
+stop
+@enduml

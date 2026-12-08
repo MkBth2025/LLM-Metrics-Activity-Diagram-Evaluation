@@ -1,0 +1,20 @@
+@startuml
+|User|
+start
+:Enter initial personal data\n(age, weight, health goals,\nallergies, dietary preferences);
+|System|
+:Receive user data;
+while (Data complete and valid?) is (no)
+  :Request missing or invalid data;
+  |User|
+  :Provide missing/corrected data;
+  |System|
+  :Receive updated data;
+endwhile (yes)
+:Calculate daily calorie and nutrient needs;
+:Generate personalized diet plan;
+:Deliver plan to user;
+|User|
+:Review diet plan;
+stop
+@enduml

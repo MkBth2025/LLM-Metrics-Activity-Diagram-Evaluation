@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in as Repository Manager;
+:Navigate to System Messages Dashboard;
+:Initiate "New Scheduled Message";
+:Enter notification content (e.g., upcoming downtime);
+:Set start date and time;
+:Set end date and time;
+if (Is start time before end time?) then (yes)
+  :Save scheduled message;
+  :System queues message for display during specified period;
+  :Show success notification;
+else (no)
+  :Display invalid time period error;
+  :Prompt to correct dates;
+endif
+stop
+@enduml

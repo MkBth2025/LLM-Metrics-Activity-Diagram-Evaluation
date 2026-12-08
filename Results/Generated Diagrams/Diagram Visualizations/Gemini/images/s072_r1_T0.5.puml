@@ -1,0 +1,13 @@
+@startuml
+start
+:Select research data record;
+:Review data attribution;
+if (Is data properly attributed to our affiliation?) then (yes)
+  :Mark data as verified;
+else (no)
+  :Correct affiliation attribution;
+endif
+:Process data for citation metrics;
+:Update institutional citation metrics;
+stop
+@enduml

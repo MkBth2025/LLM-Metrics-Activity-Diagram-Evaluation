@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Select specific file;
+:Open file question interface;
+:Enter question about file;
+:Submit question;
+
+if (Is the question valid?) then (yes)
+  :System retrieves file contents;
+  :System analyzes question in file context;
+  :Generate answer based on file contents;
+  :Display answer to researcher;
+else (no)
+  :Display validation error;
+  :Prompt researcher to revise question;
+endif
+
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:User accesses application;
+:Navigate to Profile section;
+if (User authenticated?) then (yes)
+  :System retrieves account data;
+  :Fetch current balance;
+  :Display profile with balance;
+  :User views balance;
+else (no)
+  :Redirect to login;
+  :User enters credentials;
+  :Authenticate user;
+  :System retrieves account data;
+  :Fetch current balance;
+  :Display profile with balance;
+  :User views balance;
+endif
+stop
+@enduml
+```

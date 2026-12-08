@@ -1,0 +1,48 @@
+@startuml
+start
+
+:Open diet planning application;
+:Enter personal data;
+:Enter health goals;
+:Enter dietary preferences and restrictions;
+:Submit information;
+
+if (Is submitted data complete and valid?) then (yes)
+  :Analyze user data;
+  :Generate personalized diet plan;
+  :Present diet plan to user;
+  :User reviews diet plan;
+  if (Does user accept the plan?) then (yes)
+    :Save diet plan;
+    :Begin following diet plan;
+    stop
+  else (no)
+    :Request adjustments;
+    :Refine diet plan based on feedback;
+    :Present updated diet plan;
+    :Save diet plan;
+    :Begin following diet plan;
+    stop
+  endif
+else (no)
+  :Prompt user to correct or complete data;
+  :Resubmit information;
+  :Analyze user data;
+  :Generate personalized diet plan;
+  :Present diet plan to user;
+  :User reviews diet plan;
+  if (Does user accept the plan?) then (yes)
+    :Save diet plan;
+    :Begin following diet plan;
+    stop
+  else (no)
+    :Request adjustments;
+    :Refine diet plan based on feedback;
+    :Present updated diet plan;
+    :Save diet plan;
+    :Begin following diet plan;
+    stop
+  endif
+endif
+
+@enduml

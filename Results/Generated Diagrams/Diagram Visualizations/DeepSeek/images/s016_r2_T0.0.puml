@@ -1,0 +1,12 @@
+@startuml
+start
+:Identify similar organizations;
+repeat
+  :Select next organization;
+  :Gather information about\nits content management;
+repeat while (More organizations to analyze?) is (yes)
+-> no;
+:Analyze collected practices;
+:Make informed decisions;
+stop
+@enduml

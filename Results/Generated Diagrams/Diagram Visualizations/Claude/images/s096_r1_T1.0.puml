@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Researcher contacts library staff;
+
+:Library staff assesses researcher's needs;
+
+if (Researcher has funder requirements?) then (yes)
+  :Review funder's data sharing and archiving policies;
+  :Identify compliance requirements;
+else (no)
+  :Provide general information about repository system;
+endif
+
+:Inform researcher about Cornell's repository system;
+
+:Explain archiving and sharing features;
+
+if (Researcher understands repository system?) then (no)
+  :Provide additional guidance and resources;
+  :Answer researcher's questions;
+else (yes)
+endif
+
+if (Researcher needs to deposit research?) then (yes)
+  :Guide researcher through deposit process;
+  :Assist with metadata and documentation;
+  :Verify submission meets compliance requirements;
+  if (Submission is compliant?) then (no)
+    :Notify researcher of issues;
+    :Request corrections or additional information;
+    :Resubmit corrected deposit;
+  else (yes)
+  endif
+  :Confirm successful archiving in repository;
+  :Provide researcher with repository link/DOI;
+else (no)
+  :Provide repository documentation for future use;
+endif
+
+:Follow up with researcher for additional support;
+
+stop
+@enduml
+```

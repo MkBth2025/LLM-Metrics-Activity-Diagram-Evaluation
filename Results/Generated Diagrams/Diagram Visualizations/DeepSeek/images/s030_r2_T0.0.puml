@@ -1,0 +1,11 @@
+@startuml
+start
+:User logs food intake;
+:System updates daily calorie total;
+if (Daily calorie limit exceeded?) then (yes)
+  :Trigger notification to user;
+  stop
+else (no)
+  stop
+endif
+@enduml

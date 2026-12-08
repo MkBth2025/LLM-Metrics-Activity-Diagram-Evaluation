@@ -1,0 +1,17 @@
+@startuml
+start
+:Player selects "Save Game";
+if (Game state allows saving?) then (yes)
+  :Attempt to save game data;
+  if (Save successful?) then (yes)
+    :Show "Game Saved" message;
+    stop
+  else (no)
+    :Show "Save Failed" message;
+    stop
+  endif
+else (no)
+  :Show "Cannot save at this moment" message;
+  stop
+endif
+@enduml

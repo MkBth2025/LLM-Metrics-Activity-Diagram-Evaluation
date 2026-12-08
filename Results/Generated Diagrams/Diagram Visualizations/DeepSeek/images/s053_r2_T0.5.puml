@@ -1,0 +1,17 @@
+@startuml
+start
+:Staff member enters search query;
+:Initiate search for digital items;
+fork
+  :Search local library catalog;
+fork again
+  if (External trusted systems reachable?) then (yes)
+    :Query external trusted systems;
+  else (no)
+    :Skip (unavailable);
+  endif
+end fork
+:Combine results from local and external sources;
+:Display unified search results to staff;
+stop
+@enduml

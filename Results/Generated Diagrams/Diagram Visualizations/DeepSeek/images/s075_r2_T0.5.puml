@@ -1,0 +1,16 @@
+@startuml
+start
+:DPC initiates publication status change;
+if (Action?) then (Publish)
+  :Publish the publication;
+else (Unpublish)
+  :Unpublish the publication;
+endif
+:Determine DPC identity (who performed action);
+if (Comments provided?) then (yes)
+  :Record event containing:\n- Type (published/unpublished)\n- User (DPC)\n- Comments;
+else (no)
+  :Record event containing:\n- Type (published/unpublished)\n- User (DPC);
+endif
+stop
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Open application;
+:Request user's location;
+
+if (Location available?) then (yes)
+  :Detect current area;
+else (no)
+  :Prompt user to enter or enable location;
+  if (User provides location?) then (yes)
+    :Set user's area;
+  else (no)
+    :Show generic recommendations;
+    stop
+  endif
+endif
+
+:Fetch relevant news events for user's area;
+if (Relevant local news events found?) then (yes)
+  :Analyze local news topics;
+  :Match news topics with available content;
+  :Generate personalized recommendations;
+  :Display local content recommendations;
+else (no)
+  :Generate fallback recommendations;
+  :Display general content recommendations;
+endif
+
+stop
+@enduml

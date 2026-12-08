@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:User completes or views a course;
+:Identify course category/topic;
+:Retrieve user's learning history and preferences;
+:Search database for related courses in same area;
+if (Related courses found?) then (yes)
+  :Exclude already completed courses;
+  :Rank by relevance, rating and level;
+  :Display personalized recommendations;
+  :User receives and reviews recommendations;
+else (no)
+  :Show message "No related courses available";
+endif
+stop
+@enduml
+```

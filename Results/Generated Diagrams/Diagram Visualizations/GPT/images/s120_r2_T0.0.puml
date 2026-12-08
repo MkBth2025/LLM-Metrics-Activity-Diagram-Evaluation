@@ -1,0 +1,25 @@
+@startuml
+start
+
+:API user identifies required datasets;
+:Authenticate and authorize API access;
+:Request data from first dataset;
+:Request data from additional datasets;
+
+if (All dataset requests successful?) then (yes)
+  :Receive data from multiple datasets;
+  :Validate and normalize data formats;
+  :Combine data into a unified result;
+  :Use combined data to build richer user experiences;
+else (no)
+  :Handle failed or incomplete dataset responses;
+  if (Can proceed with partial data?) then (yes)
+    :Combine available data;
+    :Use partial combined data to build user experience;
+  else (no)
+    :Return error or retry request;
+  endif
+endif
+
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:Initiate dataset description review
+at project milestone or periodically;
+:Retrieve list of all project datasets;
+while (Datasets remaining?) is (yes)
+  :Select next dataset;
+  :Review current description
+  against project requirements;
+  if (Description accurate and complete?) then (yes)
+    :Mark description as verified;
+  else (no)
+    :Update description with current metadata;
+    :Validate updated description for
+    accuracy and completeness;
+  endif
+endwhile (no)
+:All dataset descriptions reviewed and updated;
+stop
+@enduml

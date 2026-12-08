@@ -1,0 +1,19 @@
+@startuml
+start
+:Log in as Camp Administrator;
+:Navigate to Schedule Management;
+:View list of scheduled tasks and events;
+:Select specific task or event to modify;
+:Edit task or event details;
+:Submit modifications;
+if (Are changes valid and conflict-free?) then (yes)
+  :Save updated task or event;
+  :Update overall camp schedule;
+  :Notify affected staff and campers;
+  :Display success message;
+else (no)
+  :Display scheduling conflict error;
+  :Prompt administrator to adjust details;
+endif
+stop
+@enduml

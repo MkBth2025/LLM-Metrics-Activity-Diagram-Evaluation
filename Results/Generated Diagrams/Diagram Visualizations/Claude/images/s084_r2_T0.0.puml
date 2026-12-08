@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:User prepares to leave the house;
+:ALFRED detects departure intent;
+
+:ALFRED checks user's predefined checklist;
+
+if (Checklist items defined?) then (yes)
+  :ALFRED reviews essential items list;
+  :ALFRED checks current conditions\n(weather, appointments, medications);
+  
+  if (Special conditions detected?) then (yes)
+    :ALFRED adds context-specific items\n(umbrella, medication, documents);
+  else (no)
+    :ALFRED uses standard checklist;
+  endif
+  
+  :ALFRED compiles reminder list;
+  :ALFRED sends reminders to user\n(voice, display, or notification);
+  
+  if (User acknowledges reminders?) then (yes)
+    :User confirms items collected;
+    
+    if (All items confirmed?) then (yes)
+      :ALFRED confirms user is ready to leave;
+      :User leaves the house;
+    else (no)
+      :ALFRED repeats missing items reminder;
+      :User collects remaining items;
+      :User confirms all items collected;
+      :User leaves the house;
+    endif
+    
+  else (no)
+    :ALFRED repeats reminder after delay;
+    :ALFRED alerts caregiver if no response;
+    :User leaves the house;
+  endif
+  
+else (no)
+  :ALFRED prompts user to set up checklist;
+  :ALFRED provides default essential items list;
+  :User reviews and confirms items;
+  :ALFRED saves checklist for future use;
+  :User leaves the house;
+endif
+
+:ALFRED logs reminder session;
+
+stop
+@enduml
+```

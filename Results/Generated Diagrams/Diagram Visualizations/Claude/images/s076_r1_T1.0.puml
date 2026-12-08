@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager accesses admin panel;
+:Navigates to System Messages section;
+:Selects option to create new scheduled message;
+:Enters message content;
+:Sets start date and time for message display;
+:Sets end date and time for message display;
+:Selects target audience (all users or specific groups);
+
+if (All required fields filled?) then (yes)
+  :Saves scheduled message;
+  if (Start time is now or in the past?) then (yes)
+    :Message is immediately activated and displayed to users;
+  else (no)
+    :Message is queued for future display;
+    :System waits until scheduled start time;
+    :Message becomes active and displayed to users;
+  endif
+  :System monitors current time continuously;
+  if (Current time reaches end date/time?) then (yes)
+    :Message is automatically deactivated;
+    :Message no longer displayed to users;
+    :Message moved to archived messages;
+  else (no)
+    :Message continues to be displayed;
+  endif
+  :Repository Manager can view message status;
+  if (Manager wants to modify or cancel message?) then (yes)
+    if (Message is still scheduled or active?) then (yes)
+      :Manager edits or deletes the message;
+      if (Edited?) then (yes)
+        :Updated message is saved and applied;
+      else (no)
+        :Message is cancelled and removed;
+      endif
+    else (no)
+      :Manager is notified message has already expired;
+    endif
+  else (no)
+    :No further action required;
+  endif
+else (no)
+  :System displays validation error;
+  :Prompts manager to fill in missing fields;
+  :Returns to message creation form;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:DPC selects publication;
+:DPC chooses to Publish or Unpublish;
+if (Publish selected?) then (yes)
+  :Publish publication;
+else (no)
+  :Unpublish publication;
+endif
+:DPC provides comments (optional);
+:System records event
+with performer, action, and comments;
+stop
+@enduml

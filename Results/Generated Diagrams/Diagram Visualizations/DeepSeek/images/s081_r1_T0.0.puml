@@ -1,0 +1,18 @@
+@startuml
+start
+:Receive weight and height data;
+:Calculate current BMI;
+if (Previous BMI record exists?) then (yes)
+  :Retrieve previous BMI value;
+  if (|current BMI - previous BMI| > threshold?) then (yes)
+    :Send significant BMI change notification;
+  else (no)
+    :No notification needed;
+  endif
+else (no)
+  :No previous record – store first BMI;
+  stop
+endif
+:Update previous BMI record with current value;
+stop
+@enduml

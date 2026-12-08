@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive login request;
+:Authenticate user credentials;
+:Check for existing active sessions;
+if (Simultaneous login detected?) then (yes)
+  :Terminate existing session;
+else (no)
+endif
+:Create new session;
+:Proceed with login;
+stop
+@enduml

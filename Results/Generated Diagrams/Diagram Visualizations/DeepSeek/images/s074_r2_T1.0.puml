@@ -1,0 +1,19 @@
+@startuml
+start
+:User initiates "Export All Data";
+:Select export format (e.g., CSV, JSON, XML);
+:Select destination system;
+:System validates export request;
+if (Request valid?) then (yes)
+  :Export data to destination;
+  :Verify data integrity;
+  if (Integrity check passed?) then (yes)
+    :Notify user: Export successful;
+  else (no)
+    :Notify user: Export completed with errors;
+  endif
+else (no)
+  :Display validation error to user;
+endif
+stop
+@enduml

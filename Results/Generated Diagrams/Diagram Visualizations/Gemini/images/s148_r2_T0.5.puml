@@ -1,0 +1,25 @@
+@startuml
+start
+:Initiate taxi booking;
+if (Require booking support?) then (yes)
+  :Connect to support service;
+  :Support agent gathers destination and time;
+else (no)
+  :Enter destination;
+  :Select required arrival time;
+endif
+:Check taxi availability;
+if (Taxi available for requested time?) then (yes)
+  :Confirm booking;
+  :Schedule timely reminders for reliable travel;
+else (no)
+  :Suggest alternative travel times;
+  if (Alternative accepted?) then (yes)
+    :Confirm booking;
+    :Schedule timely reminders for reliable travel;
+  else (no)
+    :Cancel booking request;
+  endif
+endif
+stop
+@enduml

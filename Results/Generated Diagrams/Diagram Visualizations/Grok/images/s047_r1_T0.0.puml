@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Complete all course lessons and assessments;
+if (Completion criteria met?) then (yes)
+  :System verifies completion;
+  :Generate certificate;
+  :Deliver certificate to user;
+  :Receive certificate;
+  :Validate achievement;
+else (no)
+  :Receive feedback;
+  :Continue/Retake course;
+endif
+stop
+@enduml
+```

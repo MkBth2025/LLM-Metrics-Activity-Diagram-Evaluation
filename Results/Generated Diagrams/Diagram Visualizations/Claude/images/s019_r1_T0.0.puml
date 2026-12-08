@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:System reaches end of month;
+:Generate monthly borrowed books report;
+:Compile list of all borrowed books for the month;
+:Calculate borrowing statistics;
+
+if (Are there borrowed books this month?) then (yes)
+  :Include book titles, borrowers, and dates;
+  :Calculate total number of borrows;
+  :Identify most borrowed books;
+  :Identify active borrowers;
+else (no)
+  :Generate empty report with zero activity note;
+endif
+
+:Format report for admin;
+:Send report to admin via email/notification;
+
+if (Did admin receive the report?) then (yes)
+  :Admin opens and reviews the report;
+  if (Does admin need more details?) then (yes)
+    :Admin requests detailed breakdown;
+    :System generates detailed report;
+    :Send detailed report to admin;
+    :Admin reviews detailed report;
+  else (no)
+    :Admin acknowledges the report;
+  endif
+  :Admin monitors library usage trends;
+  if (Are there any concerns?) then (yes)
+    :Admin takes necessary action;
+  else (no)
+    :No action required;
+  endif
+else (no)
+  :Retry sending report;
+  :Log delivery failure;
+  :Notify IT support;
+endif
+
+:Archive monthly report;
+stop
+@enduml
+```

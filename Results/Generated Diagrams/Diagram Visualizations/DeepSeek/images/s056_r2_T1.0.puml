@@ -1,0 +1,21 @@
+@startuml
+|Customer|
+start
+:Open app;
+:Provide feedback;
+:Submit feedback;
+|System|
+:Save feedback;
+|Developer|
+while (Unread feedback available?) is (yes)
+  :Read feedback;
+  if (Feedback requires improvement?) then (yes)
+    :Plan improvement;
+    :Implement improvement;
+    :Deploy update;
+  else (no)
+    :Respond to customer with thanks;
+  endif
+endwhile (no)
+stop
+@enduml

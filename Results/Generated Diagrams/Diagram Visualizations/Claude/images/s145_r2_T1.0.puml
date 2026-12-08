@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:User navigates to Change Password page;
+:User enters current password;
+
+if (Current password is correct?) then (yes)
+  :User enters new password;
+  :System checks password strength;
+  
+  if (Password meets strength requirements?) then (yes)
+    :System checks password history;
+    
+    if (Password was recently used?) then (yes)
+      :Display error message "Password was recently used";
+      :Prompt user to enter a different password;
+      stop
+    else (no)
+      :System updates password in database;
+      :System adds old password to password history;
+      :System invalidates existing sessions;
+      :Send confirmation email to user;
+      :Display success message "Password updated successfully";
+    endif
+  else (no)
+    :Display password strength error message;
+    :Prompt user to enter a stronger password;
+    stop
+  endif
+else (no)
+  :Display error message "Current password is incorrect";
+  :Increment failed attempt counter;
+  
+  if (Failed attempts exceeded limit?) then (yes)
+    :Lock account temporarily;
+    :Send security alert email to user;
+    stop
+  else (no)
+    :Prompt user to re-enter current password;
+    stop
+  endif
+endif
+
+stop
+@enduml
+```

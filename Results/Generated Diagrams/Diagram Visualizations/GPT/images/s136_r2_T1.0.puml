@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Researcher is off-site;
+:Request remote access to data;
+:Authenticate to remote access system;
+
+if (Authentication successful?) then (yes)
+  :Establish secure remote connection;
+  :Access research data;
+  :Work effectively while off-site;
+else (no)
+  :Deny access;
+  :Display authentication error;
+endif
+
+stop
+@enduml

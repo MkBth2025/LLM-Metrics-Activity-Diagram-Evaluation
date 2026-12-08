@@ -1,0 +1,26 @@
+@startuml
+start
+:Admin enters credentials;
+if (Credentials valid?) then (yes)
+  :Display dashboard;
+  repeat
+    :Show menu:\n- View Courses\n- View Instructors;
+    :Admin selects option;
+    if (Option?) then (== View Courses ==)
+      :Retrieve all courses from system;
+      :Display course list;
+    else (== View Instructors ==)
+      :Retrieve all instructors from system;
+      :Display instructor list;
+    endif
+    :Ask “Perform another action?”;
+  repeat while (Perform another action?) is (yes)
+  -> (no)
+  :Logout;
+  stop
+else (no)
+  :Show invalid credentials error;
+  stop
+endif
+@enduml
+```

@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Receive book return;
+:Retrieve due date and return date;
+if (Is return late?) then (yes)
+  :Identify borrower;
+  :Prepare late return notification;
+  :Send notification to user;
+  :Record violation in system;
+else (no)
+  :Process normal return;
+endif
+:Update book status to available;
+stop
+@enduml
+```

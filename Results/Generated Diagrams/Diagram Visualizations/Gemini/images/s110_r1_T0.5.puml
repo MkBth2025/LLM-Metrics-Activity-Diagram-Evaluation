@@ -1,0 +1,21 @@
+@startuml
+start
+repeat
+  :Enter login credentials;
+  :Validate credentials;
+  if (Are credentials valid?) then (yes)
+    :Grant account access;
+    stop
+  else (no)
+    :Record failed login attempt;
+    if (Failed attempts >= maximum allowed?) then (yes)
+      :Lock account temporarily;
+      :Protect account from unauthorized access;
+      stop
+    else (no)
+      :Display login error message;
+    endif
+  endif
+repeat while (Attempt login again?) is (yes)
+stop
+@enduml

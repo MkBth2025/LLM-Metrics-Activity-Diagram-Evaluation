@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:User enrolls in course;
+:User accesses course content;
+
+repeat
+  :User completes lesson/module;
+  :System tracks progress;
+repeat while (All modules completed?) is (No)
+->Yes;
+
+:System verifies course completion;
+
+if (All requirements met?) then (Yes)
+  :System generates certificate;
+  :System sends certificate to user;
+  :User receives certificate notification;
+  :User downloads/views certificate;
+  if (User wants to share certificate?) then (Yes)
+    :User shares certificate on platform or externally;
+  else (No)
+    :User saves certificate locally;
+  endif
+  :User validates achievement;
+else (No)
+  :System notifies user of incomplete requirements;
+  :System highlights remaining tasks;
+  :User reviews pending requirements;
+  stop
+endif
+
+stop
+@enduml
+```

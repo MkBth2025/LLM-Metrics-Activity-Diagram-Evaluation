@@ -1,0 +1,17 @@
+@startuml
+start
+:Data update detected in repository;
+:Send data to third-party validation service;
+:Wait for validation response;
+if (Is data valid?) then (yes)
+  :Proceed with update;
+  :Update status as validated in repository;
+  :Notify developer (success);
+  stop
+else (no)
+  :Reject update;
+  :Log validation failure;
+  :Notify developer (failure);
+  stop
+endif
+@enduml

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Update shared dataset types;
+:Deploy my application;
+:Create dataset instance;
+if (Created by my app?) then (yes)
+  :Apply updated shared dataset types;
+else (no)
+  :Retain original dataset types;
+endif
+:Maintain consistency;
+note right
+  Without affecting
+  other apps or
+  external systems
+end note
+stop
+@enduml
+```

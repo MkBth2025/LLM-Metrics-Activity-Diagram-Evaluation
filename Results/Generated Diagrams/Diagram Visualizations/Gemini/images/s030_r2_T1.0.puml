@@ -1,0 +1,12 @@
+@startuml
+start
+:Log calorie intake;
+:Calculate total consumed calories;
+if (Total consumed > Calorie limit?) then (yes)
+  :Send notification to user;
+  :User receives notification;
+  :User adjusts behavior;
+else (no)
+endif
+stop
+@enduml

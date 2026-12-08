@@ -1,0 +1,13 @@
+@startuml
+start
+:Identify required datasets;
+:Initialize empty combined data;
+while (More datasets to process?) is (yes)
+  :Request data from dataset via API;
+  :Append data to combined result;
+endwhile (no)
+:Merge and transform combined data
+for enriched user experience;
+:Deliver enriched experience to user;
+stop
+@enduml

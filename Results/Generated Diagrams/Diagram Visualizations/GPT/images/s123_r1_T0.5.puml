@@ -1,0 +1,37 @@
+@startuml
+start
+
+:Student reviews available elective courses;
+:Student selects additional elective course(s);
+:System calculates total enrolled credits;
+
+if (Total credits exceed limit?) then (yes)
+  :System identifies overload enrollment request;
+  :Student submits overload enrollment request;
+  :System validates request details;
+  
+  if (Request eligible for review?) then (yes)
+    :Academic advisor reviews request;
+    
+    if (Advisor approves?) then (yes)
+      :System enrolls student in additional elective course(s);
+      :System updates total credits and schedule;
+      :System notifies student of approval and enrollment;
+    else (no)
+      :System rejects overload request;
+      :System notifies student of rejection;
+    endif
+    
+  else (no)
+    :System rejects invalid overload request;
+    :System notifies student of rejection;
+  endif
+
+else (no)
+  :System enrolls student in elective course(s);
+  :System updates total credits and schedule;
+  :System notifies student of successful enrollment;
+endif
+
+stop
+@enduml

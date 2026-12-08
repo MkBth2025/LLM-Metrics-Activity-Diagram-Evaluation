@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Open admin view;
+:Select training session;
+:Load attendee list and registration details;
+
+if (Attendees registered?) then (yes)
+  :Display attendee registration status;
+  :Review attendance records;
+  :Review refund status;
+  :Review no-show status;
+
+  if (Need to update status?) then (yes)
+    :Select attendee;
+    :Update registration / attendance / refund / no-show status;
+    :Save changes;
+    :Refresh admin view;
+  else (no)
+  endif
+
+  :Monitor overall session status;
+else (no)
+  :Display "No registered attendees";
+endif
+
+stop
+@enduml

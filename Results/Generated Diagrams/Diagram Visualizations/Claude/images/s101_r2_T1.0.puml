@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates dataset review;
+
+:Access dataset repository;
+
+if (Dataset exists?) then (yes)
+  :Retrieve existing dataset description;
+  :Review current description for accuracy;
+  if (Description is accurate and complete?) then (yes)
+    :Mark description as verified;
+    :Log review timestamp;
+  else (no)
+    :Identify gaps or inaccuracies;
+    :Update dataset description;
+    :Add missing metadata fields;
+    if (Significant changes made?) then (yes)
+      :Notify stakeholders of updates;
+      :Request peer review of changes;
+      if (Peer review approved?) then (yes)
+        :Finalize updated description;
+      else (no)
+        :Revise description based on feedback;
+        :Resubmit for peer review;
+      endif
+    else (no)
+      :Save minor corrections;
+    endif
+    :Log update history;
+  endif
+else (no)
+  :Create new dataset entry;
+  :Define dataset metadata;
+  :Write initial description;
+  :Set completeness status to draft;
+  :Submit for initial review;
+endif
+
+:Update version control record;
+
+if (Project lifecycle stage changed?) then (yes)
+  :Adjust description to reflect new stage;
+  :Update relevant attributes and status;
+else (no)
+  :Confirm description remains current;
+endif
+
+:Schedule next review date;
+
+:Save and publish updated description;
+
+stop
+@enduml
+```

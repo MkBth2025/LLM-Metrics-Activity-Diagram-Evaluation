@@ -1,0 +1,21 @@
+@startuml
+start
+:Display search interface;
+repeat
+  :Data reuser enters search criteria and filters;
+  :System searches the archive;
+  if (Matching datasets found?) then (yes)
+    :Display list of datasets;
+    if (Relevant data identified?) then (yes)
+      :Access/download selected data;
+      stop
+    else (no)
+      :Modify search criteria;
+    endif
+  else (no)
+    :Show "No results" message;
+    :Adjust search criteria;
+  endif
+repeat while (Continue searching?) is (yes)
+stop
+@enduml

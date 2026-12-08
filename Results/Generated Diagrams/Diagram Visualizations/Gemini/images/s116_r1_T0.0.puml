@@ -1,0 +1,19 @@
+@startuml
+start
+:User selects a class;
+:System loads dedicated class page;
+:Display Title, Trainers, Location, and Schedule;
+:Display Skill Level and Availability;
+:Display Registration Link;
+:User evaluates class details;
+if (Is the class the right fit?) then (yes)
+  if (Is the class available?) then (yes)
+    :User clicks Registration Link;
+  else (no)
+    :User notes unavailability;
+  endif
+else (no)
+  :User returns to class catalog;
+endif
+stop
+@enduml

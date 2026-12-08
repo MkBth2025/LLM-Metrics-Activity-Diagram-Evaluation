@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Log in as Site Administrator;
+:Navigate to Insights/Benchmarks section;
+:Define similarity criteria\n(industry, size, region);
+:Retrieve content management data\nfrom similar organizations;
+:Analyze practices and performance metrics;
+
+if (Superior/effective practices identified?) then (yes)
+  :Study detailed examples and case studies;
+  :Evaluate applicability to own site;
+  :Decide on adoption or changes;
+else (no)
+  :Document current baseline practices;
+  :Schedule periodic re-review;
+endif
+
+:Update internal knowledge base\nwith findings;
+:Apply informed decisions to content strategy;
+
+stop
+@enduml
+```

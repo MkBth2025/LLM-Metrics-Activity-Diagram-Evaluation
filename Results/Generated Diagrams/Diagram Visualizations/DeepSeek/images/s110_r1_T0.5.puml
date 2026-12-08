@@ -1,0 +1,18 @@
+@startuml
+start
+:Failed attempt counter = 0;
+while (Failed attempts < 3?) is (yes)
+  :Enter credentials;
+  :Validate credentials;
+  if (Valid?) then (yes)
+    :Login successful;
+    stop
+  else (no)
+    :Increment failed attempts;
+    :Display invalid credentials error;
+  endif
+endwhile (no)
+:Lock account temporarily;
+:Notify user of lock;
+stop
+@enduml

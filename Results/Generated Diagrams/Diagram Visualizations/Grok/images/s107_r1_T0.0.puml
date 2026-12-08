@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Login to Student Portal;
+:View Enrolled Courses;
+:Select Course to Drop;
+:Confirm Drop Request;
+if (Within Drop Deadline and Eligible?) then (yes)
+  :Remove Enrollment from Course;
+  :Update Student's Schedule;
+  :Record Transaction;
+  :Send Confirmation;
+else (no)
+  :Display Error Message;
+  :Show Reason (e.g. deadline passed);
+endif
+stop
+@enduml
+```

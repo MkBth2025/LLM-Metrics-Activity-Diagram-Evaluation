@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Monitor project lifecycle events;
+:Identify datasets needing description review;
+:Retrieve current dataset description;
+if (Is description up-to-date, accurate\nand complete?) then (yes)
+  :Log review completion;
+else (no)
+  :Update description to reflect current state;
+  :Validate accuracy of description;
+  :Validate completeness of description;
+  if (Validation passed?) then (yes)
+    :Save updated description;
+  else (no)
+    :Revise description;
+    :Save updated description;
+  endif
+  :Document changes made;
+endif
+:Notify relevant stakeholders;
+stop
+@enduml
+```

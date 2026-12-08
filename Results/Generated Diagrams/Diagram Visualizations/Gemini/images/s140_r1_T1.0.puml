@@ -1,0 +1,18 @@
+@startuml
+start
+:Select "View Camp Groups and Events";
+:System fetches camp groups data;
+if (Camp groups exist?) then (yes)
+  :System fetches scheduled events for each group;
+  if (Events found?) then (yes)
+    :Display camp groups and their scheduled events;
+    :Review daily activities schedule;
+    :Inform counselors about daily activities;
+  else (no)
+    :Display "No events scheduled" message;
+  endif
+else (no)
+  :Display "No camp groups found" message;
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Select news video;
+:Identify video segment;
+:Enter annotation for segment;
+if (Appropriate topic exists?) then (yes)
+  :Select existing topic;
+else (no)
+  :Create new topic;
+endif
+:Assign topic to segment;
+:Save segment categorization;
+stop
+@enduml

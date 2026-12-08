@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Player launches game;
+:Initiate hardware detection;
+:Detect hardware specs\n(CPU, GPU, RAM, VRAM, etc.);
+:Analyze performance capabilities;
+if (Performance tier?) then (High-end)
+  :Determine optimal settings\n(Ultra/High);
+elseif (Mid-range) then
+  :Determine optimal settings\n(High/Medium);
+else (Low-end)
+  :Determine optimal settings\n(Medium/Low);
+endif
+:Suggest optimal graphics settings;
+if (Player accepts suggestion?) then (yes)
+  :Apply suggested settings;
+else (no)
+  :Use default settings;
+endif
+:Proceed with game launch;
+stop
+@enduml
+```

@@ -1,0 +1,31 @@
+@startuml
+start
+
+:App developer deploys a new app version;
+:Load dataset types defined in the new app version;
+:Identify existing dataset instances;
+
+if (Dataset instances exist?) then (yes)
+  :For each dataset instance;
+  :Match instance to dataset type defined in the app;
+  if (Matching dataset type found?) then (yes)
+    :Assign dataset instance to matched dataset type;
+    :Update instance configuration for new version;
+  else (no)
+    :Flag instance as inconsistent;
+    :Notify app developer of missing dataset type;
+  endif
+  :Repeat for remaining dataset instances;
+else (no)
+  :Create dataset instances using dataset types defined in the app;
+endif
+
+if (Any inconsistencies flagged?) then (yes)
+  :Review and resolve dataset type issues;
+else (no)
+  :Confirm dataset instances use app-defined dataset types;
+endif
+
+:Complete deployment of new app version;
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Library staff member searches within the system;
+:System receives search query;
+:Search internal collection;
+
+:Identify configured external trusted systems;
+if (External trusted systems available?) then (yes)
+  :Send search query to external trusted systems;
+  :Receive external search results;
+  :Validate and normalize external results;
+  :Merge internal and external results;
+else (no)
+  :Use internal search results only;
+endif
+
+:Present unified searchable results to library staff member;
+:Library staff member reviews results;
+:Provide seamless access across collections;
+
+stop
+@enduml

@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Identify travel need;
+:Specify destination;
+:Specify desired pickup time;
+
+:Request booking support;
+:Receive assistance (app/caregiver);
+
+:Provide details to support;
+
+:Search for available taxis;
+
+if (Taxi available at desired time?) then (yes)
+  :Confirm booking details;
+  :Complete reservation;
+  :Receive confirmation;
+  :Taxi arrives on time;
+  :Travel to destination;
+else (no)
+  :Adjust time or destination;
+  :Search again;
+endif
+
+stop
+@enduml
+```

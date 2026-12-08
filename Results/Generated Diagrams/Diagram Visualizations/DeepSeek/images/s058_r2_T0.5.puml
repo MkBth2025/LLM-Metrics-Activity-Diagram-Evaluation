@@ -1,0 +1,18 @@
+@startuml
+start
+:User initiates purchase of a cryptocurrency;
+if (Is this cryptocurrency already in the user's portfolio?) then (yes)
+  :Process purchase (update quantity);
+  stop
+else (no)
+  :Get current count of distinct cryptocurrencies owned;
+  if (Current count + 1 > Admin-set max limit?) then (yes)
+    :Show error: "Limit reached.\nSell some before buying new coins.";
+    stop
+  else (no)
+    :Process purchase;
+    :Add cryptocurrency to portfolio;
+    stop
+  endif
+endif
+@enduml

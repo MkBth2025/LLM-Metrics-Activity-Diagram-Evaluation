@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+:Authenticate as API User;
+:Identify required datasets;
+if (Access permitted?) then (yes)
+  fork
+    :Request Dataset 1;
+    :Receive Dataset 1 data;
+  fork again
+    :Request Dataset 2;
+    :Receive Dataset 2 data;
+  end fork
+  :Combine data from datasets;
+  if (Combination valid?) then (yes)
+    :Build richer user experiences;
+    stop
+  else (no)
+    :Handle combination error;
+    stop
+  endif
+else (no)
+  :Handle access denied;
+  stop
+endif
+@enduml
+```

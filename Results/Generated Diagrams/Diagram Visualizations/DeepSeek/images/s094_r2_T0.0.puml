@@ -1,0 +1,20 @@
+@startuml
+start
+:Access Goal Settings;
+if (Set Daily Milestones?) then (yes)
+  repeat
+    :Enter Daily Milestone Details;
+    :Save Daily Milestone;
+  repeat while (Add another daily milestone?) is (yes)
+else (no)
+endif
+if (Set Weekly Milestones?) then (yes)
+  repeat
+    :Enter Weekly Milestone Details;
+    :Save Weekly Milestone;
+  repeat while (Add another weekly milestone?) is (yes)
+else (no)
+endif
+:Confirm and Save All Goals;
+stop
+@enduml

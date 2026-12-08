@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Change Account Type";
+:Choose new account type from list;
+if (Eligibility check passed?) then (yes)
+  :Show confirmation prompt;
+  :User confirms change;
+  :Update account type;
+  :Display success message;
+  stop
+else (no)
+  :Show error message (e.g., pending bill or restrictions);
+  stop
+endif
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+:Connect to Remote Access Portal;
+if (VPN Required?) then (yes)
+  :Establish VPN Connection;
+  if (VPN Connected Successfully?) then (yes)
+  else (no)
+    :Display VPN Connection Error;
+    stop
+  endif
+else (no)
+endif
+:Prompt for Credentials;
+if (Credentials Valid?) then (yes)
+  :Grant Access to Data Repository;
+  :Work with Data (browse, download, upload);
+  stop
+else (no)
+  :Display Authentication Error;
+  repeat
+    :Ask to Retry?;
+    if (Retry?) then (yes)
+      -> Prompt for Credentials;
+    else (no)
+      stop
+    endif
+  repeat while (retry?)
+endif
+@enduml

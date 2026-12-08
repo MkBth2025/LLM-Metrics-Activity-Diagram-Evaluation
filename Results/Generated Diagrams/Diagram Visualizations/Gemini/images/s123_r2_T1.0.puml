@@ -1,0 +1,21 @@
+@startuml
+start
+:Select additional elective course;
+:Calculate total credits including new course;
+if (Total credits exceed credit limit?) then (yes)
+  :Submit credit limit override request;
+  :Review override request;
+  if (Request approved?) then (yes)
+    :Approve override;
+    :Enroll in additional elective course;
+    :Expand learning opportunities;
+  else (no)
+    :Deny override;
+    :Cancel enrollment;
+  endif
+else (no)
+  :Enroll in additional elective course;
+  :Expand learning opportunities;
+endif
+stop
+@enduml

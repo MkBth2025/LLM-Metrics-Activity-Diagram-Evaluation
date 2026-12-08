@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:Admin selects returned item;
+:System checks return date;
+:Compare return date with due date;
+
+if (Is item returned late?) then (yes)
+  :Calculate number of overdue days;
+  :Calculate fine amount based on overdue days;
+  :Display fine details to admin;
+  if (Admin confirms fine application?) then (yes)
+    :Apply fine to borrower's account;
+    :Update borrower's record with fine;
+    :Send fine notification to borrower;
+    :Log fine transaction in system;
+    :Display success message;
+  else (no)
+    :Cancel fine application;
+    :Display cancellation message;
+  endif
+else (no)
+  :Mark item as returned on time;
+  :No fine applied;
+  :Display no fine message;
+endif
+
+:Update item status to returned;
+
+stop
+@enduml
+```

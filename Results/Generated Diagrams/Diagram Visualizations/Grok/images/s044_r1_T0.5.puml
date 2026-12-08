@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Engage in platform activities;
+:Track progress toward milestones;
+if (Milestone achieved?) then (yes)
+  :Determine eligible badge;
+  if (Badge already awarded?) then (no)
+    :Award badge to user;
+    :Send badge notification;
+    :Update user profile;
+    :User views badge;
+    :User feels motivated;
+  else (yes)
+    :No new badge;
+  endif
+else (no)
+  :Continue activities;
+endif
+stop
+@enduml
+```

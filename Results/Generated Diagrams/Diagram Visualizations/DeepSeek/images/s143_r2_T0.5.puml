@@ -1,0 +1,16 @@
+@startuml
+start
+:Get player and objective positions;
+if (Player reached objective?) then (yes)
+  stop
+else (no)
+  :Evaluate if path update is needed;
+  if (Path update required?) then (yes)
+    :Calculate optimal path;
+    :Update displayed path;
+  else (no)
+  endif
+  :Wait for next update trigger;
+  -> Get player and objective positions;
+endif
+@enduml

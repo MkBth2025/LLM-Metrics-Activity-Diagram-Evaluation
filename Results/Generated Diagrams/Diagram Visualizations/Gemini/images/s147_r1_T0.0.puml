@@ -1,0 +1,13 @@
+@startuml
+start
+:Activate heart rate sensor;
+:Read heart rate;
+if (Is reading valid?) then (yes)
+  :Log heart rate data;
+  :Update health tracking dashboard;
+else (no)
+  :Display error message;
+  :Prompt user to adjust sensor;
+endif
+stop
+@enduml

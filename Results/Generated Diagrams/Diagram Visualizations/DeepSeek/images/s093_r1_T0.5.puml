@@ -1,0 +1,22 @@
+@startuml
+start
+:User opens profile;
+:Select "Purchase Cryptocurrency";
+:Choose cryptocurrency;
+:Enter amount;
+:Review transaction details;
+if (Confirm transaction?) then (yes)
+  :Process payment;
+  if (Payment successful?) then (yes)
+    :Update wallet balance;
+    :Send confirmation notification;
+    stop
+  else (no)
+    :Display payment error;
+    stop
+  endif
+else (no)
+  :Cancel transaction;
+  stop
+endif
+@enduml

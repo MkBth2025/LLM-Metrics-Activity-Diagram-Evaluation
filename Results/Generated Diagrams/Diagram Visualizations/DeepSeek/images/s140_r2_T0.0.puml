@@ -1,0 +1,21 @@
+@startuml
+|Administrator|
+start
+:Open camp management system;
+:Navigate to "Groups and Events";
+|System|
+:Fetch all camp groups and scheduled events;
+if (Groups exist?) then (yes)
+  :Display all groups with their scheduled events;
+  |Administrator|
+  if (Share with counselors?) then (yes)
+    :Choose "Print" or "Email";
+    |System|
+    :Generate shareable schedule;
+  else (no)
+  endif
+else (no)
+  :Display "No groups available";
+endif
+stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+start
+:Check student assignments;
+if (Is assignment past deadline?) then (yes)
+  :Send missed deadline notification;
+else (no)
+endif
+stop
+@enduml

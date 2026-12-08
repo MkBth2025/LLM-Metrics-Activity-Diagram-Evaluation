@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Retrieve list of late returns;
+:Select a late return record;
+:Calculate fine amount\n(based on days overdue and rules);
+if (Is fine applicable?) then (yes)
+  :Apply fine to user's account;
+  :Update loan record with fine details;
+  :Notify user of fine imposed;
+else (no)
+  :Log reason for no fine;
+endif
+:Log admin action;
+stop
+@enduml
+```

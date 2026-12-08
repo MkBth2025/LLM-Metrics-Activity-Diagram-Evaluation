@@ -1,0 +1,13 @@
+@startuml
+start
+:User activates ALFRED;
+:User asks ALFRED about art exhibitions or museums;
+:ALFRED searches for cultural content;
+if (Are exhibitions or museums found?) then (yes)
+  :ALFRED presents the cultural content to the user;
+  :User explores the exhibitions or museums easily;
+else (no)
+  :ALFRED informs the user that no content is currently available;
+endif
+stop
+@enduml

@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Customer uses the app;
+
+:App prompts customer for feedback;
+
+if (Customer agrees to provide feedback?) then (yes)
+  :Customer fills out feedback form;
+  :Customer submits feedback;
+  :Feedback is stored in the system;
+  :System sends confirmation to customer;
+  
+  :Developer accesses feedback dashboard;
+  
+  if (New feedback available?) then (yes)
+    :Developer reviews feedback;
+    
+    if (Feedback is actionable?) then (yes)
+      :Developer categorizes feedback;
+      :Developer prioritizes improvements;
+      :Developer implements changes to app;
+      :Developer releases updated version;
+      :System notifies customers of update;
+    else (no)
+      :Developer logs feedback for future reference;
+    endif
+    
+  else (no)
+    :Developer monitors dashboard periodically;
+  endif
+  
+else (no)
+  :Customer continues using app without feedback;
+endif
+
+:Process ends;
+
+stop
+@enduml
+```

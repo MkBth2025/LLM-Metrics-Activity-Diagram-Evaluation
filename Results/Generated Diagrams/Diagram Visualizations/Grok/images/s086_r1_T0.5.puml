@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Site Admin;
+:Navigate to Performance Reports;
+:Select reporting period;
+:Load performance dataset;
+:Display results for each trainer;
+:Display class average metrics;
+if (Outliers or issues detected?) then (yes)
+  :Flag anomalies for review;
+  :Generate detailed outlier report;
+else (no)
+  :Mark performance as nominal;
+endif
+:Export or save analysis;
+stop
+@enduml
+```

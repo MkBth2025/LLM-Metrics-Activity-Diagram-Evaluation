@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Review hearing details and execution requirements;
+:Identify required participants, documents, and resources;
+:Notify participants of hearing schedule and expectations;
+:Prepare documents, materials, and technical setup;
+
+if (Are all required documents and resources ready?) then (yes)
+  :Confirm readiness of hearing materials;
+else (no)
+  :Collect missing documents or arrange missing resources;
+  :Verify completeness again;
+endif
+
+:Check participant availability and readiness;
+
+if (Are all participants ready?) then (yes)
+  :Provide final instructions and support information;
+else (no)
+  :Follow up with participants;
+  :Resolve scheduling, access, or preparation issues;
+endif
+
+:Support hearing execution;
+:Monitor that requirements are met during execution;
+:Assist participants as needed;
+
+stop
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Access Cornell research directory;
+
+:Enter topic of interest;
+
+:Search for researchers;
+
+if (Results found?) then (yes)
+  :Browse researcher profiles;
+  if (Find suitable researcher?) then (yes)
+    :Decide to pursue studies/research;
+    stop
+  else (no)
+    :Modify search terms;
+  endif
+else (no)
+  :No results found;
+  if (Try different topic?) then (yes)
+    :Choose new topic;
+  else (no)
+    stop
+  endif
+endif
+
+:Enter topic of interest;
+
+@enduml

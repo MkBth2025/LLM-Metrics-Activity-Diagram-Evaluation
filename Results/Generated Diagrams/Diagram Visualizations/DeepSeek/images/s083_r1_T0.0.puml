@@ -1,0 +1,22 @@
+@startuml
+start
+:Open Neurohub file browser;
+:Navigate to source folder;
+:Select multiple files;
+:Initiate move operation;
+:Navigate to destination folder;
+if (Files with same name exist?) then (yes)
+    :Prompt user for conflict resolution;
+    if (Overwrite?) then (yes)
+        :Replace existing files;
+    else if (Rename?) then (yes)
+        :Rename incoming files;
+    else (skip)
+        :Skip moving conflicting files;
+    endif
+else (no)
+endif
+:Execute move/rearrange;
+:Notify user of completion;
+stop
+@enduml

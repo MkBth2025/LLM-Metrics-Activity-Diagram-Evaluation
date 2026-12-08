@@ -1,0 +1,13 @@
+@startuml
+start
+:User completes a course module;
+if (Is the course fully completed?) then (yes)
+  :System generates certificate;
+  :System issues certificate to User;
+  :User receives certificate;
+  :User validates achievement;
+else (no)
+  :User continues learning;
+endif
+stop
+@enduml

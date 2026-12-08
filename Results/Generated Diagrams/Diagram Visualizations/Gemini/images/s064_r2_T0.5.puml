@@ -1,0 +1,14 @@
+@startuml
+start
+:Player completes an in-game action;
+:System evaluates task progress;
+if (Is the task fully completed?) then (yes)
+  :Mark task as complete;
+  :Identify associated in-game item;
+  :Unlock item in player inventory;
+  :Display rewarding progression notification;
+else (no)
+  :Update current task progress;
+endif
+stop
+@enduml

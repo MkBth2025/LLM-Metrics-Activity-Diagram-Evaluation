@@ -1,0 +1,17 @@
+@startuml
+start
+:Send API request for multiple datasets;
+if (API access granted?) then (yes)
+  :Retrieve data from Dataset 1;
+  :Retrieve data from Dataset 2;
+  if (Data retrieval successful?) then (yes)
+    :Combine data from datasets;
+    :Build richer user experience;
+  else (no)
+    :Return data retrieval error;
+  endif
+else (no)
+  :Return unauthorized error;
+endif
+stop
+@enduml

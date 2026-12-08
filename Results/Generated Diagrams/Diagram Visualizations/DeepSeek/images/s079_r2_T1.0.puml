@@ -1,0 +1,17 @@
+@startuml
+start
+:Navigate to archive search page;
+repeat
+  :Enter search criteria;
+  :Submit search query;
+  :System processes query against archive;
+  if (Matching results found?) then (yes)
+    :Display search results;
+  else (no)
+    :Display "No results found" message;
+  endif
+repeat while (Refine search?) is (yes)
+->no;
+:User exits search;
+stop
+@enduml

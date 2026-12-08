@@ -1,0 +1,13 @@
+@startuml
+start
+:Retrieve item details;
+if (Is financial responsibility assigned?) then (no)
+  :Determine responsible party (internal/external);
+  :Capture contact details (name, email, phone);
+  :Assign financial responsibility to item;
+else (yes)
+  :Financial responsibility already tracked;
+endif
+:Update item record;
+stop
+@enduml

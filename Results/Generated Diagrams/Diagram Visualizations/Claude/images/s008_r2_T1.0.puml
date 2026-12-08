@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:User opens the application;
+:User navigates to weight tracking section;
+
+if (User is logged in?) then (yes)
+  :System retrieves user weight history;
+  if (Weight history data exists?) then (yes)
+    :System processes weight data over time;
+    :System generates weight progress chart/graph;
+    :Display weight changes over time to user;
+    if (User wants to filter data?) then (yes)
+      :User selects time range or filter criteria;
+      :System filters weight data based on selection;
+      :Display filtered weight progress chart;
+    else (no)
+      :Display full weight history;
+    endif
+    if (User wants to add new weight entry?) then (yes)
+      :User inputs current weight;
+      :System saves new weight entry with timestamp;
+      :System updates weight progress chart;
+      :Display updated weight changes;
+    else (no)
+      :User views existing progress;
+    endif
+  else (no)
+    :Display message - No weight history found;
+    :Prompt user to log first weight entry;
+    if (User logs initial weight?) then (yes)
+      :User inputs initial weight;
+      :System saves initial weight entry;
+      :Display initial weight entry confirmation;
+    else (no)
+      :Return to main menu;
+    endif
+  endif
+else (no)
+  :Redirect user to login page;
+  :User enters credentials;
+  if (Login successful?) then (yes)
+    :Redirect to weight tracking section;
+  else (no)
+    :Display login error message;
+    :Prompt user to retry or register;
+  endif
+endif
+
+stop
+@enduml
+```

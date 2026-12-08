@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Create Bond Record;
+:Enter Bond Details;
+if (Details Valid?) then (yes)
+  :Issue/Activate Bond;
+  while (Bond Not Released?) is (yes)
+    :Track Bond Status;
+    :Monitor Lifecycle Events;
+    if (Release Criteria Met?) then (yes)
+      :Process Bond Release;
+      :Update Status to Released;
+      break
+    else (no)
+      :Update Bond Information;
+    endif
+  endwhile
+else (no)
+  :Reject Bond Request;
+  :Notify Stakeholder;
+endif
+stop
+@enduml
+```

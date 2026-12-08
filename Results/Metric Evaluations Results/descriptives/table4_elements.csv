@@ -1,0 +1,6 @@
+model,start,stop,terminate,stop_incl_terminate,action,decision,merge,fork,join
+GPT,900,963,0,963,8956,1508,1497,3,3
+Claude,900,1222,10,1232,19692,4041,3993,26,26
+DeepSeek,905,1400,8,1408,6815,1465,1385,21,17
+Gemini,900,906,0,906,6629,1161,1141,14,14
+Grok,900,961,10,971,8052,1192,1176,10,10

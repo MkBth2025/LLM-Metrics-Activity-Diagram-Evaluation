@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Access cryptocurrency platform;
+:Navigate to trends section;
+:Select cryptocurrency;
+
+:Choose time period;
+:Request growth data from API;
+
+if (Data retrieval successful?) then (yes)
+  :Process historical data;
+  :Generate growth visualization;
+  :Display interactive chart\nwith trends and metrics;
+  :Analyze insights for investment;
+else (no)
+  :Display error message;
+  :Suggest alternative cryptocurrency;
+endif
+
+stop
+@enduml
+```

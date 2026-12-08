@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in to online library system;
+:Search for book;
+:Select desired book;
+:Initiate reservation request;
+if (Is book available for reservation?) then (yes)
+  :Create reservation record;
+  :Update book status;
+  :Set reservation expiration;
+  :Send confirmation to user;
+  :Display success message;
+else (no)
+  :Display unavailability message;
+endif
+stop
+@enduml
+```

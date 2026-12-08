@@ -1,0 +1,15 @@
+@startuml
+start
+:Book becomes available;
+:Admin checks reservation queue for the book;
+if (Is the book reserved?) then (yes)
+  :Identify the next user in the reservation queue;
+  :Admin sends availability notification to the user;
+  :User receives notification;
+  :User proceeds with borrowing the book;
+else (no)
+  :Mark book as available for general circulation;
+  :Place book on shelf;
+endif
+stop
+@enduml

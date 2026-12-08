@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Research Evaluation Manager initiates data attribution review;
+
+:Retrieve research data and publications;
+
+:Check affiliation details on each publication;
+
+if (Affiliation properly attributed?) then (yes)
+  :Mark publication as correctly attributed;
+else (no)
+  :Identify missing or incorrect affiliation;
+  :Contact author or data owner;
+  if (Author responds?) then (yes)
+    :Request correction of affiliation details;
+    if (Correction submitted?) then (yes)
+      :Review corrected affiliation;
+      if (Correction is accurate?) then (yes)
+        :Approve corrected attribution;
+      else (no)
+        :Send back for further correction;
+        :Request revision again;
+        :Update affiliation details manually;
+      endif
+    else (no)
+      :Escalate to department head;
+      :Update affiliation details manually;
+    endif
+  else (no)
+    :Escalate to department head;
+    :Update affiliation details manually;
+  endif
+endif
+
+:Submit corrected publication data to citation tracking system;
+
+:Verify data appears in citation metrics dashboard;
+
+if (Data reflected in citation metrics?) then (yes)
+  :Confirm successful attribution;
+else (no)
+  :Investigate citation tracking system issue;
+  :Resubmit data for indexing;
+  :Monitor citation metrics for update;
+endif
+
+:Generate attribution compliance report;
+
+:Archive report for institutional records;
+
+stop
+@enduml
+```

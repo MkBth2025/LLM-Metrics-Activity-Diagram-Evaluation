@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Decide to leave the house;
+:Approach exit or trigger ALFRED;
+:ALFRED checks predefined/personal reminders;
+if (Reminders available?) then (yes)
+  :Receive voice/visual reminders\nabout key items;
+  :Review listed items;
+  :Collect required items;
+else (no)
+  :Proceed to exit;
+endif
+:Leave the house;
+stop
+@enduml
+```

@@ -1,0 +1,21 @@
+@startuml
+|Repository Manager|
+start
+:Login;
+:Select "Schedule System Message";
+:Enter message content;
+:Set start and end time of display period;
+:Save schedule;
+fork
+    stop
+fork again
+    |System|
+    repeat
+        :Check current time;
+        if (Current time is within scheduled period?) then (yes)
+            :Display system-wide message to all users;
+        else (no)
+            :Hide message;
+        endif
+    repeat while (True) is (yes)
+@enduml

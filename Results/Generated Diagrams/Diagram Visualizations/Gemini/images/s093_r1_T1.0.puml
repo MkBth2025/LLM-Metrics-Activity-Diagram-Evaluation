@@ -1,0 +1,18 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Purchase Cryptocurrency" option;
+:Choose Cryptocurrency Type;
+:Enter Purchase Amount;
+:Review Transaction Details;
+:Submit Payment;
+if (Payment Successful?) then (yes)
+  :Process Transaction;
+  :Add Cryptocurrency to Digital Wallet;
+  :Display Success Message;
+else (no)
+  :Display Payment Failed Error;
+  :Prompt to Retry Payment;
+endif
+stop
+@enduml

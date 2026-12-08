@@ -1,0 +1,16 @@
+@startuml
+start
+
+:System identifies courses with discounts;
+:System selects users subscribed to notifications;
+
+if (User subscribed to discounted course notifications?) then (yes)
+  :System generates discount notification;
+  :System sends notification to user;
+  :User receives notification;
+else (no)
+  :No notification sent;
+endif
+
+stop
+@enduml

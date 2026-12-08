@@ -1,0 +1,14 @@
+@startuml
+start
+:Player requests to reload checkpoint;
+if (Safe checkpoint exists?) then (yes)
+  :Load last safe checkpoint data;
+  :Restore player position;
+  :Restore game state;
+else (no)
+  :Load level start data;
+  :Restart level from beginning;
+endif
+:Resume gameplay;
+stop
+@enduml

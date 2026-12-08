@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin identifies ongoing technical issue;
+:Admin decides to send notification to all users;
+:System retrieves list of all users;
+if (User list empty?) then (yes)
+  stop
+else (no)
+  repeat
+    :Send notification to user;
+  repeat while (More users remain?) is (yes)
+  -> no;
+endif
+stop
+@enduml

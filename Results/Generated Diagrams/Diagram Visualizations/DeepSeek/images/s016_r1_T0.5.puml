@@ -1,0 +1,19 @@
+@startuml
+start
+:Identify similar organizations;
+while (More organizations to study?) is (yes)
+  :Select next organization;
+  :Gather data about its content management;
+  if (Sufficient data gathered?) then (yes)
+    :Document practices;
+  else (no)
+    :Note data gaps and adjust approach;
+  endif
+  :Evaluate effectiveness of practices;
+endwhile (no)
+:Consolidate findings across all organizations;
+:Compare with own content management approach;
+:Identify best practices and areas for improvement;
+:Make informed decisions about content management;
+stop
+@enduml

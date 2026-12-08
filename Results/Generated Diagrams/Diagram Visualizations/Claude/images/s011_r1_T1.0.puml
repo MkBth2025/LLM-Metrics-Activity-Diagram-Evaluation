@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User completes or views a course;
+:System retrieves user's learning history;
+:System analyzes topics and categories of viewed/completed courses;
+
+if (User has sufficient learning history?) then (yes)
+  :System identifies related topics and skills;
+  :System searches course catalog for related courses;
+  if (Related courses found?) then (yes)
+    :System filters out already completed courses;
+    if (Unviewed related courses available?) then (yes)
+      :System ranks courses by relevance;
+      :System generates personalized recommendations list;
+      :System displays recommended courses to user;
+      if (User selects a recommended course?) then (yes)
+        :System enrolls or navigates user to selected course;
+        :User begins learning new course;
+      else (no)
+        :User dismisses recommendations;
+      endif
+    else (no)
+      :System notifies user all related courses are completed;
+      :System suggests courses from adjacent topics;
+    endif
+  else (no)
+    :System displays message no related courses found;
+    :System suggests popular courses in same category;
+  endif
+else (no)
+  :System prompts user to complete more courses;
+  :System displays general popular courses;
+endif
+
+stop
+@enduml
+```

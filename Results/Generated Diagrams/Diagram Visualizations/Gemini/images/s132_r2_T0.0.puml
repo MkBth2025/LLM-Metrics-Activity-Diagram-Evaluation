@@ -1,0 +1,13 @@
+@startuml
+start
+:Monitor player activity;
+if (Has extended inactivity period elapsed?) then (yes)
+  :End active game session;
+  :Return player to main menu;
+  :Preserve system resources;
+else (no)
+  :Maintain current session;
+  :Reset inactivity timer;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Select "Forgot Password" option;
+:Enter email address;
+:Submit password reminder request;
+if (Is email associated with a Moderator account?) then (yes)
+  :Generate password reminder;
+  :Send password reminder via email;
+  :Receive password reminder email;
+  :Use reminder to authenticate;
+  :Regain access to account;
+else (no)
+  :Display generic confirmation or error message;
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:User initiates transaction;
+:Retrieve user's transaction limit
+and current uncontrolled transaction count;
+if (Current count + 1 > limit?) then (yes)
+  :Reject transaction;
+  stop
+else (no)
+  :Process transaction;
+  :Increment uncontrolled transaction count;
+  stop
+endif
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+start
+:Store Asset;
+:Store primary copy;
+fork
+  :Create redundant copy A;
+fork again
+  :Create redundant copy B;
+end fork
+:Notify success;
+stop
+
+start
+:Retrieve Asset;
+:Check primary copy integrity;
+if (Primary copy intact?) then (yes)
+  :Retrieve from primary copy;
+  stop
+else (no)
+  :Check redundant copies;
+  if (Any intact redundant copy found?) then (yes)
+    :Recover data from redundant copy;
+    :Optionally restore primary copy;
+    stop
+  else (no)
+    :Alert data loss;
+    stop
+  endif
+endif
+@enduml
+```

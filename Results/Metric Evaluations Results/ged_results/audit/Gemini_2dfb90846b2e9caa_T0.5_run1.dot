@@ -1,0 +1,28 @@
+digraph G { label="As a researcher/publisher, I want to publish data packages to CKAN, so that my d"; node [fontsize=10];
+  n0 [shape=circle label="0 start"];
+  n1 [shape=box label="1 action: prepare data package"];
+  n2 [shape=box label="2 action: authenticate with ckan"];
+  n3 [shape=box label="3 action: upload data package"];
+  n4 [shape=diamond label="4 decision: is data package valid?"];
+  n5 [shape=box label="5 action: publish data package to ckan"];
+  n6 [shape=box label="6 action: index data package"];
+  n7 [shape=box label="7 action: make data discoverable"];
+  n8 [shape=box label="8 action: expose data via api"];
+  n9 [shape=box label="9 action: display validation errors"];
+  n10 [shape=box label="10 action: prompt to correct and resubmit"];
+  n11 [shape=diamond label="11 merge"];
+  n12 [shape=doublecircle label="12 stop"];
+  n0 -> n1 [label=""];
+  n1 -> n2 [label=""];
+  n2 -> n3 [label=""];
+  n3 -> n4 [label=""];
+  n4 -> n5 [label="yes"];
+  n5 -> n6 [label=""];
+  n6 -> n7 [label=""];
+  n7 -> n8 [label=""];
+  n4 -> n9 [label="no"];
+  n9 -> n10 [label=""];
+  n8 -> n11 [label=""];
+  n10 -> n11 [label=""];
+  n11 -> n12 [label=""];
+}

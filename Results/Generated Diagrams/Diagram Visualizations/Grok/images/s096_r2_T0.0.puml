@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Identify researchers with funder requirements;
+:Gather details on Cornell repository features;
+:Prepare informational materials and examples;
+if (Is group workshop appropriate?) then (yes)
+  :Schedule and conduct workshop;
+else (no)
+  :Send personalized outreach emails;
+endif
+:Explain archiving and sharing workflows;
+:Highlight funder compliance benefits;
+:Offer one-on-one support and training;
+:Record outreach and follow-up actions;
+stop
+@enduml
+```

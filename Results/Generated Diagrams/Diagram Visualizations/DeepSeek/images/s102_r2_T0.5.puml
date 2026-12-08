@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify item;
+if (Is financial responsibility
+already assigned?) then (yes)
+  :Review/Update financial responsibility
+  and contact details;
+else (no)
+  :Assign responsible party;
+  :Enter contact details;
+endif
+:Confirm accountability is recorded;
+stop
+@enduml

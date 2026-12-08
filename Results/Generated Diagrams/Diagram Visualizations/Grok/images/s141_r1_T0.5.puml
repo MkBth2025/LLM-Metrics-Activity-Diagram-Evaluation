@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+:Access Admin View;
+:Select Training Event;
+:Load Attendee List;
+:Review Registration Status;
+
+if (Update individual status?) then (yes)
+  :Select Attendee;
+  if (Did attendee attend?) then (yes)
+    :Mark as Attended;
+    :Update Attendance Record;
+  else (no)
+    if (Is refund requested/applicable?) then (yes)
+      :Process Refund;
+      :Mark as Refunded;
+    else (no)
+      :Mark as No-Show;
+    endif
+  endif
+else (no)
+  :View Summary Statistics\n(Attendance, Refunds, No-Shows);
+endif
+
+:Save Changes;
+stop
+@enduml
+```

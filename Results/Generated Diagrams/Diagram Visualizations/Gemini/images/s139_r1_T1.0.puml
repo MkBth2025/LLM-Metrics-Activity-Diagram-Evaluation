@@ -1,0 +1,11 @@
+@startuml
+start
+while (Monitoring active?) is (yes)
+  :Monitor redundant copies for changes;
+  if (Issue detected?) then (yes)
+    :Restore original data;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

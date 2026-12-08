@@ -1,0 +1,38 @@
+@startuml
+start
+
+:Researcher/Publisher prepares data package metadata and resources;
+:Access CKAN publishing interface or API;
+:Authenticate to CKAN;
+
+if (Authenticated?) then (yes)
+  :Create or update dataset/package in CKAN;
+  :Upload or link data resources;
+  :Enter metadata, tags, and access details;
+  :Submit package for publication;
+
+  if (Package valid?) then (yes)
+    :Publish data package to CKAN;
+    :CKAN indexes dataset for search and discovery;
+    :Expose dataset and resources via CKAN API;
+    :Researcher/Publisher receives publication confirmation;
+  else (no)
+    :Display validation errors;
+    :Researcher/Publisher corrects metadata/resources;
+    :Resubmit package for publication;
+    if (Package valid after resubmission?) then (yes)
+      :Publish data package to CKAN;
+      :CKAN indexes dataset for search and discovery;
+      :Expose dataset and resources via CKAN API;
+      :Researcher/Publisher receives publication confirmation;
+    else (no)
+      :Publication failed;
+    endif
+  endif
+
+else (no)
+  :Display authentication error;
+endif
+
+stop
+@enduml

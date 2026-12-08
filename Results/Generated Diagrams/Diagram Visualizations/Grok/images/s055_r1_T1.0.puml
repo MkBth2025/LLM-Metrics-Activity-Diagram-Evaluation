@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Access Admin Dashboard;
+:Navigate to Pending Classes;
+:System retrieves classes in pending state;
+:Display list of all pending classes;
+
+repeat
+  :Select a class to review;
+  :View and review class details;
+  if (Approve this class?) then (yes)
+    :Approve the class;
+    :Update status to approved;
+  else (no)
+    :Reject the class;
+    :Update status to rejected;
+  endif
+repeat while (More classes to review?) is (yes)
+
+stop
+@enduml
+```

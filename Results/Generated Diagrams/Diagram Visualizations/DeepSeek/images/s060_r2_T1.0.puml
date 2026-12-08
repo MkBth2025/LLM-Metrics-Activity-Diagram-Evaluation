@@ -1,0 +1,17 @@
+@startuml
+start
+:Admin navigates to "View Error Logs";
+:System checks user role;
+if (User is admin?) then (yes)
+  :System retrieves error logs from database;
+  if (Error logs exist?) then (yes)
+    :Display error logs;
+    :Admin reviews error logs;
+  else (no)
+    :Display "No error logs found.\n";
+  endif
+else (no)
+  :Display "Access Denied.\nOnly admins can view error logs.\n";
+endif
+stop
+@enduml

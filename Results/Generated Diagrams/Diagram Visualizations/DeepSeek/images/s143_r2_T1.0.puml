@@ -1,0 +1,17 @@
+@startuml
+start
+:Get current player position and objective;
+:Compute optimal path;
+:Display path to player;
+while (Has player reached objective?) is (no)
+  :Player moves along current path;
+  :Detect environmental or objective changes;
+  if (Does change affect optimal path?) then (yes)
+    :Recalculate optimal path;
+    :Update displayed path;
+  else (no)
+  endif
+endwhile (yes)
+:Objective reached;
+stop
+@enduml

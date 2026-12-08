@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Authenticate as IT Administrator;
+:Access Data Export Module;
+:Select "Export All Data";
+:Choose Target Systems;
+:Configure Export Parameters;
+:Execute Data Export;
+if (Export Successful?) then (yes)
+  :Validate Data Integrity;
+  :Confirm Transfer to Targets;
+  :Log Export Activity;
+else (no)
+  :Log Errors;
+  :Notify Administrator;
+endif
+stop
+@enduml
+```

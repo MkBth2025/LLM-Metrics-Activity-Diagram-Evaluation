@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Login as Admin;
+if (Credentials valid?) then (yes)
+  :Access Dashboard;
+  :Retrieve all Courses;
+  :Display Course List;
+  :Retrieve all Instructors;
+  :Display Instructor Information;
+  :Manage Academic Data\n(add/edit/delete);
+else (no)
+  :Display Access Denied;
+endif
+stop
+@enduml
+```

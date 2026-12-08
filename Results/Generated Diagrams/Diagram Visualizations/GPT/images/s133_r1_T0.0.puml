@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Older person uses ALFRED device;
+:Assess visual accessibility needs;
+
+if (Visual impairments require adaptation?) then (yes)
+  :Adjust display settings;
+  :Increase font and icon size;
+  :Enhance contrast and brightness;
+  :Enable accessible visual aids;
+  :Apply personalized accessibility configuration;
+else (no)
+  :Use default device settings;
+endif
+
+:Interact with ALFRED device comfortably;
+stop
+
+@enduml

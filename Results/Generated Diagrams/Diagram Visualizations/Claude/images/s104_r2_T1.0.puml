@@ -1,0 +1,78 @@
+```plantuml
+@startuml
+start
+
+:Planning staff member initiates plan amendment or planning study;
+
+if (Is this a new record or existing?) then (New Record)
+  :Create new plan amendment or planning study record;
+  :Enter basic information (title, type, description);
+else (Existing Record)
+  :Search for existing plan amendment or planning study;
+  :Retrieve existing record;
+endif
+
+:Assign responsible staff members;
+:Set start date and expected completion date;
+
+if (Is location-based information available?) then (Yes)
+  :Enter location-based information;
+  :Link geographic data or map coordinates;
+else (No)
+  :Mark location as pending or not applicable;
+endif
+
+:Define scope and objectives of amendment or study;
+
+repeat
+  :Conduct planning work and activities;
+  :Document progress and interim findings;
+  
+  if (Are there outcomes to record?) then (Yes)
+    :Record outcomes and findings;
+    :Attach supporting documents or reports;
+  else (No)
+    :Update status notes;
+  endif
+  
+  if (Is stakeholder input required?) then (Yes)
+    :Gather stakeholder feedback;
+    :Record stakeholder comments and responses;
+  else (No)
+    :Continue with internal review;
+  endif
+  
+  :Update record status and progress;
+  
+  if (Is work complete?) then (Yes)
+    :Finalize outcomes and conclusions;
+  else (No)
+    :Set next milestone or action item;
+  endif
+  
+repeat while (Is work complete?) is (No)
+
+:Record final outcomes and decisions;
+
+if (Does amendment or study require approval?) then (Yes)
+  :Submit for approval;
+  
+  if (Is it approved?) then (Yes)
+    :Mark as approved;
+    :Record approval details and date;
+  else (No)
+    :Record rejection or revision request;
+    :Update record with revision notes;
+    :Return to planning work;
+  endif
+else (No)
+  :Mark as completed;
+endif
+
+:Archive plan amendment or planning study record;
+:Generate summary report;
+:Notify relevant stakeholders of completion;
+
+stop
+@enduml
+```

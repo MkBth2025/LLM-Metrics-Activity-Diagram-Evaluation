@@ -1,0 +1,17 @@
+@startuml
+start
+:User initiates password update;
+:User enters current password;
+:User enters new password;
+:System validates current password;
+:System checks new password against recent password history;
+if (Is new password in recent history?) then (yes)
+  :System rejects new password;
+  :System displays "Cannot reuse recent passwords" error;
+else (no)
+  :System accepts new password;
+  :System securely updates account password;
+  :System displays success message;
+endif
+stop
+@enduml

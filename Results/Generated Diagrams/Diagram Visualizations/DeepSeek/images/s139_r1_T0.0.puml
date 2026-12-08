@@ -1,0 +1,12 @@
+@startuml
+start
+while (Monitoring active?) is (yes)
+  :Check redundant copies for changes;
+  if (Change detected?) then (yes)
+    :Alert Asset Manager;
+    :Restore original data;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

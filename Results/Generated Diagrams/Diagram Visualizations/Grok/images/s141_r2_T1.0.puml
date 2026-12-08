@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access Admin View\nas Training Coordinator;
+:Select Training Event;
+:Load Attendee Registrations;
+:Display List with Statuses;
+if (Update needed?) then (yes)
+  :Update Attendance Status;
+  if (Refund required?) then (yes)
+    :Process Refund;
+  else (no)
+  endif
+  :Mark No-Show if applicable;
+else (no)
+endif
+:Monitor Attendance, Refunds\nand No-Shows;
+:View Summary Metrics;
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:Trigger deployment of new app version;
+:Extract dataset type defined in app;
+:Fetch existing dataset instances;
+if (Dataset instances use the defined dataset type?) then (yes)
+  :Proceed with existing dataset instances;
+else (no)
+  :Update dataset instances to use the defined dataset type;
+endif
+:Ensure consistency across versions;
+:Complete deployment;
+stop
+@enduml

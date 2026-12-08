@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Anonymous User navigates to classes section;
+:System displays list of available classes;
+:User selects a specific class;
+:System retrieves class details from database;
+
+if (Class found?) then (yes)
+  :System displays dedicated class page;
+  :Show class title;
+  :Show trainer(s) information;
+  :Show location details;
+  :Show schedule information;
+  :Show skill level required;
+  :Check class availability;
+  if (Class has availability?) then (yes)
+    :Show available spots;
+    :Display registration link;
+    :User evaluates class details;
+    if (User wants to register?) then (yes)
+      :User clicks registration link;
+      :System redirects to registration page;
+      if (User completes registration?) then (yes)
+        :Confirm registration;
+        :Send confirmation notification;
+      else (no)
+        :User exits registration process;
+      endif
+    else (no)
+      :User continues browsing;
+      if (User wants to view another class?) then (yes)
+        :Return to class list;
+      else (no)
+        :User exits;
+      endif
+    endif
+  else (no)
+    :Show class as fully booked;
+    :Display waitlist option;
+    if (User wants to join waitlist?) then (yes)
+      :User joins waitlist;
+      :System saves waitlist entry;
+    else (no)
+      :User browses other classes;
+    endif
+  endif
+else (no)
+  :Display error message - Class not found;
+  :Suggest returning to class list;
+endif
+
+stop
+@enduml
+```

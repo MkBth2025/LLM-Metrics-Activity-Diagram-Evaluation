@@ -1,0 +1,12 @@
+@startuml
+start
+:Select Statute;
+:Select Object;
+if (Apply to a specific component?) then (Yes)
+  :Select specific component;
+  :Indicate statute applies to component;
+else (No)
+  :Indicate statute applies to whole object;
+endif
+stop
+@enduml

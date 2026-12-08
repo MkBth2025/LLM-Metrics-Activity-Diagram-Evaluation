@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Navigate to Performance Dashboard;
+:Select Performance Results Section;
+
+fork
+  :View Individual Trainer Performance Results;
+  :Display metrics for each trainer;
+fork again
+  :View Class Average Performance Results;
+  :Display class average metrics;
+end fork
+
+:Analyze Performance Data;
+
+if (Outliers or issues detected?) then (yes)
+  :Highlight outliers or issues;
+  if (Issue is trainer-related?) then (yes)
+    :Flag trainer for review;
+    :Notify relevant stakeholders;
+  else (no)
+    :Flag class for review;
+    :Notify relevant stakeholders;
+  endif
+  if (Immediate action required?) then (yes)
+    :Initiate corrective action process;
+    :Document findings and actions taken;
+  else (no)
+    :Schedule follow-up review;
+    :Add to monitoring watchlist;
+  endif
+else (no)
+  :Record that performance is within acceptable range;
+endif
+
+:Generate Performance Report;
+
+if (Export report needed?) then (yes)
+  :Export report in preferred format;
+else (no)
+  :Save report to dashboard;
+endif
+
+:Admin reviews summary;
+
+stop
+@enduml
+```

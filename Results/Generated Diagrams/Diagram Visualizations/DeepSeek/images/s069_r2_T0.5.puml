@@ -1,0 +1,20 @@
+@startuml
+start
+:Open Leaderboard;
+if (Select Leaderboard Type?) then (Global)
+  :Fetch Global Leaderboard Data;
+  :Display Global Rankings;
+elseif (Friends)
+  :Fetch Friends Leaderboard Data;
+  :Display Friends Rankings;
+elseif (Regional)
+  :Fetch Regional Leaderboard Data;
+  :Display Regional Rankings;
+endif
+:Compare Progress with Others;
+if (View Another Type?) then (yes)
+  -> Select Leaderboard Type;
+else (no)
+  stop
+endif
+@enduml

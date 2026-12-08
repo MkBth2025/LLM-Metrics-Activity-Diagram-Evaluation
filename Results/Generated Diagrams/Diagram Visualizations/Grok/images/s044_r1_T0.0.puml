@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:User performs activities;
+:Track user progress;
+if (Milestone achieved?) then (yes)
+  :Determine eligible badge;
+  :Award badge to user;
+  :Update user profile;
+  :Notify user with badge;
+  :User feels motivated;
+else (no)
+  :Continue activities;
+endif
+stop
+@enduml
+```

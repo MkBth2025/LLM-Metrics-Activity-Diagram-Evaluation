@@ -1,0 +1,15 @@
+@startuml
+|Admin|
+start
+:Mark reserved book as available;
+:Check for active reservations;
+if (Reservation exists?) then (yes)
+  :Send notification to user;
+else (no)
+  stop
+endif
+|User|
+:Receive notification;
+:Borrow book;
+stop
+@enduml

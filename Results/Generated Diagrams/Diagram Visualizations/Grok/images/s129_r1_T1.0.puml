@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Identify data for reuse;
+:Retrieve required information checklist\n(metadata, provenance, license, format, etc.);
+:Review required information;
+if (All necessary details available?) then (yes)
+  :Mark data as ready for reuse;
+else (no)
+  :Collect missing information;
+  :Update data records;
+  :Re-verify completeness;
+endif
+stop
+@enduml
+```

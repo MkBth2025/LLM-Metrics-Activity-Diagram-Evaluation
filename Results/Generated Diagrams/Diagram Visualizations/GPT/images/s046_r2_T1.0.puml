@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Researcher requests data metadata;
+:System retrieves dataset information;
+:System generate standardized metadata;
+
+if (Metadata generation successful?) then (yes)
+  :System provide standardized metadata to researcher;
+  :Researcher understand the data better;
+  :Researcher share data more effectively;
+else (no)
+  :System notify researcher of metadata generation failure;
+endif
+
+stop
+@enduml

@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+:Prepare data files and resources;
+:Create metadata description;
+:Authenticate to CKAN;
+if (Authentication successful?) then (yes)
+  :Create new dataset/package;
+  :Upload data resources;
+  :Enter detailed metadata;
+  if (All required fields valid?) then (yes)
+    :Set visibility to public;
+    :Publish package;
+    :Verify discoverability in CKAN;
+    :Test data access via API;
+    :Notify publication success;
+  else (no)
+    :Display validation errors;
+    :Correct metadata;
+    detach
+  endif
+else (no)
+  :Show login error;
+  :Retry authentication;
+  detach
+endif
+stop
+@enduml
+```

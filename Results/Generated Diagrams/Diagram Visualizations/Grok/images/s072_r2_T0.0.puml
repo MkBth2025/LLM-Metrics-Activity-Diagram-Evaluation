@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+
+:Collect all research outputs\nand datasets;
+:Review each item for\naffiliation metadata;
+
+if (Affiliation correctly\nattributed to our institution?) then (yes)
+  :Mark as verified;
+else (no)
+  :Update or add correct\naffiliation details;
+  :Submit corrections to\nsource systems and publishers;
+endif
+
+:Validate updates in\ncitation databases\n(Scopus, WoS, etc.);
+:Confirm data contributes\nto institutional citation metrics;
+stop
+@enduml
+```

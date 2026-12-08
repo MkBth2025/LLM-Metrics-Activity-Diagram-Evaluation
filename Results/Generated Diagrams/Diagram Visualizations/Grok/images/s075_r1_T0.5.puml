@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Select Publication;
+:Choose Action (Publish/Unpublish);
+:Enter Comments;
+
+if (Action is Publish?) then (yes)
+  :Publish the Publication;
+else (no)
+  :Unpublish the Publication;
+endif
+
+:System records Event;
+note right
+  Records:
+  - Who (DPC)
+  - Action (publish/unpublish)
+  - Timestamp
+  - Comments
+end note
+
+:Update Publication Status;
+:Notify DPC of completion;
+
+stop
+@enduml
+```

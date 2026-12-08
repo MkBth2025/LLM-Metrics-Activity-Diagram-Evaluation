@@ -1,0 +1,32 @@
+@startuml
+start
+:User navigates Neurohub file browser;
+:Selects multiple files to move/rearrange;
+:Initiates move action;
+if (Files selected?) then (yes)
+  :System prompts for destination folder;
+  :User selects target destination;
+  if (Target folder valid and writable?) then (yes)
+    if (Filename conflicts exist?) then (yes)
+      :Prompt user to resolve conflicts
+      (overwrite / skip / rename);
+      if (User confirms resolution?) then (yes)
+        :Proceed with move;
+      else (no)
+        stop
+      endif
+    else (no)
+      :Proceed with move;
+    endif
+    :Perform move operation;
+    :Refresh file browser view;
+  else (no)
+    :Display error message;
+    stop
+  endif
+else (no)
+  :Display "No files selected";
+  stop
+endif
+stop
+@enduml

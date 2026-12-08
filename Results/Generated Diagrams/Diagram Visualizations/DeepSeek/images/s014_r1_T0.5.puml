@@ -1,0 +1,13 @@
+@startuml
+start
+:Assess data reproduction cost
+(computation time, resource usage, storage overhead);
+if (Can data be reproduced efficiently?) then (yes)
+  :Store data source and transformation logic
+  (allow on-demand recomputation);
+else (no)
+  :Store fully materialized data
+  (precomputed results);
+endif
+stop
+@enduml

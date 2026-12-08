@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Open asset management;
+:Choose to add or update asset;
+:Enter asset details;
+:Select currency;
+
+if (Currency supported?) then (yes)
+  :Enter amount;
+  :Validate asset data;
+  if (Asset data valid?) then (yes)
+    :Store asset in selected currency;
+    :Update portfolio balances;
+    :Confirm asset saved;
+  else (no)
+    :Show validation errors;
+  endif
+else (no)
+  :Show unsupported currency message;
+endif
+
+stop
+@enduml

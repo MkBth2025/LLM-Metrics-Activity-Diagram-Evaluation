@@ -1,0 +1,22 @@
+@startuml
+start
+:User views health progress;
+if (User chooses to share?) then (yes)
+  :Select sharing platform;
+  if (Platform chosen?) then (valid)
+    :Customize message (optional);
+    :Confirm share;
+    :Share progress;
+    if (Share successful?) then (yes)
+      :Display success notification;
+    else (no)
+      :Display error message;
+    endif
+  else (cancel)
+    :Return to progress view;
+  endif
+else (no)
+  :Remain on progress view;
+endif
+stop
+@enduml

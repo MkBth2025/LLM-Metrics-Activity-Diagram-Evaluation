@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:User navigates to Leaderboard section;
+:System fetches leaderboard data;
+
+if (Data fetch successful?) then (yes)
+  :System displays leaderboard with rankings;
+  :User views leaderboard;
+  if (User is logged in?) then (yes)
+    :System highlights user's position on leaderboard;
+    :User compares own score with others;
+    if (User wants to filter leaderboard?) then (yes)
+      :User selects filter criteria (e.g., time period, category);
+      :System updates leaderboard based on filter;
+      :User reviews filtered leaderboard;
+    else (no)
+      :User views default leaderboard;
+    endif
+    if (User wants to view detailed stats?) then (yes)
+      :User selects a participant from leaderboard;
+      :System displays detailed performance stats;
+      :User compares detailed stats;
+    else (no)
+    endif
+    :User evaluates own performance relative to others;
+  else (no)
+    :System prompts user to log in;
+    if (User chooses to log in?) then (yes)
+      :User logs in;
+      :System highlights user's position on leaderboard;
+      :User compares own score with others;
+    else (no)
+      :User views leaderboard without personal highlights;
+    endif
+  endif
+else (no)
+  :System displays error message;
+  :User is prompted to retry;
+  if (User retries?) then (yes)
+    :System retries fetching leaderboard data;
+  else (no)
+    :User exits leaderboard section;
+  endif
+endif
+
+stop
+@enduml
+```

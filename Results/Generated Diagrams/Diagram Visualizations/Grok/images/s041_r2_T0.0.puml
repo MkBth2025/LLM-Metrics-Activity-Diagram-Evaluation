@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Review current acquisitions roadmap;
+if (Is it up to date?) then (yes)
+  :Use roadmap to plan work;
+else (no)
+  :Gather latest acquisition information;
+  :Update acquisitions roadmap;
+  :Validate updates;
+  :Publish updated roadmap;
+  :Use roadmap to plan work;
+endif
+stop
+@enduml
+```

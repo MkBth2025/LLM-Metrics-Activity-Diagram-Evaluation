@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Complete level;
+:System calculates player score and progress;
+:System updates leaderboard data;
+:System retrieves updated leaderboard;
+:System retrieves player's ranking and performance details;
+
+if (Leaderboard data available?) then (yes)
+  :Display leaderboard after level;
+  :Highlight player's position and progress;
+else (no)
+  :Display message: "Leaderboard unavailable";
+endif
+
+stop
+@enduml

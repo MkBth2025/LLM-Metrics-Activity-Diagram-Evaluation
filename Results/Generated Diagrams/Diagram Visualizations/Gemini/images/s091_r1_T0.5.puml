@@ -1,0 +1,19 @@
+@startuml
+start
+:Log into system;
+:Navigate to My Courses;
+if (Has assigned courses?) then (yes)
+  :Select a course;
+  :Retrieve enrolled students;
+  if (Are students enrolled?) then (yes)
+    :Display list of enrolled students;
+    :Select a specific student;
+    :View student information;
+  else (no)
+    :Display "No students enrolled" message;
+  endif
+else (no)
+  :Display "No assigned courses" message;
+endif
+stop
+@enduml

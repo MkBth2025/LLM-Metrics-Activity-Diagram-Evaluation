@@ -1,0 +1,22 @@
+@startuml
+start
+:Authenticate API user;
+if (Authenticated?) then (yes)
+  :Parse request parameters (list of dataset IDs);
+  :Initialize combined data container;
+  while (More datasets?) is (yes)
+    :Fetch next dataset from API;
+    if (Fetch successful?) then (yes)
+      :Add data to combined container;
+    else (no)
+      :Log fetch error;
+    endif
+  endwhile (no)
+  :Combine all data (merge/transform);
+  :Return combined result;
+  stop
+else (no)
+  :Return authentication error;
+  stop
+endif
+@enduml

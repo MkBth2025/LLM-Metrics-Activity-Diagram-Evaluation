@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Admin accesses waiting list maintenance;
+
+if (Book unavailable?) then (yes)
+  :View book details and current waiting list;
+  if (Waiting list exists?) then (yes)
+    :Review waiting list entries;
+  else (no)
+    :Create new waiting list for the book;
+  endif
+
+  :Add, update, or remove waiting list entries;
+  :Reorder entries if needed;
+  :Save waiting list changes;
+
+  if (Changes valid?) then (yes)
+    :Confirm waiting list updated;
+  else (no)
+    :Show validation errors;
+    :Correct waiting list data;
+    :Save waiting list changes;
+    :Confirm waiting list updated;
+  endif
+else (no)
+  :Inform admin that waiting list is not needed;
+endif
+
+stop
+@enduml

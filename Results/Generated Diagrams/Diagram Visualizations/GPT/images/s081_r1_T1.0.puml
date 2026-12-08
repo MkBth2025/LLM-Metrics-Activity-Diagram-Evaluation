@@ -1,0 +1,22 @@
+@startuml
+start
+
+:User updates weight and/or height;
+:System retrieves previous BMI;
+:System calculates new BMI;
+
+if (Previous BMI exists?) then (yes)
+  :Calculate BMI change;
+  if (BMI change is significant?) then (yes)
+    :Generate notification;
+    :Send notification to user;
+    :User receives notification;
+  else (no)
+    :Do not send notification;
+  endif
+else (no)
+  :Store initial BMI;
+endif
+
+stop
+@enduml

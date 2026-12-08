@@ -1,0 +1,30 @@
+@startuml
+start
+:Receive student question;
+:Read and understand question;
+if (Is question clear?) then (yes)
+  :Formulate answer;
+  :Provide answer to student;
+  if (Does student understand?) then (yes)
+    :Confirm understanding;
+    stop
+  else (no)
+    :Clarify or rephrase answer;
+    :Provide additional explanation;
+    :Check understanding again;
+    stop
+  endif
+else (no)
+  :Ask clarifying questions;
+  :Receive clarification from student;
+  :Formulate answer;
+  :Provide answer to student;
+  if (Does student understand?) then (yes)
+    :Confirm understanding;
+    stop
+  else (no)
+    :Offer further help;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Initiate adding a new dataset;
+:Enter dataset details;
+if (Save dataset in a hidden state?) then (yes)
+  :Save dataset as hidden;
+  :Work on dataset privately;
+  if (Ready to make publicly discoverable?) then (yes)
+    :Publish dataset;
+    :Dataset becomes publicly discoverable;
+  else (no)
+    :Keep dataset hidden;
+  endif
+else (no)
+  :Save dataset as public;
+  :Dataset is publicly discoverable immediately;
+endif
+stop
+@enduml

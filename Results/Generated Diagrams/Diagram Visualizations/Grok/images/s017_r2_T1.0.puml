@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Teacher views pending question;
+:Teacher composes answer;
+:Teacher submits answer;
+if (Is answer valid?) then (yes)
+  :System saves answer;
+  :System identifies asker and subscribers;
+  :System sends notification;
+  :Student receives notification;
+else (no)
+  :Show validation error;
+  :Return to compose answer;
+endif
+stop
+@enduml
+```

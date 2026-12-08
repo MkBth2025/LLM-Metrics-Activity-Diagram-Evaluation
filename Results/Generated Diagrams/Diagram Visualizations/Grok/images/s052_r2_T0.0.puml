@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Initiate image input;
+
+if (Choose method?) then (Take picture)
+  :Open camera;
+  :Capture photo;
+else (Upload image)
+  :Open file picker;
+  :Select image from device;
+endif
+
+:Send image for processing;
+:Analyze image content;
+:Generate related video recommendations;
+:Display video recommendations;
+
+stop
+@enduml
+```

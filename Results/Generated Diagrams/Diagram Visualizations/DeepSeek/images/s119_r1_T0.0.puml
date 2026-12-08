@@ -1,0 +1,22 @@
+@startuml
+start
+:View list of scheduled tasks and events;
+:Select a task/event to modify;
+:Edit task/event details
+(time, date, resources, ...) as edit;
+:Validate the modified details
+against the schedule;
+if (Conflicts detected?) then (yes)
+  :Display conflict message
+  and suggestions;
+  if (Resolve conflicts?) then (yes)
+    -> edit;
+  else (no)
+    :Cancel modification;
+    stop
+  endif
+else (no)
+  :Save changes and update schedule;
+  stop
+endif
+@enduml

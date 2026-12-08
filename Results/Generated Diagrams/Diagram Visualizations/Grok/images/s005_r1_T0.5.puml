@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Researcher selects specific file;
+:Researcher formulates question;
+:Submit question to system;
+
+:System retrieves relevant sections from file;
+
+if (Relevant content found?) then (yes)
+  :System generates answer based on file contents;
+  :Display answer to researcher;
+  :Researcher reviews and gains understanding;
+else (no)
+  :System notifies: Cannot answer from this file;
+  :Researcher may refine question;
+endif
+
+if (More questions?) then (yes)
+  :Formulate next question;
+  repeat while (More questions?) is (yes)
+else (no)
+  :End session;
+endif
+
+stop
+@enduml
+```

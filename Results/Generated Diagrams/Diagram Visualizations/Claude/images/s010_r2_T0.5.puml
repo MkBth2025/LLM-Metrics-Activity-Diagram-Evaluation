@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:Player completes a level;
+:Calculate player's score for the level;
+:Update player's total progress data;
+
+:Retrieve leaderboard data;
+
+if (Player is logged in?) then (yes)
+  :Save progress to player's account;
+  :Fetch global leaderboard rankings;
+  :Determine player's current rank;
+  :Display leaderboard with player's position highlighted;
+else (no)
+  :Save progress locally;
+  :Display local leaderboard only;
+endif
+
+:Show player's score, rank, and stats;
+
+if (Player achieved a new high score?) then (yes)
+  :Display "New High Score" notification;
+  :Update leaderboard with new high score;
+else (no)
+  :Display current best score;
+endif
+
+if (Player wants to share result?) then (yes)
+  :Share result to social media or friends;
+else (no)
+  :Skip sharing;
+endif
+
+if (Player wants to continue?) then (yes, next level)
+  :Load next level;
+  stop
+else (no, quit)
+  :Return to main menu;
+  stop
+endif
+
+@enduml
+```

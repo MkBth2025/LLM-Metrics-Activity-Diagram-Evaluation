@@ -1,0 +1,14 @@
+@startuml
+start
+:Initiate Bond Management;
+while (Is Bond ready for release?) is (no)
+  :Track Bond Lifecycle;
+  if (Requires status update?) then (yes)
+    :Update Bond Status;
+  else (no)
+    :Continue Monitoring;
+  endif
+endwhile (yes)
+:Release Bond;
+stop
+@enduml

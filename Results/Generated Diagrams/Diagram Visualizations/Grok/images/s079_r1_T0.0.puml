@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Navigate to archive web interface;
+:Enter search criteria;
+:Submit search request;
+:Perform search on archive;
+if (Relevant results found?) then (yes)
+  :Display search results;
+  :Review and select relevant data;
+else (no)
+  :Display "No results found" message;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,69 @@
+```plantuml
+@startuml
+start
+
+:User opens cryptocurrency application;
+:User navigates to growth trends section;
+
+if (User is logged in?) then (yes)
+  :Display cryptocurrency list;
+  :User selects cryptocurrency(ies);
+  :User selects time period (1D, 1W, 1M, 1Y, All);
+  
+  if (Data available for selected period?) then (yes)
+    :Fetch historical price data;
+    :Calculate growth trends and statistics;
+    :Generate trend charts and graphs;
+    :Display growth trend visualization;
+    :Show key metrics (% change, high, low, volume);
+    
+    if (User wants to compare multiple cryptocurrencies?) then (yes)
+      :User selects additional cryptocurrencies;
+      :Fetch comparative data;
+      :Display comparative growth trend chart;
+    else (no)
+      :Continue viewing single trend;
+    endif
+    
+    if (User wants detailed analysis?) then (yes)
+      :Display detailed statistics;
+      :Show moving averages and indicators;
+      :Provide trend summary and insights;
+    else (no)
+      :Stay on summary view;
+    endif
+    
+    if (User wants to save or export trend data?) then (yes)
+      :User selects export format (PDF, CSV, Image);
+      :Generate and download report;
+      :Confirm successful export;
+    else (no)
+      :Continue browsing;
+    endif
+    
+  else (no)
+    :Display error message - Data unavailable;
+    :Suggest alternative time period;
+  endif
+
+else (no)
+  :Prompt user to log in or register;
+  if (User chooses to log in?) then (yes)
+    :Redirect to login page;
+    :User enters credentials;
+    if (Login successful?) then (yes)
+      :Redirect back to growth trends section;
+    else (no)
+      :Display login error;
+      :Prompt to retry or reset password;
+    endif
+  else (no)
+    :Show limited preview of trends;
+    :Display prompt to register for full access;
+  endif
+endif
+
+:User reviews information for investment decision;
+stop
+@enduml
+```

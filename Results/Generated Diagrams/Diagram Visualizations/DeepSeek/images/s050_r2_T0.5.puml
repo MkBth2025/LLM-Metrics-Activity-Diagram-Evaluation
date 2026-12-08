@@ -1,0 +1,16 @@
+@startuml
+start
+:Retrieve upcoming appointments
+for the next 24 hours;
+repeat
+  :Get next appointment;
+  if (Is it time to send reminder?) then (yes)
+    :Send reminder via preferred channel
+    (e.g., phone call, SMS, email);
+    :Log reminder sent;
+  else (no)
+  endif
+repeat while (More appointments?) is (yes)
+-> no;
+stop
+@enduml

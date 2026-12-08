@@ -1,0 +1,15 @@
+@startuml
+|System|
+|User|
+start
+:System receives new BMI value;
+:System calculates BMI change;
+if (Change significant?) then (yes)
+  :Send notification;
+  |User|
+  :Receive notification;
+else (no)
+  :No action;
+endif
+stop
+@enduml

@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Access Admin Dashboard;
+:Navigate to Performance Reports;
+:Select "View Performance Results";
+
+:Retrieve Performance Data for All Trainers;
+:Calculate Class Averages;
+
+:Display Individual Trainer Results;
+:Display Class Average Metrics;
+
+:Review Results for Outliers/Issues;
+
+if (Outliers or issues found?) then (yes)
+  :Flag identified issues;
+  :Investigate specific trainers/classes;
+else (no)
+  :Note normal performance;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:Admin detects technical issue;
+:Admin logs into admin panel;
+
+if (Authentication successful?) then (yes)
+  :Navigate to Notifications section;
+  :Compose notification message;
+  :Select recipients (All Users);
+  
+  if (Message content valid?) then (yes)
+    :Preview notification;
+    
+    if (Confirm sending?) then (yes)
+      :System sends notification to all users;
+      
+      if (Notification sent successfully?) then (yes)
+        :Log notification in system records;
+        :Display success confirmation to admin;
+        :Users receive notification promptly;
+      else (no)
+        :Display error message to admin;
+        :Log failure in system records;
+        :Retry sending notification;
+      endif
+      
+    else (no)
+      :Return to compose notification;
+    endif
+    
+  else (no)
+    :Display validation error;
+    :Prompt admin to correct message;
+  endif
+  
+else (no)
+  :Display authentication error;
+  :Prompt admin to re-enter credentials;
+endif
+
+stop
+@enduml
+```

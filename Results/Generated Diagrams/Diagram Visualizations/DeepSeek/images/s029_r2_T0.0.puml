@@ -1,0 +1,10 @@
+@startuml
+start
+:Admin reviews returned book;
+if (Is the book late?) then (yes)
+  :Notify user about late return;
+  stop
+else (no)
+  stop
+endif
+@enduml

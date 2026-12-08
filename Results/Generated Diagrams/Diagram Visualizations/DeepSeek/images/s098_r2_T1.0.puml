@@ -1,0 +1,13 @@
+@startuml
+start
+:Researcher initiates creation of new research entity;
+if (Use pre-populated template?) then (yes)
+  :Select a template;
+  :System fills common metadata fields;
+  :Researcher reviews and optionally edits pre-filled values;
+else (no)
+  :Researcher manually enters all metadata fields;
+endif
+:Researcher completes and saves entity;
+stop
+@enduml

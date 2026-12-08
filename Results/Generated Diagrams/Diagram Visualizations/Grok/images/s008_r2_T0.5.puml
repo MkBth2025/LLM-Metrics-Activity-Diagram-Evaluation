@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:User opens the app;
+:Navigate to Weight Progress section;
+:Request weight history data;
+if (Data available?) then (yes)
+  :Retrieve weight entries from database;
+  :Calculate changes over time;
+  :Generate trend visualization;
+  :Display weight chart;
+else (no)
+  :Show "No data recorded yet" message;
+  :Prompt to add weight entry;
+endif
+:User reviews progress information;
+stop
+@enduml
+```

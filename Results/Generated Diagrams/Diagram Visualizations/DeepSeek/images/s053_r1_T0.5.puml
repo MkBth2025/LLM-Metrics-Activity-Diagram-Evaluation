@@ -1,0 +1,14 @@
+@startuml
+start
+:Staff member enters search query;
+:Search library's internal digital catalog;
+:Attempt to connect to external trusted systems;
+if (External systems available?) then (yes)
+  :Query external systems for digital items;
+  :Combine internal and external results;
+else (no)
+  :Use internal results only;
+endif
+:Display search results to staff;
+stop
+@enduml

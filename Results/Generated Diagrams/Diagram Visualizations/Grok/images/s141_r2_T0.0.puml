@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+:Authenticate as Training Coordinator;
+:Access Admin View;
+:Select Training Event;
+:Load Attendee Registrations;
+:Display Registration Status Overview;
+
+if (Monitor Attendance?) then (yes)
+  :Filter/View Attended;
+  :Record Attendance Metrics;
+else (no)
+endif
+
+if (Review Refunds?) then (yes)
+  :Filter/View Refunded;
+  :Process/Track Refunds;
+else (no)
+endif
+
+if (Identify No-Shows?) then (yes)
+  :Filter/View No-Shows;
+  :Update No-Show Records;
+else (no)
+endif
+
+:Generate Attendance Report;
+stop
+@enduml
+```

@@ -1,0 +1,72 @@
+```plantuml
+@startuml
+start
+
+:Repository support team member initiates mapping process;
+:Select source collection;
+:Browse/Search for item in source collection;
+
+if (Item found in source collection?) then (yes)
+  :Select the item to be mapped;
+  :Select target collection;
+  
+  if (Target collection exists?) then (yes)
+    :Review item metadata compatibility;
+    
+    if (Metadata compatible with target collection?) then (yes)
+      :Configure mapping settings;
+      :Confirm mapping action;
+      
+      if (Mapping confirmed?) then (yes)
+        :Execute mapping of item to target collection;
+        
+        if (Mapping successful?) then (yes)
+          :Item appears in both source and target collections;
+          :Log mapping activity;
+          :Notify relevant stakeholders;
+          :Display success message;
+        else (no)
+          :Display error message;
+          :Log mapping failure;
+          :Prompt to retry or cancel;
+        endif
+      else (no)
+        :Cancel mapping process;
+      endif
+    else (no)
+      :Display metadata incompatibility warning;
+      :Prompt to adjust metadata or choose different collection;
+      
+      if (Adjust metadata?) then (yes)
+        :Edit item metadata to match target collection requirements;
+        :Re-validate metadata compatibility;
+      else (no)
+        :Cancel mapping process;
+        stop
+      endif
+    endif
+  else (no)
+    :Display target collection not found error;
+    :Prompt to create new collection or select existing one;
+    
+    if (Create new collection?) then (yes)
+      :Create new target collection;
+    else (no)
+      :Cancel mapping process;
+      stop
+    endif
+  endif
+else (no)
+  :Display item not found message;
+  :Prompt to refine search or cancel;
+  
+  if (Refine search?) then (yes)
+    :Return to search/browse step;
+  else (no)
+    :Cancel mapping process;
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Donor representative logs into the system;
+:Navigates to their collection;
+
+if (Collection exists?) then (yes)
+  :System displays collection overview;
+  :Donor representative selects collection;
+  :System retrieves scanned images from collection;
+  
+  if (Scanned images available?) then (yes)
+    :System displays list of scanned images;
+    :Donor representative browses scanned images;
+    :Donor representative selects an image to view;
+    :System displays full scanned image with details;
+    
+    if (Image suitable for use?) then (yes)
+      :Donor representative decides on intended use;
+      
+      if (Use for exhibit?) then (yes)
+        :Donor representative downloads or exports image for exhibit;
+        :Image added to institution's exhibit materials;
+      else (no for report)
+        :Donor representative downloads or exports image for report;
+        :Image added to institution's report materials;
+      endif
+      
+      :Donor representative confirms successful use of image;
+    else (no)
+      :Donor representative selects another image;
+    endif
+    
+  else (no)
+    :System displays message - No scanned images available;
+    :Donor representative contacts administrator to request scanning;
+  endif
+
+else (no)
+  :System displays message - Collection not found;
+  :Donor representative contacts administrator;
+endif
+
+:Donor representative logs out;
+
+stop
+@enduml
+```

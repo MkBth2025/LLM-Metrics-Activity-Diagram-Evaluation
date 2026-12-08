@@ -1,0 +1,16 @@
+@startuml
+start
+:Attempt Task <a>;
+if (Task completed?) then (yes)
+  :Increment completed tasks count;
+  if (All required tasks completed?) then (yes)
+    :Unlock in-game item;
+    :Notify player about unlock;
+    stop
+  else (no)
+    -> a;
+  endif
+else (no)
+  -> a;
+endif
+@enduml

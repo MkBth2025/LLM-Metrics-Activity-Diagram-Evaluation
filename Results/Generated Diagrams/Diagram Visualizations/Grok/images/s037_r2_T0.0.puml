@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Select master file;
+:Choose checksum method\n(MD5, SHA-256, etc.);
+:Calculate checksum;
+if (Calculation successful?) then (yes)
+  :Record checksum value\nand method;
+  :Associate with master file\nmetadata;
+  :Store in DAMS;
+  :Log action for audit;
+else (no)
+  :Display error message;
+  :Log failure;
+endif
+stop
+@enduml
+```

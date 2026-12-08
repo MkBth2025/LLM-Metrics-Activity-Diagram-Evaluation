@@ -1,0 +1,22 @@
+@startuml
+start
+repeat
+  :Enter specific research topic;
+  :Search Cornell researcher database;
+  if (Researchers found?) then (yes)
+    :Browse list of researchers;
+    :Review profiles, publications, projects;
+    if (Interested in any researcher?) then (yes)
+      :Decide to pursue studies/research at Cornell;
+      stop
+    else (no)
+      :Decide not to pursue;
+      stop
+    endif
+  else (no)
+    :No matching researchers found;
+  endif
+repeat while (Try different keywords?) is (yes)
+-> yes;
+stop
+@enduml

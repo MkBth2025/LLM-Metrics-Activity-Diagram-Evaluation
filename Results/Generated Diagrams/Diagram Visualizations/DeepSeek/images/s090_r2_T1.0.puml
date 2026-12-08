@@ -1,0 +1,43 @@
+@startuml
+|Staff Member|
+start
+:Enter Search Criteria;
+|System|
+:Validate Input;
+if (Input valid?) then (yes)
+  :Search property database;
+  if (Property found?) then (yes)
+    :Display property details summary;
+    |Staff Member|
+    :Select information type;
+    if (Type selected?) then (Ownership)
+      |System|
+      :Retrieve and display\ncurrent & historical ownership;
+      |Staff Member|
+      :Review ownership details;
+      stop
+    else (Permits)
+      |System|
+      :Retrieve and display\npermits;
+      |Staff Member|
+      :Review permits;
+      stop
+    else (Applications)
+      |System|
+      :Retrieve and display\napplications;
+      |Staff Member|
+      :Review applications;
+      stop
+    else (New Search)
+      |Staff Member|
+      stop
+      (note: loop back to start not shown for simplicity)
+    endif
+  else (no)
+    :Display "No property found" error;
+  endif
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

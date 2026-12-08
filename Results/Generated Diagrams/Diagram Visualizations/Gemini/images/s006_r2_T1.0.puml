@@ -1,0 +1,19 @@
+@startuml
+start
+:Log into the system;
+if (Is user a Donor Representative?) then (yes)
+  :Navigate to "My Collection";
+  :Retrieve collection items;
+  if (Do scanned images exist in collection?) then (yes)
+    :Display scanned images;
+    :Select desired images;
+    :View full-size scanned images;
+    :Download or export images for exhibits and reports;
+  else (no)
+    :Display "No scanned images available";
+  endif
+else (no)
+  :Display access denied message;
+endif
+stop
+@enduml

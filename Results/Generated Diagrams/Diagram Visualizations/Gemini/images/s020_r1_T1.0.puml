@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in to grading system;
+:Retrieve student roster;
+while (Are there more students to evaluate?) is (yes)
+  :Select next student;
+  :Count missing assignments;
+  if (Are missing assignments excessive?) then (yes)
+    :Flag student;
+    :Add student to intervention list;
+  else (no)
+    :Maintain current standing;
+  endif
+endwhile (no)
+:Review intervention list;
+:Initiate academic interventions;
+stop
+@enduml

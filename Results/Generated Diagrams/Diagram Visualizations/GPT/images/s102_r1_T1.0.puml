@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Identify repository item;
+:Assign financial responsibility to item;
+:Enter responsible person's contact details;
+
+if (Responsibility and contact details complete?) then (yes)
+  :Save financial responsibility record;
+  :Link record to repository item;
+  :Accountability clearly defined;
+else (no)
+  :Request missing responsibility or contact information;
+  :Update financial responsibility details;
+  :Update contact details;
+  :Save financial responsibility record;
+  :Link record to repository item;
+  :Accountability clearly defined;
+endif
+
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Access User Profile;
+:Navigate to Cryptocurrency Section;
+:Select "Purchase Cryptocurrency";
+:Choose Cryptocurrency Type;
+:Enter Purchase Amount;
+:Review Transaction Details;
+:Submit Payment Information;
+:Process Payment;
+if (Payment Successful?) then (yes)
+  :Credit Cryptocurrency to Profile Wallet;
+  :Display Success Message;
+else (no)
+  :Display Payment Error Message;
+endif
+stop
+@enduml

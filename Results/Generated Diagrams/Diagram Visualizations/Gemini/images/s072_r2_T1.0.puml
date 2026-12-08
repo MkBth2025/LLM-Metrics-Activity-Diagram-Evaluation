@@ -1,0 +1,12 @@
+@startuml
+start
+:Identify research data;
+:Check data attribution;
+if (Properly attributed to our affiliation?) then (yes)
+else (no)
+  :Update data to include our affiliation;
+endif
+:Process data for citation metrics;
+:Update citation metrics;
+stop
+@enduml

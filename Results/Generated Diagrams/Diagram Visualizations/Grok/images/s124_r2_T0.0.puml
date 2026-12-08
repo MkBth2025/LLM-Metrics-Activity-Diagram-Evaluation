@@ -1,0 +1,13 @@
+```plantuml
+@startuml
+start
+:Modify graphics settings;
+:Check against hardware capabilities;
+if (Settings exceed capabilities?) then (yes)
+  :Display performance warning;
+else (no)
+endif
+:Apply graphics settings;
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+@startuml
+start
+:Archivist needs to manage scans for an educational visit;
+if (Action?) then (Create new scan)
+  :Scan physical archival material;
+  :Assign descriptive metadata (visit name, date, subject);
+  :Store scan in digital archive;
+  :Scan is now available for future reuse;
+else (Reuse existing scan)
+  :Search archive using metadata keywords;
+  if (Matching scan found?) then (Yes)
+    :Retrieve scan;
+    :Reuse scan for educational visit;
+  else (No)
+    :Scan not found.\nConsider creating a new scan.;
+    stop
+  endif
+endif
+stop
+@enduml

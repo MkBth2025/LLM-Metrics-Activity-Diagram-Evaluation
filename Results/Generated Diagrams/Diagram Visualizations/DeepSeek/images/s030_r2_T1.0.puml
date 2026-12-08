@@ -1,0 +1,12 @@
+@startuml
+start
+:Enter food consumption;
+:Calculate daily calorie total;
+if (Daily total > calorie limit?) then (yes)
+  :Send notification to user;
+  :User receives alert;
+  :User adjusts eating behavior;
+else (no)
+endif
+stop
+@enduml

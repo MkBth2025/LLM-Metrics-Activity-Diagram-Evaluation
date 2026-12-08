@@ -1,0 +1,17 @@
+@startuml
+start
+:Access Admin Dashboard;
+:Navigate to Performance Reports;
+:Request Trainer and Class Averages;
+:Retrieve Trainer Performance Data;
+:Calculate Class Averages;
+:Display Trainer Results and Class Averages;
+:Review Performance Data;
+if (Outliers or issues detected?) then (yes)
+  :Identify specific outliers or issues;
+  :Flag for further investigation;
+else (no)
+  :Conclude performance review;
+endif
+stop
+@enduml

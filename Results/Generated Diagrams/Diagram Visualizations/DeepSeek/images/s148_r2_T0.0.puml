@@ -1,0 +1,46 @@
+@startuml
+|Older Person|
+start
+:Start Taxi Booking;
+:Select ride type;
+if (Immediate?) then (yes)
+  :Confirm immediate booking;
+  |System|
+  :Dispatch taxi;
+  :Send confirmation \nand driver info;
+  stop
+else (no)
+  |Older Person|
+  :Enter pickup date,\ntime, destination; as enter
+  |System|
+  :Check availability;
+  if (Available?) then (yes)
+    :Offer scheduled booking;
+    |Older Person|
+    :Confirm booking;
+    -> afterloop
+  else (no)
+    :Suggest alternative\ntime slots;
+    |Older Person|
+    if (Accepts alternative?) then (yes)
+      :Select preferred\nalternative;
+      :Confirm alternative\nbooking;
+      -> afterloop
+    else (no)
+      -up-> enter
+    endif
+  endif
+endif
+
+afterloop:
+|System|
+:Schedule reminder;
+:Wait until\npickup time;
+:Send reminder\nto user;
+:Dispatch taxi;
+:Send driver details\nand ETA;
+|Older Person|
+:Get ready;
+:Receive notification;
+stop
+@enduml

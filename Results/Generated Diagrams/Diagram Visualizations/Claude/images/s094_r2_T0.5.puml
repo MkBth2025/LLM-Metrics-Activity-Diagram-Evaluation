@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:User opens fitness app;
+:User navigates to Goals/Milestones section;
+:User selects "Set Milestone";
+
+if (Choose milestone type?) then (Daily)
+  :User selects Daily Milestone;
+  :User enters daily goal details;
+  :User sets target value for the day;
+else (Weekly)
+  :User selects Weekly Milestone;
+  :User enters weekly goal details;
+  :User sets target value for the week;
+endif
+
+:User assigns fitness category;
+note right: e.g., steps, calories, distance, workout duration
+
+if (Set reminder?) then (Yes)
+  :User enables reminder notification;
+  :User sets reminder time/frequency;
+else (No)
+  :Skip reminder setup;
+endif
+
+:User reviews milestone summary;
+
+if (Confirm milestone?) then (Yes)
+  :System saves milestone;
+  :System displays success confirmation;
+  if (Add another milestone?) then (Yes)
+    :Return to milestone type selection;
+  else (No)
+    :User views all milestones dashboard;
+  endif
+else (No)
+  :User edits milestone details;
+  :Return to goal details entry;
+endif
+
+stop
+@enduml
+```

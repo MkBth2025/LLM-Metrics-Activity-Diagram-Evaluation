@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Player completes a task;
+:Check task unlock conditions;
+if (Unlock criteria met?) then (yes)
+  :Unlock associated in-game item(s);
+  :Add item(s) to player inventory;
+  :Notify player of reward;
+  :Update progression status;
+else (no)
+  :Continue without unlock;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,12 @@
+@startuml
+start
+:Editor selects an article to edit;
+:Editor chooses visibility setting;
+if (Set article as public?) then (yes)
+  :Article visibility set to public;
+else (no)
+  :Article visibility set to members-only;
+endif
+:Save article;
+stop
+@enduml

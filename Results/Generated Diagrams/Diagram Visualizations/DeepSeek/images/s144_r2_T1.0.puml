@@ -1,0 +1,16 @@
+@startuml
+start
+:Player reaches a key moment\n(e.g., checkpoint, boss defeated, quest complete);
+if (Autosave enabled?) then (yes)
+  if (Saving possible?\n(Storage available, no errors)) then (yes)
+    :Perform autosave\n(save game state to slot);
+    :Show autosave indicator;
+    stop
+  else (no)
+    :Display error message\n"Cannot autosave: insufficient storage\nor corruption";
+    stop
+  endif
+else (no)
+  stop
+endif
+@enduml

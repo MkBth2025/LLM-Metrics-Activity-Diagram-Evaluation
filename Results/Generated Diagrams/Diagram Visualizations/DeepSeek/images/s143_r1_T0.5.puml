@@ -1,0 +1,14 @@
+@startuml
+start
+:Set objective;
+repeat
+  :Monitor player position
+  and environment changes;
+  if (State changed?) then (yes)
+    :Recalculate optimal path;
+    :Display updated path;
+  endif
+repeat while (Objective not reached?)
+:End navigation;
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:Admin requests to view ranked list of teachers;
+:Select filter criteria (e.g., date range, subject);
+if (Criteria valid?) then (yes)
+  :Retrieve student ratings from database;
+  if (Ratings exist?) then (yes)
+    :Calculate average rating per teacher;
+    :Sort teachers by average rating (highest first);
+    :Display ranked list;
+  else (no)
+    :Display "No ratings available";
+  endif
+else (no)
+  :Display validation error message;
+endif
+stop
+@enduml

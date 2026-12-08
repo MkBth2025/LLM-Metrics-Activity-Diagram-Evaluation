@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin initiates return deadline notification;
+:Check for upcoming return deadlines;
+if (Any users have books due soon?) then (yes)
+  :Send reminder notifications to users;
+  :Record successful notifications;
+  stop
+else (no)
+  stop
+endif
+@enduml

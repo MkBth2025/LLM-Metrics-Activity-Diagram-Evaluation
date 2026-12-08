@@ -1,0 +1,14 @@
+@startuml
+start
+:Select "View Camp Groups" option;
+:System queries database for camp groups;
+if (Are there any camp groups?) then (yes)
+  :System retrieves scheduled events for each group;
+  :Display camp groups and their scheduled events;
+  :Administrator reviews the daily activities;
+  :Administrator informs counselors about the schedule;
+else (no)
+  :Display "No camp groups found";
+endif
+stop
+@enduml

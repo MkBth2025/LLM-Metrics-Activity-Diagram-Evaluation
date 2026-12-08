@@ -1,0 +1,20 @@
+@startuml
+start
+:Select data for reuse;
+:Identify required information for reuse\n(e.g., schema, provenance, license);
+:Check available details in data;
+if (All required details available?) then (yes)
+  :Data ready for reuse;
+  stop
+else (no)
+  :List missing details;
+  repeat
+    :Collect missing detail;
+    :Add detail to data documentation;
+  repeat while (More missing details?) is (yes)
+  -> no;
+  :Data documentation complete;
+  :Data ready for reuse;
+  stop
+endif
+@enduml

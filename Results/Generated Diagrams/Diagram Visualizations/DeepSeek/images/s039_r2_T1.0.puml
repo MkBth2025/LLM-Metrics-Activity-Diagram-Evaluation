@@ -1,0 +1,16 @@
+@startuml
+start
+:Fetch all users with late returns;
+repeat :For each user;
+  :Calculate late return count;
+  if (Late return count >= threshold?) then (yes)
+    :Mark user as block candidate;
+  else (no)
+  endif
+repeat while (More users?) is (yes)
+->no;
+:Present block candidates to admin;
+:Admin reviews and confirms block;
+:Block selected users;
+stop
+@enduml

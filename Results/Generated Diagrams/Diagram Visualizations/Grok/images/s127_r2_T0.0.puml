@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Admin configures GPA policy;
+:Define low GPA threshold;
+:Define restricted max credits;
+:Student initiates course enrollment;
+:Retrieve student's current GPA;
+if (GPA below threshold?) then (yes)
+  :Set max credits = restricted limit;
+else (no)
+  :Set max credits = standard limit;
+endif
+:Student selects courses;
+:Calculate total requested credits;
+if (total credits > max allowed?) then (yes)
+  :Reject enrollment;
+  :Notify "Exceeds limit for your GPA";
+else (no)
+  :Allow enrollment;
+  :Process registration;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,29 @@
+@startuml
+start
+:Open taxi booking app;
+:Enter pickup location;
+:Enter destination;
+if (Immediate pickup?) then (Yes)
+  :Set pickup time = now;
+else (No)
+  :Enter desired pickup time;
+endif
+:Search for available taxis;
+if (Taxi available for requested time?) then (Yes)
+  :Assign taxi;
+else (No)
+  :Suggest next available time;
+  if (User accepts suggestion?) then (Yes)
+    :Assign taxi for suggested time;
+  else (No)
+    :Cancel booking;
+    stop
+  endif
+endif
+:Confirm booking details;
+:Set reminder (e.g., 15 min before pickup);
+:Wait for pickup time;
+:Taxi arrives;
+:Travel to destination;
+stop
+@enduml

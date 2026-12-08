@@ -1,0 +1,75 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager logs in;
+:Navigate to Archival Descriptions;
+
+if (Action selected?) then (Create)
+  :Fill in archival description form;
+  :Enter required metadata fields;
+  if (All required fields completed?) then (Yes)
+    :Submit new archival description;
+    :System validates data;
+    if (Validation successful?) then (Yes)
+      :Save new archival description;
+      :Display success message;
+    else (No)
+      :Display validation errors;
+      :Return to form for correction;
+    endif
+  else (No)
+    :Display missing fields warning;
+    :Return to form;
+  endif
+else if (Action selected?) then (Update)
+  :Search for existing archival description;
+  if (Record found?) then (Yes)
+    :Open archival description for editing;
+    :Modify required fields;
+    if (Changes are valid?) then (Yes)
+      :Submit updated description;
+      :System validates changes;
+      if (Validation successful?) then (Yes)
+        :Save updated archival description;
+        :Display success message;
+      else (No)
+        :Display validation errors;
+        :Return to edit form;
+      endif
+    else (No)
+      :Display error message;
+      :Return to edit form;
+    endif
+  else (No)
+    :Display record not found message;
+    :Return to search;
+  endif
+else (Delete)
+  :Search for existing archival description;
+  if (Record found?) then (Yes)
+    :Select archival description to delete;
+    if (Confirm deletion?) then (Yes)
+      :System checks dependencies;
+      if (Dependencies exist?) then (Yes)
+        :Display dependency warning;
+        :Cancel deletion;
+      else (No)
+        :Delete archival description;
+        :Display success message;
+      endif
+    else (No)
+      :Cancel deletion;
+      :Return to description list;
+    endif
+  else (No)
+    :Display record not found message;
+    :Return to search;
+  endif
+endif
+
+:Return to Archival Descriptions dashboard;
+
+stop
+@enduml
+```

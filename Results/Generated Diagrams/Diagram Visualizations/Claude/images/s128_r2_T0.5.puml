@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:User navigates to course progress page;
+:System displays current course progress and achievements;
+
+if (User is logged in?) then (yes)
+  :User clicks "Share Progress" button;
+  :System generates progress summary;
+  
+  if (User selects sharing method?) then (Social Media)
+    :System opens social media sharing dialog;
+    :User selects target social media platform;
+    :User customizes share message;
+    :User confirms and posts to social media;
+    :System confirms successful share;
+  else if (Link Sharing) then (yes)
+    :System generates shareable link;
+    :User copies shareable link;
+    :User shares link with others;
+    :System confirms link generated;
+  else (Email)
+    :System opens email sharing dialog;
+    :User enters recipient email addresses;
+    :User adds optional personal message;
+    :User sends email;
+    :System confirms email sent;
+  endif
+  
+  if (Share was successful?) then (yes)
+    :System updates share count;
+    :System displays success notification;
+    :System awards sharing achievement badge if applicable;
+  else (no)
+    :System displays error message;
+    :User retries or cancels;
+  endif
+
+else (no)
+  :System prompts user to log in;
+  :User logs in or registers;
+  :System redirects to course progress page;
+endif
+
+stop
+@enduml
+```

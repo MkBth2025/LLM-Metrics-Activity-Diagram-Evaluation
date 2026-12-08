@@ -1,0 +1,20 @@
+@startuml
+start
+:Enter specific research topic;
+repeat
+  :Search for researchers at Cornell\nusing university directories, department sites,\nor Google Scholar with Cornell filter;
+  if (Researchers found?) then (yes)
+    :View researcher profiles, publications,\nlab websites, and current projects;
+    if (Interested in pursuing\nstudies or research?) then (yes)
+      :Consider applying to Cornell\nor contacting potential advisors;
+      stop
+    else (no)
+      :Explore other topics\nor other universities;
+      stop
+    endif
+  else (no)
+    :No matching researchers found.;
+  endif
+repeat while (Refine search?) is (yes)
+stop
+@enduml

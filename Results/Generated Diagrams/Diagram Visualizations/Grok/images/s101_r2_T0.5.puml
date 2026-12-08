@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Identify datasets in project;
+:Select next dataset;
+:Retrieve current description;
+:Review dataset content and usage;
+if (Is description up-to-date, accurate and complete?) then (yes)
+  :Log verification;
+else (no)
+  :Update description with current details;
+  :Validate accuracy and completeness;
+  :Document changes;
+endif
+:Save to metadata repository;
+if (More datasets or lifecycle events?) then (yes)
+  :Select next dataset;
+  repeat while (More to process?) is (yes)
+else (no)
+  :Confirm maintenance cycle complete;
+endif
+stop
+@enduml
+```

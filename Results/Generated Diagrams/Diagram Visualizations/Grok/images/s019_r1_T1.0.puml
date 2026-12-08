@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Trigger monthly report generation;
+:Retrieve borrowed books data for the month;
+:Compile usage statistics;
+if (Any borrowings found?) then (yes)
+  :Generate detailed report\n(with list and metrics);
+else (no)
+  :Generate empty activity report;
+endif
+:Deliver report to admin\n(email or dashboard);
+stop
+@enduml
+```

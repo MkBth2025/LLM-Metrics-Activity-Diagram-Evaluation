@@ -1,0 +1,17 @@
+@startuml
+partition User {
+  start
+  :Initiate publish or unpublish action;
+  :(Optional) Provide comment;
+}
+partition System {
+  :Perform publish/unpublish of publication;
+  :Record audit event;
+  if (Comment provided?) then (yes)
+    :Include comment in event record;
+  else (no)
+    :Record event with empty comment;
+  endif
+  stop
+}
+@enduml

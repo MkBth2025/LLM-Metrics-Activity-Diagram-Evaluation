@@ -1,0 +1,16 @@
+@startuml
+start
+:Researcher initiates remote access request;
+:System prompts for credentials;
+:Researcher enters credentials;
+if (Are credentials valid?) then (yes)
+  :System establishes secure connection;
+  :Researcher navigates to data repository;
+  :Researcher accesses research data;
+  :Researcher works effectively off-site;
+else (no)
+  :System denies access;
+  :Display error message;
+endif
+stop
+@enduml

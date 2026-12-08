@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Site editor opens article settings;
+:Choose article visibility;
+
+if (Visibility type?) then (Public)
+  :Mark article as public;
+  :Save article settings;
+else (Members-only)
+  :Mark article as members-only;
+  :Save article settings;
+endif
+
+:Article visibility is updated;
+stop
+
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin receives request to exceed credit limit;
+:Admin evaluates student performance;
+if (Is student high-performing?) then (yes)
+  :Approve credit limit override;
+  :Allow student to exceed standard credit limit;
+else (no)
+  :Deny credit limit override;
+  :Enforce standard credit limit;
+endif
+stop
+@enduml

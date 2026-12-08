@@ -1,0 +1,62 @@
+```plantuml
+@startuml
+start
+
+:Older person opens ALFRED application;
+:User requests information about art exhibitions or museums;
+:ALFRED processes the request;
+
+if (User preference profile exists?) then (yes)
+  :Load user preferences and location;
+else (no)
+  :Ask user for location and interests;
+  :Save preferences to profile;
+endif
+
+:Search for nearby art exhibitions and museums;
+
+if (Results found?) then (yes)
+  :Display list of art exhibitions and museums;
+  :User browses through the results;
+  if (User selects a specific exhibition or museum?) then (yes)
+    :Display detailed information;
+    :Show opening hours, location, and accessibility info;
+    if (User wants directions?) then (yes)
+      :Provide navigation assistance;
+    else (no)
+      :Stay on detail view;
+    endif
+    if (User wants to save to favorites?) then (yes)
+      :Save exhibition or museum to favorites list;
+    else (no)
+      :Continue browsing;
+    endif
+    if (User wants audio description?) then (yes)
+      :ALFRED reads out exhibition details aloud;
+    else (no)
+      :Display information on screen;
+    endif
+  else (no)
+    :Return to results list;
+  endif
+else (no)
+  :Notify user no results found nearby;
+  if (User wants to expand search area?) then (yes)
+    :Expand search radius;
+    :Search again for art exhibitions and museums;
+  else (no)
+    :Suggest alternative cultural content online;
+  endif
+endif
+
+:Ask if user needs further assistance;
+
+if (User needs more help?) then (yes)
+  :Provide additional support or information;
+else (no)
+  :End session;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to view a visualization;
+:System retrieves dataset for the visualization;
+if (Does dataset contain multiple years?) then (yes)
+  :Identify the most recent year in the dataset;
+  :Set default data filter to the most recent year;
+else (no)
+  :Use available data without year filtering;
+endif
+:Render visualization (e.g., Treemap, Bubble Chart, Map, Pivot Table);
+:Display visualization to the user;
+stop
+@enduml

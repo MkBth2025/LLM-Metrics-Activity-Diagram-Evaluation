@@ -1,0 +1,18 @@
+@startuml
+start
+:Open Fitness Goals Menu;
+if (Set Daily Milestone?) then (yes)
+  :Enter Daily Milestone Details;
+  :Save Daily Milestone;
+else (no)
+  :Skip Daily Milestone;
+endif
+if (Set Weekly Milestone?) then (yes)
+  :Enter Weekly Milestone Details;
+  :Save Weekly Milestone;
+else (no)
+  :Skip Weekly Milestone;
+endif
+:Review Defined Fitness Goals;
+stop
+@enduml

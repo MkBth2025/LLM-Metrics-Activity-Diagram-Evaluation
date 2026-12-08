@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Teacher logs into the system;
+:Navigate to course/exercise management;
+:Select class or course;
+:Choose "Assign Exercise";
+:Enter exercise details;
+:Set deadline;
+
+if (Details and deadline valid?) then (yes)
+  :Review assignment;
+  :Publish exercise to students;
+  :System saves assignment;
+  :System notifies students of new exercise and deadline;
+else (no)
+  :Display validation errors;
+  :Teacher corrects exercise details or deadline;
+  :Re-enter assignment information;
+  if (Corrected information valid?) then (yes)
+    :Review assignment;
+    :Publish exercise to students;
+    :System saves assignment;
+    :System notifies students of new exercise and deadline;
+  else (no)
+    :Cancel assignment creation;
+  endif
+endif
+
+stop
+@enduml

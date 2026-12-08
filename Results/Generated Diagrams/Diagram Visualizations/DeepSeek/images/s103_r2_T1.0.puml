@@ -1,0 +1,14 @@
+@startuml
+start
+:User initiates transaction;
+:System retrieves user's current transaction count and limit;
+if (Current count < Limit?) then (yes)
+  :Approve transaction;
+  :Update user's transaction count;
+  stop
+else (no)
+  :Reject transaction;
+  :Log and alert admin;
+  stop
+endif
+@enduml

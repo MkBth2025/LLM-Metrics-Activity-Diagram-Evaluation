@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Open course progress page;
+:Select "Share Progress";
+
+if (Choose sharing method?) then (Social media)
+  :Select social media platform;
+  :Generate shareable progress content;
+  :Review post;
+  if (Confirm share?) then (Yes)
+    :Publish post to social media;
+  else (No)
+    :Cancel sharing;
+  endif
+else (Direct link/message)
+  :Generate shareable progress link or summary;
+  :Choose recipient or copy link;
+  if (Confirm share?) then (Yes)
+    :Send message or copy/share link;
+  else (No)
+    :Cancel sharing;
+  endif
+endif
+
+:Progress shared with others;
+stop
+
+@enduml

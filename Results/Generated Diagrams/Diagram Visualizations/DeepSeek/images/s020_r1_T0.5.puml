@@ -1,0 +1,14 @@
+@startuml
+start
+:Define threshold for excessive missing assignments;
+:Retrieve list of students;
+while (For each student) is (more)
+  :Calculate number of missing assignments;
+  if (Missing count > threshold?) then (yes)
+    :Flag student as having excessive missing assignments;
+  else (no)
+  endif
+endwhile (no more students)
+:Review flagged students;
+stop
+@enduml

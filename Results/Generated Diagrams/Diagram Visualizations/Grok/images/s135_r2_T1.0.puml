@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Open team invitation feature;
+:Compile list of estimators;
+if (Number of estimators <= 15?) then (yes)
+  :Send invitations;
+  :Display confirmation;
+else (no)
+  :Show error: Max 15 allowed;
+  :Reduce list to 15;
+  :Send invitations;
+  :Display confirmation;
+endif
+stop
+@enduml
+```

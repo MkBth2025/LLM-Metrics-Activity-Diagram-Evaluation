@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Launch ALFRED;
+:Select Cultural Content;
+if (Choose content type?) then (Art Exhibitions)
+  :Search for art exhibitions;
+  :Display available exhibitions;
+else (Museums)
+  :Search for museums;
+  :Display available museums;
+endif
+
+:Select specific item;
+:View details and description;
+:Explore content
+  (images, audio guide, map);
+
+stop
+@enduml
+@enduml
+```

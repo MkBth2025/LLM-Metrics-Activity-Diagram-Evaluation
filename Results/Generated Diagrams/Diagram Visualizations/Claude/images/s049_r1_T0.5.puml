@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Player starts game session;
+:Initialize default difficulty level;
+:Player performs gameplay actions;
+:Track player performance metrics;
+:Analyze skill indicators
+(score, accuracy, completion time, deaths);
+
+if (Performance data sufficient for analysis?) then (yes)
+  :Calculate player skill score;
+  if (Player skill score > High threshold?) then (yes)
+    :Increase difficulty level;
+    :Adjust enemy speed/strength;
+    :Reduce hints and assistance;
+    :Increase challenge complexity;
+  else if (Player skill score < Low threshold?) then (yes)
+    :Decrease difficulty level;
+    :Reduce enemy speed/strength;
+    :Provide more hints and assistance;
+    :Simplify challenge complexity;
+  else (within range)
+    :Maintain current difficulty level;
+  endif
+  :Apply new difficulty settings to game;
+  :Notify player of difficulty adjustment (optional);
+else (no)
+  :Continue collecting performance data;
+endif
+
+:Player continues gameplay;
+
+if (Game session ended?) then (yes)
+  :Save player skill profile;
+  :Store difficulty adjustment history;
+  :End game session;
+  stop
+else (no)
+  :Track player performance metrics;
+  detach
+endif
+
+@enduml
+```

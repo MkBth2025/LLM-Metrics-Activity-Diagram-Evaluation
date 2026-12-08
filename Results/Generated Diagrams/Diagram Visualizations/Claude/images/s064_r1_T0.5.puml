@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Developer defines in-game items and associated tasks;
+:Player starts a task;
+
+repeat
+  :Player performs task actions;
+  :System tracks task progress;
+  if (Task completed?) then (yes)
+    :Mark task as completed;
+    :Check associated in-game items;
+    if (Item unlock conditions met?) then (yes)
+      :Unlock in-game item(s);
+      :Notify player of unlocked item(s);
+      :Display reward animation/message;
+      if (Player wants to view unlocked item?) then (yes)
+        :Open inventory/reward screen;
+        :Player views unlocked item details;
+        :Player closes reward screen;
+      else (no)
+        :Continue gameplay;
+      endif
+    else (no)
+      :Inform player of remaining requirements;
+    endif
+    if (More tasks available?) then (yes)
+      :Load next task;
+    else (no)
+      :Display completion summary;
+      stop
+    endif
+  else (no)
+    :Continue task progress;
+  endif
+repeat while (Player continues playing?) is (yes)
+-> no;
+
+:Save player progress;
+stop
+
+@enduml
+```

@@ -1,0 +1,11 @@
+@startuml
+start
+:Initiate enrollment request;
+:Check current class capacity;
+if (Is class capacity reached?) then (yes)
+  :Prevent enrollment;
+else (no)
+  :Allow enrollment;
+endif
+stop
+@enduml

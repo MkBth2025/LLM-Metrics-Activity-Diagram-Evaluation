@@ -1,0 +1,20 @@
+@startuml
+start
+:Admin logs into system;
+:Navigate to performance dashboard;
+repeat
+  :Admin selects view type: Trainer Performance or Class Averages;
+  if (View?) then (Trainer)
+    :Select a trainer from list;
+    :System retrieves trainer's performance results
+and computes class averages for that trainer;
+    :Display results and averages;
+  else (Class Averages)
+    :System computes overall class averages across all trainers;
+    :Display class averages;
+  endif
+  :Admin reviews displayed data;
+  :Admin identifies outliers or issues;
+repeat while (View another?) is (yes)
+stop
+@enduml

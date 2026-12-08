@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Start/Resume Game;
+while (Game in progress?) is (yes)
+  :Perform gameplay actions;
+  if (Player wants to save?) then (yes)
+    :Select save option;
+    :Capture current game state;
+    :Write state to save file;
+    :Show "Game saved" confirmation;
+  else (no)
+  endif
+endwhile (no)
+:Exit game;
+stop
+@enduml
+```

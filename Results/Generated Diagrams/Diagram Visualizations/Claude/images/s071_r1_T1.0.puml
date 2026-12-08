@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:User logs into library account;
+:User navigates to borrowed books list;
+:User selects book to extend return deadline;
+:System retrieves current loan details;
+
+if (Is the book eligible for extension?) then (yes)
+  if (Has the user reached the maximum number of extensions?) then (no)
+    if (Is the book reserved by another user?) then (no)
+      :System calculates new return deadline;
+      :User confirms extension request;
+      if (User confirms?) then (yes)
+        :System updates return deadline;
+        :System sends confirmation notification to user;
+        :User views updated return deadline;
+      else (no)
+        :Extension request cancelled;
+      endif
+    else (yes)
+      :System displays message: Book reserved by another user;
+      :Extension not allowed;
+    endif
+  else (yes)
+    :System displays message: Maximum extensions reached;
+    :Extension not allowed;
+  endif
+else (no)
+  :System displays message: Book not eligible for extension;
+endif
+
+stop
+@enduml
+```

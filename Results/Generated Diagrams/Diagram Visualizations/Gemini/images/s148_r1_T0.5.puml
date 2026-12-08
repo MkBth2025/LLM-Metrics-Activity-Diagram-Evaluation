@@ -1,0 +1,21 @@
+@startuml
+start
+:Identify destination and desired arrival time;
+:Request taxi booking support;
+:Check taxi availability for desired time;
+if (Is a taxi available on time?) then (yes)
+  :Book the taxi;
+  :Send booking confirmation and pickup details;
+  :Travel reliably to destination;
+else (no)
+  :Propose alternative pickup times;
+  if (User accepts alternative time?) then (yes)
+    :Book the taxi for alternative time;
+    :Send booking confirmation and pickup details;
+    :Travel reliably to destination;
+  else (no)
+    :Cancel booking request;
+  endif
+endif
+stop
+@enduml

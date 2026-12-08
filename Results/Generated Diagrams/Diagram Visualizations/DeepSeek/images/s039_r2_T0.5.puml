@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin views list of users with late returns;
+:Admin selects a user;
+:System displays user's late return history;
+if (Has user repeatedly returned books late?) then (yes)
+  :Admin confirms block;
+  :System blocks user account;
+  :System notifies user;
+else (no)
+  :No action;
+endif
+stop
+@enduml

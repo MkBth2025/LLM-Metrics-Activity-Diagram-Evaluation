@@ -1,0 +1,16 @@
+@startuml
+title Invite Estimators (Up to 15)
+start
+:Moderator selects "Invite Estimators";
+repeat
+  :Enter estimator email(s);
+  if (Total estimators + new invitees > 15?) then (yes)
+    :Display error: "Cannot invite more than 15 estimators";
+    stop
+  else (no)
+    :Send invitation emails;
+    :Add estimators to team;
+  endif
+repeat while (Invite more?) is (yes) -> no;
+stop
+@enduml

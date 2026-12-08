@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Receive digital asset;
+:Create primary digital copy;
+:Create redundant digital copy;
+:Store copies in separate storage locations;
+:Verify both copies are accessible and intact;
+
+if (Any copy lost or corrupted?) then (yes)
+  :Identify affected copy;
+  :Recover affected copy from intact copy;
+  :Restore redundancy;
+  :Re-verify both copies;
+else (no)
+  :Maintain redundant storage;
+endif
+
+stop
+@enduml

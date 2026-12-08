@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Data Reuser accesses web archive;
+:Enters search terms and filters;
+:Submits search query;
+:System queries the archive;
+if (Matching data found?) then (yes)
+  :Display search results;
+  :Review and select relevant data;
+else (no)
+  :Display "No results" message;
+  :Offer to refine search;
+endif
+stop
+@enduml
+```

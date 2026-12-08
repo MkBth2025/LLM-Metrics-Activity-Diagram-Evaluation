@@ -1,0 +1,48 @@
+@startuml
+start
+
+:Staff member accesses bond management;
+:View bond records;
+
+if (Create new bond?) then (yes)
+  :Enter bond details;
+  :Validate bond information;
+  if (Information valid?) then (yes)
+    :Save bond record;
+    :Set bond status to Active;
+  else (no)
+    :Display validation errors;
+    :Correct bond details;
+    :Validate bond information;
+    :Save bond record;
+    :Set bond status to Active;
+  endif
+else (no)
+  :Select existing bond record;
+endif
+
+repeat
+  :Review bond status and details;
+
+  if (Update bond details?) then (yes)
+    :Modify bond information;
+    :Validate updated information;
+    if (Updated information valid?) then (yes)
+      :Save changes;
+    else (no)
+      :Display validation errors;
+    endif
+  endif
+
+  if (Bond ready for release?) then (yes)
+    :Mark bond as Released;
+    :Record release details;
+    break
+  else (no)
+    :Continue tracking bond lifecycle;
+  endif
+
+repeat while (More lifecycle updates needed?) is (yes)
+
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Select Student;
+:Retrieve Performance Data;
+:Review Academic Metrics;
+
+if (Meets high-performance criteria?) then (yes)
+  :Override standard credit limit;
+  :Set extended credit limit;
+  :Update student record;
+  :Notify student of reward;
+else (no)
+  :Maintain standard credit limit;
+  :Log decision;
+endif
+
+:Save Changes;
+stop
+@enduml
+```

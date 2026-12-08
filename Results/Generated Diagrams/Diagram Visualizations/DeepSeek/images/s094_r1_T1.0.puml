@@ -1,0 +1,12 @@
+@startuml
+start
+:User selects "Set Milestones";
+if (Milestone type?) then (Daily)
+  :Enter daily milestone details;
+else (Weekly)
+  :Enter weekly milestone details;
+endif
+:Save milestone;
+:Display confirmation;
+stop
+@enduml

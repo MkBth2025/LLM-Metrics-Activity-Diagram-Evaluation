@@ -1,0 +1,28 @@
+@startuml
+|Admin|
+start
+:Login to system;
+:Access "Block Repeated Late Returners" feature;
+|System|
+:Fetch all users with late returns in past 6 months;
+:Initialize violators list;
+while (More users to process?) is (yes)
+  :Get next user;
+  :Count user's late returns;
+  if (Count >= 3?) then (yes)
+    :Add user to violators list;
+  else (no)
+  endif
+endwhile (no)
+:Display violators list to Admin;
+|Admin|
+if (Admin selects users to block?) then (yes)
+  :Select users and confirm block;
+  |System|
+  :Update user status to blocked;
+  :Notify users (optional);
+else (no)
+  :Admin cancels;
+endif
+stop
+@enduml

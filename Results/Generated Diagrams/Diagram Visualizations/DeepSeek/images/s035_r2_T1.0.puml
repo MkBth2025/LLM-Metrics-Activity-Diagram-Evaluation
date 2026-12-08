@@ -1,0 +1,14 @@
+@startuml
+start
+:Retrieve list of assignments with  
+deadlines that have passed;
+if (Any submissions missing?) then (yes)
+  while (More missing assignments?) is (yes)
+    :Select next missed assignment;
+    :Send notification to the student;
+  endwhile (no)
+  stop
+else (no)
+  stop
+endif
+@enduml

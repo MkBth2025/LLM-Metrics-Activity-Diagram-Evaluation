@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Open Cornell researcher search platform;
+:Enter specific topic of interest;
+:Submit search;
+
+if (Topic entered?) then (yes)
+  :Search researchers working on the topic;
+  if (Researchers found?) then (yes)
+    :Display list of matching researchers;
+    :Review researcher profiles, labs, and projects;
+    :Evaluate whether Cornell aligns with study or research interests;
+  else (no)
+    :Display no matching researchers found;
+    :Refine or change topic;
+    :Submit search again;
+    :Search researchers working on the topic;
+    if (Researchers found after refinement?) then (yes)
+      :Display list of matching researchers;
+      :Review researcher profiles, labs, and projects;
+      :Evaluate whether Cornell aligns with study or research interests;
+    else (no)
+      :Conclude insufficient match for current topic;
+    endif
+  endif
+else (no)
+  :Prompt student to enter a topic;
+endif
+
+stop
+@enduml

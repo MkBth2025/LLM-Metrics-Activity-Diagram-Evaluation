@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Start notification process;
+:Retrieve active loans nearing deadline;
+if (Any loans found?) then (yes)
+  :For each loan;
+  :Prepare reminder message;
+  :Send notification to user;
+  :Log notification sent;
+else (no)
+  :No notifications to send;
+endif
+:End notification process;
+stop
+@enduml
+```

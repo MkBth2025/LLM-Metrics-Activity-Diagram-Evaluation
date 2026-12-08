@@ -1,0 +1,17 @@
+@startuml
+start
+:Open Neurohub file browser;
+:Select multiple files;
+if (Operation?) then (Move)
+  :Choose destination folder;
+else (Rearrange)
+  :Specify new order/positions;
+endif
+:Confirm operation;
+:System moves/rearranges files;
+if (Continue organizing?) then (yes)
+  :Return to file selection;
+else (no)
+  stop
+endif
+@enduml

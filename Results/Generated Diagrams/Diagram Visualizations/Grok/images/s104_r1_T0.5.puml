@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Identify need for plan amendment\nor planning study;
+:Create/select project record;
+:Record location-based information;
+:Conduct research and analysis;
+:Record ongoing work and progress;
+if (Work complete?) then (yes)
+  :Record outcomes and recommendations;
+  :Update tracking status;
+else (no)
+  :Continue work;
+endif
+:Finalize and archive records;
+stop
+@enduml
+```

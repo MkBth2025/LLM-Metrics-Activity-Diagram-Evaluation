@@ -1,0 +1,12 @@
+@startuml
+start
+:Choose template;
+:Load pre-populated template;
+if (Need to modify metadata?) then (yes)
+    :Edit metadata fields;
+else (no)
+    :Keep default metadata;
+endif
+:Use template (submit/save);
+stop
+@enduml

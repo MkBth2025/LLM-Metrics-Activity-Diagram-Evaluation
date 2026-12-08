@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Complete current level;
+:Calculate score and progress;
+:Update player's overall performance;
+:Load leaderboard data;
+if (Leaderboard available?) then (yes)
+  :Display leaderboard;
+  :Highlight player's rank and score;
+  :View progress and performance;
+else (no)
+  :Show error or offline message;
+endif
+stop
+@enduml
+```

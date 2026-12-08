@@ -1,0 +1,19 @@
+@startuml
+start
+:Publisher logs in;
+if (Is authenticated as a publisher?) then (yes)
+  :Select deleted data package;
+  if (Is data package in deleted state?) then (yes)
+    :Confirm restoration;
+    :System restores data package;
+    :Data package becomes visible;
+    stop
+  else (no)
+    :Display error: "Package is not deleted or cannot be restored";
+    stop
+  endif
+else (no)
+  :Access denied;
+  stop
+endif
+@enduml

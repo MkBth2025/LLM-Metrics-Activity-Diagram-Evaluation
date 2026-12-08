@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Prepare to leave the house;
+:ALFRED detects departure intent;
+:ALFRED retrieves context-based checklist\n(weather, appointments, personal list);
+if (Important items needed?) then (yes)
+  :Generate personalized reminder;
+  :Deliver reminder (voice or display);
+  :User receives and acknowledges reminder;
+  :User collects required items;
+else (no)
+  :No reminder required;
+endif
+:User leaves the house;
+stop
+@enduml
+```

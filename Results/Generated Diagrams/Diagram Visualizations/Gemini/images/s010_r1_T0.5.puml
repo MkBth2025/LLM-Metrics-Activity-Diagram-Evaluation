@@ -1,0 +1,14 @@
+@startuml
+start
+:Complete level;
+:Update player progress;
+:Retrieve leaderboard data;
+:Display leaderboard;
+:View performance and ranking;
+if (Play next level?) then (yes)
+  :Load next level;
+else (no)
+  :Return to main menu;
+endif
+stop
+@enduml

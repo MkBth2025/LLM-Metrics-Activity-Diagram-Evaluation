@@ -1,0 +1,12 @@
+@startuml
+start
+:Moderator requests password reminder;
+:Enter email address;
+if (Email exists in system?) then (yes)
+  :Send password reminder email;
+  stop
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

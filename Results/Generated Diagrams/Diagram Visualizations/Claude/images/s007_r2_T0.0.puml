@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:User logs into the system;
+:User navigates to courses section;
+:System retrieves enrolled courses;
+
+if (User has enrolled courses?) then (yes)
+  :Display list of enrolled courses;
+  :User selects a course;
+  :System retrieves course progress data;
+
+  if (Progress data available?) then (yes)
+    :Calculate completion percentage;
+    :Retrieve completed lessons/modules;
+    :Retrieve pending lessons/modules;
+    :Display progress dashboard;
+    :Show completion percentage;
+    :Show completed lessons;
+    :Show remaining lessons;
+
+    if (Course completed?) then (yes)
+      :Display course completion badge;
+      :Show certificate option if available;
+    else (no)
+      :Display next recommended lesson;
+      :Show estimated time to completion;
+    endif
+
+    :User reviews progress details;
+
+    if (User wants to continue course?) then (yes)
+      :Redirect user to next lesson;
+    else (no)
+      :Return to courses list;
+    endif
+
+  else (no)
+    :Display message - No progress data found;
+    :Suggest user to start the course;
+  endif
+
+else (no)
+  :Display message - No enrolled courses found;
+  :Suggest user to browse available courses;
+endif
+
+stop
+@enduml
+```

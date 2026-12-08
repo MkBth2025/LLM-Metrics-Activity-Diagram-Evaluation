@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Receive updated health data;
+:Calculate new BMI;
+:Retrieve previous BMI;
+if (Significant change?) then (yes)
+  :Prepare notification;
+  :Send notification to user;
+else (no)
+endif
+:Store new BMI as previous;
+stop
+@enduml
+```

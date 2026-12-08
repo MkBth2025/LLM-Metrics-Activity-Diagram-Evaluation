@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Neurohub;
+:Open File Browser;
+:View files during processing;
+:Select multiple files;
+if (Action?) then (move)
+  :Choose destination folder;
+  :Move files;
+else (rearrange)
+  :Drag or set new order;
+  :Rearrange files;
+endif
+:Update file view;
+:Organize data efficiently;
+stop
+@enduml
+```

@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Patron navigates to search interface;
+:Patron enters keyword or title in search field;
+:System receives search query;
+
+if (Search query is empty?) then (yes)
+  :Display error message\n"Please enter a keyword or title";
+  :Prompt patron to re-enter search;
+  stop
+else (no)
+  :System processes search query;
+  :System searches reports and datasets\nby keywords and titles;
+  
+  if (Matching results found?) then (yes)
+    :Display list of matching reports\nand datasets;
+    :Patron reviews search results;
+    
+    if (Patron finds desired item?) then (yes)
+      :Patron selects report or dataset;
+      :System displays full details\nof selected item;
+      :Patron accesses the information;
+      stop
+    else (no)
+      :Patron decides next action;
+      if (Patron wants to refine search?) then (yes)
+        :Patron modifies keywords or title;
+        :System processes new search query;
+        :System searches reports and datasets;
+        :Display updated search results;
+        stop
+      else (no)
+        :Patron exits search;
+        stop
+      endif
+    endif
+  else (no)
+    :Display message\n"No results found";
+    
+    if (Patron wants to try different keywords?) then (yes)
+      :Patron enters new keywords or title;
+      :System processes new search query;
+      :System searches reports and datasets;
+      :Display updated search results;
+      stop
+    else (no)
+      :Patron exits search;
+      stop
+    endif
+  endif
+endif
+
+@enduml
+```

@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Library staff submits search query;
+:System searches internal catalog;
+
+if (External search enabled?) then (yes)
+  :Query trusted external systems via API;
+  :Retrieve item metadata and access links;
+else (no)
+endif
+
+:Aggregate and deduplicate results;
+:Present unified results with source indicators;
+:Staff selects desired item;
+
+if (Item is from external system?) then (yes)
+  :Provide seamless access\n(via proxy/link integration);
+else (no)
+  :Deliver item from local collection;
+endif
+
+stop
+@enduml
+```

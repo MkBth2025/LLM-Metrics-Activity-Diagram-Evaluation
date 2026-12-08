@@ -1,0 +1,20 @@
+@startuml
+start
+:Log into Camp Management System;
+:Navigate to Camp Groups and Events dashboard;
+:System retrieves all Camp Groups;
+if (Are there active Camp Groups?) then (yes)
+  :System retrieves scheduled events for groups;
+  if (Are events scheduled for today?) then (yes)
+    :Display Camp Groups and their scheduled events;
+    :Review daily activities;
+    :Inform counselors about daily activities;
+  else (no)
+    :Display Camp Groups with no scheduled events;
+    :Inform counselors to prepare alternative activities;
+  endif
+else (no)
+  :Display "No Camp Groups Available";
+endif
+stop
+@enduml

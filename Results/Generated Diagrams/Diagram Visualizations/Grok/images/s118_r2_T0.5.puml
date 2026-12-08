@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Collect FABS data;
+:Collect FPDS data;
+:Transform and merge source data;
+:Generate D Files;
+:Execute validation rules;
+if (Validation passes?) then (yes)
+  :Verify data accuracy;
+  :Verify data consistency;
+  :Approve D Files for use;
+else (no)
+  :Log validation errors;
+  :Analyze discrepancies;
+  :Request source data corrections;
+  :Regenerate D Files;
+endif
+stop
+@enduml
+```

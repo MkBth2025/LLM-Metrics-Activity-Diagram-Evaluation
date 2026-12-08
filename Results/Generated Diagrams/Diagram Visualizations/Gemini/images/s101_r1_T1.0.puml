@@ -1,0 +1,13 @@
+@startuml
+start
+:Select dataset for review;
+:Examine current dataset description;
+if (Is description accurate and complete?) then (yes)
+  :Confirm description is up-to-date;
+else (no)
+  :Identify missing or incorrect information;
+  :Update dataset description;
+  :Save changes to maintain accuracy;
+endif
+stop
+@enduml

@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:User logs workouts during the week;
+
+:System tracks and stores workout data;
+
+:Weekly report generation scheduled;
+
+:System checks for workout data;
+
+if (Workout data available?) then (yes)
+  :Compile workout statistics;
+  :Calculate performance metrics;
+  :Generate weekly report;
+  if (User has email notifications enabled?) then (yes)
+    :Send report via email;
+  else (no)
+    :Make report available in app;
+  endif
+  :User receives weekly report;
+  :User reviews performance;
+  if (User wants to share report?) then (yes)
+    :Share report with others;
+  else (no)
+    :Save report for personal records;
+  endif
+else (no)
+  :Generate empty report notification;
+  :Notify user no workouts recorded;
+  :Encourage user to log workouts;
+endif
+
+stop
+@enduml
+```

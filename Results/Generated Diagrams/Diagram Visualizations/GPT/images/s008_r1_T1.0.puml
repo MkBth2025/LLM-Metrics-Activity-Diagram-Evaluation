@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open weight tracking feature;
+:Request weight history data;
+
+if (Weight data available?) then (yes)
+  :Retrieve weight records;
+  :Sort records by date;
+  :Generate progress chart;
+  :Display weight changes over time;
+  :Review progress;
+else (no)
+  :Display message "No weight data available";
+endif
+
+stop
+@enduml

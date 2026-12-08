@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates request to reuse data;
+
+:Identify the dataset to be reused;
+
+:Review existing data documentation;
+
+if (Is data documentation available?) then (yes)
+  :Examine metadata and data description;
+  if (Is metadata complete?) then (yes)
+    :Check data format and structure;
+    if (Is data format compatible?) then (yes)
+      :Review data access and licensing information;
+      if (Is data access permitted?) then (yes)
+        :Check data quality and provenance information;
+        if (Is data quality sufficient?) then (yes)
+          :Verify contact information for data owner;
+          if (Is contact information available?) then (yes)
+            :Compile list of all required information for reuse;
+            :Confirm all necessary details are available;
+            :Proceed with data reuse;
+          else (no)
+            :Request contact information from repository;
+            :Update data documentation with contact details;
+          endif
+        else (no)
+          :Document missing quality information;
+          :Request quality assessment from data owner;
+        endif
+      else (no)
+        :Document access restrictions;
+        :Request data access permissions;
+      endif
+    else (no)
+      :Document format incompatibility;
+      :Request data in compatible format;
+    endif
+  else (no)
+    :Identify missing metadata fields;
+    :Request missing metadata from data owner;
+    :Update metadata records;
+  endif
+else (no)
+  :Create new data documentation template;
+  :Gather required information for documentation;
+  :Document dataset details;
+endif
+
+:Generate report of required information for data reuse;
+
+:Store report for future reference;
+
+stop
+@enduml
+```

@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Authenticate as Admin;
+:Access User Management;
+:Select Target User;
+:Retrieve Current Limit;
+:Enter New Limit for Uncontrolled Transactions;
+
+if (Is limit valid\n(positive integer)?) then (yes)
+  :Update User's Limit Setting;
+  :Persist Configuration to Database;
+  :Log Administrative Action;
+  :Notify Success;
+else (no)
+  :Display Validation Error;
+  :Return to Enter Limit;
+endif
+
+stop
+@enduml
+```

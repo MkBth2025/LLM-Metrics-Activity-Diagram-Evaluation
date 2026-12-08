@@ -1,0 +1,14 @@
+@startuml
+start
+:System retrieves all borrowings with upcoming deadlines;
+repeat
+  :Select next borrowing;
+  if (Is deadline within notification window?) then (yes)
+    :Send notification to user;
+  else (no)
+  endif
+repeat while (More borrowings to process?) is (yes)
+-> not (yes)
+:All notifications sent;
+stop
+@enduml

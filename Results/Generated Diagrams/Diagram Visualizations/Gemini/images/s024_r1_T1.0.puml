@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin selects returned item record;
+:System checks return date against due date;
+if (Is the item returned late?) then (yes)
+  :System calculates fine amount;
+  :Admin applies fine to user account;
+else (no)
+  :No fine required;
+endif
+:Update return status;
+stop
+@enduml

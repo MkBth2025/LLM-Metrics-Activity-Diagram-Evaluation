@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Student logs into student portal;
+:Student navigates to course management section;
+:Student views enrolled courses;
+:Student selects course to drop;
+
+if (Is the drop deadline passed?) then (yes)
+  :Display error message: Drop deadline has passed;
+  stop
+else (no)
+  if (Is the course required for degree?) then (yes)
+    :Display warning: Course is required for degree;
+    if (Student confirms to proceed?) then (no)
+      :Cancel drop request;
+      stop
+    else (yes)
+    endif
+  else (no)
+  endif
+
+  if (Will dropping affect financial aid eligibility?) then (yes)
+    :Display financial aid warning;
+    if (Student acknowledges and confirms?) then (no)
+      :Cancel drop request;
+      stop
+    else (yes)
+    endif
+  else (no)
+  endif
+
+  :Student confirms course drop request;
+  :System processes drop request;
+
+  if (Drop processed successfully?) then (yes)
+    :Remove course from student schedule;
+    :Update credit hours;
+    :Send confirmation email to student;
+    :Update academic records;
+    :Display success message;
+  else (no)
+    :Display error message: Unable to process request;
+    :Suggest contacting academic advisor;
+  endif
+endif
+
+stop
+@enduml
+```

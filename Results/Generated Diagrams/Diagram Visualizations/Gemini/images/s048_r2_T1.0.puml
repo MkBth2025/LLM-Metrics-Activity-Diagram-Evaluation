@@ -1,0 +1,10 @@
+@startuml
+start
+:Detect cheating;
+if (Cheating detected?) then (yes)
+  :Notify offender;
+  :Suspend account;
+else (no)
+endif
+stop
+@enduml

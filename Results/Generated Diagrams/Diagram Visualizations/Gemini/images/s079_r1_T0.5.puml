@@ -1,0 +1,14 @@
+@startuml
+start
+:Navigate to archive web interface;
+:Enter search criteria;
+:Execute search;
+:System retrieves matching data;
+:Review search results;
+if (Is relevant data found?) then (yes)
+  :Access relevant data;
+else (no)
+  :Adjust search criteria;
+endif
+stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:Navigate to course progress page;
+:View progress statistics;
+if (Wants to share progress?) then (Yes)
+  :Display sharing options;
+  if (Sharing method?) then (Email)
+    :Enter recipient's email address;
+    :Send progress summary via email;
+  elseif (Social Media) then (Social Media)
+    :Select social media platform;
+    :Post progress update;
+  else (Copy Link)
+    :Generate shareable link;
+    :Copy link to clipboard;
+  endif
+  :Show confirmation message;
+  stop
+else (No)
+  stop
+endif
+@enduml

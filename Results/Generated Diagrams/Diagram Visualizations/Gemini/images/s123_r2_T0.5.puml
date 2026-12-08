@@ -1,0 +1,17 @@
+@startuml
+start
+:Select additional elective course;
+:Check current credit load;
+if (Will exceed credit limit?) then (yes)
+  :Submit credit limit override request;
+  :Review override request;
+  if (Is request approved?) then (yes)
+    :Enroll in elective course;
+  else (no)
+    :Notify student of denial;
+  endif
+else (no)
+  :Enroll in elective course;
+endif
+stop
+@enduml

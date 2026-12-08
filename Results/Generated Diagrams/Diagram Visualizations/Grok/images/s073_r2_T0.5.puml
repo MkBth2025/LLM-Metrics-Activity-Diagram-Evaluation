@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Access course management system;
+:Select target class/course;
+:Create new assignment;
+:Select exercises from library;
+:Set submission deadline;
+if (Is deadline valid?) then (yes)
+  :Assign exercises to students;
+  :Publish assignment;
+  :Notify students;
+else (no)
+  :Display validation error;
+  :Adjust deadline;
+endif
+:Save assignment record;
+stop
+@enduml
+```

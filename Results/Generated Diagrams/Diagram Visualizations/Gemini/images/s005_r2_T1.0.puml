@@ -1,0 +1,14 @@
+@startuml
+start
+:Select a specific file;
+:Submit a question about the file;
+:System analyzes file contents;
+if (Is information found in the file?) then (yes)
+  :Generate answer based on file;
+  :Display answer;
+  :Read answer to gain understanding;
+else (no)
+  :Display "Information not found" message;
+endif
+stop
+@enduml

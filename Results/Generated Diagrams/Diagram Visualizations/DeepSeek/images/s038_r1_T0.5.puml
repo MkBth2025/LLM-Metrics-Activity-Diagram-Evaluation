@@ -1,0 +1,10 @@
+@startuml
+start
+:Retrieve user's permissions from API;
+if (User has "publisher" role?) then (yes)
+  :Enable publisher-specific functionality;
+else (no)
+  :Restrict to default functionality;
+endif
+stop
+@enduml

@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Site admin logs into the system;
+:Navigate to Class Management section;
+:Select "Pending Classes" filter;
+:System retrieves all classes with pending status;
+
+if (Pending classes found?) then (yes)
+  :Display list of pending classes;
+  :Site admin reviews a pending class;
+  if (Class meets approval criteria?) then (yes)
+    :Approve the class;
+    :Update class status to "Approved";
+    :Notify class owner of approval;
+  else (no)
+    :Reject the class;
+    :Update class status to "Rejected";
+    :Notify class owner of rejection;
+  endif
+  if (More pending classes to review?) then (yes)
+    :Select next pending class;
+    :Site admin reviews a pending class;
+  else (no)
+    :Complete review process;
+  endif
+else (no)
+  :Display "No pending classes found" message;
+endif
+
+stop
+@enduml
+```

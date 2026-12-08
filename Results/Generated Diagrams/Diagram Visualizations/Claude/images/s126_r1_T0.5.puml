@@ -1,0 +1,77 @@
+```plantuml
+@startuml
+start
+
+:Archivist logs into the system;
+:Navigate to Educational Visit Scans section;
+
+if (Are there existing scans?) then (yes)
+  :View list of existing scans;
+  if (Search for specific scan?) then (yes)
+    :Enter search criteria (date, topic, material type);
+    :System displays matching scans;
+    if (Scan found?) then (yes)
+      :Select scan;
+      if (Reuse scan for future visit?) then (yes)
+        :Associate scan with new educational visit;
+        :Update scan metadata if needed;
+        :Save association;
+        :Confirm scan reused successfully;
+      else (no)
+        :View scan details only;
+      endif
+    else (no)
+      :No results found;
+      :Decide to upload new scan;
+    endif
+  else (no)
+    :Browse all available scans;
+  endif
+else (no)
+  :No scans available;
+endif
+
+if (Upload new scan?) then (yes)
+  :Select archival material to scan;
+  :Scan archival material;
+  :Upload scan file to system;
+  :Enter scan metadata (title, date, material type, visit topic);
+  if (Metadata complete?) then (yes)
+    :Save scan to repository;
+    :Tag scan for educational visit;
+    :Confirm scan saved successfully;
+  else (no)
+    :Prompt archivist to complete metadata;
+    :Enter missing metadata;
+    :Save scan to repository;
+    :Tag scan for educational visit;
+    :Confirm scan saved successfully;
+  endif
+else (no)
+  :Exit without uploading;
+endif
+
+if (Organize or categorize scans?) then (yes)
+  :Select scans to organize;
+  :Assign categories or tags;
+  :Group scans by educational visit or topic;
+  :Save organization changes;
+  :Confirm organization updated;
+else (no)
+  :Skip organization;
+endif
+
+if (Delete outdated scan?) then (yes)
+  :Select scan to delete;
+  :Confirm deletion;
+  :Remove scan from repository;
+  :Confirm scan deleted;
+else (no)
+  :Keep all scans;
+endif
+
+:Log out of the system;
+
+stop
+@enduml
+```

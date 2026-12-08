@@ -1,0 +1,11 @@
+@startuml
+start
+repeat
+  :Display list of enrolled courses;
+  :User selects a course;
+  :System retrieves progress data;
+  :Display progress details;
+repeat while (View another course?) is (yes)
+-> no
+stop
+@enduml

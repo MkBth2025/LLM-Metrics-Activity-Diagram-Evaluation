@@ -1,0 +1,15 @@
+@startuml
+start
+:Upload digital asset;
+:Save primary copy to main storage;
+:Save redundant copy to secondary storage;
+:Monitor storage integrity;
+if (Is a copy lost or corrupted?) then (yes)
+  :Access intact redundant copy;
+  :Recover missing or corrupted data;
+  :Restore data to original state;
+else (no)
+  :Continue regular monitoring;
+endif
+stop
+@enduml

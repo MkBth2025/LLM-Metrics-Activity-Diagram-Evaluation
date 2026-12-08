@@ -1,0 +1,28 @@
+@startuml
+|User|
+start
+:Prepare to leave house;
+|ALFRED|
+:Detect user departure intent (e.g., motion near exit);
+:Access personalized item checklist;
+:Analyze environmental context;
+if (Is it raining?) then (yes)
+  :Remind to take umbrella;
+else (no)
+endif
+if (Appointment on calendar?) then (yes)
+  :Remind to take relevant documents;
+else (no)
+endif
+if (Time suggests meal/medication?) then (yes)
+  :Remind to take lunch/medication;
+else (no)
+endif
+:Compile all reminders;
+:Deliver reminder message to user;
+|User|
+:Receive and acknowledge reminder;
+:Gather all needed items;
+:Leave house;
+stop
+@enduml

@@ -1,0 +1,32 @@
+@startuml
+start
+:Repository manager initiates tracking financial responsibility for an item;
+:Select item from repository;
+if (Does item already have a financial responsibility record?) then (yes)
+  :Display current record (responsible person/department and contact);
+  if (Update needed?) then (yes)
+    :Proceed to edit;
+  else (no)
+    stop
+  endif
+else (no)
+  :Proceed to create new record;
+endif
+:Identify responsible party;
+:Search for existing contact in system;
+if (Contact found?) then (yes)
+  :Select existing contact;
+else (no)
+  :Enter new contact details (name, email, phone);
+endif
+:Submit information;
+:Validate all required fields;
+if (Validation successful?) then (no)
+  :Show errors;
+  -> :Identify responsible party;
+else (yes)
+endif
+:Save financial responsibility record;
+:Confirm assignment and display accountability;
+stop
+@enduml

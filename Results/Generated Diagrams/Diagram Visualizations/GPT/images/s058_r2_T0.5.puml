@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Admin defines maximum number of cryptocurrencies
+a user can purchase simultaneously;
+
+:User selects cryptocurrencies to purchase;
+
+if (Selected count <= configured limit?) then (yes)
+  :Allow purchase request to proceed;
+  :Process purchase;
+else (no)
+  :Block purchase request;
+  :Display message:
+  "Purchase limit exceeded";
+  :Prompt user to reduce selection;
+endif
+
+stop
+@enduml

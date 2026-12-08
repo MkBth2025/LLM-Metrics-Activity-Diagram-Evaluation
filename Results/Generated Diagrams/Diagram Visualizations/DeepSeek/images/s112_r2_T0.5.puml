@@ -1,0 +1,23 @@
+@startuml
+start
+:User activates ALFRED;
+:ALFRED asks "How can I help?";
+:User says "Learn about art exhibitions or museums";
+:ALFRED processes request;
+if (Location permission granted?) then (yes)
+  :Retrieve current location;
+else (no)
+  :Ask user for preferred location;
+  :User provides location;
+endif
+:Search for art exhibitions and museums;
+:Display list of results;
+:User selects an exhibition or museum;
+:Show detailed information\n(date, description, accessibility);
+if (User wants more options?) then (yes)
+  :Provide additional actions\n(book tickets, get directions, save);
+else (no)
+  :End interaction;
+endif
+stop
+@enduml

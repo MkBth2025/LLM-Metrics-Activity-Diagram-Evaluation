@@ -1,0 +1,14 @@
+@startuml
+start
+:User selects "Store Asset";
+:System displays supported currencies;
+:User picks a currency;
+:User enters asset amount;
+if (Amount is valid?) then (yes)
+  :System records asset in chosen currency;
+  :Display success message;
+else (no)
+  :Display error: Invalid amount;
+endif
+stop
+@enduml

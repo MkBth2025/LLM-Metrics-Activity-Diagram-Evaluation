@@ -1,0 +1,19 @@
+@startuml
+start
+:Trigger FABS go-live process;
+:Extract historical financial assistance data;
+if (Data extraction successful?) then (yes)
+  :Load all historical financial assistance data into FABS;
+  if (Data load successful?) then (yes)
+    :System makes complete records available;
+    :Agency user accesses historical financial assistance data;
+  else (no)
+    :Log data load error;
+    :Alert system administrator;
+  endif
+else (no)
+  :Log data extraction error;
+  :Alert system administrator;
+endif
+stop
+@enduml

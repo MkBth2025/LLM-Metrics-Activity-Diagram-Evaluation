@@ -1,0 +1,43 @@
+analysis,outcome,size_adjusted,n_obs,n_clusters,term,chi2,df,p,status
+primary,cc_soft_bigram,False,2250,150,model,808.7965381912986,4,9.548719385123609e-174,ok
+primary,cc_soft_bigram,False,2250,150,temperature,195.01133007897087,2,4.506379048263682e-43,ok
+primary,cc_soft_bigram,False,2250,150,model x temperature,170.7017828287491,8,9.191874869421039e-33,ok
+primary,cc_soft_bigram,True,2250,150,model,1180.5809323778806,4,2.5817173338384604e-254,ok
+primary,cc_soft_bigram,True,2250,150,temperature,205.91449222240524,2,1.9330190851893664e-45,ok
+primary,cc_soft_bigram,True,2250,150,model x temperature,192.255096404075,8,2.7311862586061617e-37,ok
+primary,cc_soft_bigram,True,2250,150,log(size),112.75962349681532,1,2.4358609222018445e-26,ok
+secondary,cc_strict,False,2250,150,model,210.3567498882936,4,2.2266308421654712e-44,ok
+secondary,cc_strict,False,2250,150,temperature,204.4085284530792,2,4.104422119436826e-45,ok
+secondary,cc_strict,False,2250,150,model x temperature,216.13159605678285,8,2.5272308362246718e-42,ok
+secondary,cc_strict,True,2250,150,model,199.69838825599243,4,4.36232883541449e-42,ok
+secondary,cc_strict,True,2250,150,temperature,205.3110551009802,2,2.6137909381309315e-45,ok
+secondary,cc_strict,True,2250,150,model x temperature,222.2523753398131,8,1.2870163182408343e-43,ok
+secondary,cc_strict,True,2250,150,log(size),10.903731646673256,1,0.0009597072924332092,ok
+sensitivity,cc_soft_bigram_sens,False,2247,150,model,799.531379554693,4,9.701913745380834e-172,ok
+sensitivity,cc_soft_bigram_sens,False,2247,150,temperature,196.58187127429719,2,2.0548921433754758e-43,ok
+sensitivity,cc_soft_bigram_sens,False,2247,150,model x temperature,168.79303270831124,8,2.3089146819620898e-32,ok
+sensitivity,cc_soft_bigram_sens,True,2247,150,model,1185.4122256288513,4,2.3151404064031157e-255,ok
+sensitivity,cc_soft_bigram_sens,True,2247,150,temperature,208.21209394937748,2,6.127993079034996e-46,ok
+sensitivity,cc_soft_bigram_sens,True,2247,150,model x temperature,190.43191443295146,8,6.606431646856287e-37,ok
+sensitivity,cc_soft_bigram_sens,True,2247,150,log(size),114.47175318817143,1,1.0271907844294437e-26,ok
+sensitivity,cc_soft_bigram_L1,False,2250,150,model,819.2515008075513,4,5.190905644236516e-176,ok
+sensitivity,cc_soft_bigram_L1,False,2250,150,temperature,196.99411530724973,2,1.6721351539856308e-43,ok
+sensitivity,cc_soft_bigram_L1,False,2250,150,model x temperature,169.66501117854483,8,1.5159792026299857e-32,ok
+sensitivity,cc_soft_bigram_L1,True,2250,150,model,1185.5483213630387,4,2.1630885359682785e-255,ok
+sensitivity,cc_soft_bigram_L1,True,2250,150,temperature,208.5544201968461,2,5.163962335566842e-46,ok
+sensitivity,cc_soft_bigram_L1,True,2250,150,model x temperature,191.1051641653443,8,4.767843564904572e-37,ok
+sensitivity,cc_soft_bigram_L1,True,2250,150,log(size),112.8658991652267,1,2.3087341732303696e-26,ok
+sensitivity,cc_soft_trace,False,2216,150,model,716.9250749581912,4,7.539657875800867e-154,ok
+sensitivity,cc_soft_trace,False,2216,150,temperature,189.93619797464757,2,5.700049838655995e-42,ok
+sensitivity,cc_soft_trace,False,2216,150,model x temperature,160.17002462000508,8,1.4736397521661422e-30,ok
+sensitivity,cc_soft_trace,True,2216,150,model,1074.368427603155,4,2.7213921968395445e-231,ok
+sensitivity,cc_soft_trace,True,2216,150,temperature,197.38246942474927,2,1.3770235009401475e-43,ok
+sensitivity,cc_soft_trace,True,2216,150,model x temperature,189.38324915064254,8,1.0979024381147142e-36,ok
+sensitivity,cc_soft_trace,True,2216,150,log(size),184.75035283398546,1,4.449367946883942e-42,ok
+sensitivity,cc_labelfree_trace,False,2250,150,model,158.74177849217548,4,2.721194284924459e-33,ok
+sensitivity,cc_labelfree_trace,False,2250,150,temperature,54.699327798705966,2,1.3249268052287927e-12,ok
+sensitivity,cc_labelfree_trace,False,2250,150,model x temperature,66.1345834552897,8,2.8778113825220643e-11,ok
+sensitivity,cc_labelfree_trace,True,2250,150,model,281.96821647172743,4,8.387248202539099e-60,ok
+sensitivity,cc_labelfree_trace,True,2250,150,temperature,58.17284480777309,2,2.333067219356794e-13,ok
+sensitivity,cc_labelfree_trace,True,2250,150,model x temperature,72.5738660044796,8,1.5074981620929683e-12,ok
+sensitivity,cc_labelfree_trace,True,2250,150,log(size),69.67748191822504,1,6.983886921791453e-17,ok

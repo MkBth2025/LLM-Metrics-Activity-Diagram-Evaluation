@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Initiate data reuse check;
+:Retrieve required information\nfor data reuse;
+:Review current dataset metadata;
+if (All required information\navailable?) then (yes)
+  :Mark dataset as ready for reuse;
+else (no)
+  :Identify missing information;
+  :Collect additional details;
+  :Update dataset metadata;
+  :Re-verify completeness;
+endif
+:Confirm all necessary details\nare available;
+stop
+@enduml
+```

@@ -1,0 +1,18 @@
+@startuml
+start
+:Student selects additional elective course;
+:Check current credit load and credit limit;
+if (Total credits within limit?) then (yes)
+  :Enroll student in course;
+else (no)
+  :Request override approval;
+  :Approval authority reviews request;
+  if (Override approved?) then (yes)
+    :Enroll student in course;
+  else (no)
+    :Notify student of rejection;
+    stop
+  endif
+endif
+stop
+@enduml

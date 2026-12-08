@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:User navigates to Borrowing History section;
+:Authenticate user session;
+if (Session valid?) then (yes)
+  :Query database for user's borrowing records;
+  if (Records exist?) then (yes)
+    :Sort records chronologically by borrow date;
+    :Display interactive history timeline;
+    :User reviews past borrowing activity;
+  else (no)
+    :Display "No borrowing history found" message;
+  endif
+else (no)
+  :Redirect to login page;
+endif
+stop
+@enduml
+```

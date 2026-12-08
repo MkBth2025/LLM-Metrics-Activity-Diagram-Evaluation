@@ -1,0 +1,16 @@
+@startuml
+start
+:API User requests data from multiple datasets;
+if (Is API request valid and authorized?) then (yes)
+  fork
+    :Access Dataset 1;
+  fork again
+    :Access Dataset 2;
+  end fork
+  :Combine data from datasets;
+  :Build richer user experience;
+else (no)
+  :Return API error;
+endif
+stop
+@enduml

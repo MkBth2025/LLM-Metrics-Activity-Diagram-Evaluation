@@ -1,0 +1,39 @@
+@startuml
+start
+
+:Open archival descriptions management;
+
+if (Select action?) then (Create)
+  :Enter archival description details;
+  :Validate input;
+  if (Input valid?) then (Yes)
+    :Save new archival description;
+    :Confirm creation;
+  else (No)
+    :Display validation errors;
+  endif
+
+elseif (Update)
+  :Select existing archival description;
+  :Modify archival description details;
+  :Validate input;
+  if (Input valid?) then (Yes)
+    :Save updated archival description;
+    :Confirm update;
+  else (No)
+    :Display validation errors;
+  endif
+
+else (Delete)
+  :Select existing archival description;
+  :Request deletion confirmation;
+  if (Confirmed?) then (Yes)
+    :Delete archival description;
+    :Confirm deletion;
+  else (No)
+    :Cancel deletion;
+  endif
+endif
+
+stop
+@enduml

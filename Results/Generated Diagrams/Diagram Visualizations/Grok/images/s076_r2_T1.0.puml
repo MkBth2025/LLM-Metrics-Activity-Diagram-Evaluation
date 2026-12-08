@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Message Scheduling Interface;
+:Create New System-Wide Message;
+:Enter Message Content;
+:Set Start Time;
+:Set End Time;
+if (Valid time period and content?) then (yes)
+  :Save Scheduled Message;
+  :Activate Schedule;
+  :Confirm to Repository Manager;
+else (no)
+  :Display Validation Error;
+  :Revise Details;
+endif
+stop
+@enduml
+```

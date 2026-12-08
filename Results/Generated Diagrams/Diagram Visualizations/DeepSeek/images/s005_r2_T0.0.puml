@@ -1,0 +1,18 @@
+@startuml
+start
+:User selects a specific file;
+:User asks a question about the file;
+if (Is the file accessible and valid?) then (yes)
+  :System parses the file contents;
+  if (Can the question be answered from the file?) then (yes)
+    :System generates an answer based on file content;
+    :Display answer to user;
+  else (no)
+    :Inform user that the question cannot be answered
+    with the file's content;
+  endif
+else (no)
+  :Show error message (file not found or invalid);
+endif
+stop
+@enduml

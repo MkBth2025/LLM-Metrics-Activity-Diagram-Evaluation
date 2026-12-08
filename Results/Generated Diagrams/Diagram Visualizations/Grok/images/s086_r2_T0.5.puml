@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Navigate to Performance Section;
+:Load Performance Data;
+:Display Results for Each Trainer;
+:Calculate and Display Class Averages;
+if (Outliers or issues detected?) then (yes)
+  :Highlight outliers;
+  :Investigate issues;
+else (no)
+  :Record normal performance;
+endif
+stop
+@enduml
+```

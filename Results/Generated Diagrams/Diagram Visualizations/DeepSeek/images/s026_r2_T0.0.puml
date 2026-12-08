@@ -1,0 +1,13 @@
+@startuml
+start
+:Book becomes available;
+:Admin checks reservation list;
+if (Book is reserved?) then (yes)
+  :Admin sends notification to next user;
+  :User receives notification;
+  :User borrows the book;
+  stop
+else (no)
+  stop
+endif
+@enduml

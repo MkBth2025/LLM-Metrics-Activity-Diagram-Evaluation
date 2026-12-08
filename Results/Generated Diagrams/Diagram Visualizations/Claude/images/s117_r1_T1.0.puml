@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Library staff member logs into the system;
+:Navigates to the work/publication record;
+
+if (Work/publication record exists?) then (yes)
+  :Selects option to add supplementary files;
+  :Chooses file(s) to upload (datasets, slideshows, etc.);
+  
+  if (File(s) selected?) then (yes)
+    :Uploads supplementary file(s) to the system;
+    
+    if (Upload successful?) then (yes)
+      :Enters DOI for the supplementary file(s);
+      
+      if (DOI provided?) then (yes)
+        :Validates DOI format;
+        
+        if (DOI format valid?) then (yes)
+          :Associates DOI with the supplementary file(s);
+          :Links supplementary file(s) to the work record;
+          :Saves the updated work record;
+          :System confirms successful upload and DOI assignment;
+          :Complete representation of the work is provided;
+        else (no)
+          :Displays DOI format error message;
+          :Prompts staff to correct the DOI;
+          :Staff corrects and resubmits DOI;
+        endif
+        
+      else (no)
+        :Displays warning that DOI is missing;
+        :Prompts staff to enter a DOI;
+      endif
+      
+    else (no)
+      :Displays upload error message;
+      :Prompts staff to retry upload;
+    endif
+    
+  else (no)
+    :Displays message to select at least one file;
+    :Returns to file selection;
+  endif
+  
+else (no)
+  :Displays error - work record not found;
+  :Prompts staff to create or locate the work record;
+endif
+
+stop
+@enduml
+```

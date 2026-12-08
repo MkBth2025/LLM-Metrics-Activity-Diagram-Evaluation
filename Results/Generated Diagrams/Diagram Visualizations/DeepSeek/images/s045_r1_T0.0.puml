@@ -1,0 +1,11 @@
+@startuml
+start
+:Select instructor's answer to rate;
+repeat
+  :Provide rating (e.g., 1-5 stars);
+repeat while (Is rating valid?) is (no)
+-> yes;
+:Submit rating;
+:System saves feedback;
+stop
+@enduml

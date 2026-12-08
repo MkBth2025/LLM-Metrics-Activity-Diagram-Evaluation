@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:View violation report;
+:Select user with late returns;
+:Review return history;
+if (Repeated late returns\n(>= 3 violations)?) then (yes)
+  :Block user account;
+  :Update user status;
+  :Notify user of block;
+else (no)
+  :No action;
+endif
+stop
+@enduml
+```

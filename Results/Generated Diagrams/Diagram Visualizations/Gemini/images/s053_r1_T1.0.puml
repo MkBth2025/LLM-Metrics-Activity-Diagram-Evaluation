@@ -1,0 +1,17 @@
+@startuml
+start
+:Enter search query;
+:Search local system collections;
+:Send query to external trusted systems;
+if (Digital items found in external systems?) then (yes)
+  :Retrieve external metadata and access links;
+  :Map external items to local schema;
+  :Merge external items with local search results;
+else (no)
+  :Process local search results only;
+endif
+:Format unified search results;
+:Display combined collections to library staff;
+:Provide seamless access links to items;
+stop
+@enduml

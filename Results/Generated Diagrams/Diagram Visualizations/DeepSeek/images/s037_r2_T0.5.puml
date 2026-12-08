@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify master files to process;
+if (Checksum method already assigned?) then (yes)
+  :Retrieve existing checksum method;
+else (no)
+  :Select checksum method
+  (e.g., MD5, SHA-256, SHA-512);
+endif
+:Generate checksum for each master file;
+:Record checksum value and method
+as preservation metadata;
+stop
+@enduml

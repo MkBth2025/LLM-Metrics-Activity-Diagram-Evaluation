@@ -1,0 +1,17 @@
+@startuml
+start
+:Log into system as Donor Representative;
+if (Authentication successful?) then (yes)
+  :Access donor collection;
+  :Browse scanned images;
+  :Select scanned image;
+  :View high-resolution scanned image;
+  if (Need image for exhibit or report?) then (yes)
+    :Download or export image;
+  else (no)
+  endif
+else (no)
+  :Display login error;
+endif
+stop
+@enduml

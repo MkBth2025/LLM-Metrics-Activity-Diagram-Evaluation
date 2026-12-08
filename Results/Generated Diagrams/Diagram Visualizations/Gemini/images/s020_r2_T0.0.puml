@@ -1,0 +1,17 @@
+@startuml
+start
+:Access grading system;
+:Retrieve student roster;
+while (Unchecked students remain?) is (yes)
+  :Select next student;
+  :Count missing assignments;
+  if (Missing assignments > threshold?) then (yes)
+    :Flag student for intervention;
+  else (no)
+    :Mark student as satisfactory;
+  endif
+endwhile (no)
+:Review list of flagged students;
+:Take action to maintain academic standards;
+stop
+@enduml

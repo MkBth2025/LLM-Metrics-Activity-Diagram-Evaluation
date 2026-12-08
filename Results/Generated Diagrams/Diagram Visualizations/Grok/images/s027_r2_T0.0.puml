@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Publisher views list of deleted data packages;
+:Selects a deleted data package;
+
+if (Package exists and is deletable by publisher?) then (yes)
+  :Initiates restore action;
+  
+  if (Confirms restoration?) then (yes)
+    :System restores the data package;
+    :Updates package status to visible;
+    :Notifies publisher of successful restoration;
+  else (no)
+    :Cancels the restore operation;
+  endif
+else (no)
+  :Displays error message;
+  :Aborts operation;
+endif
+
+stop
+@enduml
+```

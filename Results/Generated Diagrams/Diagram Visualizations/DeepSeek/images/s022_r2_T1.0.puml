@@ -1,0 +1,22 @@
+@startuml
+start
+:Moderator forgets password;
+:Initiates password reminder request;
+:Enters registered email address or username;
+if (User exists and email is verified?) then (yes)
+  :System generates password reminder token;
+  :Sends email with password reminder link;
+  if (Email delivery successful?) then (yes)
+    :Displays confirmation message:
+    "If an account exists, an email has been sent.";
+  else (no)
+    :Logs delivery failure;
+    :Displays generic success message
+    to prevent user enumeration;
+  endif
+else (no)
+  :Displays generic success message
+  to prevent user enumeration;
+endif
+stop
+@enduml

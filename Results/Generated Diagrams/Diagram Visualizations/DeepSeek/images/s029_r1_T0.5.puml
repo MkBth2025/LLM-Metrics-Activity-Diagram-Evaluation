@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin selects returned book;
+:Retrieve return date and due date;
+if (Returned after due date?) then (yes)
+  :Send late notification to user;
+  stop
+else (no)
+  stop
+endif
+@enduml

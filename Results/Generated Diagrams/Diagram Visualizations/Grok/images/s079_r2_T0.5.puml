@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Access web archive interface;
+:Enter search criteria\n(keywords, filters, date range);
+:Submit search query;
+
+:System queries the archive database;
+
+if (Matching results found?) then (yes)
+  :Display search results\nwith relevance ranking;
+  :Review and browse results;
+  :Select relevant datasets\nfor download or analysis;
+else (no)
+  :Display "No results found" message;
+  :Show suggested alternatives\nor popular searches;
+endif
+
+stop
+@enduml
+```

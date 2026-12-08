@@ -1,0 +1,21 @@
+@startuml
+start
+:Game session starts;
+repeat
+  :Monitor player skill metrics\n(e.g., accuracy, reaction time);
+  if (Is difficulty too easy?) then (yes)
+    :Increase difficulty\n(e.g., enemy speed, puzzle complexity);
+  else (no)
+    if (Is difficulty too hard?) then (yes)
+      :Decrease difficulty;
+    else (no)
+      :Keep current difficulty;
+    endif
+  endif
+  :Apply adjusted settings;
+  :Continue gameplay;
+repeat while (Session active?) is (yes)
+-> no;
+:Game session ends;
+stop
+@enduml

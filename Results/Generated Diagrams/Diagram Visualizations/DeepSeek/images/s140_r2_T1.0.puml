@@ -1,0 +1,17 @@
+@startuml
+start
+:Administrator logs into system;
+:Requests to view all camp groups\nand scheduled events;
+:System retrieves groups and events;
+:Displays list of groups with\nscheduled events;
+if (Schedule complete and accurate?) then (yes)
+  :Inform counselors about\ndaily activities;
+  stop
+else (no)
+  :Administrator updates\nor adds missing events;
+  :System saves changes;
+  :System refreshes display;
+  note right: Repeat until schedule is complete
+  -> Displays list of groups with\nscheduled events;
+endif
+@enduml

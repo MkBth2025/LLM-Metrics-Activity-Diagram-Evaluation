@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Admin accesses dashboard;
+:Navigate to performance reports;
+:Select academic period;
+:Load list of all courses;
+while (More courses?) is (yes)
+  :Retrieve enrolled students\nand grades for course;
+  if (Has sufficient data?) then (yes)
+    :Calculate scores and rankings;
+    :Identify top performers\n(e.g. top 10% or highest GPA);
+    :Record top students for course;
+  else (no)
+    :Log "Insufficient data";
+  endif
+endwhile (no)
+:Compile consolidated report;
+:Share report with instructors\nfor recognition;
+stop
+@enduml
+```

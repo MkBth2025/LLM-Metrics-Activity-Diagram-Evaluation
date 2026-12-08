@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Log in to online system;
+:Search for book;
+:Select desired book;
+if (Book available for reservation?) then (yes)
+  :Place reservation;
+  :Update book status;
+  :Send confirmation to user;
+else (no)
+  :Notify user of unavailability;
+endif
+stop
+@enduml
+```

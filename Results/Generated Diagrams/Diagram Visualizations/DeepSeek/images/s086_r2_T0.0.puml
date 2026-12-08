@@ -1,0 +1,25 @@
+@startuml
+start
+:Admin logs in;
+if (Authenticated?) then (yes)
+else (no)
+  :Show login error;
+  stop
+endif
+:Navigate to Performance Reports;
+repeat
+  :Select report type;
+  if (Report type?) then (Trainer Performance)
+    :Select a trainer;
+    :Retrieve trainer data and calculate performance metrics;
+    :Display trainer performance results;
+  else (Class Averages)
+    :Select a class;
+    :Retrieve class data and calculate class average;
+    :Display class average results;
+  endif
+  :Admin reviews results to identify outliers or issues;
+repeat while (View another report?) is (yes)
+-> no;
+stop
+@enduml

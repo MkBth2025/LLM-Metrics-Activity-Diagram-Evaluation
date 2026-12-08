@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin triggers deadline check;
+:System retrieves active book loans;
+if (Is return deadline approaching?) then (yes)
+  :Identify user who borrowed the book;
+  :Send reminder notification to user;
+else (no)
+endif
+stop
+@enduml

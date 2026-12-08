@@ -1,0 +1,25 @@
+@startuml
+start
+:User initiates asset storage;
+repeat
+  :Enter asset details
+  (name, amount, currency);
+  if (Currency supported?) then (yes)
+    :Store asset
+    in selected currency;
+  else (no)
+    :Show error:
+    currency not supported;
+    backward:Retry;
+    repeat
+  endif
+  :System asks user
+  to add another asset?;
+  if (Add another?) then (yes)
+  else (no)
+    break
+  endif
+repeat
+:Finalize and display summary;
+stop
+@enduml

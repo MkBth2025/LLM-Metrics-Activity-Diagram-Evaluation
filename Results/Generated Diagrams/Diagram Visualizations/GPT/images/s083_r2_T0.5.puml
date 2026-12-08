@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open Neurohub file browser;
+:View files and folders during processing;
+
+if (Need to rearrange files?) then (yes)
+  :Select multiple files;
+  :Choose move/rearrange action;
+  :Browse to target folder or location;
+  
+  if (Target location valid?) then (yes)
+    :Move selected files;
+    :Update file browser view;
+    :Confirm files are rearranged;
+  else (no)
+    :Show invalid location error;
+    :Keep files in original location;
+  endif
+
+else (no)
+  :Continue processing without changes;
+endif
+
+stop
+@enduml

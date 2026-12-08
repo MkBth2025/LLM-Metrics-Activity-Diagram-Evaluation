@@ -1,0 +1,12 @@
+@startuml
+start
+:View instructor's answer;
+:Select quality rating (star);
+if (Add optional comment?) then (yes)
+  :Enter comment text;
+else (no)
+endif
+:Submit rating;
+:Display confirmation message;
+stop
+@enduml

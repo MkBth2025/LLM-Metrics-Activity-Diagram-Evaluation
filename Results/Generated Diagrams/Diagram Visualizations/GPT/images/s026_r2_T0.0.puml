@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Book becomes available;
+:Identify reservation queue for the book;
+
+if (Are there users waiting?) then (yes)
+  :Select next user in queue;
+  :Prepare availability notification;
+  :Send notification to user;
+  :Mark reservation as notified;
+  :Start pickup/response window;
+else (no)
+  :Mark book as available for general borrowing;
+endif
+
+stop
+@enduml

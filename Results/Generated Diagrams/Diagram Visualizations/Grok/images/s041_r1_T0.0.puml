@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Access acquisitions system;
+:Retrieve current roadmap;
+if (Is roadmap up-to-date?) then (yes)
+  :Review roadmap details;
+else (no)
+  :Collect latest acquisition data;
+  :Update roadmap timeline & priorities;
+  :Validate changes with stakeholders;
+endif
+:Use updated roadmap;
+:Plan work effectively;
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+
+:View pending help-wanted ads;
+:Select an ad for review;
+:Review content and quality;
+
+if (Meets quality standards?) then (yes)
+  :Approve ad;
+  :Publish ad;
+else (no)
+  :Reject ad;
+  :Notify submitter;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Select specific file;
+:Open file question interface;
+:Enter question about file;
+
+if (Question provided?) then (yes)
+  :Submit question;
+  :System retrieves file contents;
+  :System analyzes question in file context;
+  :System generates answer;
+  :Display answer to researcher;
+else (no)
+  :Prompt researcher to enter a question;
+endif
+
+stop
+@enduml

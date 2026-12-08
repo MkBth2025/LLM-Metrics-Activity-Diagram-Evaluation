@@ -1,0 +1,17 @@
+@startuml
+|Admin|
+start
+:Set limit for uncontrolled transactions per user;
+stop
+|System|
+start
+:Transaction requested by user;
+if (User's uncontrolled transaction count >= limit?) then (yes)
+  :Reject transaction;
+  stop
+else (no)
+  :Process transaction;
+  :Increment user's uncontrolled transaction count;
+  stop
+endif
+@enduml

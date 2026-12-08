@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Store appointment details;
+:Schedule reminder based on appointment date/time;
+
+if (Is reminder time reached?) then (yes)
+  :Send appointment reminder to older person;
+  if (Reminder received?) then (yes)
+    :Older person views reminder;
+    :Remember appointment;
+  else (no)
+    :Retry sending reminder;
+    :Older person receives reminder;
+    :Remember appointment;
+  endif
+else (no)
+  :Wait until reminder time;
+endif
+
+stop
+@enduml

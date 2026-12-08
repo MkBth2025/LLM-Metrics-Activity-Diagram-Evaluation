@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Identify research outputs and related data;
+:Review attribution and affiliation metadata;
+
+if (Affiliation correctly attributed?) then (yes)
+  :Include data in citation metrics tracking;
+else (no)
+  :Correct affiliation attribution;
+  :Update records and metadata;
+  :Validate corrected attribution;
+  :Include data in citation metrics tracking;
+endif
+
+stop
+@enduml

@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+:Access website as site visitor;
+:Navigate to Upcoming Courses section;
+:System retrieves upcoming courses;
+:Display list of courses;
+:Browse the list;
+if (Apply filters or search?) then (yes)
+  :Apply filters/search;
+  :Refresh list;
+endif
+:Browse updated list;
+if (View course details?) then (yes)
+  :Select a specific course;
+  :View detailed information;
+  if (Is this the most suitable course?) then (yes)
+    :Choose the course;
+    stop
+  else (no)
+    :Return to browsing list;
+  endif
+else (no)
+  :Continue browsing;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:Moderator initiates invitation process;
+:Moderator selects estimators to invite;
+:Moderator submits invitation list;
+if (Number of selected estimators <= 15?) then (yes)
+  :System sends invitations to selected estimators;
+  :System displays success message;
+else (no)
+  :System displays error "Maximum of 15 estimators allowed";
+  :Moderator removes excess estimators;
+  :System sends invitations to updated list;
+endif
+stop
+@enduml

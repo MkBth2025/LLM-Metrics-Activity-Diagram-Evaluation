@@ -1,0 +1,15 @@
+@startuml
+start
+:User opens profile page;
+if (User authenticated?) then (yes)
+  :Load account balance data;
+  if (Balance retrieved successfully?) then (yes)
+    :Display account balance;
+  else (no)
+    :Display error message;
+  endif
+else (no)
+  :Prompt user to log in;
+endif
+stop
+@enduml

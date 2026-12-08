@@ -1,0 +1,11 @@
+@startuml
+start
+:User requests to view weekly workout plan;
+:System retrieves workout plan for current week;
+if (Plan exists?) then (yes)
+  :Display weekly workout plan;
+else (no)
+  :Display message "No workout plan found for this week.";
+endif
+stop
+@enduml

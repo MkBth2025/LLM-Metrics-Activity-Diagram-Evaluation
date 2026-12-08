@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to work record;
+:Select "Upload Supplementary File";
+:Choose file (e.g., dataset, slideshow);
+:Enter DOI for the supplementary file;
+if (Is DOI format valid?) then (yes)
+  :Upload file;
+  :Link DOI to supplementary file;
+  :Update work representation;
+else (no)
+  :Show validation error;
+endif
+stop
+@enduml

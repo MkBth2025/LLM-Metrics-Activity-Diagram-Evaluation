@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify researchers with funder requirements;
+:Prepare materials on Cornell repository system;
+:Contact researchers (email/workshop/meeting);
+:Explain archiving, sharing, and compliance benefits;
+if (Researcher needs hands-on help?) then (yes)
+  :Provide training or one-on-one support;
+else (no)
+  :Share documentation and access links;
+endif
+:Follow up to confirm deposit and compliance;
+stop
+@enduml

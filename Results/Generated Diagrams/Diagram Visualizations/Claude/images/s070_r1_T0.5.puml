@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:User navigates to Profile;
+:User selects "Change Account Type" option;
+:System displays available account types;
+:User selects desired account type;
+
+if (Selected account type is different from current?) then (yes)
+  :System prompts for confirmation;
+  if (User confirms change?) then (yes)
+    :System validates user eligibility for selected account type;
+    if (User is eligible?) then (yes)
+      :System processes account type change;
+      :System updates account settings;
+      :System sends confirmation notification to user;
+      :Display success message to user;
+    else (no)
+      :Display eligibility error message;
+      :Suggest alternative account types;
+    endif
+  else (no)
+    :Cancel account type change;
+    :Return to Profile page;
+  endif
+else (no)
+  :Display message "Already using this account type";
+endif
+
+stop
+@enduml
+```

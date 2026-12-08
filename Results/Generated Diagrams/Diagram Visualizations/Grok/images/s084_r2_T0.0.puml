@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+|Older Person|
+:Prepare to leave the house;
+
+|ALFRED|
+:Detect departure intent;
+:Retrieve relevant reminders/items;
+
+if (Reminders found?) then (yes)
+  :Deliver reminder\n(voice/display);
+  |Older Person|
+  :Review reminders;
+else (no)
+  :No reminders;
+endif
+
+|Older Person|
+:Leave the house;
+
+stop
+@enduml
+```

@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:User completes workouts during the week;
+
+:System tracks and stores workout data;
+
+:End of week trigger activated;
+
+:System compiles workout data for the week;
+
+if (Does user have workout data for the week?) then (yes)
+  :Generate weekly workout report;
+  :Include performance metrics (duration, calories, distance, etc.);
+  if (User has set performance goals?) then (yes)
+    :Compare performance against goals;
+    :Include goal progress in report;
+  else (no)
+    :Include general performance summary;
+  endif
+  :Format report for delivery;
+  if (User notification preference?) then (email)
+    :Send report via email;
+  else (in-app)
+    :Send report via in-app notification;
+  endif
+  :User receives weekly workout report;
+  if (User opens the report?) then (yes)
+    :User reviews performance data;
+    if (User wants to share report?) then (yes)
+      :User shares report;
+    else (no)
+      :User closes report;
+    endif
+  else (no)
+    :Report remains unread in notifications;
+  endif
+else (no)
+  :Send notification: No workouts recorded this week;
+  :Encourage user to start tracking workouts;
+endif
+
+stop
+@enduml
+```

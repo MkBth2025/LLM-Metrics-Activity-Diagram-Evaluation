@@ -1,0 +1,21 @@
+@startuml
+start
+:Researcher initiates remote access;
+:System prompts for login credentials;
+:Researcher enters credentials;
+:System validates credentials;
+if (Valid credentials?) then (yes)
+  :Establish secure remote connection;
+  :Researcher accesses data repositories;
+  :Researcher performs work (view, edit, analyze);
+  :Researcher logs out;
+  stop
+else (no)
+  :Display error message;
+  if (Retry?) then (yes)
+    -> [System prompts for login credentials]
+  else (no)
+    stop
+  endif
+endif
+@enduml

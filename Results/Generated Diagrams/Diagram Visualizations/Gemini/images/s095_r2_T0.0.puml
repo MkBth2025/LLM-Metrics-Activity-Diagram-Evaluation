@@ -1,0 +1,14 @@
+@startuml
+start
+:Initiate asset deposit;
+:Select target currency;
+if (Currency account exists?) then (yes)
+else (no)
+  :Create new currency account;
+endif
+:Enter deposit amount;
+:Process transaction;
+:Update currency balance;
+:Display multi-currency portfolio;
+stop
+@enduml

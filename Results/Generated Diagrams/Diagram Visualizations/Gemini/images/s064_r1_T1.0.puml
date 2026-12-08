@@ -1,0 +1,12 @@
+@startuml
+start
+:Player engages in gameplay;
+:System tracks task progress;
+if (Is task completed?) then (yes)
+  :Unlock in-game item;
+  :Display progression reward;
+else (no)
+  :Wait for task completion;
+endif
+stop
+@enduml

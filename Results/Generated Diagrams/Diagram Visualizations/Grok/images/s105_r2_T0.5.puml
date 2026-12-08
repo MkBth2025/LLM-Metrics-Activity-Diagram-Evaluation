@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Receive content access request;
+if (Is content paid?) then (no)
+  :Grant access;
+  :Deliver content;
+else (yes)
+  if (Has user paid?) then (yes)
+    :Grant access;
+    :Deliver content;
+  else (no)
+    :Restrict access;
+    :Redirect to payment;
+  endif
+endif
+stop
+@enduml
+```

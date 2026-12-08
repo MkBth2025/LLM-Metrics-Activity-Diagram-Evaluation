@@ -1,0 +1,14 @@
+@startuml
+start
+:User inputs personal data;
+:System validates user data;
+if (Is data valid?) then (yes)
+  :System analyzes user data;
+  :System generates personalized diet plan;
+  :System delivers diet plan;
+  :User receives personalized diet plan;
+else (no)
+  :System requests data correction;
+endif
+stop
+@enduml

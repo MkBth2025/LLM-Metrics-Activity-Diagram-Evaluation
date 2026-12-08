@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Admin identifies books nearing return deadline;
+:Retrieve list of users with upcoming due books;
+
+if (Users with upcoming due books found?) then (yes)
+  :Prepare return reminder notifications;
+  :Send notifications to users;
+  :Log notification status;
+else (no)
+  :No notifications needed;
+endif
+
+stop
+@enduml

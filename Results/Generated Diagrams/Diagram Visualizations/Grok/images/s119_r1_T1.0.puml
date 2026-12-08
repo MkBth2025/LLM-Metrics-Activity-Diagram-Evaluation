@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access Schedule Management Module;
+:View Current Schedule;
+:Select Task or Event to Modify;
+:Enter Updated Details\n(time, description, location, etc.);
+if (Are changes valid?) then (yes)
+  :Update Schedule Record;
+  :Save Changes;
+  :Notify Affected Parties;
+else (no)
+  :Display Validation Error;
+endif
+:Display Updated Schedule;
+stop
+@enduml
+```

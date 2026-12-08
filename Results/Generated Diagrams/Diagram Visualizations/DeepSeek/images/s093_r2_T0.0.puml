@@ -1,0 +1,30 @@
+@startuml
+|User|
+|System|
+start
+:Navigate to Profile;
+:Select "Buy Cryptocurrency";
+|System|
+:Display available cryptocurrencies;
+|User|
+:Select cryptocurrency and enter amount as selCrypto;
+|System|
+:Calculate total cost (including fees);
+:Show transaction summary;
+|User|
+:Review and confirm purchase;
+|System|
+:Process payment;
+if (Payment successful?) then (yes)
+  :Update user balance;
+  :Display success message;
+  stop
+else (no)
+  :Display error message;
+  if (Retry?) then (yes)
+    -> selCrypto;
+  else (no)
+    stop
+  endif
+endif
+@enduml

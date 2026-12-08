@@ -1,0 +1,18 @@
+@startuml
+start
+:Manage Archival Descriptions;
+if (Action to perform?) then (Create)
+  :Enter new archival description;
+  :Save new description;
+elseif (Action?) then (Update)
+  :Select existing archival description;
+  :Modify description details;
+  :Save updated description;
+else (Delete)
+  :Select existing archival description;
+  :Confirm deletion;
+  :Delete description;
+endif
+:Update repository records;
+stop
+@enduml

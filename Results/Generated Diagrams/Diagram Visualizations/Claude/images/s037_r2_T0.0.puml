@@ -1,0 +1,57 @@
+```plantuml
+@startuml
+start
+
+:DAMS Manager selects master file;
+
+:Open master file record in DAMS;
+
+:Choose checksum method
+(e.g., MD5, SHA-1, SHA-256);
+
+:Generate or input checksum value;
+
+if (Checksum generated automatically?) then (yes)
+  :System calculates checksum
+  using selected method;
+else (no)
+  :DAMS Manager manually
+  enters checksum value;
+endif
+
+:Record checksum value in DAMS;
+
+:Record checksum method in DAMS;
+
+:Save master file record
+with checksum information;
+
+if (Save successful?) then (yes)
+  :Confirm checksum and method
+  stored successfully;
+  :Notify preservation manager
+  that record is ready for verification;
+  if (Preservation manager verifies integrity?) then (yes)
+    :Recalculate checksum
+    from master file;
+    if (Recalculated checksum matches stored checksum?) then (yes)
+      :Mark file as integrity verified;
+      :Log verification result in DAMS;
+    else (no)
+      :Flag file as integrity check failed;
+      :Alert DAMS Manager of mismatch;
+      :Investigate and resolve discrepancy;
+    endif
+  else (no)
+    :Checksum stored for future verification;
+  endif
+else (no)
+  :Display error message;
+  :DAMS Manager reviews and
+  corrects checksum information;
+  :Retry saving record;
+endif
+
+stop
+@enduml
+```

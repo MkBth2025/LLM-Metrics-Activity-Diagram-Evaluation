@@ -1,0 +1,13 @@
+@startuml
+start
+:Data Manager receives data storage request;
+:Identify data source and transformation steps;
+:Estimate cost and time to reproduce data;
+if (Can data be reproduced efficiently?) then (yes)
+  :Store minimal metadata\n(use on-demand reproduction);
+else (no)
+  :Store full dataset\n(maintain persistence);
+endif
+:Log decision and rationale;
+stop
+@enduml

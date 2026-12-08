@@ -1,0 +1,19 @@
+@startuml
+start
+:Retrieve research data item;
+if (Affiliation correctly attributed to our institution?) then (yes)
+  :No action needed;
+  stop
+else (no)
+  :Initiate attribution process;
+  if (Affiliation information available?) then (yes)
+    :Automatically update affiliation;
+  else (no)
+    :Request author confirmation;
+    :Receive confirmation;
+    :Manually update affiliation;
+  endif
+  :Affiliation now properly attributed;
+  stop
+endif
+@enduml

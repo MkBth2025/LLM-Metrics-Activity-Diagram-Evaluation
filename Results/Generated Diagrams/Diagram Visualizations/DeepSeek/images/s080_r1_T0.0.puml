@@ -1,0 +1,16 @@
+@startuml
+start
+:User requests to view enrolled courses;
+if (User authenticated?) then (Yes)
+  :System retrieves enrolled courses;
+  if (Courses available?) then (Yes)
+    :Display list of enrolled courses;
+  else (No)
+    :Display "No courses enrolled" message;
+  endif
+  stop
+else (No)
+  :Redirect to login page;
+  stop
+endif
+@enduml

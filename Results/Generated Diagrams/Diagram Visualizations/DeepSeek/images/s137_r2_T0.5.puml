@@ -1,0 +1,30 @@
+@startuml
+|#AntiqueWhite|Admin|
+start
+:Initiate "Identify Top Performers";
+:Select target courses;
+|#LightBlue|System|
+:Retrieve grades for all selected courses;
+:Initialize empty report;
+repeat
+  :Take next unprocessed course;
+  :Calculate each student's performance score;
+  if (Sufficient grade data available?) then (yes)
+    :Determine top performers\n(e.g., top 3 students);
+    :Add course and its top\nperformers to report;
+  else (no)
+    :Mark course as "Insufficient data" in report;
+  endif
+repeat while (More courses to process?) is (yes)
+->no;
+:Compile final Top Performers Report;
+|#AntiqueWhite|Admin|
+:Review report;
+if (Notify instructors about results?) then (yes)
+  |#LightBlue|System|
+  :Send notifications with the\nreport to each course instructor;
+  stop
+else (no)
+  stop
+endif
+@enduml

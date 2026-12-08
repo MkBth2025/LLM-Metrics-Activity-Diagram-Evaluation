@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Identify need for plan amendment\nor planning study;
+:Initiate new record for amendment\nor study;
+if (Activity Type?) then (Plan Amendment)
+  :Conduct plan amendment activities;
+else (Planning Study)
+  :Conduct planning study activities;
+endif
+
+:Record ongoing work;
+:Document outcomes and results;
+:Update location-based information\n(GIS/ spatial data);
+:Track and monitor overall status;
+stop
+
+@enduml
+```

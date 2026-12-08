@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Faculty member identifies need for digital collection;
+:Faculty member logs into repository system;
+
+if (Faculty member has an account?) then (yes)
+  :Access recommendation submission form;
+else (no)
+  :Register for an account;
+  :Log into repository system;
+  :Access recommendation submission form;
+endif
+
+:Fill in collection details (title, description, subject area);
+:Specify research purpose and justification;
+:Provide list of proposed digital materials/resources;
+
+if (All required fields completed?) then (yes)
+  :Submit recommendation to repository team;
+else (no)
+  :Review and complete missing fields;
+  :Submit recommendation to repository team;
+endif
+
+:Repository team receives recommendation notification;
+
+if (Recommendation meets repository criteria?) then (yes)
+  :Repository team approves recommendation;
+  :Notify faculty member of approval;
+  :Begin building digital collection;
+  :Add digital materials to repository;
+  if (Collection building complete?) then (yes)
+    :Notify faculty member that collection is ready;
+    :Faculty member accesses digital collection;
+    :Faculty member uses collection to support research;
+  else (no)
+    :Continue adding materials;
+  endif
+else (no)
+  :Repository team rejects or requests revision;
+  :Notify faculty member with feedback;
+  if (Faculty member wants to revise?) then (yes)
+    :Faculty member revises recommendation;
+    :Resubmit recommendation;
+  else (no)
+    :Process ends;
+  endif
+endif
+
+stop
+@enduml
+```

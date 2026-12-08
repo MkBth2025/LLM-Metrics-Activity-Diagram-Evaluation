@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests content recommendations;
+:System retrieves user's area;
+:Fetch local news events;
+:Filter by relevance;
+if (Relevant local events found?) then (yes)
+  :Generate personalized content recommendations;
+  :Display recommendations to user;
+else (no)
+  :Display "No relevant local events right now";
+endif
+stop
+@enduml

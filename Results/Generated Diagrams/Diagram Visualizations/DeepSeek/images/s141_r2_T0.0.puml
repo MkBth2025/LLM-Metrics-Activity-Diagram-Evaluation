@@ -1,0 +1,28 @@
+@startuml
+start
+:Login;
+if (Valid credentials?) then (yes)
+  :Display Admin Dashboard;
+  :Select "Track Registration Status";
+  :View Events List;
+  :Select Event;
+  :View Attendee List;
+  repeat
+    :Select Attendee;
+    :View Registration Status;
+    switch (Action?)
+    case (Mark Attended)
+      :Mark as Attended;
+    case (Mark No-Show)
+      :Mark as No-Show;
+    case (Process Refund)
+      :Process Refund;
+    endswitch
+    :Update in system;
+  repeat while (More attendees?) is (yes)
+  :Logout;
+else (no)
+  :Show error message;
+endif
+stop
+@enduml

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Navigate to book browser;
+:Select "View by Category";
+:System displays available categories;
+:User selects a category;
+if (Valid category?) then (yes)
+  :Retrieve books for selected category;
+  if (Books found?) then (yes)
+    :Display book list with details;
+  else (no)
+    :Display "No books available in this category";
+  endif
+else (no)
+  :Display "Invalid category selected";
+endif
+stop
+@enduml
+```

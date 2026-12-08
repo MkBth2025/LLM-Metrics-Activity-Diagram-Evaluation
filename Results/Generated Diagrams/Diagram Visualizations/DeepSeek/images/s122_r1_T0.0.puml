@@ -1,0 +1,23 @@
+@startuml
+start
+:Open Health Progress Dashboard;
+:View Progress;
+if (Decide to Share?) then (yes)
+  :Select Sharing Method;
+  :Compose Message;
+  if (Confirm Share?) then (yes)
+    :Share Progress via Selected Method;
+    if (Share Successful?) then (yes)
+      :Show Confirmation;
+      stop
+    else (no)
+      :Show Error;
+      stop
+    endif
+  else (no)
+    stop
+  endif
+else (no)
+  stop
+endif
+@enduml

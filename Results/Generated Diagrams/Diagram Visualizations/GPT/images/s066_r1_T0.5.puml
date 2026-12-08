@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Open data publishing application;
+:Choose to add a new dataset;
+:Enter dataset details;
+
+if (Save dataset?) then (yes)
+  :Set dataset state to Hidden;
+  :Store dataset;
+  :Continue working on dataset privately;
+else (no)
+  :Discard dataset creation;
+endif
+
+stop
+@enduml

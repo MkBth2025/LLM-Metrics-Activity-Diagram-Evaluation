@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into system;
+:Navigate to Risk Management Settings;
+:Select Cryptocurrency Purchase Limits;
+:Enter maximum number of simultaneous cryptocurrency purchases allowed;
+
+if (Is the limit value valid?) then (yes)
+  :Save the limit configuration;
+  :System updates purchase limit policy;
+  :Notify affected users of new limit;
+  
+  :User attempts to purchase cryptocurrency;
+  
+  if (User has reached simultaneous purchase limit?) then (yes)
+    :Block purchase request;
+    :Display error message to user;
+    :Inform user of current limit;
+    
+    if (User wants to proceed?) then (yes)
+      :User cancels an existing cryptocurrency purchase;
+      :System updates active purchase count;
+      
+      if (Purchase count now below limit?) then (yes)
+        :Allow new purchase to proceed;
+        :Process cryptocurrency purchase;
+        :Update user active purchase count;
+      else (no)
+        :Continue blocking purchase;
+        :Display limit still exceeded message;
+      endif
+      
+    else (no)
+      :User exits purchase flow;
+    endif
+    
+  else (no)
+    :Allow purchase to proceed;
+    :Process cryptocurrency purchase;
+    :Increment user active purchase count;
+    :Confirm purchase to user;
+  endif
+  
+else (no)
+  :Display validation error;
+  :Prompt admin to re-enter valid limit;
+  :Return to limit entry step;
+endif
+
+stop
+@enduml
+```

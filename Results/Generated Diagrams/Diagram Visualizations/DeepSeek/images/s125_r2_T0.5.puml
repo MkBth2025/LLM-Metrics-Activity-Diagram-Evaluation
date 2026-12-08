@@ -1,0 +1,34 @@
+@startuml
+start
+:Prepare data package\n(metadata, resources);
+:Validate package;
+if (Package valid?) then (yes)
+  :Authenticate to CKAN API;
+  :Publish data package to CKAN;
+  if (Publication successful?) then (yes)
+    :Confirm public access\nvia API;
+    stop
+  else (no)
+    :Handle publication error\n(log, notify, retry);
+    stop
+  endif
+else (no)
+  :Fix validation errors;
+  :Prepare data package\n(metadata, resources);
+  :Validate package;
+  if (Package valid?) then (yes)
+    :Authenticate to CKAN API;
+    :Publish data package to CKAN;
+    if (Publication successful?) then (yes)
+      :Confirm public access\nvia API;
+      stop
+    else (no)
+      :Handle publication error\n(log, notify, retry);
+      stop
+    endif
+  else (no)
+    :Abort publication;
+    stop
+  endif
+endif
+@enduml

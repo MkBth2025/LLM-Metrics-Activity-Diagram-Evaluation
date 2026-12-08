@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Month ends;
+:System collects borrowed books data;
+:System generates monthly borrowed books report;
+:System sends report to admin;
+
+if (Report sent successfully?) then (yes)
+  :Admin receives monthly report;
+  :Admin monitors library usage;
+else (no)
+  :System logs delivery failure;
+  :System notifies admin of issue;
+endif
+
+stop
+@enduml

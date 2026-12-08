@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access team/session as Moderator;
+:Open invitation interface;
+:Initialize invited count = 0;
+while (Add more estimators?) is (yes)
+  if (count < 15?) then (yes)
+    :Enter estimator email/name;
+    :Validate input;
+    :Send invitation;
+    :count = count + 1;
+  else (no)
+    :Display "Maximum of 15 estimators reached";
+    break
+  endif
+endwhile
+:Confirm invitations sent;
+stop
+@enduml
+```

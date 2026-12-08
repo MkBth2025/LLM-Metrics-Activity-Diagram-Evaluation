@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:User logs into the application;
+:User navigates to Profile section;
+
+if (Is user authenticated?) then (yes)
+  :Load user profile data;
+  :Fetch account balance from database;
+  if (Account balance data available?) then (yes)
+    :Display account balance in profile;
+    :User views financial status;
+  else (no)
+    :Display error message "Balance unavailable";
+  endif
+else (no)
+  :Redirect user to login page;
+  :Prompt user to enter credentials;
+  if (Login successful?) then (yes)
+    :Load user profile data;
+    :Fetch account balance from database;
+    :Display account balance in profile;
+    :User views financial status;
+  else (no)
+    :Display authentication error;
+    :Deny access to profile;
+  endif
+endif
+
+stop
+@enduml
+```

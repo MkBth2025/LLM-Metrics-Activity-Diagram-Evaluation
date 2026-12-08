@@ -1,0 +1,67 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager initiates collection composition;
+
+:Select composition method;
+
+if (Compose based on shared provenance?) then (yes)
+  :Identify provenance criteria;
+  :Search repository for items with matching provenance;
+  :Review search results;
+  if (Matching items found?) then (yes)
+    :Select items with shared provenance;
+  else (no)
+    :Adjust provenance criteria;
+    stop
+  endif
+else (no - combine existing collections/objects)
+  :Browse existing collections and objects;
+  :Select existing collections to include;
+  :Select individual objects to include;
+  if (Valid selections made?) then (yes)
+    :Confirm selected items;
+  else (no)
+    :Revise selections;
+    :Select existing collections to include;
+    :Select individual objects to include;
+    :Confirm selected items;
+  endif
+endif
+
+:Define new collection metadata;
+:Assign collection name and description;
+
+if (Collection structure valid?) then (yes)
+  :Save new collection;
+  :System creates collection with selected items;
+  if (Collection saved successfully?) then (yes)
+    :Notify repository manager of success;
+    :Collection is available in repository;
+  else (no)
+    :Display error message;
+    :Log error details;
+    stop
+  endif
+else (no)
+  :Display validation errors;
+  :Repository manager corrects metadata;
+  :Save new collection;
+  :System creates collection with selected items;
+  :Notify repository manager of success;
+  :Collection is available in repository;
+endif
+
+:Review newly created collection;
+
+if (Further modifications needed?) then (yes)
+  :Edit collection as needed;
+  :Save changes;
+else (no)
+  :Finalize collection;
+endif
+
+stop
+@enduml
+```

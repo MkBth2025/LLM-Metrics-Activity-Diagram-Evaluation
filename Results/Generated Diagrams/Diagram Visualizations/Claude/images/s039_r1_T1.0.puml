@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to user management;
+:Admin selects a user to review;
+:System retrieves user's borrowing history;
+:System calculates number of late returns;
+
+if (Has the user returned books late repeatedly?) then (yes)
+  :System flags the user as a repeat violator;
+  if (Is the user already blocked?) then (yes)
+    :System displays message that user is already blocked;
+  else (no)
+    :Admin reviews the violation details;
+    if (Admin confirms blocking the user?) then (yes)
+      :System blocks the user account;
+      :System sends notification to the user about the block;
+      :System logs the blocking action;
+      :Admin receives confirmation of successful block;
+    else (no)
+      :Admin cancels the action;
+      :System returns to user management page;
+    endif
+  endif
+else (no)
+  :System displays no violations found;
+  :System returns to user management page;
+endif
+
+stop
+@enduml
+```

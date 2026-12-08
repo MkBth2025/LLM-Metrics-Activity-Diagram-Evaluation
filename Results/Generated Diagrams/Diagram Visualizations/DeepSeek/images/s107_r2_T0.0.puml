@@ -1,0 +1,29 @@
+@startuml
+|Student|
+start
+:Login to Student Portal;
+:Navigate to "Drop a Course";
+:Select course to drop;
+|System|
+if (Drop deadline passed?) then (yes)
+  :Display error "Drop deadline has passed";
+  stop
+else (no)
+  if (Course is eligible for drop?) then (no)
+    :Display error "Course cannot be dropped";
+    stop
+  else (yes)
+    if (Meets minimum credit requirement?) then (no)
+      :Display error "Dropping would violate minimum credit load";
+      stop
+    else (yes)
+      :Confirm drop request;
+      :Remove course from student schedule;
+      :Update course enrollment counts;
+      :Generate updated schedule;
+      :Send confirmation notification;
+      stop
+    endif
+  endif
+endif
+@enduml

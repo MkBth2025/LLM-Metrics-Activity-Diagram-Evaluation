@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Navigate to My Courses section;
+:Request enrolled courses from system;
+:System queries database for user's enrollments;
+if (Has enrolled courses?) then (yes)
+  :Retrieve course details (name, progress, dates);
+  :Display interactive list of courses;
+  :Enable options to manage learning activities;
+else (no)
+  :Display message "No courses enrolled yet";
+  :Show recommendations or browse catalog link;
+endif
+stop
+@enduml
+```

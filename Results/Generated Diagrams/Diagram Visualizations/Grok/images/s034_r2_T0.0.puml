@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Select student from database;
+:Retrieve and review performance metrics;
+if (Meets high-performance criteria?) then (yes)
+  :Grant permission to exceed standard credit limits;
+  :Update student record with exception flag;
+  :Log the reward action;
+else (no)
+  :Maintain standard credit limits;
+  :Log standard application;
+endif
+:Notify student of updated credit policy;
+stop
+@enduml
+```

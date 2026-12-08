@@ -1,0 +1,17 @@
+@startuml
+start
+:Trigger scheduled check for
+policy expiration;
+:Retrieve all policies applied to
+objects and components;
+repeat :Evaluate next policy;
+  if (Is expiring within notification
+  threshold?) then (yes)
+    :Notify DAMS manager;
+    :Manager takes appropriate action
+    (e.g., renew, review, remove);
+  else (no)
+  endif
+repeat while (More policies?) is (yes)
+stop
+@enduml

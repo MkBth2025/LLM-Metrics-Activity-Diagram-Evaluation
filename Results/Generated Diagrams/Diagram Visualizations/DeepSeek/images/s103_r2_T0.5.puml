@@ -1,0 +1,18 @@
+@startuml
+start
+partition Admin {
+  :Set transaction limit per user;
+  :Store limit;
+}
+partition System {
+  :Receive transaction request from user;
+  if (User's transaction count < limit?) then (yes)
+    :Process transaction;
+    :Increment user's transaction count;
+  else (no)
+    :Reject transaction;
+    :Notify admin about limit exceeded;
+  endif
+}
+stop
+@enduml

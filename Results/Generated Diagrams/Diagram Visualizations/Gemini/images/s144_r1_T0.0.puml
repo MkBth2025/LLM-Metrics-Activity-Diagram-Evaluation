@@ -1,0 +1,17 @@
+@startuml
+start
+:Player plays the game;
+if (Key moment reached?) then (yes)
+  :Initiate autosave;
+  :Record critical point data;
+  :Save game state to storage;
+else (no)
+endif
+if (Player quits and resumes later?) then (yes)
+  :Load autosaved game state;
+  :Restore player at critical point;
+else (no)
+  :Continue current session;
+endif
+stop
+@enduml

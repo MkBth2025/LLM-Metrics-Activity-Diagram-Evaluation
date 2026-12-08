@@ -1,0 +1,15 @@
+@startuml
+start
+:View pending student questions;
+if (Are there questions available?) then (yes)
+  :Select a student question;
+  :Review question context;
+  :Draft response;
+  :Submit response;
+  :System records response;
+  :Student receives response notification;
+else (no)
+  :Close question dashboard;
+endif
+stop
+@enduml

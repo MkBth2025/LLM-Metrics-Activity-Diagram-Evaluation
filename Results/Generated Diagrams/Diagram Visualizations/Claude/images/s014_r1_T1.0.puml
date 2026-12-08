@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates reproducibility assessment;
+:Identify the dataset to be evaluated;
+:Gather information about data sources and processes;
+:Analyze data generation methods;
+
+if (Is data generation process documented?) then (yes)
+  :Review documentation for reproducibility steps;
+else (no)
+  :Request documentation from data owners;
+  if (Documentation available upon request?) then (yes)
+    :Review documentation for reproducibility steps;
+  else (no)
+    :Flag data as poorly documented;
+    :Note reproducibility risk;
+  endif
+endif
+
+:Assess computational and resource requirements for reproduction;
+
+if (Can data be reproduced efficiently?) then (yes)
+  :Mark data as reproducible;
+  if (Reproduction cost is low?) then (yes)
+    :Decide to store data with minimal redundancy;
+    :Implement lightweight storage strategy;
+  else (no)
+    :Decide to store data with moderate redundancy;
+    :Implement standard storage strategy;
+  endif
+else (no)
+  :Mark data as difficult to reproduce;
+  if (Data is critical?) then (yes)
+    :Decide to store data with high redundancy;
+    :Implement robust backup and archival strategy;
+  else (no)
+    :Evaluate cost vs benefit of storage;
+    if (Worth storing?) then (yes)
+      :Implement cost-effective storage with backups;
+    else (no)
+      :Document decision not to store data;
+    endif
+  endif
+endif
+
+:Record storage decision and reproducibility assessment;
+:Communicate storage strategy to stakeholders;
+
+stop
+@enduml
+```

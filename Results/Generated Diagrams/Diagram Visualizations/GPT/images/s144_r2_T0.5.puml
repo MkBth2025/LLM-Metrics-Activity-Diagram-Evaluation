@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Player progresses through the game;
+
+if (Key moment reached?) then (yes)
+  :Capture current game state;
+  :Save progress automatically;
+  if (Autosave successful?) then (yes)
+    :Update latest autosave checkpoint;
+  else (no)
+    :Log autosave failure;
+    :Notify player of autosave issue;
+  endif
+else (no)
+  :Continue gameplay;
+endif
+
+:Player exits or later resumes game;
+
+if (Player chooses to resume?) then (yes)
+  :Load latest autosave checkpoint;
+  :Resume from critical point;
+else (no)
+  :Start new session or continue normally;
+endif
+
+stop
+@enduml

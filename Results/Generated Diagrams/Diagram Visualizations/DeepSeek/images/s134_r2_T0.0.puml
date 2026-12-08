@@ -1,0 +1,23 @@
+@startuml
+start
+:New course discount becomes available;
+:Retrieve all users who have
+opted in for discount notifications;
+if (Any users found?) then (yes)
+  while (More users to process?) is (yes)
+    :Fetch next user;
+    :Determine user's preferred
+    notification channel;
+    if (Channel is Email?) then (yes)
+      :Send discount email;
+    elseif (Channel is Push?) then (yes)
+      :Send push notification;
+    else (no)
+      :Send SMS notification;
+    endif
+    :Log notification delivery;
+  endwhile (no)
+else (no)
+endif
+stop
+@enduml

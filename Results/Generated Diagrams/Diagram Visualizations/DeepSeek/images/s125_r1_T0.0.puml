@@ -1,0 +1,20 @@
+@startuml
+start
+:Authenticate to CKAN;
+:Prepare data package (metadata, resources);
+:Validate package against CKAN schema;
+if (Validation successful?) then (no)
+  :Display validation errors;
+  stop
+else (yes)
+  if (Package already exists in CKAN?) then (yes)
+    :Update existing package;
+  else (no)
+    :Create new package;
+  endif
+  :Upload data resources;
+  :Set package to active/published;
+  :Confirm publication;
+  stop
+endif
+@enduml

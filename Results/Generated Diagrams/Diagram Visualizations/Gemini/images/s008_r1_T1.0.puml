@@ -1,0 +1,16 @@
+@startuml
+start
+:User navigates to Progress Tracking section;
+:System requests user weight history;
+if (Does weight data exist?) then (yes)
+  :System retrieves weight data;
+  :System sorts data chronologically;
+  :System generates weight changes chart;
+  :System displays progress chart to User;
+  :User views weight changes over time;
+else (no)
+  :System displays "No data available" message;
+  :System prompts User to log initial weight;
+endif
+stop
+@enduml

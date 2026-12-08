@@ -1,0 +1,22 @@
+@startuml
+start
+:User powers on ALFRED device;
+:Device starts with default visual settings;
+:User navigates to Settings;
+if (User selects Accessibility?) then (yes)
+  :Display Accessibility menu;
+  if (User selects Vision Impairment Mode?) then (yes)
+    :Enable Vision Impairment Mode;
+    :Apply large font size;
+    :Apply high contrast theme;
+    :Enable voice feedback for navigation;
+    :Save settings;
+  else (no)
+    :Return to Accessibility menu;
+  endif
+else (no)
+  :Continue using standard interface;
+endif
+:ALFRED device adapts display to user needs;
+stop
+@enduml

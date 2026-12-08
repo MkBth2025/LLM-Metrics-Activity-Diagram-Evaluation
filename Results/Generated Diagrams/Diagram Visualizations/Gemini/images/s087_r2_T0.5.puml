@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to cryptocurrency dashboard;
+:Select specific cryptocurrency;
+:Fetch historical price data;
+:Calculate growth trends;
+:Display growth trend visualizations;
+:Review growth trends;
+if (Is the growth trend favorable?) then (yes)
+:Make decision to invest;
+else (no)
+:Make decision to avoid or hold;
+endif
+stop
+@enduml

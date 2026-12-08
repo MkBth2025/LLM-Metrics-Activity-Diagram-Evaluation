@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to My Courses;
+:Retrieve enrolled courses;
+if (User enrolled in courses?) then (yes)
+  :Calculate progress for each course;
+  :Display course list with progress indicators;
+  :Review advancement;
+else (no)
+  :Display "No courses found" message;
+endif
+stop
+@enduml

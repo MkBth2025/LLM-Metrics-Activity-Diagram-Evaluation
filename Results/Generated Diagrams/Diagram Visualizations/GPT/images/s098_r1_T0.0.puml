@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Researcher starts creating a new record;
+:Open template selection;
+
+if (Pre-populated template available?) then (yes)
+  :Display templates with common metadata;
+  :Researcher selects a template;
+  :Load template metadata into the record;
+  :Review pre-filled information;
+  if (Changes needed?) then (yes)
+    :Edit metadata fields;
+  else (no)
+  endif
+  :Continue with record creation;
+else (no)
+  :Enter metadata manually;
+  :Continue with record creation;
+endif
+
+stop
+@enduml

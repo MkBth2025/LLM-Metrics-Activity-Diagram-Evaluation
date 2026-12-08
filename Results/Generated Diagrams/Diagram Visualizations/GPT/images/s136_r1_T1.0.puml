@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Researcher needs to work off-site;
+:Request remote access to data;
+
+if (Remote access available?) then (yes)
+  :Authenticate remotely;
+  if (Authentication successful?) then (yes)
+    :Access research data;
+    :Work effectively while off-site;
+  else (no)
+    :Receive authentication error;
+    :Retry or contact support;
+  endif
+else (no)
+  :Receive access unavailable notification;
+  :Contact IT/support to enable remote access;
+endif
+
+stop
+@enduml

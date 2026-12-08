@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Retrieve scheduled appointments;
+if (Any appointments due for reminder?) then (yes)
+  :Generate reminder notification;
+  :Send reminder via preferred channel\n(SMS, app, voice call);
+  :Older person receives and reviews reminder;
+else (no)
+  :Continue monitoring schedule;
+endif
+stop
+@enduml
+```

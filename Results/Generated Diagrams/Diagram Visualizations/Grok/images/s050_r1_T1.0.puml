@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Load user's scheduled appointments;
+:Check current time against appointment dates;
+if (Any appointment requires reminder?) then (yes)
+  :Generate personalized reminder;
+  :Determine user's preferred delivery method\n(SMS/Email/App);
+  :Send reminder notification;
+  :Log reminder as delivered;
+else (no)
+  :Wait for next monitoring cycle;
+endif
+stop
+@enduml
+```

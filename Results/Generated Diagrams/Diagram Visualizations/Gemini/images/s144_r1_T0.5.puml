@@ -1,0 +1,20 @@
+@startuml
+start
+:Player plays the game;
+if (Key moment reached?) then (yes)
+  :Trigger Autosave;
+  :Capture current game state;
+  :Save game state to storage;
+  :Notify player of autosave;
+else (no)
+  :Continue normal gameplay;
+endif
+if (Game session ends or player fails?) then (yes)
+  :Player chooses to resume;
+  :Load autosaved game state;
+  :Resume game from critical point;
+else (no)
+  :Continue current session;
+endif
+stop
+@enduml

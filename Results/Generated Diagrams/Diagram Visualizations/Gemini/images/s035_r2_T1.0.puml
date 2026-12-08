@@ -1,0 +1,12 @@
+@startuml
+start
+:Review student assignments;
+if (Has student missed the deadline?) then (yes)
+  :Identify student missing the deadline;
+  :Send missed deadline notification;
+  :Student receives notification of their status;
+else (no)
+  :Continue monitoring assignments;
+endif
+stop
+@enduml

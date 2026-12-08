@@ -1,0 +1,21 @@
+@startuml
+start
+if (Select Planning Activity) then (Plan Amendment)
+  :Create Plan Amendment Record;
+else (Planning Study)
+  :Create Planning Study Record;
+endif
+:Add location-based information;
+repeat
+  :Record ongoing work details;
+  :Update tracking status;
+repeat while (Is the activity complete?) is (No)
+->Yes;
+if (Have outcomes been produced?) then (Yes)
+  :Record outcomes;
+else (No)
+  :Review activity;
+endif
+:Save and finalize record;
+stop
+@enduml

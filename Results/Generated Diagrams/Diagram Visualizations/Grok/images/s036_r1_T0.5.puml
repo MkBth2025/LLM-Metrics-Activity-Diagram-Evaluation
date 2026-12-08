@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Admin initiates student enrollment;
+:System retrieves current enrollment count;
+:System retrieves class capacity limit;
+if (Current count >= capacity?) then (yes)
+  :Prevent enrollment;
+  :Notify admin "Class capacity reached";
+else (no)
+  :Process enrollment;
+  :Update enrollment records;
+endif
+stop
+@enduml
+```

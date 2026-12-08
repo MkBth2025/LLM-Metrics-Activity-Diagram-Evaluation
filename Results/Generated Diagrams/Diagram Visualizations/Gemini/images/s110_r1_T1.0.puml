@@ -1,0 +1,19 @@
+@startuml
+start
+:User submits credentials;
+:System evaluates credentials;
+if (Are credentials valid?) then (yes)
+  :Reset failed login attempt counter;
+  :Grant access to account;
+else (no)
+  :Increment failed login attempt counter;
+  if (Failed attempts >= Maximum allowed?) then (yes)
+    :Lock account temporarily;
+    :Notify user of account lockout;
+  else (no)
+    :Deny access;
+    :Prompt user to try again;
+  endif
+endif
+stop
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Developer updates data;
+:Push changes to repository;
+:Repository triggers online service\n(via webhook/connection);
+:Online service receives update data;
+:Perform data validation;
+if (Is data valid?) then (yes)
+  :Accept and commit update;
+  :Notify success;
+else (no)
+  :Reject update;
+  :Return validation errors;
+  :Notify developer;
+endif
+stop
+@enduml
+```

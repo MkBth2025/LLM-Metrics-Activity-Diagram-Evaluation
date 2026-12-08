@@ -1,0 +1,16 @@
+@startuml
+start
+:Request to view scanned images;
+if (Authenticated?) then (yes)
+else (no)
+  :Login;
+endif
+:Select collection;
+if (Collection has scanned images?) then (yes)
+  :Display list of scanned images;
+  :View image details;
+else (no)
+  :Show "No scanned images available";
+endif
+stop
+@enduml

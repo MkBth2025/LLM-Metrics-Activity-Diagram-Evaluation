@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Detect technical issue;
+:Access notification system;
+:Compose notification message;
+:Select all users as recipients;
+:Review notification;
+if (Ready to send?) then (yes)
+  :Send notification to all users;
+  :Confirm delivery;
+else (no)
+  :Edit message;
+endif
+stop
+@enduml
+```

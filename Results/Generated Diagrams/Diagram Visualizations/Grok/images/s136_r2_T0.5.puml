@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Researcher initiates remote connection;
+:Enter credentials;
+if (Authentication successful?) then (yes)
+  :Grant secure access to data;
+  :Retrieve required datasets;
+  :Work on data off-site;
+  :Synchronize changes (if applicable);
+else (no)
+  :Deny access;
+  :Notify authentication failure;
+endif
+:Terminate remote session;
+stop
+@enduml
+```

@@ -1,0 +1,23 @@
+@startuml
+start
+:Select work;
+:Initiate supplementary file upload;
+
+repeat
+    :Upload file;
+    note right: File uploaded successfully
+    repeat
+        :Enter DOI for file;
+        :Validate DOI;
+        if (DOI not valid?) then (yes)
+            :Display error;
+            note right: Invalid format or DOI already exists
+        endif
+    repeat while (DOI not valid?) is (yes)
+    ->no;
+    :Associate file and DOI with work;
+    :Add another file?;
+repeat while (more files?) is (yes)
+->no;
+stop
+@enduml

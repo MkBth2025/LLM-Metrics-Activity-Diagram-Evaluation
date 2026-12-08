@@ -1,0 +1,24 @@
+@startuml
+start
+:User views course progress;
+:User selects "Share" option;
+:System retrieves course progress;
+if (Has any progress?) then (yes)
+  :Generate shareable content (badge, progress, link);
+  :Show sharing options;
+  :User selects sharing method;
+  if (Method?) then (Facebook)
+    :Post progress to Facebook;
+  elseif (Twitter)
+    :Tweet progress;
+  else (Copy Link)
+    :Copy shareable link to clipboard;
+  elseif (Cancel)
+    stop
+  endif
+  :Display success message;
+else (no)
+  :Display "No progress to share yet" message;
+endif
+stop
+@enduml

@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:Receive digital asset for storage;
+:Create primary copy of digital asset;
+:Store primary copy in primary location;
+
+:Create redundant copies of digital asset;
+
+fork
+  :Store copy in secondary location;
+fork again
+  :Store copy in tertiary location (offsite/cloud);
+end fork
+
+:Register all copy locations in asset registry;
+:Schedule periodic integrity checks;
+
+repeat
+  :Run integrity check on all copies;
+  
+  if (Primary copy intact?) then (yes)
+    :Confirm primary copy status;
+  else (no)
+    :Flag primary copy as corrupted/lost;
+    if (Redundant copy available?) then (yes)
+      :Restore primary copy from redundant copy;
+      :Store restored copy in primary location;
+      :Update asset registry;
+    else (no)
+      :Raise critical data loss alert;
+      :Notify asset manager immediately;
+      stop
+    endif
+  endif
+  
+  if (Redundant copies intact?) then (yes)
+    :Confirm redundant copies status;
+  else (no)
+    :Flag damaged redundant copy;
+    :Recreate redundant copy from intact copy;
+    :Store new redundant copy;
+    :Update asset registry;
+  endif
+  
+  :Log integrity check results;
+  :Wait for next scheduled check;
+repeat while (Asset still managed?) is (yes)
+->no;
+
+:Archive or decommission asset;
+:Remove all copies from storage;
+:Update asset registry as decommissioned;
+
+stop
+@enduml
+```

@@ -1,0 +1,23 @@
+@startuml
+start
+:Log in as IT Service Provider;
+:Navigate to Data Management;
+:Select "Export All Data";
+:Choose target system or export format;
+:Initiate data extraction;
+if (Extraction successful?) then (yes)
+  :Package data into portable format;
+  :Transfer data to target system;
+  if (Transfer successful?) then (yes)
+    :Verify data integrity on target system;
+    :Confirm platform independence;
+  else (no)
+    :Log transfer error;
+    :Retry transfer;
+  endif
+else (no)
+  :Log extraction error;
+  :Notify system administrator;
+endif
+stop
+@enduml

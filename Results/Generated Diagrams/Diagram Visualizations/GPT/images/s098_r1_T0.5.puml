@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Researcher opens metadata entry workflow;
+:Display available pre-populated templates with common metadata;
+:Researcher selects a template;
+
+if (Template selected?) then (yes)
+  :Load template metadata;
+  :Pre-fill metadata fields with common information;
+  :Researcher reviews pre-populated metadata;
+  if (Changes needed?) then (yes)
+    :Researcher edits metadata fields;
+  else (no)
+  endif
+  :Save or continue with completed metadata;
+else (no)
+  :Proceed without template;
+  :Researcher enters metadata manually;
+  :Save or continue with completed metadata;
+endif
+
+stop
+@enduml

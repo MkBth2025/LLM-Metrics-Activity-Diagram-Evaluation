@@ -1,0 +1,21 @@
+@startuml
+start
+:Initiate FABS go-live process;
+:Extract historical financial assistance data;
+if (Is data extraction successful?) then (yes)
+  :Validate historical data;
+  if (Is data complete and valid?) then (yes)
+    :Load all historical data into FABS;
+    :Complete FABS go-live;
+    :Agency User logs into FABS;
+    :Agency User accesses complete historical records;
+  else (no)
+    :Log data validation errors;
+    :Resolve data issues before loading;
+  endif
+else (no)
+  :Log extraction failure;
+  :Notify system administrators;
+endif
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:User opens profile page;
+if (User logged in?) then (Yes)
+  :Fetch account balance;
+  :Show balance;
+else (No)
+  :Redirect to login;
+  :User enters credentials;
+  if (Credentials valid?) then (Yes)
+    :Fetch account balance;
+    :Show balance;
+  else (No)
+    :Show login error;
+    stop
+  endif
+endif
+stop
+@enduml

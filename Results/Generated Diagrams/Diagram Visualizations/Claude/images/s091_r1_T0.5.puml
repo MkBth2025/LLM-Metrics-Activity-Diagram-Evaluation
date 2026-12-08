@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Teacher navigates to course management;
+:Teacher selects a course;
+
+if (Is teacher authorized for this course?) then (yes)
+  :System retrieves enrolled students list;
+  if (Are students enrolled in the course?) then (yes)
+    :Display list of enrolled students;
+    :Teacher selects a student;
+    if (Does teacher want detailed info?) then (yes)
+      :Display detailed student information;
+      :Teacher reviews student details;
+      if (Does teacher want to take action?) then (yes)
+        :Teacher performs management action;
+        :System updates student record;
+        :Display confirmation message;
+      else (no)
+        :Teacher returns to student list;
+      endif
+    else (no)
+      :Teacher views summary list only;
+    endif
+  else (no)
+    :Display message: No students enrolled;
+    :Teacher returns to course management;
+  endif
+else (no)
+  :Display access denied message;
+  :Redirect to course list;
+endif
+
+:Teacher exits course management;
+
+stop
+@enduml
+```

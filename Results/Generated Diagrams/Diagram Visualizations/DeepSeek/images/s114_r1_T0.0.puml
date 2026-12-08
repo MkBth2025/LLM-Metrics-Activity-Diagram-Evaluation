@@ -1,0 +1,29 @@
+@startuml
+start
+:Review hearing schedule and requirements;
+:Prepare hearing materials and documents;
+while (All requirements met?) is (no)
+  :Resolve unmet requirements;
+  :Re-check requirements;
+endwhile (yes)
+:Confirm participant availability and readiness;
+while (Participants ready?) is (no)
+  :Coordinate with participants;
+  :Re-confirm readiness;
+endwhile (yes)
+:Set up hearing environment (physical/virtual);
+:Verify technology and accessibility;
+:Distribute materials to participants;
+:Conduct pre-hearing briefing (if applicable);
+:Start hearing execution;
+while (Hearing in progress?) is (yes)
+  :Monitor proceedings;
+  if (Issue arises?) then (yes)
+    :Address issue;
+  else (no)
+  endif
+endwhile (no)
+:Close hearing proceedings;
+:Collect feedback and archive documents;
+stop
+@enduml

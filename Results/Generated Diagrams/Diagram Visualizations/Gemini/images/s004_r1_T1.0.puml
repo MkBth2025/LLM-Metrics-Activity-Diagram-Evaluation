@@ -1,0 +1,15 @@
+@startuml
+start
+:Access Course Q&A Interface;
+:Draft question to clarify doubts;
+:Submit question;
+if (Is question content valid?) then (yes)
+  :Store question in system;
+  :Notify course instructor;
+  :Display success message to user;
+else (no)
+  :Display validation error;
+  :Prompt user to revise question;
+endif
+stop
+@enduml

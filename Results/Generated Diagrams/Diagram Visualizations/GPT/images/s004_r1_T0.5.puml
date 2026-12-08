@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open course page;
+:Navigate to instructor Q&A or contact section;
+:Compose question;
+
+if (Question is clear and complete?) then (yes)
+  :Submit question to instructor;
+  :System sends question to instructor;
+  :Receive confirmation that question was submitted;
+else (no)
+  :Revise question;
+  :Compose question;
+  :Submit question to instructor;
+  :System sends question to instructor;
+  :Receive confirmation that question was submitted;
+endif
+
+stop
+@enduml

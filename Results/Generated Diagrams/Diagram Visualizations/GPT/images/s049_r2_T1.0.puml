@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Start game session;
+:Track player performance metrics;
+:Analyze player skill level;
+
+if (Skill level increasing?) then (yes)
+  :Increase game difficulty;
+elseif (Skill level decreasing?) then (yes)
+  :Decrease game difficulty;
+else (no)
+  :Maintain current difficulty;
+endif
+
+:Apply updated difficulty settings;
+:Continue gameplay;
+:Repeat performance monitoring during session;
+
+stop
+@enduml

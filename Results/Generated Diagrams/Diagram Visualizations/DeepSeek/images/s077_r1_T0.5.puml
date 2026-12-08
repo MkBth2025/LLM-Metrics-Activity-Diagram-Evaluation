@@ -1,0 +1,40 @@
+@startuml
+|Patron|
+start
+:Visit website and choose "Create Account";
+|System|
+:Display registration form;
+|Patron|
+:Enter email and other required details;
+|System|
+:Validate inputs;
+if (Inputs valid?) then (no)
+  :Show validation errors;
+  stop
+else (yes)
+endif
+:Check if email already exists;
+if (Email exists?) then (yes)
+  :Show error "Account already exists";
+  stop
+else (no)
+endif
+|Patron|
+:Optionally select notification preferences\n(reports, datasets);
+|System|
+:Create account record;
+:Send verification email;
+|Patron|
+:Open email and click verification link;
+|System|
+:Validate verification token;
+if (Token valid?) then (yes)
+  :Activate account;
+  :Enable email notifications;
+  :Show confirmation;
+  stop
+else (no)
+  :Show error "Invalid or expired link";
+  stop
+endif
+@enduml

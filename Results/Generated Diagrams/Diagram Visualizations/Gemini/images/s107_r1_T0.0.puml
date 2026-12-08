@@ -1,0 +1,19 @@
+@startuml
+start
+:Access course registration system;
+:View currently enrolled courses;
+:Select a course to drop;
+if (Is it past the drop deadline?) then (yes)
+  :Show error: Deadline passed;
+else (no)
+  :Request confirmation to drop;
+  if (Student confirms?) then (yes)
+    :Remove course from student schedule;
+    :Recalculate workload and credits;
+    :Show success message;
+  else (no)
+    :Cancel action;
+  endif
+endif
+stop
+@enduml

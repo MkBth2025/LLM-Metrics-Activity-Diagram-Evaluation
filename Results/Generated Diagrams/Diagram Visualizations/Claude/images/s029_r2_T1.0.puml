@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Admin checks book return status;
+
+:Retrieve list of borrowed books;
+
+while (More books to check?) is (Yes)
+  :Get book due date;
+  :Get actual return date;
+  
+  if (Book returned late?) then (Yes)
+    :Calculate overdue days;
+    :Retrieve borrower information;
+    :Generate late return notification;
+    
+    if (User email available?) then (Yes)
+      :Send email notification to user;
+    else (No)
+      :Log notification failure;
+    endif
+    
+    :Record violation in system;
+    
+    if (User has multiple violations?) then (Yes)
+      :Flag user account for review;
+      :Notify admin of repeat violator;
+    else (No)
+      :Update user violation count;
+    endif
+    
+  else (No)
+    :Mark book as returned on time;
+  endif
+  
+  :Move to next book;
+endwhile (No)
+
+:Generate violation summary report;
+:Admin reviews report;
+
+if (Action required on flagged accounts?) then (Yes)
+  :Admin takes action on flagged accounts;
+else (No)
+  :No further action needed;
+endif
+
+stop
+@enduml
+```

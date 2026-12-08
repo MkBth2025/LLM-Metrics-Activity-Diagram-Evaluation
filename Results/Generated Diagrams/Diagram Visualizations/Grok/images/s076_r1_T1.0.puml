@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access Message Scheduling Interface;
+:Create New System-Wide Message;
+:Enter message content;
+:Specify start time;
+:Specify end time;
+if (Is time period valid?\n(start < end and future dates)) then (yes)
+  :Select message priority/type;
+  :Review scheduled message;
+  :Confirm and submit;
+  :System stores schedule;
+  :Display success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to correct times;
+endif
+stop
+@enduml
+```

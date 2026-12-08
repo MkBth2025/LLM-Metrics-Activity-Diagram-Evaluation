@@ -1,0 +1,65 @@
+```plantuml
+@startuml
+start
+
+:Older person requests taxi booking support;
+
+:Open taxi booking assistance system;
+
+if (Does user have a registered account?) then (yes)
+  :Log in to account;
+else (no)
+  :Create new account;
+  :Enter personal details;
+  :Save account information;
+endif
+
+:Enter destination details;
+
+:Enter desired travel date and time;
+
+if (Is the entered time valid?) then (yes)
+  :Confirm travel details;
+else (no)
+  :Display error message;
+  :Prompt user to re-enter date and time;
+  :Enter corrected date and time;
+  :Confirm travel details;
+endif
+
+:System searches for available taxis;
+
+if (Is a taxi available at the requested time?) then (yes)
+  :Display available taxi options;
+  :User selects preferred taxi;
+  if (Does user need assistance with payment?) then (yes)
+    :Provide payment guidance;
+    :User completes payment with assistance;
+  else (no)
+    :User completes payment independently;
+  endif
+  :Booking confirmed;
+  :Send confirmation notification to user;
+  if (Does user want a reminder?) then (yes)
+    :Schedule reminder notification before pickup;
+    :Send reminder at specified time;
+  else (no)
+    :No reminder scheduled;
+  endif
+  :Taxi arrives at pickup location on time;
+  :User travels to destination;
+  :User arrives at destination;
+else (no)
+  :Notify user that no taxi is available;
+  :Suggest alternative times or options;
+  if (Does user want to try alternative time?) then (yes)
+    :Enter new preferred time;
+    :System searches again for available taxis;
+  else (no)
+    :Cancel booking process;
+  endif
+endif
+
+stop
+@enduml
+```

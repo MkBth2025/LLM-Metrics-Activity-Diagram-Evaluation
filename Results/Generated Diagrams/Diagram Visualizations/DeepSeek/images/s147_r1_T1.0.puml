@@ -1,0 +1,21 @@
+@startuml
+start
+:用户启动心率监测;
+while (系统持续监测?) is (是)
+  :获取心率传感器读数;
+  if (读数有效?) then (是)
+    :解析心率值;
+    if (心率 > 正常上限?) then (是)
+      :发送心率过高警报;
+    elseif (心率 < 正常下限?) then (是)
+      :发送心率过低警报;
+    else (正常)
+      :记录正常心率数据以追踪健康;
+    endif
+  else (否)
+    :记录读数错误;
+  endif
+endwhile (否)
+:停止监测并显示健康报告;
+stop
+@enduml

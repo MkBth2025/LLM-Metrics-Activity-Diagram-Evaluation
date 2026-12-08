@@ -1,0 +1,36 @@
+analysis,outcome,size_adjusted,n_obs,n_clusters,term,chi2,df,p,status
+primary,ccov,False,1020,34,model,17.553847499055696,4,0.0015081088052165455,ok
+primary,ccov,False,1020,34,temperature,1.106967262261663,2,0.5749434268392699,ok
+primary,ccov,False,1020,34,model x temperature,8.186634440041338,8,0.41545486551265887,ok
+primary,ccov,True,1020,34,model,19.621268108848803,4,0.000593125959997334,ok
+primary,ccov,True,1020,34,temperature,1.151484116024062,2,0.5622874640390785,ok
+primary,ccov,True,1020,34,model x temperature,7.892605163380314,8,0.4440305842580968,ok
+primary,ccov,True,1020,34,log(size),0.5515234971072505,1,0.45769586140908636,ok
+secondary,graded,False,1020,34,model,20.073490914502745,4,0.0004829896875334798,ok
+secondary,graded,False,1020,34,temperature,1.4044794446105382,2,0.4954743352050186,ok
+secondary,graded,False,1020,34,model x temperature,5.410325085795738,8,0.7129536773168912,ok
+secondary,graded,True,1020,34,model,20.066052165991977,4,0.00048462607821513385,ok
+secondary,graded,True,1020,34,temperature,1.4687058644565567,2,0.4798158319090935,ok
+secondary,graded,True,1020,34,model x temperature,5.211317607736209,8,0.7347699135507242,ok
+secondary,graded,True,1020,34,log(size),0.5547011643372772,1,0.45640313788121223,ok
+secondary,l3_rate,False,957,34,model,8.80605206714439,4,0.06613435923016789,ok
+secondary,l3_rate,False,957,34,temperature,0.26327401401144024,2,0.8766591584632335,ok
+secondary,l3_rate,False,957,34,model x temperature,5.1580892653188055,8,0.7405534571986547,ok
+secondary,l3_rate,True,957,34,model,8.543075136567415,4,0.07359225501226195,ok
+secondary,l3_rate,True,957,34,temperature,0.257434855465542,2,0.8792223743069232,ok
+secondary,l3_rate,True,957,34,model x temperature,5.157765848948209,8,0.7405885232401517,ok
+secondary,l3_rate,True,957,34,log(size),0.00025242745231228973,1,0.9873237708168509,ok
+sensitivity,ccov_sens,False,1020,34,model,17.553847499055696,4,0.0015081088052165455,ok
+sensitivity,ccov_sens,False,1020,34,temperature,1.106967262261663,2,0.5749434268392699,ok
+sensitivity,ccov_sens,False,1020,34,model x temperature,8.186634440041338,8,0.41545486551265887,ok
+sensitivity,ccov_sens,True,1020,34,model,19.621268108848803,4,0.000593125959997334,ok
+sensitivity,ccov_sens,True,1020,34,temperature,1.151484116024062,2,0.5622874640390785,ok
+sensitivity,ccov_sens,True,1020,34,model x temperature,7.892605163380314,8,0.4440305842580968,ok
+sensitivity,ccov_sens,True,1020,34,log(size),0.5515234971072505,1,0.45769586140908636,ok
+sensitivity,ccov_decision_kinds,False,660,22,model,10.37726932377528,4,0.034530227777012826,ok
+sensitivity,ccov_decision_kinds,False,660,22,temperature,2.713527851458902,2,0.2574926956394418,ok
+sensitivity,ccov_decision_kinds,False,660,22,model x temperature,10.96345514950166,8,0.20377849199519715,ok
+sensitivity,ccov_decision_kinds,True,660,22,model,10.71963116755425,4,0.029902409901920765,ok
+sensitivity,ccov_decision_kinds,True,660,22,temperature,2.673299700360073,2,0.262724361855002,ok
+sensitivity,ccov_decision_kinds,True,660,22,model x temperature,11.414038639009283,8,0.1793243591222084,ok
+sensitivity,ccov_decision_kinds,True,660,22,log(size),0.38821003989322556,1,0.5332417844229651,ok

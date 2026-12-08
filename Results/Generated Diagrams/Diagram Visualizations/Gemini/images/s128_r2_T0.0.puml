@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to Course Progress page;
+:Select "Share Progress" option;
+:System retrieves current progress and achievements;
+:Prompt user to select sharing method;
+if (Sharing method?) then (Social Media)
+  :Generate social media preview card;
+  if (Is social media account linked?) then (No)
+    :Prompt user to authenticate;
+    :Link social media account;
+  else (Yes)
+  endif
+  :Publish progress to social media feed;
+else (Direct Link)
+  :Generate unique shareable link;
+  :Copy link to clipboard;
+endif
+:Display success confirmation;
+stop
+@enduml

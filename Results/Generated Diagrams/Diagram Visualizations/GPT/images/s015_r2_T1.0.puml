@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Identify potential workflow candidates;
+:Gather relevant inputs and evaluation criteria;
+:Assess each workflow candidate;
+:Estimate importance, risk, and research value;
+:Prioritize workflow candidates based on assessment;
+
+if (Any workflow candidates identified?) then (yes)
+  :Create prioritized list of workflow candidates to test;
+  :Review prioritized list for focus on most important areas;
+else (no)
+  :Record that no workflow candidates are available for prioritization;
+endif
+
+stop
+@enduml

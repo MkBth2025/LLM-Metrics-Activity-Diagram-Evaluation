@@ -1,0 +1,35 @@
+@startuml
+title Find Cornell Researchers Activity Diagram
+
+start
+:Open Cornell research search page;
+:Enter topic keywords; as enter_keywords
+:System performs search;
+if (Results found?) then (yes)
+  :Display list of researchers;
+  if (Satisfied with results?) then (yes)
+    :Review profiles and contact info;
+    :Decide to pursue studies/research;
+    stop
+  else (no)
+    :Refine search criteria?;
+    if (Yes) then (yes)
+      :Go back to keyword entry;
+      -> enter_keywords
+    else (no)
+      :Decide not to pursue;
+      stop
+    endif
+  endif
+else (no)
+  :Show "No researchers found";
+  :Modify topic?;
+  if (Yes) then (yes)
+    :Go back to keyword entry;
+    -> enter_keywords
+  else (no)
+    :Decide not to pursue;
+    stop
+  endif
+endif
+@enduml

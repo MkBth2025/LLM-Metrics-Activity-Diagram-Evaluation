@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive new BMI measurement;
+:Retrieve previously stored BMI;
+:Calculate change = |new BMI - previous BMI|;
+if (Is change significant?) then (yes)
+  :Send notification to user;
+else (no)
+  :No action;
+endif
+:Store the new BMI as previous;
+stop
+@enduml

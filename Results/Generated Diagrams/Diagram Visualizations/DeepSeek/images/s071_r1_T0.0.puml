@@ -1,0 +1,15 @@
+@startuml
+start
+:User selects a borrowed book;
+:Request to extend return deadline;
+:System retrieves loan details;
+if (Is extension allowed?) then (yes)
+  :Calculates new due date;
+  :Updates loan record with extended deadline;
+  :Displays success message and new due date;
+  stop
+else (no)
+  :Displays denial reason (e.g., maximum extensions reached, book on hold, overdue);
+  stop
+endif
+@enduml

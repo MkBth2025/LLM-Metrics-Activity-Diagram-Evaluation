@@ -1,0 +1,12 @@
+@startuml
+start
+:Trigger monthly report generation;
+:Retrieve list of borrowed books for the previous month;
+if (Are there any borrowed books?) then (yes)
+  :Generate report with borrowing details;
+else (no)
+  :Generate report indicating no activity;
+endif
+:Send report to admin;
+stop
+@enduml

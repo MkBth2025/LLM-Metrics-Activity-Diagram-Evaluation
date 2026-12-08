@@ -1,0 +1,14 @@
+@startuml
+start
+:Level Completed;
+:Calculate Progress (score, time);
+:Update Player Progress;
+:Display Leaderboard;
+if (Play Next Level?) then (yes)
+  :Proceed to Next Level;
+  stop
+else (no)
+  :Quit Game;
+  stop
+endif
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Administrator logs in;
+:Requests to view all camp groups and their scheduled events;
+:System retrieves all camp groups;
+if (Groups exist?) then (yes)
+  :For each group, retrieve scheduled events for today;
+  :Display list of groups with their events;
+  :Administrator reviews the information;
+  stop
+else (no)
+  :Display "No camp groups available";
+  stop
+endif
+@enduml

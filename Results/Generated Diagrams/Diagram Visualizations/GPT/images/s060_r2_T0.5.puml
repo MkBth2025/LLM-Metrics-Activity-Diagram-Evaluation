@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Admin opens the system;
+:Navigate to error logs section;
+:System retrieves user error logs;
+
+if (Error logs available?) then (yes)
+  :Display user error logs;
+  :Admin reviews log details;
+  :Identify issues affecting users;
+  :Resolve or initiate resolution of issues;
+else (no)
+  :Display message "No error logs found";
+endif
+
+stop
+@enduml

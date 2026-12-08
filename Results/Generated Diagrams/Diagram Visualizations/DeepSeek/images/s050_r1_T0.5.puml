@@ -1,0 +1,13 @@
+@startuml
+start
+:Retrieve upcoming appointments;
+while (Has more appointments?) is (yes)
+  :Select next appointment;
+  if (Is reminder time reached?) then (yes)
+    :Send reminder to user;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml
+```

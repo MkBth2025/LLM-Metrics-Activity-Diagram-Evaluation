@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+:Repository Manager selects operation;
+if (Operation?) then (create)
+  :Enter archival description details;
+  :Validate input;
+  if (Valid?) then (yes)
+    :Save to repository;
+    :Notify success;
+  else (no)
+    :Display validation errors;
+  endif
+elseif (update) then (update)
+  :Search for existing description;
+  :Retrieve and modify details;
+  :Validate changes;
+  if (Valid?) then (yes)
+    :Update repository record;
+    :Notify success;
+  else (no)
+    :Display validation errors;
+  endif
+elseif (delete) then (delete)
+  :Search for description;
+  :Review record;
+  if (Confirm deletion?) then (yes)
+    :Delete from repository;
+    :Notify success;
+  else (no)
+    :Cancel operation;
+  endif
+else (cancel)
+  :Exit without changes;
+endif
+:Repository records updated;
+stop
+@enduml
+```

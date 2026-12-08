@@ -1,0 +1,16 @@
+@startuml
+start
+:Initiate deadline check process;
+:Retrieve list of active book loans;
+while (Are there unchecked loans?) is (yes)
+  :Select next book loan;
+  :Check return deadline;
+  if (Is deadline within notification window?) then (yes)
+    :Retrieve user contact information;
+    :Send return reminder notification;
+  else (no)
+    :Skip user notification;
+  endif
+endwhile (no)
+stop
+@enduml

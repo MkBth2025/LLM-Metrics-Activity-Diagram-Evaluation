@@ -1,0 +1,10 @@
+@startuml
+start
+:Calculate current BMI;
+:Retrieve stored previous BMI;
+if (|current BMI - previous BMI| > threshold?) then (yes)
+  :Notify user of significant BMI change;
+endif
+:Store current BMI as new previous value;
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Log into student portal;
+:Navigate to courses section;
+:Select current semester;
+if (Is student enrolled in courses?) then (yes)
+  :Retrieve course details;
+  :Display current semester courses;
+  :Track schedule;
+else (no)
+  :Display "No courses found" message;
+endif
+stop
+@enduml

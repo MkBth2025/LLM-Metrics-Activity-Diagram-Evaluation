@@ -1,0 +1,19 @@
+@startuml
+start
+:Initiate D File Generation process;
+fork
+  :Extract FABS Data;
+fork again
+  :Extract FPDS Data;
+end fork
+:Generate D File;
+:Validate D File;
+if (Is Data Accurate and Consistent?) then (yes)
+  :Approve Validated D File;
+else (no)
+  :Log Inconsistencies;
+  :Correct Data Errors;
+  :Regenerate D File;
+endif
+stop
+@enduml

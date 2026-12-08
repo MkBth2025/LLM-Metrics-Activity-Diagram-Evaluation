@@ -1,0 +1,28 @@
+@startuml
+title Activity Diagram: View Scanned Images from Collection
+
+start
+:User accesses donor portal;
+if (Is user authenticated?) then (no)
+  :Redirect to login page;
+  :User enters credentials;
+  if (Credentials valid?) then (no)
+    :Show error message;
+    stop
+  else (yes)
+    :Login successful;
+  endif
+else (yes)
+endif
+
+:Navigate to "My Collection";
+:Select target collection;
+if (Scanned images available?) then (yes)
+  :Display scanned images;
+  :View and use images in exhibits/reports;
+else (no)
+  :Display "No scanned images found" message;
+endif
+
+stop
+@enduml

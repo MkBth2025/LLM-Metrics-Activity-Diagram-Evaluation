@@ -1,0 +1,16 @@
+@startuml
+start
+:Visit site;
+:Navigate to Upcoming Courses page;
+:System displays list of upcoming courses;
+:Browse list (scroll, filter, sort) as browse;
+:Select a course;
+:System displays course details;
+:Evaluate course suitability;
+if (Suitable?) then (yes)
+  :Course chosen;
+  stop
+else (no)
+  -> browse;
+endif
+@enduml

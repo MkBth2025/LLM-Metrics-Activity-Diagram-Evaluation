@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Developer updates data in repository;
+
+:Repository triggers update event;
+
+:Online validation service receives update notification;
+
+:Validation service connects to data repository;
+
+:Validation service retrieves updated data;
+
+:Validation service performs data validation;
+
+if (Data is valid?) then (yes)
+  :Validation service marks data as valid;
+  :Validation service sends success response to repository;
+  :Repository confirms update is accepted;
+  :Developer receives success notification;
+else (no)
+  :Validation service identifies validation errors;
+  :Validation service sends failure response with error details;
+  :Repository rejects or flags the update;
+  :Developer receives failure notification with error details;
+  if (Developer wants to fix and retry?) then (yes)
+    :Developer corrects the data;
+    :Developer resubmits update to repository;
+    :Repository triggers update event;
+  else (no)
+    :Developer cancels the update;
+    stop
+  endif
+endif
+
+:Update process complete;
+
+stop
+@enduml
+```

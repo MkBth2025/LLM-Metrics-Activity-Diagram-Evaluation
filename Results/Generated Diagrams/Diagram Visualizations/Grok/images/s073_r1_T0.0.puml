@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access assignment module;
+:Select exercises;
+:Set deadline;
+if (Valid exercises and future deadline?) then (yes)
+  :Assign to class/students;
+  :Publish assignment;
+  :Notify students;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml
+```

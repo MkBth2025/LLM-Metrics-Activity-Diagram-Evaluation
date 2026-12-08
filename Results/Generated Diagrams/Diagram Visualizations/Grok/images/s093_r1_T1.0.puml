@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Access user profile;
+:Navigate to Buy Cryptocurrency section;
+:Select cryptocurrency type;
+:Enter purchase amount;
+:Review order summary (including fees);
+
+if (Is amount valid?) then (yes)
+  :Check account balance;
+  
+  if (Sufficient funds?) then (yes)
+    :Confirm transaction;
+    
+    if (User confirms purchase?) then (yes)
+      :Execute cryptocurrency purchase;
+      :Update portfolio with new assets;
+      :Display purchase confirmation;
+      stop
+    else (no)
+      :Cancel transaction;
+      :Return to profile;
+      stop
+    endif
+    
+  else (no)
+    :Display insufficient funds error;
+    :Return to profile;
+    stop
+  endif
+  
+else (no)
+  :Display invalid amount error;
+  :Return to profile;
+  stop
+endif
+
+@enduml
+```

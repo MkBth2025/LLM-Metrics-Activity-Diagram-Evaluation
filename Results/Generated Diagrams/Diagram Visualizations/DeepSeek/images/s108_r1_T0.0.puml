@@ -1,0 +1,23 @@
+@startuml
+start
+:Faculty member logs into system;
+:Select "Recommend Digital Collection";
+:Fill out recommendation form;
+:Submit recommendation;
+:System validates submission;
+if (Submission valid?) then (yes)
+  :Repository admin reviews;
+  if (Approved?) then (yes)
+    :Build digital collection;
+    :Notify faculty of success;
+    stop
+  else (no)
+    :Reject recommendation;
+    :Notify faculty with rejection reason;
+    stop
+  endif
+else (no)
+  :Show validation errors;
+  stop
+endif
+@enduml

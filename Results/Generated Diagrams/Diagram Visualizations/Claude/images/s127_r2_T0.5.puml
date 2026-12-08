@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Admin configures GPA threshold and maximum credit limits;
+:Student submits enrollment request with desired credits;
+:System retrieves student GPA from academic records;
+
+if (Student GPA meets minimum threshold?) then (yes)
+  :Allow student to enroll in maximum credits;
+  :System processes full enrollment request;
+  :Confirm enrollment with maximum credits;
+else (no)
+  :Identify student as low GPA student;
+  :Apply restricted credit limit;
+  if (Desired credits exceed restricted limit?) then (yes)
+    :Reduce credits to allowed maximum for low GPA;
+    :Notify student of credit restriction due to low GPA;
+    if (Student accepts reduced credits?) then (yes)
+      :Process enrollment with restricted credit limit;
+      :Confirm enrollment with reduced credits;
+    else (no)
+      :Cancel enrollment request;
+      :Notify student enrollment was not completed;
+    endif
+  else (no)
+    :Desired credits within restricted limit;
+    :Process enrollment request as submitted;
+    :Confirm enrollment;
+  endif
+endif
+
+:Log enrollment decision and GPA check in system;
+:Send enrollment summary to student and admin;
+
+stop
+@enduml
+```

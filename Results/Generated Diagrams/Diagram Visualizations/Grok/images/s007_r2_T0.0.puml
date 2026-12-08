@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access learning platform;
+:Navigate to My Progress section;
+:System retrieves enrolled courses;
+if (Has enrolled courses?) then (yes)
+  :Display list of courses;
+  :Show progress overview for each course\n(completion %, modules done);
+  :User selects a specific course;
+  :Display detailed progress breakdown\n(lessons completed, scores, time spent);
+  :Review advancement;
+else (no)
+  :Display "No courses enrolled yet";
+  :Suggest browsing available courses;
+endif
+stop
+@enduml
+```

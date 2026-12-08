@@ -1,0 +1,71 @@
+```plantuml
+@startuml
+start
+
+:Repository Manager accesses archival descriptions;
+
+:Select action to perform;
+
+if (Action selected?) then (Create)
+  :Enter new archival description details;
+  :Provide required metadata (title, date, creator, etc.);
+  if (All required fields filled?) then (Yes)
+    :Validate description data;
+    if (Data is valid?) then (Yes)
+      :Save new archival description;
+      :Confirm creation success;
+    else (No)
+      :Display validation errors;
+      :Return to edit form;
+    endif
+  else (No)
+    :Prompt to fill required fields;
+    :Return to entry form;
+  endif
+else if (Action selected?) then (Update)
+  :Search for existing archival description;
+  if (Description found?) then (Yes)
+    :Display current description details;
+    :Modify description fields;
+    if (Changes are valid?) then (Yes)
+      :Save updated archival description;
+      :Confirm update success;
+    else (No)
+      :Display validation errors;
+      :Return to edit form;
+    endif
+  else (No)
+    :Display not found message;
+  endif
+else (Delete)
+  :Search for existing archival description;
+  if (Description found?) then (Yes)
+    :Display description to be deleted;
+    if (Confirm deletion?) then (Yes)
+      :Check for dependencies or related records;
+      if (Dependencies exist?) then (Yes)
+        :Warn about dependent records;
+        if (Proceed with deletion?) then (Yes)
+          :Remove dependent associations;
+          :Delete archival description;
+          :Confirm deletion success;
+        else (No)
+          :Cancel deletion;
+        endif
+      else (No)
+        :Delete archival description;
+        :Confirm deletion success;
+      endif
+    else (No)
+      :Cancel deletion;
+    endif
+  else (No)
+    :Display not found message;
+  endif
+endif
+
+:Update repository records;
+
+stop
+@enduml
+```

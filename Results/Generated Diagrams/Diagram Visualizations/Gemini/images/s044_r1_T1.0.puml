@@ -1,0 +1,15 @@
+@startuml
+start
+:User performs an activity;
+:System tracks user progress;
+if (Is milestone achieved?) then (yes)
+  :System identifies earned badge;
+  :System adds badge to User profile;
+  :System sends badge notification;
+  :User views received badge;
+  :User feels motivated and rewarded;
+else (no)
+  :System continues monitoring progress;
+endif
+stop
+@enduml

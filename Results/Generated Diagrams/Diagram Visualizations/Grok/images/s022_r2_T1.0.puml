@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Moderator requests password reminder;
+:Enter registered email address;
+:Submit request;
+if (Email registered?) then (yes)
+  :Generate password reminder;
+  :Send reminder email;
+  :Moderator receives password reminder via email;
+  :Use reminder to regain access;
+else (no)
+  :Display error (email not found);
+endif
+stop
+@enduml
+```

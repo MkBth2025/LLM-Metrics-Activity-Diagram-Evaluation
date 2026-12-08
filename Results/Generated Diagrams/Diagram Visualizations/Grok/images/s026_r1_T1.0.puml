@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Book becomes available\n(e.g. returned or reservation expired);
+:Check for pending reservations\nfor this book;
+if (Has pending reservations?) then (yes)
+  :Retrieve next user\nin reservation queue;
+  :Send availability notification\nto user (email/app);
+  :Update reservation status\nto notified;
+  :Set pickup deadline;
+else (no)
+  :Update book status\nto available for borrowing;
+endif
+:Log the activity;
+stop
+@enduml
+```

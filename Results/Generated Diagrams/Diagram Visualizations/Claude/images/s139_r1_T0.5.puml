@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Asset Manager initiates monitoring of redundant copies;
+:System retrieves list of all redundant copies;
+
+repeat
+  :Select next redundant copy for monitoring;
+  :Compare redundant copy with original data;
+  
+  if (Change detected?) then (yes)
+    :Log change event with timestamp and details;
+    :Notify Asset Manager of detected change;
+    
+    if (Change is authorized?) then (yes)
+      :Update original data reference;
+      :Mark change as approved;
+    else (no)
+      :Flag copy as compromised;
+      :Initiate data restoration process;
+      :Restore original data to redundant copy;
+      
+      if (Restoration successful?) then (yes)
+        :Verify restored copy integrity;
+        :Log successful restoration;
+        :Notify Asset Manager of successful restoration;
+      else (no)
+        :Log restoration failure;
+        :Escalate issue to Asset Manager;
+        :Trigger manual intervention alert;
+      endif
+    endif
+  else (no)
+    :Log successful integrity check;
+    :Mark copy as verified;
+  endif
+
+repeat while (More redundant copies to check?) is (yes)
+->no;
+
+:Generate monitoring report;
+:Send summary report to Asset Manager;
+
+if (Critical issues found?) then (yes)
+  :Trigger immediate review process;
+  :Asset Manager reviews and takes action;
+else (no)
+  :Schedule next monitoring cycle;
+endif
+
+:Wait for next monitoring interval;
+
+stop
+@enduml
+```

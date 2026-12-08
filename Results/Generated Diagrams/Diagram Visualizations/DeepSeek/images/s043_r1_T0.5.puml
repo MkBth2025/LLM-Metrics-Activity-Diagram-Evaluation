@@ -1,0 +1,19 @@
+@startuml
+start
+:User requests borrowing history;
+
+if (Specify time period?) then (yes)
+  :Enter start and end dates;
+  :Fetch borrowing records for selected period;
+else (no)
+  :Fetch all borrowing records;
+endif
+
+if (Records found?) then (yes)
+  :Display borrowing history list;
+else (no)
+  :Show empty state message;
+endif
+
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:User requests course recommendations;
+:System identifies the current course and its area;
+:System searches for related courses;
+if (Related courses found?) then (yes)
+  :Display list of related courses;
+else (no)
+  :Display "No related courses available";
+endif
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+start
+:Initiate heart rate monitoring;
+:Read heart rate sensor;
+if (Is heart rate detected?) then (yes)
+  :Record heart rate data;
+  :Update health tracking metrics;
+else (no)
+  :Display "Sensor Error" message;
+endif
+stop
+@enduml

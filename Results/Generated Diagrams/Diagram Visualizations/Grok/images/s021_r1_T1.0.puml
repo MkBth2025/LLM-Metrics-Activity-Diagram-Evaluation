@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Login as Admin;
+:Access Academic Dashboard;
+:Retrieve All Courses;
+:Display Courses List;
+:Retrieve All Instructor Information;
+:Display Instructors List;
+if (Management Action?) then (Courses)
+  :Manage Course Data\n(Add/Edit/Delete);
+elseif (Instructors) then
+  :Manage Instructor Data\n(Add/Edit/Delete);
+else (Other Academic Data)
+  :Manage Other Academic Records;
+endif
+:Save Changes;
+stop
+@enduml
+```

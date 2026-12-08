@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Player is playing the game;
+:Player dies or becomes stuck;
+if (Last safe checkpoint exists?) then (yes)
+  :Load last safe checkpoint;
+  :Respawn player at checkpoint;
+else (no)
+  :Load initial game start;
+  :Respawn player at start;
+endif
+:Player resumes gameplay;
+stop
+@enduml
+```

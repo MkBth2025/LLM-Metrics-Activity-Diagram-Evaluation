@@ -1,0 +1,15 @@
+@startuml
+start
+:Access course platform;
+:Navigate to Q&A section;
+:Compose question;
+:Submit question;
+:Notify instructor;
+:Receive instructor response;
+if (Doubts clarified?) then (yes)
+  :Mark as resolved;
+else (no)
+  :Ask follow-up question;
+endif
+stop
+@enduml

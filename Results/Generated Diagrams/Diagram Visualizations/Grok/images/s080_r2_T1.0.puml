@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:User navigates to My Courses section;
+:System retrieves user's enrollment records;
+if (Has enrolled courses?) then (yes)
+  :Compile list with course details\nand progress;
+  :Display interactive course list;
+  :User reviews list to manage\nlearning activities;
+else (no)
+  :Display "No courses enrolled" message;
+  :Suggest browsing available courses;
+endif
+stop
+@enduml
+```

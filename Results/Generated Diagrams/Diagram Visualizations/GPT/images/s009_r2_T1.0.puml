@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Collect user's workout data for the week;
+if (Workout data available?) then (yes)
+  :Generate weekly workout report;
+  :Send weekly report to user;
+  :User receives weekly report;
+  :User reviews performance;
+else (no)
+  :Notify user that no workout data is available for this week;
+endif
+
+stop
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+start
+if (User authenticated?) then (yes)
+  :Proceed;
+else (no)
+  :Login;
+  if (Valid credentials?) then (yes)
+    :Proceed;
+  else (no)
+    :Show error;
+    stop
+  endif
+endif
+:Search for book;
+:Display search results;
+:Select a book;
+if (Book available?) then (yes)
+  :Reserve book;
+  :Confirm reservation;
+  :Notify user;
+  stop
+else (no)
+  :Inform user unavailable;
+  stop
+@enduml
+```

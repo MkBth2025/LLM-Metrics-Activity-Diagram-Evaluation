@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Team member accesses acquisitions roadmap;
+:Retrieve current roadmap data;
+
+if (Roadmap data up to date?) then (yes)
+  :Display updated acquisitions roadmap;
+  :Team member reviews roadmap;
+  :Plan work effectively;
+else (no)
+  :Update acquisitions roadmap;
+  :Validate updated roadmap;
+  :Display updated acquisitions roadmap;
+  :Team member reviews roadmap;
+  :Plan work effectively;
+endif
+
+stop
+@enduml

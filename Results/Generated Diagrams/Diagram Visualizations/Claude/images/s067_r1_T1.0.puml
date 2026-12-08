@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:User attempts to log in;
+
+if (Is account blocked?) then (yes)
+  :Display account blocked message;
+  :Show reactivation request option;
+  :User clicks "Request Reactivation";
+  :User provides reason for reactivation;
+  :Submit reactivation request;
+  :System sends confirmation email to user;
+  :Admin reviews reactivation request;
+  if (Admin approves request?) then (yes)
+    :Account is reactivated;
+    :User receives approval notification;
+    :User logs in successfully;
+    :Grant access to profile;
+  else (no)
+    :Reactivation request denied;
+    :User receives denial notification;
+    :Display denial reason;
+    stop
+  endif
+else (no)
+  :User logs in successfully;
+  :Grant access to profile;
+endif
+
+:User accesses account;
+
+stop
+@enduml
+```

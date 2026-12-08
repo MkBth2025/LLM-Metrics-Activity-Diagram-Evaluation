@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:Player attempts to join server;
+:Check server capacity;
+
+if (Server has available slots?) then (yes)
+  :Allow player to join server;
+  :Update server player count;
+  :Player connected successfully;
+else (no)
+  :Notify player that server is full;
+  :Ask player if they want to join queue;
+  if (Player accepts queue?) then (yes)
+    :Add player to waiting queue;
+    :Display queue position to player;
+    :Monitor server capacity;
+    repeat
+      :Wait for slot to become available;
+      if (Slot becomes available?) then (yes)
+        :Remove player from queue;
+        :Notify player slot is available;
+        :Connect player to server;
+        :Update server player count;
+        :Player connected successfully;
+      else (no)
+        if (Player leaves queue?) then (yes)
+          :Remove player from queue;
+          :Notify player they left the queue;
+          stop
+        else (no)
+          :Update queue position;
+          :Send updated position to player;
+        endif
+      endif
+    repeat while (Player connected?) is (no)
+  else (no)
+    :Player declines queue;
+    :Return player to server selection;
+  endif
+endif
+
+stop
+@enduml
+```

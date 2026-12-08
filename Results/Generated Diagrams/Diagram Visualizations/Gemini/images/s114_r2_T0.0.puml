@@ -1,0 +1,18 @@
+@startuml
+start
+:Begin hearing preparation;
+:Check hearing requirements;
+if (Are all requirements met?) then (no)
+  :Resolve missing requirements;
+else (yes)
+  :Document requirements met;
+endif
+:Verify participant readiness;
+if (Are participants ready?) then (no)
+  :Provide readiness support to participants;
+else (yes)
+  :Confirm participant readiness;
+endif
+:Support hearing execution;
+stop
+@enduml

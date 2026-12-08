@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin initiates enrollment of student into class;
+:System retrieves class capacity and current enrollment count;
+if (Current enrollment count < capacity?) then (yes)
+  :Enroll student in class;
+  :Update enrollment count;
+  :Display success message;
+else (no)
+  :Deny enrollment;
+  :Display error: "Class capacity reached";
+endif
+stop
+@enduml

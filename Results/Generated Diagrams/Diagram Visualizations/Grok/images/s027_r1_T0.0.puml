@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:View list of deleted data packages;
+:Select a deleted data package;
+:Initiate restore action;
+if (Is package eligible for restore?) then (yes)
+  :Restore data package;
+  :Update visibility to active;
+  :Notify publisher of success;
+else (no)
+  :Display error message;
+endif
+stop
+@enduml
+```

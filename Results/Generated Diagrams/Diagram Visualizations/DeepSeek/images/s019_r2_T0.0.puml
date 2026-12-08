@@ -1,0 +1,14 @@
+@startuml
+|System|
+start
+:Collect borrowed book records for the month;
+if (Are there any records?) then (yes)
+  :Generate detailed report with list of borrowed books;
+else (no)
+  :Generate report stating "No books borrowed this month";
+endif
+:Email report to admin;
+|Admin|
+:Receive monthly report via email;
+stop
+@enduml

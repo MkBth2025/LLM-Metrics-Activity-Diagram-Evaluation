@@ -1,0 +1,15 @@
+@startuml
+start
+:User initiates ALFRED device;
+:Navigate to Accessibility Settings;
+if (Is visual adaptation needed?) then (yes)
+  :Select Visual Impairment Options;
+  :Adjust text size, contrast, or audio feedback;
+  :ALFRED applies visual accessibility settings;
+else (no)
+  :ALFRED retains default display settings;
+endif
+:User operates ALFRED device;
+:User achieves comfortable use despite vision difficulties;
+stop
+@enduml

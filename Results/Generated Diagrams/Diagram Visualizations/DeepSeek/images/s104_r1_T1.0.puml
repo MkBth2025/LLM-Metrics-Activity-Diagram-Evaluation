@@ -1,0 +1,16 @@
+@startuml
+start
+:Staff member selects to conduct plan amendment or planning study;
+if (Type of work?) then (Amendment)
+  :Record plan amendment details and location;
+else (Study)
+  :Record planning study details and location;
+endif
+repeat
+  :Perform work (amendment/study);
+  :Record ongoing work and track progress;
+repeat while (Work not yet completed?)
+:Record final outcomes and results;
+:Save all location-based information associated with outcomes;
+stop
+@enduml

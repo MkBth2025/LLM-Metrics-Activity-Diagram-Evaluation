@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Power on ALFRED device;
+:Open accessibility settings;
+
+if (Visual impairment profile selected?) then (yes)
+  :Apply high-contrast theme;
+  :Enlarge fonts and icons;
+  :Activate voice guidance;
+  :Simplify user interface;
+  :Confirm adaptations applied;
+else (no)
+  :Use default interface;
+endif
+
+:User interacts with device;
+note right
+  Older person uses ALFRED
+  comfortably despite
+  vision difficulties
+end note
+
+stop
+@enduml
+```

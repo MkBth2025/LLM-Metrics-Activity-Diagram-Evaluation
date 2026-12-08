@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Open learning platform;
+:Navigate to course progress section;
+:Select a course;
+
+if (Course progress data available?) then (yes)
+  :Retrieve course progress data;
+  :Display progress details for the selected course;
+  :Review advancement status;
+else (no)
+  :Display message "Progress data not available";
+endif
+
+stop
+@enduml

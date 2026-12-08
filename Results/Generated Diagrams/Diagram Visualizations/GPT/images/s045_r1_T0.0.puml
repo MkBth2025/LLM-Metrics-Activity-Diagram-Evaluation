@@ -1,0 +1,24 @@
+@startuml
+start
+
+:View instructor's answer;
+:Choose to rate answer quality;
+:Select rating value;
+
+if (Add optional feedback comment?) then (yes)
+  :Enter feedback comment;
+else (no)
+endif
+
+:Submit rating and feedback;
+:System validates submission;
+
+if (Submission valid?) then (yes)
+  :Store rating and feedback;
+  :Show confirmation to user;
+else (no)
+  :Show validation error;
+endif
+
+stop
+@enduml

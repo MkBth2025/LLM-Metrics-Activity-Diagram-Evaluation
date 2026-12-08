@@ -1,0 +1,14 @@
+@startuml
+start
+:Select source collection;
+:Select item to map;
+:Select target collection;
+if (Is item already mapped to target collection?) then (yes)
+  :Display error: Mapping already exists;
+  stop
+else (no)
+  :Create mapping from source to target;
+  :Display success message;
+  stop
+endif
+@enduml

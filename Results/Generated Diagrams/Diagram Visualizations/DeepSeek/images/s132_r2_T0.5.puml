@@ -1,0 +1,14 @@
+@startuml
+start
+:Player is playing game;
+repeat
+  :Monitor player activity;
+  if (Player inactive for extended period?) then (yes)
+    :Return to main menu;
+    stop
+  else (no)
+    :Allow continued gameplay;
+  endif
+repeat while (Game session active?) is (yes)
+stop
+@enduml

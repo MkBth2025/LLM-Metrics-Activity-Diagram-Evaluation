@@ -1,0 +1,18 @@
+@startuml
+|Admin|
+start
+:Receive returned book;
+:Scan book barcode;
+|System|
+:Look up book;
+if (Book has active reservation?) then (yes)
+  :Get next user from queue;
+  :Display user contact info;
+  |Admin|
+  :Send notification to user;
+  stop
+else (no)
+  |Admin|
+  stop
+endif
+@enduml

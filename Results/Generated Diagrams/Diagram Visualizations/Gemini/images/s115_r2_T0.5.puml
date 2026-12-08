@@ -1,0 +1,12 @@
+@startuml
+start
+:Enter specific research topic;
+:Search for researchers at Cornell;
+:Review list of matching researchers;
+if (Found suitable researchers?) then (yes)
+  :Decide to pursue studies or research at Cornell;
+else (no)
+  :Decide not to pursue studies or research at Cornell;
+endif
+stop
+@enduml

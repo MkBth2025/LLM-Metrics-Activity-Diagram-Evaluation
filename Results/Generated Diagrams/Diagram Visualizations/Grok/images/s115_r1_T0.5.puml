@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Access Cornell researcher search tool;
+:Enter specific research topic;
+:Submit search query;
+if (Researchers found?) then (yes)
+  :Display list of matching researchers;
+  :Review profiles, publications and projects;
+  :Evaluate alignment with goals;
+  if (Interested in pursuing?) then (yes)
+    :Decide to apply for studies/research at Cornell;
+  else (no)
+    :Consider other topics or institutions;
+  endif
+else (no)
+  :No relevant researchers found;
+  :Decide to broaden topic or explore alternatives;
+endif
+stop
+@enduml
+```

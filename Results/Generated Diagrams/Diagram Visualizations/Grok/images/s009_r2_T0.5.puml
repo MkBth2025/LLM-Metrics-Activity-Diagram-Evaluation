@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Initiate weekly report generation;
+:Retrieve user's workouts for the past week;
+if (Workouts found?) then (yes)
+:Calculate performance metrics;
+:Compile detailed report;
+else (no)
+:Prepare no-activity summary;
+endif
+:Format report;
+:Deliver report to user;
+:User opens report;
+:User reviews performance;
+stop
+@enduml
+```

@@ -1,0 +1,37 @@
+@startuml
+start
+:User navigates to Change Password;
+
+repeat
+  :System displays form with fields:
+  Current Password, New Password, Confirm New Password;
+  :User submits form;
+  :System validates current password;
+  if (Current password correct?) then (Yes)
+    :Proceed;
+  else (No)
+    :Display error: "Invalid current password";
+  endif
+repeat while (Current password incorrect?) is (Yes)
+
+repeat
+  :User enters New Password and Confirm New Password;
+  :System checks if new password is in recent password history;
+  if (New password in recent history?) then (Yes)
+    :Display error:
+    "You cannot reuse a recent password. Please choose a different one";
+  else (No)
+    :System checks if new password matches confirm password;
+    if (Passwords match?) then (Yes)
+      :Proceed;
+    else (No)
+      :Display error: "Passwords do not match";
+    endif
+  endif
+repeat while (New password in recent history? OR Passwords do not match?) is (Yes)
+
+:Update password in system;
+:Add new password to password history;
+:Display success message;
+stop
+@enduml

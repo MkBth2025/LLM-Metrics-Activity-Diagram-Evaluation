@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Select specific file;
+if (File valid and accessible?) then (yes)
+  :Formulate question;
+  :Submit question;
+  :System processes query against file;
+  :Generate response;
+  :Display answer;
+  :Review and analyze response;
+  :Gain better understanding of contents;
+  stop
+else (no)
+  :Show error message;
+  stop
+endif
+@enduml
+```

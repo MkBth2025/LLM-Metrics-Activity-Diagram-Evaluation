@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Researcher requests data;
+
+:System retrieves data;
+
+if (Metadata available?) then (yes)
+  :Check metadata format;
+  if (Metadata is standardized?) then (yes)
+    :Display standardized metadata;
+  else (no)
+    :Convert metadata to standard format;
+    :Validate converted metadata;
+    if (Validation successful?) then (yes)
+      :Display standardized metadata;
+    else (no)
+      :Log conversion error;
+      :Notify researcher of metadata issue;
+      stop
+    endif
+  endif
+else (no)
+  :Generate default standardized metadata;
+  :Attach metadata to data;
+  :Display standardized metadata;
+endif
+
+:Researcher reviews metadata;
+
+if (Researcher wants to share data?) then (yes)
+  :Package data with standardized metadata;
+  :Generate shareable link or export file;
+  :Share data with standardized metadata;
+  :Confirm sharing success to researcher;
+else (no)
+  :Researcher uses data locally;
+endif
+
+stop
+@enduml
+```

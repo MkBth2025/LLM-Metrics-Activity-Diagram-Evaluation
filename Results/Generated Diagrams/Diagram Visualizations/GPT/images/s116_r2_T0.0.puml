@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Open class catalog or listing;
+:Select a class;
+:Navigate to dedicated class page;
+
+:Display class title;
+:Display trainers;
+:Display location;
+:Display schedule;
+:Display skill level;
+:Display availability;
+:Display registration link;
+
+if (All relevant details available?) then (yes)
+  :Evaluate class suitability;
+  if (Class matches user's needs?) then (yes)
+    :Follow registration link;
+  else (no)
+    :Return to class listing;
+  endif
+else (no)
+  :Show unavailable or incomplete information message;
+  :Return to class listing;
+endif
+
+stop
+@enduml

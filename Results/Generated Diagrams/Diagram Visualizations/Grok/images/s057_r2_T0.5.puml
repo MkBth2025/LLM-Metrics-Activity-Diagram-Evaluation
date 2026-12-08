@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Monitor for technical issues;
+if (Technical issue detected?) then (yes)
+  :Compose notification message;
+  :Select all users as recipients;
+  if (Message ready and valid?) then (yes)
+    :Broadcast notification;
+    :Log the action;
+  else (no)
+    :Revise the message;
+  endif
+else (no)
+  :Continue normal operations;
+endif
+stop
+@enduml
+```

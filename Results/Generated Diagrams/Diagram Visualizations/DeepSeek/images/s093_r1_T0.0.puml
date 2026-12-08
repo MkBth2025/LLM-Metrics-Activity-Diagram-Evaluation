@@ -1,0 +1,26 @@
+@startuml
+start
+:Navigate to Profile;
+:Authenticate user;
+:Display Portfolio;
+:Select "Buy Cryptocurrency";
+:Choose Cryptocurrency;
+:Enter purchase amount;
+if (Sufficient wallet balance?) then (yes)
+  :Calculate fees and total;
+  :Display order summary;
+  :Confirm purchase;
+  :Process payment;
+  if (Payment successful?) then (yes)
+    :Update portfolio;
+    :Show confirmation;
+    stop
+  else (no)
+    :Show payment error;
+    stop
+  endif
+else (no)
+  :Show insufficient funds error;
+  stop
+endif
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:View Course Progress;
+:Select "Share Progress";
+if (Is progress available?) then (yes)
+  :Generate shareable summary;
+  :Choose sharing platform;
+  :Share to platform;
+  if (Sharing successful?) then (yes)
+    :Display success notification;
+    stop
+  else (no)
+    :Display error message;
+    stop
+  endif
+else (no)
+  :Display "No progress to share" message;
+  stop
+endif
+@enduml

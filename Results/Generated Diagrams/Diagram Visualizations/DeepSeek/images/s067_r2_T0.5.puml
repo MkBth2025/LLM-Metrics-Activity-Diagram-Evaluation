@@ -1,0 +1,21 @@
+@startuml
+start
+:User attempts to login;
+:System checks account status;
+if (Is profile blocked?) then (yes)
+  :Display blocked message;
+  :User requests reactivation;
+  :System processes reactivation request;
+  if (Reactivation approved?) then (yes)
+    :Account reactivated;
+    :Notify user of reactivation;
+    :User logs in successfully;
+  else (no)
+    :Reactivation denied;
+    :Notify user of denial;
+  endif
+else (no)
+  :Grant access to user;
+endif
+stop
+@enduml

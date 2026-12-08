@@ -1,0 +1,38 @@
+@startuml
+start
+:Login to admin system;
+:Open admin dashboard;
+:Select training session;
+:View registration list with statuses;
+repeat
+  :Select a registration;
+  if (Registration status?) then (Registered)
+    if (Attendee present?) then (yes)
+      :Mark as "Attended";
+    else (no)
+      :Mark as "No-show";
+      if (Eligible for refund?) then (yes)
+        :Process refund;
+        :Update status to "Refunded";
+      else (no)
+        :Keep status as "No-show";
+      endif
+    endif
+  elseif (No-show)
+    :Review no-show details;
+    if (Refund applicable?) then (yes)
+      :Process refund;
+      :Update status to "Refunded";
+    else (no)
+      :Note as permanent no-show;
+    endif
+  elseif (Attended)
+    :Monitor attendance record;
+  elseif (Cancelled/Refunded)
+    :View cancellation and refund details;
+  endif
+  :Update monitoring dashboard;
+repeatwhile (More registrations?) is (yes) ->no;
+:Finish review;
+stop
+@enduml

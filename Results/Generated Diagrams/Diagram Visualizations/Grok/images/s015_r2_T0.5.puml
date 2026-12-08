@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Identify potential workflows\nfrom system analysis and user interviews;
+:Collect data on usage, pain points\nand business impact for each;
+:Score each workflow\nbased on priority criteria;
+if (Sufficient high-value candidates?) then (yes)
+  :Rank workflows by score;
+  :Generate prioritized list;
+else (no)
+  :Explore additional workflow areas;
+endif
+:Review and validate prioritized list;
+stop
+@enduml
+```

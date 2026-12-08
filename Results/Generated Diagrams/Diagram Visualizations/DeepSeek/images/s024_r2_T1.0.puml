@@ -1,0 +1,22 @@
+@startuml
+start
+:Admin triggers "Apply Fines for Late Returns";
+:Retrieve all returns completed today;
+if (Is any return overdue?) then (yes)
+  repeat
+    :Select next overdue return;
+    if (Fine already applied?) then (yes)
+      :Skip;
+    else (no)
+      :Calculate fine based on days late;
+      :Apply fine to member account;
+      :Record fine transaction;
+    endif
+  repeat while (More overdue returns?) is (yes)
+  -> no;
+  :Notify admin of applied fines;
+else (no)
+  :No overdue returns;
+endif
+stop
+@enduml

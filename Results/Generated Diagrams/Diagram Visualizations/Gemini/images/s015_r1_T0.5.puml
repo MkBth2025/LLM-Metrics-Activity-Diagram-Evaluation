@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify potential workflow candidates;
+if (Are there workflow candidates?) then (yes)
+  :Evaluate importance of each workflow;
+  :Assign priority level to candidates;
+  :Sort candidates by priority;
+  :Generate prioritized list of workflow candidates;
+  :Select top candidates for testing;
+else (no)
+  :Notify researcher no candidates found;
+endif
+stop
+@enduml

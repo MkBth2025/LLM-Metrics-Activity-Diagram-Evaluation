@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:User accesses the platform;
+:Navigate to "My Courses" section;
+:System retrieves user's enrolled courses;
+if (Enrolled courses found?) then (yes)
+  :Display list of courses;
+  :User views list to manage learning activities;
+else (no)
+  :Display "No courses enrolled" message;
+endif
+stop
+@enduml
+```

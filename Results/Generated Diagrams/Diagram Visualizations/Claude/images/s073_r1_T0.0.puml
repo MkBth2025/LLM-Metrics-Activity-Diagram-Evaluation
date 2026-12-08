@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Teacher navigates to course management;
+:Teacher selects a course;
+:Teacher chooses to create an assignment;
+:Teacher selects exercise(s) to assign;
+:Teacher enters assignment details;
+:Teacher sets a deadline date and time;
+
+if (Are all required fields filled?) then (yes)
+  if (Is the deadline a future date?) then (yes)
+    :System validates the assignment;
+    if (Is the exercise available?) then (yes)
+      :System saves the assignment;
+      :System notifies students of new assignment;
+      :Teacher receives confirmation message;
+      :Assignment appears in course dashboard;
+    else (no)
+      :System displays exercise unavailable error;
+      :Teacher selects a different exercise;
+    endif
+  else (no)
+    :System displays invalid deadline error;
+    :Teacher corrects the deadline;
+  endif
+else (no)
+  :System displays missing fields error;
+  :Teacher fills in required fields;
+endif
+
+if (Does teacher want to assign more exercises?) then (yes)
+  :Teacher repeats assignment process;
+else (no)
+  :Teacher exits assignment management;
+endif
+
+stop
+@enduml
+```

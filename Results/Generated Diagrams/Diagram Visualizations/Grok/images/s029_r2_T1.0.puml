@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Retrieve list of recently returned books;
+:Compare return date with due date;
+if (Returned late?) then (yes)
+  :Identify the user/borrower;
+  :Prepare late return notification;
+  :Send notification to user;
+  :Log violation in system;
+else (no)
+  :No notification needed;
+endif
+stop
+@enduml
+```

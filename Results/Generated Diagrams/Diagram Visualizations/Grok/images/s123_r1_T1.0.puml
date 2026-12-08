@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Access enrollment system;
+:Browse elective courses;
+:Select additional courses beyond credit limit;
+:Submit overload enrollment request with justification;
+if (Meets minimum criteria?) then (yes)
+  :Route request to advisor for review;
+  if (Advisor approves?) then (yes)
+    :Enroll in selected courses;
+    :Update academic record;
+    :Notify student of success;
+  else (no)
+    :Notify student of denial;
+    :Suggest alternative options;
+  endif
+else (no)
+  :Notify student of ineligibility;
+endif
+stop
+@enduml
+```

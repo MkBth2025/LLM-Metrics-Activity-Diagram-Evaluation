@@ -1,0 +1,14 @@
+@startuml
+start
+:Start level;
+:Play level;
+if (Level completed?) then (yes)
+  :Calculate score;
+  :Update leaderboard;
+  :Display leaderboard with progress;
+  stop
+else (no)
+  :Level failed;
+  stop
+endif
+@enduml

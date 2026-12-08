@@ -1,0 +1,17 @@
+@startuml
+start
+:Access Profile;
+:Select "Request New Books";
+:Enter Book Details;
+as enterDetails
+:Submit Request;
+:Validate Request;
+if (Valid?) then (yes)
+  :Process Request;
+  :Notify User of Success;
+  stop
+else (no)
+  :Display Error Message;
+endif
+-> enterDetails
+@enduml

@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Collect all research outputs and data;
+:Examine metadata and attribution details;
+if (Affiliation correctly attributed to our institution?) then (yes)
+  :Mark as properly attributed;
+else (no)
+  :Update affiliation in source systems;
+  :Submit corrections to publication databases;
+  :Verify updated attribution;
+endif
+:Aggregate all attributed outputs;
+:Monitor and report citation metrics;
+stop
+@enduml
+```

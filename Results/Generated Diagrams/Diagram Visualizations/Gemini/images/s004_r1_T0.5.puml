@@ -1,0 +1,17 @@
+@startuml
+start
+:Log into Learning Platform;
+:Select Course;
+:Navigate to Q&A Section;
+:Draft Question for Instructor;
+:Submit Question;
+if (Is Question Valid?) then (yes)
+  :Save Question;
+  :Notify Course Instructor;
+  :Display Success Message;
+else (no)
+  :Display Error Message;
+  :Prompt User to Revise;
+endif
+stop
+@enduml

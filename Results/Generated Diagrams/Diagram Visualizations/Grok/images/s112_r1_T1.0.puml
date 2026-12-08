@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Open ALFRED;
+:Request information on art exhibitions or museums;
+
+if (Choose category?) then (Art Exhibitions)
+  :Search for current/upcoming exhibitions;
+else (Museums)
+  :Search for nearby or recommended museums;
+endif
+
+:Display list of results;
+:Select an item to explore;
+:Receive detailed information\n(descriptions, images, audio guide);
+:Interact with content\n(ask questions, navigate details);
+
+if (More content needed?) then (yes)
+  :Request additional information;
+  :Receive personalized recommendations;
+else (no)
+endif
+
+stop
+@enduml
+```

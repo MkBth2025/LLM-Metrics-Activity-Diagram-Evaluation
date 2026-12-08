@@ -1,0 +1,22 @@
+@startuml
+start
+:User prepares to leave home;
+:ALFRED detects leaving event (e.g., door sensor);
+:Fetch standard leaving checklist;
+:Check weather forecast;
+if (Rain expected?) then (yes)
+  :Add umbrella to checklist;
+endif
+:Check today's calendar appointments;
+if (Appointment needs special items?) then (yes)
+  :Add relevant items (e.g., medical card, documents);
+endif
+:Compile final list of needed items;
+if (List is empty?) then (yes)
+  :No reminders needed;
+else (no)
+  :Provide spoken reminder:
+  "Remember to take: wallet, keys, ...";
+endif
+stop
+@enduml

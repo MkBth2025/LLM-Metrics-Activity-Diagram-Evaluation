@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:Access System Administration;
+:Navigate to Message Scheduling;
+:Create new system-wide message;
+
+:Enter message content;
+:Set start date and time;
+:Set end date and time;
+
+if (Is time period valid?) then (yes)
+  :Select target user groups\n(optional);
+  :Set message severity;
+  :Preview scheduled message;
+  
+  if (Confirm scheduling?) then (yes)
+    :Save message schedule to database;
+    :Activate display during specified period;
+    :Log scheduling event;
+    :Display success confirmation;
+  else (no)
+    :Cancel operation;
+    :Discard changes;
+  endif
+else (no)
+  :Display validation error;
+  :Return to adjust time settings;
+endif
+
+stop
+@enduml
+```

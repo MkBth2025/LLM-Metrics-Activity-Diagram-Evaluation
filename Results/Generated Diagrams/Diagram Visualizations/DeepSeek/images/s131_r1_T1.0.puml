@@ -1,0 +1,29 @@
+@startuml
+start
+:Log in as repository manager;
+if (Login valid?) then (yes)
+  :Access archival description management;
+  repeat
+    :Choose action;
+    if (Action?) then (Create)
+      :Create new description;
+    elseif (Update) then
+      :Update description;
+    else (Delete)
+      :Delete description;
+    endif
+    :System executes action;
+    if (Execution successful?) then (yes)
+      :Display success confirmation;
+    else (no)
+      :Display failure information;
+    endif
+    :Prompt for next action;
+  repeat while (Continue?) is (yes)
+  -> no;
+  :Log out;
+else (no)
+  :Show access denied;
+endif
+stop
+@enduml

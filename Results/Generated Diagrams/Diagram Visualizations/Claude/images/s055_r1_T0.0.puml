@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to the Classes Management section;
+:System retrieves all classes;
+
+if (Are there classes in pending state?) then (yes)
+  :System displays list of pending classes;
+  :Admin reviews a pending class;
+  if (Does admin approve the class?) then (yes)
+    :Admin clicks Approve button;
+    :System updates class status to Approved;
+    :System notifies class owner of approval;
+  else (no)
+    if (Does admin reject the class?) then (yes)
+      :Admin clicks Reject button;
+      :Admin provides rejection reason;
+      :System updates class status to Rejected;
+      :System notifies class owner of rejection;
+    else (skip)
+      :Admin skips the class for now;
+    endif
+  endif
+  if (Are there more pending classes to review?) then (yes)
+    :Admin selects next pending class;
+    :Admin reviews the next pending class;
+  else (no)
+    :System displays message - All pending classes reviewed;
+  endif
+else (no)
+  :System displays message - No pending classes available;
+endif
+
+:Admin exits the Classes Management section;
+
+stop
+@enduml
+```

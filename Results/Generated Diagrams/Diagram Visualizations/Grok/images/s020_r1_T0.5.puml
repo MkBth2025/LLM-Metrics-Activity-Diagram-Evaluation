@@ -1,0 +1,26 @@
+```plantuml
+@startuml
+start
+
+:Access grade management system;
+:Select class;
+:Set threshold for excessive missing assignments;
+:Retrieve student roster;
+:Retrieve assignment records;
+:Initialize at-risk students list;
+
+while (More students?) is (yes)
+  :Select next student;
+  :Count missing assignments;
+  if (Missing > threshold?) then (yes)
+    :Add student to at-risk list;
+  else (no)
+  endif
+endwhile (no)
+
+:Generate and display at-risk students report;
+:Review identified students;
+
+stop
+@enduml
+```

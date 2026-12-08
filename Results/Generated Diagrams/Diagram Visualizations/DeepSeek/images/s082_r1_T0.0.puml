@@ -1,0 +1,17 @@
+@startuml
+start
+:Game launches;
+:Detect hardware (CPU, GPU, RAM);
+:Evaluate hardware performance tier;
+if (High-end hardware?) then (yes)
+  :Suggest Ultra graphics preset;
+else (no)
+  if (Mid-range hardware?) then (yes)
+    :Suggest High graphics preset;
+  else (no)
+    :Suggest Low graphics preset;
+  endif
+endif
+:Display suggested graphics settings to player;
+stop
+@enduml

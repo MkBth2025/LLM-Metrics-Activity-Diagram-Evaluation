@@ -1,0 +1,22 @@
+@startuml
+start
+:Navigate to Course Page;
+:Access "Ask Instructor" Section;
+:Draft Question;
+:Submit Question;
+if (Is Question Valid?) then (yes)
+  :System Sends Question to Instructor;
+  :Instructor Reviews Question;
+  :Instructor Submits Answer;
+  :System Notifies User;
+  :User Reads Answer;
+  if (Is Doubt Clarified?) then (yes)
+    :Mark Question as Resolved;
+  else (no)
+    :Draft Follow-up Question;
+  endif
+else (no)
+  :Display Error Message;
+endif
+stop
+@enduml

@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Review dataset and metadata;
+if (Is data reproducible?) then (yes)
+  :Assess reproduction\n(time, cost, resources);
+  if (Reproduction efficient?) then (yes)
+    :Decide minimal storage\n(regenerate on demand);
+  else (no)
+    :Decide persistent storage;
+  endif
+else (no)
+  :Decide persistent storage;
+endif
+:Apply chosen storage strategy;
+stop
+@enduml
+```

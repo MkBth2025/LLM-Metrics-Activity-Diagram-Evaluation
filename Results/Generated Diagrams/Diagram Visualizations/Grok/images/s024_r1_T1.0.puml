@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Retrieve list of late returns;
+if (Late returns found?) then (yes)
+  :Calculate fine amount;
+  :Apply fine to user's account;
+  :Update loan status;
+  :Notify the borrower;
+else (no)
+  :No fines to apply;
+endif
+:Log the action;
+stop
+@enduml
+```

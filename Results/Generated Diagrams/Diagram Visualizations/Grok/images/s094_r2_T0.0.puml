@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Fitness App;
+:Navigate to Goals Section;
+:Select Set Milestones;
+:Enter daily milestone targets;
+:Enter weekly milestone targets;
+:Review fitness goals;
+if (Goals valid and complete?) then (yes)
+  :Save daily and weekly milestones;
+  :Show confirmation;
+else (no)
+  :Display validation errors;
+  :Return to edit;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+@startuml
+start
+:Student logs in to system;
+:Student selects course to drop;
+if (Is student enrolled in course?) then (yes)
+  :System retrieves drop deadline;
+  if (Drop period open?) then (yes)
+    :Remove course from schedule;
+    :Update student records and notify;
+    stop
+  else (no)
+    :Display "Drop period has ended";
+    stop
+  endif
+else (no)
+  :Display "Not enrolled in this course";
+  stop
+endif
+@enduml

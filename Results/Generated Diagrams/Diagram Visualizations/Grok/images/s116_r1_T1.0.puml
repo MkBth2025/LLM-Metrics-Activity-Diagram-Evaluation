@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access platform as anonymous user;
+:Browse available classes;
+:Select a specific class;
+:Load dedicated class page;
+:Display class details\n(title, trainers, location, schedule, skill level, availability, registration link);
+:Review and evaluate details;
+if (Is this the right class?) then (yes)
+  :Click registration link;
+  :Proceed to registration;
+else (no)
+  :Continue browsing other classes;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+@startuml
+start
+:Patron requests account creation;
+:Fill in account form (email, password, notification preferences);
+:Submit form; as submit
+if (Input valid?) then (yes)
+  :Create account;
+  :Store notification preferences;
+  :Send confirmation email;
+  stop
+else (no)
+  :Display validation errors;
+  :Patron corrects errors;
+  -> submit;
+endif
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+:Teacher logs in;
+:Teacher selects course;
+:Teacher sets threshold for missing assignments;
+:System retrieves student list and assignments;
+:System initializes empty excessive list;
+repeat
+  :System gets next student;
+  :System counts missing assignments for student;
+  if (Missing count > threshold?) then (yes)
+    :Add student to excessive list;
+  else (no)
+  endif
+repeat while (More students?) is (yes)
+->no;
+if (Excessive list empty?) then (yes)
+  :Display "No students exceed threshold";
+  stop
+else (no)
+  :Display list of students with excessive missing assignments;
+  :Teacher reviews list;
+  :Teacher takes action (send reminders, notify parents, etc.);
+  stop
+@enduml

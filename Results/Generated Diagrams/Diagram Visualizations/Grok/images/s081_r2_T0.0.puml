@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Receive updated weight/height data;
+:Calculate current BMI;
+:Retrieve previous BMI;
+if (Significant change?\n(|current - previous| > threshold)) then (yes)
+  :Prepare notification\nwith BMI details;
+  :Send notification to user;
+else (no)
+  :Log routine update;
+endif
+:Store current BMI as previous;
+stop
+@enduml
+```

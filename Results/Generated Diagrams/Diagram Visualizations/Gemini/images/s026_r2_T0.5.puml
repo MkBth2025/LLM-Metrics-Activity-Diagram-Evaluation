@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin marks book as available;
+if (Is the book reserved?) then (yes)
+  :Retrieve reservation queue;
+  :Identify next user in queue;
+  :Send availability notification to user;
+  :Hold book at pickup desk;
+else (no)
+  :Return book to general shelf;
+endif
+stop
+@enduml

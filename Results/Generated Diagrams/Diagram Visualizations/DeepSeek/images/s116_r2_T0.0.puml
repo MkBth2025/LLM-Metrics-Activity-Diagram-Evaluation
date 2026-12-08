@@ -1,0 +1,25 @@
+@startuml
+start
+:Navigate to class listing gateway;
+:Browse available classes;
+:Select a class;
+:Open dedicated class page;
+:View class details;
+note right
+  Details include:
+  - Title
+  - Trainers
+  - Location
+  - Schedule
+  - Skill level
+  - Availability
+  - Registration link
+end note
+if (Does the class meet my needs?) then (yes)
+  :Click registration link to enroll;
+  stop
+else (no)
+  :Return to class listing;
+  stop
+endif
+@enduml

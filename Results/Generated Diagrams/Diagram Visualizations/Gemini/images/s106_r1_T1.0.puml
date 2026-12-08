@@ -1,0 +1,17 @@
+@startuml
+start
+:Search for a book;
+:View book details;
+if (Is book available?) then (yes)
+  :Select reserve option;
+  :Process reservation;
+  :Display confirmation message;
+else (no)
+  :Display unavailable message;
+  if (Add to waitlist?) then (yes)
+    :Process waitlist request;
+  else (no)
+  endif
+endif
+stop
+@enduml

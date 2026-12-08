@@ -1,0 +1,19 @@
+@startuml
+start
+:Complete a level;
+:Calculate level score and performance;
+:Fetch leaderboard data;
+if (Is score higher than previous best?) then (yes)
+  :Update leaderboard with new score;
+else (no)
+  :Keep existing score;
+endif
+:Display leaderboard;
+:View progress and performance;
+if (Continue to next level?) then (yes)
+  :Load next level;
+else (no)
+  :Exit to main menu;
+endif
+stop
+@enduml

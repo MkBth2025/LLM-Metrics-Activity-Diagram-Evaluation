@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:User identifies a doubt or question;
+:User navigates to course page;
+:User opens Q&A or messaging section;
+:User types question;
+:User submits question to instructor;
+
+:System sends notification to instructor;
+
+if (Instructor is available?) then (yes)
+  :Instructor reviews the question;
+  if (Question is clear?) then (yes)
+    :Instructor composes answer;
+    :Instructor submits answer;
+    :System notifies user of response;
+    :User reads the answer;
+    if (Doubt is clarified?) then (yes)
+      :User marks question as resolved;
+    else (no)
+      :User asks follow-up question;
+      :Instructor reviews follow-up;
+      :Instructor provides clarification;
+      :User reads clarification;
+    endif
+  else (no)
+    :Instructor requests clarification from user;
+    :User provides more details;
+    :Instructor reviews updated question;
+    :Instructor composes answer;
+    :Instructor submits answer;
+    :User reads the answer;
+  endif
+else (no)
+  :Question remains pending;
+  :System queues notification for instructor;
+  :Instructor responds when available;
+  :System notifies user of response;
+  :User reads the answer;
+endif
+
+:User's doubt is resolved;
+
+stop
+@enduml
+```

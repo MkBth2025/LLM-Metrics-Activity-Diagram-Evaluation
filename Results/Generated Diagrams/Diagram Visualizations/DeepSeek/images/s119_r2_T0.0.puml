@@ -1,0 +1,37 @@
+@startuml
+start
+:Administrator navigates to schedule management;
+:Select a scheduled task/event;
+:View details;
+if (Modification type?) then (Edit Details)
+  repeat
+    :Modify fields (name, description, etc.);
+    :Validate fields;
+  repeat while (Data invalid?) is (yes)
+  -> [yes] :Display validation error;
+  -> [no] :Save details;
+elseif (Reschedule?) then (Reschedule)
+  :Select new date/time; as SelectTime
+  :Check for conflicts;
+  if (Conflicts exist?) then (yes)
+    :Warn about conflicts;
+    if (Proceed anyway?) then (yes)
+      :Save rescheduling;
+    else (no)
+      :Choose a different time;
+      -> SelectTime;
+    endif
+  else (no)
+    :Save rescheduling;
+  endif
+else (Cancel)
+  :Confirm cancellation;
+  if (Confirmed?) then (yes)
+    :Delete event;
+  else (no)
+    :Cancel deletion;
+  endif
+endif
+:Update overall schedule;
+stop
+@enduml

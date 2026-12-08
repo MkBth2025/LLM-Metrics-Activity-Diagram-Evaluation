@@ -1,0 +1,12 @@
+@startuml
+start
+:Initiate FABS submission update;
+if (Does update change publish status?) then (yes)
+  :Update publish status of submission;
+  :Record state change for tracking;
+else (no)
+  :Maintain current publish status;
+endif
+:Save FABS submission updates;
+stop
+@enduml

@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Administrator logs into the system;
+:Navigate to Camp Groups section;
+:System retrieves all camp groups;
+
+if (Camp groups available?) then (yes)
+  :Display list of all camp groups;
+  :Administrator selects a camp group;
+  :System retrieves scheduled events for selected group;
+  
+  if (Scheduled events available?) then (yes)
+    :Display scheduled events for the camp group;
+    :Administrator reviews daily activities;
+    
+    if (Inform counselors?) then (yes)
+      :Administrator selects counselors to notify;
+      :Prepare activity information message;
+      :Send notification to counselors;
+      :System confirms notification sent;
+      :Counselors receive daily activity information;
+    else (no)
+      :Administrator exits without notifying;
+    endif
+    
+  else (no)
+    :Display message - No events scheduled for this group;
+    if (Schedule new event?) then (yes)
+      :Administrator navigates to event scheduling;
+      :Create new event for camp group;
+      :Save new event;
+      :Display updated scheduled events;
+    else (no)
+      :Return to camp groups list;
+    endif
+  endif
+  
+else (no)
+  :Display message - No camp groups found;
+  if (Create new camp group?) then (yes)
+    :Administrator navigates to create camp group;
+    :Enter camp group details;
+    :Save new camp group;
+    :Return to camp groups list;
+  else (no)
+    :Exit system;
+  endif
+endif
+
+stop
+@enduml
+```

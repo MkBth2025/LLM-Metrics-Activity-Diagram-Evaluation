@@ -1,0 +1,17 @@
+@startuml
+start
+:User submits login credentials;
+:System verifies credentials;
+if (Credentials valid?) then (yes)
+  :System checks for existing active sessions;
+  if (Simultaneous login detected?) then (yes)
+    :Terminate existing sessions;
+    :Log security event;
+  else (no)
+  endif
+  :Establish new user session;
+else (no)
+  :Reject login attempt;
+endif
+stop
+@enduml

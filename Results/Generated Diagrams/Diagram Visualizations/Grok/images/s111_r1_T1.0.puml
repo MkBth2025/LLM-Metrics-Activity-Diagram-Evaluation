@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Game in progress;
+:Player initiates save\n(at any time via menu/hotkey);
+:System captures current game state\n(position, inventory, progress, etc.);
+:System serializes state to save format;
+if (Write to storage successful?) then (yes)
+  :Update save metadata;
+  :Display "Game saved successfully";
+else (no)
+  :Display error message;
+  :Offer retry option;
+endif
+stop
+@enduml
+```

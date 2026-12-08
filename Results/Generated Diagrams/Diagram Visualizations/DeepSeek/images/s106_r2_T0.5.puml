@@ -1,0 +1,14 @@
+@startuml
+start
+:Enter search criteria;
+:System displays list of books;
+:Select book;
+if (Book available?) then (yes)
+  :Reserve book;
+  :Confirm reservation;
+  stop
+else (no)
+  :Show unavailability notice;
+  stop
+endif
+@enduml

@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:System reaches end of month;
+:Generate monthly borrowed books report;
+:Compile borrowing data for the month;
+
+if (Data available?) then (yes)
+  :Aggregate borrowed books statistics;
+  :Include total books borrowed;
+  :Include most borrowed books;
+  :Include borrowing trends;
+  :Format report;
+  if (Admin email configured?) then (yes)
+    :Send report to admin via email;
+    :Log report delivery;
+    if (Email sent successfully?) then (yes)
+      :Mark report as delivered;
+    else (no)
+      :Log delivery failure;
+      :Retry sending email;
+      if (Retry successful?) then (yes)
+        :Mark report as delivered;
+      else (no)
+        :Notify system administrator of failure;
+      endif
+    endif
+  else (no)
+    :Store report in admin dashboard;
+    :Notify admin of available report;
+  endif
+  :Admin reviews monthly report;
+  :Admin monitors library usage trends;
+else (no)
+  :Generate empty report with no data notice;
+  :Notify admin of no borrowing activity;
+endif
+
+stop
+@enduml
+```

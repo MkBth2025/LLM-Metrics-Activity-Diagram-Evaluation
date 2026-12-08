@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Access student portal;
+if (Authenticated?) then (no)
+  :Redirect to login page;
+  stop
+else (yes)
+endif
+:Navigate to My Schedule;
+:System determines current semester;
+:Retrieve enrolled courses;
+if (Courses found?) then (yes)
+  :Display course list with times/locations;
+else (no)
+  :Show "No courses this semester" message;
+endif
+:Student reviews schedule;
+stop
+@enduml
+```

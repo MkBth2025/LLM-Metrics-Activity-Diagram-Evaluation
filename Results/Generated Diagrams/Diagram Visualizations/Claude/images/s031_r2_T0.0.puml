@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Retrieve list of borrowed books;
+:Check return deadlines;
+
+if (Any books approaching deadline?) then (yes)
+  :Identify users with upcoming deadlines;
+  :Prepare notification message;
+  
+  while (More users to notify?) is (yes)
+    :Select next user;
+    if (Notification preference set?) then (email)
+      :Send email notification;
+    else (system)
+      :Send system notification;
+    endif
+    :Log notification sent;
+  endwhile (no)
+  
+  :Update notification records;
+  
+  if (All notifications sent successfully?) then (yes)
+    :Generate notification summary report;
+  else (no)
+    :Flag failed notifications;
+    :Retry failed notifications;
+  endif
+
+else (no)
+  :No notifications required;
+endif
+
+:Admin reviews notification status;
+stop
+@enduml
+```

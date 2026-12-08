@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Update shared dataset type;
+:Deploy app;
+while (More dataset instances?) is (yes)
+  :Retrieve next dataset instance;
+  if (Created by my app?) then (yes)
+    :Apply updated shared dataset type;
+  else (no)
+    :Leave unchanged;
+  endif
+endwhile (no)
+stop
+@enduml
+```

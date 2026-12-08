@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+|Researcher|
+:Request dataset access;
+
+|System|
+:Fetch raw metadata;
+
+if (Is metadata standardized?) then (yes)
+else (no)
+  :Apply standardization rules;
+endif
+
+:Package with dataset;
+:Deliver standardized metadata;
+
+|Researcher|
+:Receive standardized metadata;
+:Use to understand and share data;
+
+stop
+@enduml
+```

@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Teacher navigates to course management;
+:System displays list of teacher's courses;
+
+if (Are there any courses assigned?) then (yes)
+  :Teacher selects a course;
+  :System retrieves enrolled students for the course;
+  if (Are there students enrolled?) then (yes)
+    :System displays student list with details;
+    :Teacher views student information;
+    if (Does teacher want to filter/search students?) then (yes)
+      :Teacher applies filter or search criteria;
+      :System displays filtered student results;
+    else (no)
+    endif
+    if (Does teacher want to view individual student details?) then (yes)
+      :Teacher selects a specific student;
+      :System displays detailed student profile;
+      :Teacher reviews student information;
+    else (no)
+    endif
+    :Teacher manages class based on information;
+  else (no)
+    :System displays message: No students enrolled;
+    :Teacher is notified of empty enrollment;
+  endif
+else (no)
+  :System displays message: No courses assigned;
+  :Teacher is notified of no course assignments;
+endif
+
+:Teacher completes session;
+
+stop
+@enduml
+```

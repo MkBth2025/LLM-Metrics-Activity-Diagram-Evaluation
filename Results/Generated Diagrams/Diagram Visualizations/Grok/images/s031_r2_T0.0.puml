@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Initiate notification check;
+:Query loans with upcoming return deadlines;
+if (Any deadlines approaching?) then (yes)
+  :Identify affected users;
+  :Prepare notification messages;
+  :Send notifications (email/SMS);
+  :Log notifications sent;
+else (no)
+  :No action required;
+endif
+stop
+@enduml
+```

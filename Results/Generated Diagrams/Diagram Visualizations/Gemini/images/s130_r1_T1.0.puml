@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects a book;
+if (Is book currently available?) then (no)
+  :Admin accesses waiting list for the book;
+  if (Maintenance Action?) then (Add User)
+    :Enter user details;
+    :Add user to waiting list;
+  else (Remove User)
+    :Select user from list;
+    :Remove user from waiting list;
+  endif
+  :System updates waiting list;
+  :Demand is managed;
+else (yes)
+  :Waiting list not required;
+endif
+stop
+@enduml

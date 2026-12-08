@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Admin checks returned books;
+if (Book returned late?) then (yes)
+  :Identify user with late return;
+  :Create late return notification;
+  :Send notification to user;
+  :Record violation in system;
+else (no)
+  :No notification needed;
+endif
+
+stop
+@enduml

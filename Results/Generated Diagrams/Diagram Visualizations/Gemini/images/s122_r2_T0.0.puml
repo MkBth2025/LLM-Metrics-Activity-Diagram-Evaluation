@@ -1,0 +1,21 @@
+@startuml
+start
+:Open Health Progress section;
+:Select progress data to share;
+:Click "Share" button;
+:Select sharing method;
+if (Is sharing method configured?) then (yes)
+  :Generate shareable preview;
+else (no)
+  :Prompt to configure sharing method;
+  :User configures method;
+  :Generate shareable preview;
+endif
+if (User confirms sharing?) then (yes)
+  :Send or post health progress;
+  :Display success message;
+else (no)
+  :Cancel sharing;
+endif
+stop
+@enduml

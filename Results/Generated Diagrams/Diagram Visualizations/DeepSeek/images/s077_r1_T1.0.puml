@@ -1,0 +1,18 @@
+@startuml
+start
+:Patron clicks "Create Account";
+:Display registration form;
+:Enter email, password, name;
+:Select report/dataset topics for notifications;
+:Submit registration;
+:Validate input;
+if (Input valid?) then (yes)
+  :Create account and store preferences;
+  :Send confirmation email;
+  :Account created;
+  stop
+else (no)
+  :Display validation errors;
+  -> Enter email, password, name;
+endif
+@enduml

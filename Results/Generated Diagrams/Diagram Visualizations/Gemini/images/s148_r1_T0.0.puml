@@ -1,0 +1,24 @@
+@startuml
+start
+:Initiate taxi booking;
+:Enter destination and desired arrival time;
+:System calculates optimal pickup time;
+:Search for available taxis;
+if (Is a taxi available on time?) then (yes)
+  :Book the taxi;
+  :Send booking confirmation;
+  :Schedule timely pickup reminder;
+else (no)
+  :Suggest alternative pickup times;
+  if (User accepts alternative?) then (yes)
+    :Book the taxi;
+    :Send booking confirmation;
+    :Schedule timely pickup reminder;
+  else (no)
+    :Connect user to human support;
+    :Support agent assists with travel arrangements;
+  endif
+endif
+:User travels reliably to destination;
+stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:View Course Dashboard;
+:Select "Share Progress" option;
+:System retrieves current course progress;
+:System generates progress summary;
+:Select sharing method;
+if (Method?) then (Social Media)
+  :Authenticate with Social Media platform;
+  :Add optional custom message;
+  :Publish progress post;
+else if (Method?) then (Email)
+  :Enter recipient email addresses;
+  :Send progress summary via Email;
+else (Direct Link)
+  :System generates unique shareable link;
+  :Copy link to clipboard;
+endif
+:Display success confirmation;
+stop
+@enduml

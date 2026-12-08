@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Open login screen;
+:Enter PIN;
+:Submit PIN;
+if (PIN valid?) then (yes)
+  :Authenticate user;
+  :Display login screen with total balance;
+else (no)
+  :Show "Invalid PIN" error;
+endif
+stop
+@enduml
+```

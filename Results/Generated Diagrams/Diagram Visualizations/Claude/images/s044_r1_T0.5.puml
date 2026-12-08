@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:User performs activity on platform;
+
+:System tracks user progress;
+
+:Check current milestone status;
+
+if (Milestone achieved?) then (yes)
+  :Identify milestone type;
+  :Select appropriate badge;
+  :Award badge to user;
+  :Send notification to user;
+  :Display badge in user profile;
+  if (User views notification?) then (yes)
+    :Show badge details and description;
+    :Display motivational message;
+    if (User shares badge?) then (yes)
+      :Share badge on social feed;
+    else (no)
+      :Return to profile;
+    endif
+  else (no)
+    :Badge saved to profile silently;
+  endif
+  :Update user achievement history;
+  if (Next milestone available?) then (yes)
+    :Show progress toward next milestone;
+  else (no)
+    :Display congratulations for all milestones;
+  endif
+else (no)
+  :Update progress tracker;
+  :Show progress toward next milestone;
+endif
+
+:Continue platform activity;
+
+stop
+@enduml
+```

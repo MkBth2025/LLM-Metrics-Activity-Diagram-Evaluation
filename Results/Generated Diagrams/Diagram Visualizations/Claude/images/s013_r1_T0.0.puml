@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Site editor opens article management;
+:Select article to edit;
+:Open article settings;
+
+if (Article exists?) then (yes)
+  :View current visibility setting;
+  :Choose visibility option;
+  if (Visibility option selected?) then (Public)
+    :Mark article as Public;
+    :Article visible to all visitors;
+  else (Members-Only)
+    :Mark article as Members-Only;
+    :Article restricted to members;
+    if (Visitor tries to access article?) then (yes)
+      if (Visitor is a member?) then (yes)
+        :Grant access to article;
+      else (no)
+        :Show membership prompt;
+        :Encourage visitor to become a member;
+        if (Visitor decides to join?) then (yes)
+          :Visitor registers as member;
+          :Grant access to article;
+        else (no)
+          :Deny access to article;
+        endif
+      endif
+    else (no)
+      :Article remains restricted;
+    endif
+  endif
+  :Save visibility settings;
+  :Confirm changes saved;
+else (no)
+  :Display error - article not found;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+@startuml
+start
+:User requests to view borrowing history;
+if (User logged in?) then (yes)
+  :Retrieve borrowing history records for the user;
+  if (Records found?) then (yes)
+    :Display borrowing history\n(sorted by date, newest first);
+  else (no)
+    :Show message "No borrowing history available";
+  endif
+else (no)
+  :Redirect to Login;
+  stop
+endif
+stop
+@enduml

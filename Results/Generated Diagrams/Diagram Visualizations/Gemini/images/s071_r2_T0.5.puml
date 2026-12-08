@@ -1,0 +1,15 @@
+@startuml
+start
+:User selects a borrowed book;
+:User requests to extend return deadline;
+:System checks extension eligibility;
+if (Is book eligible for extension?) then (yes)
+  :System calculates new return deadline;
+  :System updates borrowed book record;
+  :System confirms extension and displays new deadline;
+else (no)
+  :System rejects extension request;
+  :System displays rejection reason;
+endif
+stop
+@enduml

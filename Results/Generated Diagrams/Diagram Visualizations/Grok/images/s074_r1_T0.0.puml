@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Initiate Data Export as IT Provider;
+:Select All Data Sources\n(students, courses, finances, etc.);
+:Choose Target System\nand Export Format;
+if (Is current data locked\nor incompatible?) then (yes)
+  :Extract Data from Platform;
+  :Transform to Standard Format\n(JSON/CSV/XML);
+else (no)
+  :Extract Data from Platform;
+endif
+:Perform Export/Transfer;
+if (Export Successful?) then (yes)
+  :Validate Data Integrity\nin Target System;
+  :Log Export Completion;
+  :Notify Stakeholders;
+else (no)
+  :Log Error Details;
+  :Notify IT Admin of Failure;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,17 @@
+@startuml
+start
+:Identify data to be reused;
+:Determine required information for reuse
+(e.g., metadata, provenance, license,
+format, data context);
+:Check availability of required information;
+if (All required information available?) then (yes)
+  :Data is reusable;
+  stop
+else (no)
+  :Identify missing information;
+  :Collect or generate missing information;
+  :Update data documentation;
+endif
+-> Check availability;
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+:Select specific file;
+:Upload or access file;
+if (File valid?) then (yes)
+  :Ask question about file;
+  :System processes question;
+  :Display answer;
+  if (Ask another question?) then (yes)
+    ->Ask question about file;
+  else (no)
+    stop
+  endif
+else (no)
+  :Show error message;
+  if (Try again?) then (yes)
+    ->Select specific file;
+  else (no)
+    stop
+  endif
+endif
+@enduml

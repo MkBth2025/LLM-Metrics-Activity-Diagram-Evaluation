@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Finish current level;
+:Calculate score;
+:Update player progress;
+:Load leaderboard data;
+:Display leaderboard;
+:Highlight player's rank and score;
+if (More levels remaining?) then (yes)
+  :Proceed to next level;
+else (no)
+  :End game session;
+endif
+stop
+@enduml
+```

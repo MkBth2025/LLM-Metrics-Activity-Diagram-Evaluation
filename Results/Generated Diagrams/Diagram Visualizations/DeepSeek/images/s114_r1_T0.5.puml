@@ -1,0 +1,25 @@
+@startuml
+start
+:Determine hearing schedule;
+:Prepare necessary documents and evidence;
+repeat
+  :Notify participants of requirements;
+  :Confirm participant availability and readiness;
+repeat while (All participants ready?) is (no)
+->yes;
+:Configure hearing environment\n(virtual or physical);
+:Conduct final pre‑hearing checklist;
+:Join hearing session;
+while (Hearing in progress?) is (yes)
+  :Monitor proceedings;
+  if (Issue or disruption?) then (yes)
+    :Resolve issue\n(technical, procedural);
+  else (no)
+    :Continue standard monitoring;
+  endif
+  :Capture hearing minutes;
+endwhile (no)
+:Finalise hearing records;
+:Confirm all post‑hearing requirements met;
+stop
+@enduml

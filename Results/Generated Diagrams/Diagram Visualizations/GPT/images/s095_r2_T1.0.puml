@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Open asset management;
+:Choose to add or manage assets;
+:Select currency for asset storage;
+
+if (Currency supported?) then (yes)
+  :Enter asset details;
+  :Store asset in selected currency;
+  :Update portfolio balances;
+  :View assets by currency;
+else (no)
+  :Show unsupported currency message;
+  :Choose a different currency;
+  :Select currency for asset storage;
+  if (Currency supported?) then (yes)
+    :Enter asset details;
+    :Store asset in selected currency;
+    :Update portfolio balances;
+    :View assets by currency;
+  else (no)
+    :Cancel asset storage;
+  endif
+endif
+
+stop
+@enduml

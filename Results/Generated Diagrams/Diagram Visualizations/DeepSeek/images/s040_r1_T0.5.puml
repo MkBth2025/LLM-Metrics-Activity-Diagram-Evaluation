@@ -1,0 +1,25 @@
+@startuml
+|Owner|
+start
+:Access UI SME Interface;
+:Design Schedule (inputs) as design;
+|System|
+:Validate Input; as validate
+if (Input valid?) then (yes)
+  :Generate Schedule;
+  :Display Expected Timeline;
+  |Owner|
+  :Review Timeline;
+  if (Timeline acceptable?) then (yes)
+    stop
+  else (no)
+    :Modify Schedule Design;
+    -> design;
+  endif
+else (no)
+  :Show Validation Errors;
+  |Owner|
+  :Correct Input;
+  -> validate;
+endif
+@enduml

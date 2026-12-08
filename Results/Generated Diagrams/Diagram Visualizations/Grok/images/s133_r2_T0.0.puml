@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Power on ALFRED device;
+:Load user profile (older person);
+
+if (Visual impairment reported or detected?) then (yes)
+  :Open accessibility settings;
+  :Select visual adaptation profile;
+  :Apply large fonts;
+  :Apply high-contrast theme;
+  :Enable voice guidance;
+  :Apply all adaptations;
+else (no)
+  :Use default interface;
+endif
+
+:Present main interface;
+
+if (Can interact comfortably?) then (yes)
+  :Use ALFRED for daily tasks;
+else (no)
+  :Return to accessibility settings;
+endif
+
+stop
+@enduml
+```

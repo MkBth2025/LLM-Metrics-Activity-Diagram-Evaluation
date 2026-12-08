@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Book returned by current borrower;
+:Check for active reservations on book;
+if (Has reservations?) then (yes)
+  :Select next user in reservation queue;
+  :Set book aside for pickup;
+  :Send availability notification to user;
+  :Update reservation status to notified;
+else (no)
+  :Update book status to available;
+  :Return book to shelf;
+endif
+:Log the activity;
+stop
+@enduml
+```

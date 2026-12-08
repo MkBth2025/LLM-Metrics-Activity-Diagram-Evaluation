@@ -1,0 +1,14 @@
+@startuml
+start
+:User requests to extend return deadline for a borrowed book;
+:System retrieves book and user account details;
+if (Extension allowed?) then (yes)
+  :Calculate new due date;
+  :Update book record with extended deadline;
+  :Display confirmation "Deadline successfully extended";
+  stop
+else (no)
+  :Display rejection message with reason\n(e.g., reservation exists, max renewals reached, outstanding fines);
+  stop
+endif
+@enduml

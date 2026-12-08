@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Start periodic policy check;
+:Retrieve all objects and components;
+:Retrieve applied policies and expiration dates;
+if (Any policies due to expire soon?) then (yes)
+  :Generate expiration notification;
+  :Send alert to DAMS manager;
+  :DAMS manager reviews notification;
+  :DAMS manager takes appropriate action\n(e.g. renew, update or remove policy);
+else (no)
+  :Log check completion;
+endif
+:Schedule next check;
+stop
+@enduml
+```

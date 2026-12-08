@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Student logs into academic portal;
+:Student views available elective courses;
+:Student selects desired elective course;
+:System checks current credit load;
+
+if (Student within credit limit?) then (yes)
+  :Student enrolls in course normally;
+  :System confirms enrollment;
+else (no)
+  :System notifies student of credit limit exceeded;
+  :Student submits overload enrollment request;
+  :System forwards request to academic advisor;
+  
+  if (Advisor reviews request?) then (approved)
+    :Advisor approves overload enrollment;
+    :System grants enrollment permission;
+    :Student enrolls in elective course;
+    :System confirms overload enrollment;
+  else (denied)
+    :Advisor denies overload enrollment;
+    :System notifies student of denial;
+    
+    if (Student wants to appeal?) then (yes)
+      :Student submits appeal to department head;
+      
+      if (Department head reviews appeal?) then (approved)
+        :Department head approves appeal;
+        :System grants enrollment permission;
+        :Student enrolls in elective course;
+        :System confirms enrollment;
+      else (denied)
+        :Student notified of final denial;
+        :Student cannot enroll in additional course;
+      endif
+    else (no)
+      :Student accepts denial;
+      :Student considers other options;
+    endif
+  endif
+endif
+
+:Student views updated course schedule;
+stop
+@enduml
+```

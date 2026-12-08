@@ -1,0 +1,19 @@
+@startuml
+start
+:User views a course or learning dashboard;
+:System analyzes the current course area and user's learning history;
+:System queries the recommendation engine for related courses;
+if (Are related courses found?) then (yes)
+  :Filter out courses the user has already completed;
+  if (Are there valid courses remaining?) then (yes)
+    :Rank related courses by relevance;
+    :Display recommended courses to the User;
+  else (no)
+    :Display popular courses in the broader category;
+  endif
+else (no)
+  :Display general popular courses;
+endif
+:User reviews recommendations to continue learning;
+stop
+@enduml

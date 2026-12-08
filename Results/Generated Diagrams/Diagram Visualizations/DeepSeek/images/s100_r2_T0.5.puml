@@ -1,0 +1,17 @@
+@startuml
+start
+:Trigger policy expiration check;
+:Retrieve all active policies
+applied to objects/components;
+while (Has more policies to check?) is (yes)
+  :Get next policy;
+  :Calculate days until expiration;
+  if (Days <= notification threshold?) then (yes)
+    :Send expiration alert to DAMS manager;
+    note right: Manager takes appropriate action
+  else (no)
+  endif
+endwhile (no)
+:Check complete;
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Request prioritized list of workflow candidates;
+:Retrieve workflow candidates;
+if (Candidates exist?) then (yes)
+  :Evaluate candidates based on importance;
+  :Sort candidates by priority;
+  :Generate prioritized list;
+  :Focus testing on most important areas;
+else (no)
+  :Notify user researcher no candidates found;
+endif
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Receive Bond Request;
+:Create Bond Record;
+if (Valid Application?) then (yes)
+  :Issue Bond;
+  repeat
+    :Track Bond Status;
+    :Monitor Lifecycle Events;
+    :Update Bond Records;
+  repeat while (Release Condition Met?) is (no)
+  :Process Bond Release;
+  :Finalize Documentation;
+  :Archive Records;
+else (no)
+  :Reject Application;
+  :Notify Staff and Applicant;
+endif
+stop
+@enduml
+```

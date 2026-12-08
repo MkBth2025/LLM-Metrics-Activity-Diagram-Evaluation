@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Select item from source collection;
+:Select target collection;
+if (Is mapping valid?) then (yes)
+  :Create cross-collection mapping;
+  :Update item associations;
+  :Refresh views to show item in both collections;
+  :Display success confirmation;
+else (no)
+  :Display error message\n(e.g. duplicate or permission issue);
+endif
+stop
+@enduml
+```

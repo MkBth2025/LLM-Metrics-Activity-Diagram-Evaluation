@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin initiates notification process;
+:Retrieve all active book loans;
+while (Are there unchecked loans?) is (yes)
+  :Select next book loan;
+  if (Is return deadline approaching?) then (yes)
+    :Retrieve user contact info;
+    :Send reminder notification;
+  else (no)
+  endif
+endwhile (no)
+stop
+@enduml

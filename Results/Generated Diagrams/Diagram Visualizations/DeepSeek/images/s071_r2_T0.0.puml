@@ -1,0 +1,21 @@
+@startuml
+start
+:User selects "Extend deadline" for a borrowed book;
+:System retrieves borrowing record;
+if (Book has pending hold?) then ([Yes])
+  :Display "Extension denied: Book has holds";
+else ([No])
+  if (Maximum renewals reached?) then ([Yes])
+    :Display "Extension denied: Maximum renewals reached";
+  else ([No])
+    if (User has unpaid fines?) then ([Yes])
+      :Display "Extension denied: Unpaid fines";
+    else ([No])
+      :Calculate new deadline based on policy;
+      :Update return date in database;
+      :Show confirmation to user;
+    endif
+  endif
+endif
+stop
+@enduml

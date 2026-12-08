@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open application form;
+:Enter personal and application information;
+:Upload required documents;
+
+if (All required information\nand documents provided?) then (yes)
+  :Review application;
+  :Submit application;
+  :Initiate transaction with the county;
+else (no)
+  :Display missing information\nor documents;
+  :Complete missing requirements;
+  :Review application;
+  :Submit application;
+  :Initiate transaction with the county;
+endif
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Receive enrollment request;
+:Retrieve student's GPA;
+if (GPA below threshold?) then (yes)
+  :Set restricted max credits;
+  :Limit enrollment options;
+else (no)
+  :Set standard max credits;
+endif
+:Enforce credit limit;
+:Process enrollment;
+stop
+@enduml
+```

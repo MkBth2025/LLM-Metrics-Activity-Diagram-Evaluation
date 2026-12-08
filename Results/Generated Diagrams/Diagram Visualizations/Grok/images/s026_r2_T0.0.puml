@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Book returned by borrower;
+:Update book status;
+if (Has active reservations?) then (yes)
+  :Identify next user in reservation queue;
+  :Send availability notification to user;
+  :Set book on hold for user;
+  :Log notification sent;
+else (no)
+  :Mark book as available;
+  :Log book returned;
+endif
+stop
+@enduml
+```

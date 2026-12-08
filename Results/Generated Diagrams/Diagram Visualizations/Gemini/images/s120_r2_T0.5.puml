@@ -1,0 +1,17 @@
+@startuml
+start
+:API User requests data from multiple datasets;
+fork
+  :Access Dataset A;
+fork again
+  :Access Dataset B;
+end fork
+if (Data retrieved successfully?) then (yes)
+  :Combine data from datasets;
+  :Return combined data to application;
+  :Build richer user experience;
+else (no)
+  :Return API error;
+endif
+stop
+@enduml

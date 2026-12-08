@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Select repository item;
+:Retrieve current financial responsibility;
+if (Responsibility assigned?) then (yes)
+  :Review existing contact details;
+else (no)
+  :Identify and assign responsible person;
+endif
+:Enter or update contact details;
+if (Details complete and valid?) then (yes)
+  :Save financial responsibility tracking;
+else (no)
+  :Correct contact information;
+  :Save financial responsibility tracking;
+endif
+:Verify accountability is defined;
+stop
+@enduml
+```

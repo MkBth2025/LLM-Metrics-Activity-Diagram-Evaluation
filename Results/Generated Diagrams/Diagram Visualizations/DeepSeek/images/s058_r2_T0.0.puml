@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin accesses system;
+:Navigate to risk management;
+:Select "Set Simultaneous Purchase Limit";
+repeat
+    :System displays current limit and input field;
+    :Admin enters maximum number of concurrent\ncryptocurrency purchases per user;
+    :System validates input;
+repeat while (Input invalid?) is (yes)
+->no;
+:Save limit;
+:Show success confirmation;
+stop
+@enduml

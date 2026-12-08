@@ -1,0 +1,13 @@
+@startuml
+start
+:Initiate new research record;
+if (Use pre-populated template?) then (yes)
+  :Select pre-populated template;
+  :System populates common metadata;
+  :Review and add specific metadata;
+else (no)
+  :Enter all metadata manually;
+endif
+:Save metadata;
+stop
+@enduml

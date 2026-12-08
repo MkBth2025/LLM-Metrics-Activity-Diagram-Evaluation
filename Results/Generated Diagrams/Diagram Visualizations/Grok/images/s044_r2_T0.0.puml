@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:User performs activities in the system;
+:Update user progress;
+if (Milestone achieved?) then (yes)
+  :Check if badge already awarded;
+  if (Badge not yet received?) then (yes)
+    :Award badge to user;
+    :Update user profile;
+    :Send badge notification;
+    :Display achievement to user;
+  else (no)
+    :No new badge;
+  endif
+else (no)
+  :Continue activities;
+endif
+:User feels motivated and rewarded;
+stop
+@enduml
+```

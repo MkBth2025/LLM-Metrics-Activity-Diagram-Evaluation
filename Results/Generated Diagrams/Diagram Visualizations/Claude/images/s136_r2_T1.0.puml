@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Researcher attempts remote access to data;
+
+if (Researcher has valid credentials?) then (yes)
+  :Authenticate researcher;
+  if (Authentication successful?) then (yes)
+    :Grant access to remote data system;
+    if (Requested data available?) then (yes)
+      :Retrieve requested data;
+      :Display data to researcher;
+      :Researcher works with data remotely;
+      if (Researcher wants to save changes?) then (yes)
+        :Save changes to remote data system;
+        :Confirm changes saved successfully;
+      else (no)
+        :Discard changes;
+      endif
+    else (no)
+      :Notify researcher data not found;
+      :Suggest alternative data sources;
+    endif
+  else (no)
+    :Deny access;
+    :Notify researcher of failed authentication;
+    if (Researcher wants to retry?) then (yes)
+      :Prompt for credentials again;
+    else (no)
+      :End session;
+    endif
+  endif
+else (no)
+  :Redirect researcher to registration;
+  :Researcher registers for access;
+  :Await approval from administrator;
+endif
+
+stop
+@enduml
+```

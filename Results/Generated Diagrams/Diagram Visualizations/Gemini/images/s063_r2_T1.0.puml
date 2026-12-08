@@ -1,0 +1,12 @@
+@startuml
+start
+:Provide applicant information;
+:Provide required documents;
+if (Are information and documents complete?) then (yes)
+  :Submit application;
+  :Initiate transaction with the county;
+else (no)
+  :Display missing requirements;
+endif
+stop
+@enduml

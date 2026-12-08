@@ -1,0 +1,13 @@
+@startuml
+start
+:Manager selects object;
+:System displays object details and components;
+:Manager selects a specific component;
+:Manager selects a statute;
+if (Does the statute apply to\nthis specific component?) then (yes)
+  :Record statute as applicable to component;
+else (no)
+  :Record statute as applicable to the object as a whole;
+endif
+stop
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Student Portal;
+:Navigate to Course Registration;
+:Select course to drop;
+:Submit drop request;
+if (Is drop allowed\n(within semester deadline,\nno holds)?) then (yes)
+  :Remove course from schedule;
+  :Update enrollment records;
+  :Adjust workload/credits;
+  :Send confirmation notification;
+else (no)
+  :Display error with reason;
+  :Suggest alternatives\n(e.g. withdraw later);
+endif
+stop
+@enduml
+```

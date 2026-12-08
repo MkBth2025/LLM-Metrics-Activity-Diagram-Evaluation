@@ -1,0 +1,17 @@
+@startuml
+start
+:Track player progress on task;
+if (Task criteria met?) then (yes)
+  :Mark task as completed;
+  :Determine associated in-game items;
+  if (Items currently locked?) then (yes)
+    :Unlock in-game items;
+    :Display reward notification;
+  else (no)
+    :Grant alternative reward;
+  endif
+else (no)
+  :Update task progress;
+endif
+stop
+@enduml

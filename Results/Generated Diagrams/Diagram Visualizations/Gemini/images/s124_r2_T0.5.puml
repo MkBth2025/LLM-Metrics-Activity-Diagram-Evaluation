@@ -1,0 +1,11 @@
+@startuml
+start
+:Player selects graphics settings;
+:System compares settings to hardware capabilities;
+if (Settings exceed capabilities?) then (yes)
+  :Display performance warning;
+else (no)
+endif
+:Apply graphics settings;
+stop
+@enduml

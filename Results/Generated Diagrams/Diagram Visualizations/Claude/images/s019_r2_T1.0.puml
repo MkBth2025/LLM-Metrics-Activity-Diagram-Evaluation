@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:System checks current date;
+
+if (Is it the first day of the month?) then (yes)
+  :Gather borrowing data for the previous month;
+  :Query database for all borrowed books;
+  :Calculate total number of borrowed books;
+  :Identify most borrowed books;
+  :Identify borrowing trends;
+  :Compile report data;
+  :Generate monthly report;
+  if (Report generation successful?) then (yes)
+    :Format report for delivery;
+    :Send report to admin via email/notification;
+    if (Report delivered successfully?) then (yes)
+      :Log successful report delivery;
+      :Admin receives monthly report;
+      :Admin reviews library usage statistics;
+      if (Admin wants detailed analysis?) then (yes)
+        :Admin requests additional breakdown;
+        :System generates detailed sub-report;
+        :Admin reviews detailed report;
+      else (no)
+        :Admin acknowledges report;
+      endif
+    else (no)
+      :Log delivery failure;
+      :Retry sending report;
+      :Notify IT support of issue;
+    endif
+  else (no)
+    :Log report generation error;
+    :Notify IT support;
+    :Schedule report regeneration;
+  endif
+else (no)
+  :Skip report generation;
+endif
+
+stop
+@enduml
+```

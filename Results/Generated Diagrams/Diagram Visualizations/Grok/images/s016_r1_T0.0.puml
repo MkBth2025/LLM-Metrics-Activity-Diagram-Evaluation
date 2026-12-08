@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Log in as Site Administrator;
+:Navigate to Benchmarking/Analytics module;
+:Select "Similar Organizations Content Practices";
+:Define similarity criteria\n(industry, size, region);
+:System queries for matching organizations;
+if (Similar organizations found?) then (yes)
+  :Retrieve anonymized content management data;
+  :Display comparative metrics and practices;
+  :Review effective approaches;
+  :Document insights and recommendations;
+else (no)
+  :Show "No matching data available";
+  :Offer alternative research options;
+endif
+:Apply insights to own content strategy;
+stop
+@enduml
+```

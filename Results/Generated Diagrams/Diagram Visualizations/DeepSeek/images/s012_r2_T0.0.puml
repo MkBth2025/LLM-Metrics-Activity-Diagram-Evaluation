@@ -1,0 +1,11 @@
+@startuml
+start
+:Shop inventory updated;
+:Identify new items since player's last visit;
+if (Any new items available for the player?) then (yes)
+  :Send notification to player;
+else (no)
+  :Do nothing;
+endif
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Check schedule for appointments;
+if (Is there an upcoming appointment?) then (yes)
+  :Retrieve appointment details;
+  :Generate reminder message;
+  :Send reminder to older person;
+  :Older person receives reminder;
+else (no)
+  :Wait for next check interval;
+endif
+stop
+@enduml

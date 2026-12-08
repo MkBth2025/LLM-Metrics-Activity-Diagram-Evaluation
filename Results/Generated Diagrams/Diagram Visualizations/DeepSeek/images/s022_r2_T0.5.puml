@@ -1,0 +1,20 @@
+@startuml
+|Moderator|
+start
+:Click "Forgot Password" link;
+
+|System|
+:Display email input form;
+
+|Moderator|
+:Enter email address;
+
+|System|
+if (Email exists in system?) then (yes)
+  :Send password reminder email;
+  :Display success message;
+else (no)
+  :Display error message "Email not found";
+endif
+stop
+@enduml

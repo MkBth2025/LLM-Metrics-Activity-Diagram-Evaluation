@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Library Staff enters search query;
+fork
+  :Search local collections;
+fork again
+  :Query trusted external systems;
+end fork
+:Combine and deduplicate results;
+:Display unified search results;
+:Staff selects a digital item;
+if (Item from external system?) then (yes)
+  :Establish seamless integration;
+  :Fetch item from external system;
+  :Provide unified access;
+else (no)
+  :Retrieve from local collection;
+endif
+:Present item to staff;
+stop
+@enduml
+```

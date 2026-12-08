@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Leaderboard;
+:Fetch User Progress;
+:Fetch Competitors' Progress;
+if (Is progress data available?) then (yes)
+  :Calculate Rankings;
+  :Display Leaderboard;
+  :Locate Own Position;
+  :Compare Progress with Others;
+  :Evaluate Performance;
+else (no)
+  :Display "No data available to compare";
+endif
+stop
+@enduml

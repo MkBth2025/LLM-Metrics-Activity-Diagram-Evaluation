@@ -1,0 +1,25 @@
+@startuml
+start
+:User opens ALFRED;
+:User says "Learn about art exhibitions or museums";
+if (What to explore?) then (art exhibitions)
+  :Retrieve upcoming art exhibitions;
+  :Display list of exhibitions;
+  :User selects an exhibition;
+  :Show details (dates, location, description);
+  if (More details needed?) then (yes)
+    :Provide additional info (pricing, accessibility);
+  else (no)
+  endif
+else (museums)
+  :Retrieve nearby museums;
+  :Display list of museums;
+  :User selects a museum;
+  :Show museum info (hours, exhibits, facilities);
+  if (Need directions?) then (yes)
+    :Provide navigation or public transport options;
+  else (no)
+  endif
+endif
+stop
+@enduml

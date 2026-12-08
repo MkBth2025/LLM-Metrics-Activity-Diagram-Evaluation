@@ -1,0 +1,31 @@
+@startuml
+start
+:User accesses online book reservation system;
+:Search for desired book;
+if (Book available?) then (yes)
+  :Display book details;
+  if (User logged in?) then (yes)
+    :Confirm reservation;
+  else (no)
+    :Prompt login / register;
+    if (Login successful?) then (yes)
+      :Confirm reservation;
+    else (no)
+      :Show error message;
+      stop
+    endif
+  endif
+  :System reserves the book;
+  :Send confirmation notification;
+  stop
+else (no)
+  :Display unavailability message;
+  if (Add to waiting list?) then (yes)
+    :Add user to waiting list;
+    :Notify when available;
+  else (no)
+    stop
+  endif
+  stop
+endif
+@enduml

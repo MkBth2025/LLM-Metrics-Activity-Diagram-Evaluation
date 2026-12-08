@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Monitor Player Progress;
+:Complete Task;
+if (Task has associated locked items?) then (yes)
+  :Unlock Items;
+  :Add Items to Player Inventory;
+  :Update Game State;
+  :Display Reward Notification;
+else (no)
+  :No unlocks available;
+endif
+:Continue Game Progression;
+stop
+@enduml
+```

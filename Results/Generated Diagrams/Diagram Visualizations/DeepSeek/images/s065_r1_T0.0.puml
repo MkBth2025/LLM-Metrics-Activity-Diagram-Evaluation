@@ -1,0 +1,23 @@
+@startuml
+start
+:Begin historical data load;
+repeat
+  :Extract all historical financial assistance data;
+  :Validate extracted data for completeness and format;
+  if (Data valid?) then (yes)
+    :Load data into FABS;
+    :Verify loaded data records and integrity;
+    if (Verification passed?) then (yes)
+      :Mark data load as complete;
+    else (no)
+      :Log verification errors;
+      :Rollback partial load and fix issues;
+    endif
+  else (no)
+    :Log validation errors and fix data;
+  endif
+repeat while (data load complete?) is (false) not (true)
+->;
+:Confirm historical data is available;
+stop
+@enduml

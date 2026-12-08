@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:User registers/logs into the system;
+:User creates an appointment;
+:System saves appointment details;
+:System schedules reminder notifications;
+
+repeat
+  :System checks current time;
+  if (Is it time to send a reminder?) then (yes)
+    :System retrieves appointment details;
+    if (Appointment still exists/not cancelled?) then (yes)
+      :System sends reminder notification to user;
+      if (User acknowledges the reminder?) then (yes)
+        :System marks reminder as acknowledged;
+        if (Is it the final reminder before appointment?) then (yes)
+          :System stops further reminders for this appointment;
+        else (no)
+          :System schedules next reminder;
+        endif
+      else (no)
+        :System schedules follow-up reminder;
+      endif
+    else (no)
+      :System cancels all reminders for appointment;
+    endif
+  else (no)
+    :System waits until next check interval;
+  endif
+repeat while (Is the appointment date/time in the future?) is (yes)
+->no;
+
+:User attends or misses appointment;
+:System archives appointment record;
+
+stop
+@enduml
+```

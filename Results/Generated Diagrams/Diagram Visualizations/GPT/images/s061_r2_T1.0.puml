@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Open diet planning feature;
+:Enter personal data;
+:Enter health information;
+:Enter dietary preferences;
+:Submit data;
+
+if (Is submitted data valid?) then (yes)
+  :Analyze user data;
+  :Generate personalized diet plan;
+  :Display diet plan to user;
+else (no)
+  :Show validation errors;
+  :Prompt user to correct data;
+endif
+
+stop
+@enduml

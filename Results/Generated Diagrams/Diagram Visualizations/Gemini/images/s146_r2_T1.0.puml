@@ -1,0 +1,22 @@
+@startuml
+start
+:Initiate Managed Backup Protocol;
+:Check System Status and Available Storage;
+if (Is System Ready and Storage Sufficient?) then (yes)
+  :Create Data Snapshot;
+  :Execute Data Backup Process;
+  :Verify Backup Integrity;
+  if (Is Backup Recoverable?) then (yes)
+    :Encrypt and Store Backup Securely;
+    :Update Backup Logs;
+    :Notify System Administrator of Success;
+  else (no)
+    :Log Integrity Verification Failure;
+    :Alert System Administrator of Failure;
+  endif
+else (no)
+  :Log Pre-condition Error;
+  :Alert System Administrator of Failure;
+endif
+stop
+@enduml

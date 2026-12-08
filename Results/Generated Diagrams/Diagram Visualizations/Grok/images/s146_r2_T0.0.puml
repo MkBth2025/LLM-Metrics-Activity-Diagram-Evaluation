@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+:Initiate Managed Backup Protocol;
+:Authenticate System Administrator;
+:Check Backup Schedule/Trigger;
+if (Backup Due?) then (yes)
+  :Determine Backup Scope;
+  if (Backup Type?) then (full)
+    :Execute Full Backup;
+  else (incremental)
+    :Execute Incremental Backup;
+  endif
+  :Validate Backup Integrity;
+  if (Validation Successful?) then (yes)
+    :Encrypt Backup;
+    :Store to Secure Offsite Location;
+    :Update Backup Catalog;
+    :Log Operation Success;
+    :Notify Administrator;
+  else (no)
+    :Log Validation Failure;
+    :Alert Administrator;
+    :Trigger Recovery Protocol;
+  endif
+else (no)
+  :Log No Backup Needed;
+  :Schedule Next Check;
+endif
+stop
+@enduml
+```

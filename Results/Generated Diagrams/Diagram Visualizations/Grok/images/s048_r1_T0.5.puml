@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Monitor game activity;
+:Analyze for cheating;
+if (Cheating detected?) then (yes)
+  :Identify offender(s);
+  :Notify offender(s);
+  if (Violation requires suspension?) then (yes)
+    :Suspend account(s);
+  else (no)
+    :Log incident;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+stop
+@enduml
+```

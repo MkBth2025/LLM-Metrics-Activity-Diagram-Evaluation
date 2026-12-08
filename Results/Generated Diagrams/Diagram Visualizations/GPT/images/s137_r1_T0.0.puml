@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Admin accesses performance analytics;
+:Retrieve courses and student performance data;
+
+if (Courses available?) then (yes)
+  :For each course;
+  :Calculate student performance metrics;
+  :Rank students by performance;
+
+  if (Students found in course?) then (yes)
+    :Identify top-performing student(s);
+    :Generate top-performer list for the course;
+    :Display/report top-performing students to admin;
+  else (no)
+    :Mark course as having no student performance data;
+  endif
+
+  :Repeat for next course;
+else (no)
+  :Display no courses available;
+endif
+
+:Provide results for instructor recognition;
+stop
+
+@enduml

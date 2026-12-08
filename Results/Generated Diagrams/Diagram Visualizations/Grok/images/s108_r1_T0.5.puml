@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Faculty identifies research need\nfor digital collection;
+:Access repository system;
+:Navigate to "Recommend Digital Collection";
+:Complete recommendation form\n(title, description, scope,\nresearch relevance, sample items);
+if (Is form complete\nand valid?) then (yes)
+  :Submit recommendation;
+  :Receive confirmation of submission;
+  :System notifies repository team;
+else (no)
+  :Review error messages;
+  :Revise form details;
+  -> "Re-check form";
+endif
+stop
+@enduml
+```

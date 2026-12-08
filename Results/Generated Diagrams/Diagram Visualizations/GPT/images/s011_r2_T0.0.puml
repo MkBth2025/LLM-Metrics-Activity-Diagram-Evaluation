@@ -1,0 +1,17 @@
+@startuml
+start
+
+:User views a course;
+:System identifies the course area/topic;
+:System retrieves related courses;
+
+if (Related courses found?) then (yes)
+  :System generates recommendations;
+  :System displays related course recommendations to the user;
+  :User reviews recommended courses;
+else (no)
+  :System displays message that no related courses are available;
+endif
+
+stop
+@enduml

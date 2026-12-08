@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Library staff initiates search;
+:Enter search criteria;
+:System queries local collections;
+:System queries external trusted systems;
+:Retrieve metadata from external systems;
+if (Results found?) then (yes)
+  :Combine and deduplicate results;
+  :Display unified search results;
+  :Staff selects item;
+  :Provide seamless access to item;
+else (no)
+  :Display no results found;
+endif
+stop
+@enduml
+```

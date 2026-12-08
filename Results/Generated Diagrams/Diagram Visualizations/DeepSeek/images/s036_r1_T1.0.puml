@@ -1,0 +1,13 @@
+@startuml
+start
+:Request student enrollment;
+if (Class capacity reached?) then (yes)
+    :Reject enrollment;
+    :Notify admin: class is full;
+else (no)
+    :Enroll student in class;
+    :Update class capacity;
+    :Notify admin: enrollment successful;
+endif
+stop
+@enduml

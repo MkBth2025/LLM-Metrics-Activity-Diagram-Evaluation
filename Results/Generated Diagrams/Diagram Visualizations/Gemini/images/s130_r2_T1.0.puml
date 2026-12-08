@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin selects a book;
+:System checks book availability;
+if (Is book unavailable?) then (yes)
+  :System retrieves waiting list;
+  :Admin views waiting list;
+  :Admin modifies waiting list (Add/Remove users);
+  :System updates waiting list;
+  :System updates demand metrics;
+else (no)
+  :System displays book as available;
+  :Waiting list maintenance not required;
+endif
+stop
+@enduml

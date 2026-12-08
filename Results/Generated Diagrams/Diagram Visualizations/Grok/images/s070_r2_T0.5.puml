@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+:Navigate to Profile;
+:Select "Change Account Type";
+:View available types;
+:Choose new account type;
+if (Different from current?) then (yes)
+  :Review summary;
+  if (User confirms?) then (yes)
+    :Submit change request;
+    if (Update successful?) then (yes)
+      :Update account type;
+      :Show success message;
+      :Return to Profile;
+    else (no)
+      :Show error message;
+      :Return to selection;
+    endif
+  else (no)
+    :Cancel;
+    :Return to Profile;
+  endif
+else (no)
+  :Show message "Already on this type";
+  :Return to Profile;
+endif
+stop
+@enduml
+```

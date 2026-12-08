@@ -1,0 +1,14 @@
+@startuml
+start
+:Access Bond Management System;
+:Select Bond for Review;
+:Evaluate Bond Lifecycle Progress;
+if (Is Bond ready for release?) then (yes)
+  :Process Bond Release;
+  :Mark Bond as Released;
+else (no)
+  :Update Bond Status;
+  :Continue Tracking Bond;
+endif
+stop
+@enduml

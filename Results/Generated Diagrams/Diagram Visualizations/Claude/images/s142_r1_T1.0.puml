@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Visit the website;
+:Navigate to Courses section;
+:System loads upcoming courses;
+
+if (Courses available?) then (yes)
+  :Display list of upcoming courses;
+  :Browse through course list;
+  
+  if (Apply filters or search?) then (yes)
+    :Enter search criteria or select filters;
+    :System filters course list;
+    
+    if (Results found?) then (yes)
+      :Display filtered courses;
+    else (no)
+      :Display "No courses found" message;
+      :Suggest clearing filters;
+    endif
+  else (no)
+    :View all upcoming courses;
+  endif
+  
+  :Select a course to view details;
+  :Display course details (date, time, description, instructor);
+  
+  if (Course suitable?) then (yes)
+    :Proceed to enrollment or registration;
+  else (no)
+    :Return to course list;
+    :Browse other courses;
+  endif
+  
+else (no)
+  :Display "No upcoming courses available" message;
+  :Suggest checking back later or subscribing for notifications;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:User opens the application;
+:System displays cryptocurrency options;
+:User selects a cryptocurrency;
+if (Is historical data available?) then (yes)
+  :System fetches price history;
+  :Calculate growth trends;
+  :Display growth trends chart;
+else (no)
+  :Show error: No data available;
+endif
+:User views trends;
+stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:User selects "View Weekly Workout Plan";
+while (User authenticated?) is (no)
+  :Display login form;
+  :User enters credentials;
+  if (Credentials valid?) then (yes)
+    :Log user in;
+  else (no)
+    :Show error message;
+  endif
+endwhile (yes)
+:System retrieves current week's workout plan;
+if (Plan found?) then (yes)
+  :Display weekly schedule (e.g., daily workouts);
+  :User views plan details;
+else (no)
+  :Show "No workout plan this week" message;
+endif
+stop
+@enduml

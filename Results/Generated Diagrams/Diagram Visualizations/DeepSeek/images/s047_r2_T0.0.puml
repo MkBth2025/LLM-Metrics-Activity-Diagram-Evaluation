@@ -1,0 +1,12 @@
+@startuml
+start
+:Access Course Content;
+:Undergo Learning Activities;
+if (All completion criteria met?) then (yes)
+  :Issue Certificate;
+  stop
+else (no)
+  :Continue Course;
+  :Undergo Learning Activities;
+  endif
+@enduml

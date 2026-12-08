@@ -1,0 +1,28 @@
+family,metric,context,test,n_stories,n_excluded,k,chi2,df,p,kendalls_W,status,p_holm
+models_pooled_over_temperature,any_defect,all,Friedman,150,0,5,35.99999999999754,4,2.8936961514987675e-07,0.059999999999995904,ok,2.8936961514987675e-07
+models_within_temperature,any_defect,T 0.0,Friedman,150,0,5,11.999999999989075,4,0.01735126523674575,0.019999999999981793,ok,0.052053795710237244
+models_within_temperature,any_defect,T 0.5,Friedman,150,0,5,11.999999999989075,4,0.01735126523674575,0.019999999999981793,ok,0.052053795710237244
+models_within_temperature,any_defect,T 1.0,Friedman,150,0,5,11.999999999989075,4,0.01735126523674575,0.019999999999981793,ok,0.052053795710237244
+temperatures_within_model,any_defect,GPT,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,any_defect,Claude,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,any_defect,DeepSeek,Friedman,150,0,3,5.0527483431829304e-12,2,0.9999999999974736,1.6842494477276435e-14,ok,1.0
+temperatures_within_model,any_defect,Gemini,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,any_defect,Grok,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+models_pooled_over_temperature,fr_defect,all,Friedman,150,0,5,32.000000000005066,4,1.9130979702228446e-06,0.053333333333341774,ok,1.9130979702228446e-06
+models_within_temperature,fr_defect,T 0.0,Friedman,150,0,5,7.9999999999926725,4,0.0915781944439393,0.013333333333321122,ok,0.0915781944439393
+models_within_temperature,fr_defect,T 0.5,Friedman,150,0,5,11.999999999989075,4,0.01735126523674575,0.019999999999981793,ok,0.052053795710237244
+models_within_temperature,fr_defect,T 1.0,Friedman,150,0,5,11.999999999989075,4,0.01735126523674575,0.019999999999981793,ok,0.052053795710237244
+temperatures_within_model,fr_defect,GPT,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,fr_defect,Claude,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,fr_defect,DeepSeek,Friedman,150,0,3,0.25000000000545675,2,0.8824969025821876,0.0008333333333515225,ok,1.0
+temperatures_within_model,fr_defect,Gemini,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,fr_defect,Grok,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+models_pooled_over_temperature,implicit_end,all,Friedman,150,0,5,220.00614439324144,4,1.8689933295664265e-46,0.3666769073220691,ok,1.8689933295664265e-46
+models_within_temperature,implicit_end,T 0.0,Friedman,150,0,5,114.32258064515847,4,8.705647282387822e-24,0.19053763440859744,ok,1.7411294564775643e-23
+models_within_temperature,implicit_end,T 0.5,Friedman,150,0,5,127.99999999999866,4,1.0424770788573008e-26,0.2133333333333311,ok,3.1274312365719026e-26
+models_within_temperature,implicit_end,T 1.0,Friedman,150,0,5,95.42857142857036,4,9.238582583420838e-20,0.15904761904761727,ok,9.238582583420838e-20
+temperatures_within_model,implicit_end,GPT,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,implicit_end,Claude,Friedman,150,0,3,6.000000000009696,2,0.049787068367622575,0.020000000000032322,ok,0.2489353418381129
+temperatures_within_model,implicit_end,DeepSeek,Friedman,150,0,3,0.14606741573097068,2,0.9295694956941688,0.0004868913857699023,ok,1.0
+temperatures_within_model,implicit_end,Gemini,Friedman,150,0,3,0.0,2,1.0,0.0,ok,1.0
+temperatures_within_model,implicit_end,Grok,Friedman,150,0,3,2.0000000000133373,2,0.3678794411689891,0.006666666666711125,ok,1.0

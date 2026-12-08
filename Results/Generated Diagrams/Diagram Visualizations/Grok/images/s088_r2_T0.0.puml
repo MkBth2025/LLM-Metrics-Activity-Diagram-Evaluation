@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Access student dashboard;
+:Navigate to Current Semester Courses;
+:System retrieves enrolled courses;
+if (Courses found?) then (yes)
+  :Display course list\nwith schedule details;
+  :Review and track schedule;
+else (no)
+  :Display "No courses enrolled\nthis semester";
+endif
+stop
+@enduml
+```

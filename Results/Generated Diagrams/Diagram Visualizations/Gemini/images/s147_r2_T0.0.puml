@@ -1,0 +1,16 @@
+@startuml
+start
+:Initialize heart rate monitor;
+repeat
+  :Read heart rate data;
+  if (Is heart rate normal?) then (yes)
+    :Log normal health data;
+  else (no)
+    :Log abnormal health data;
+    :Send alert to user;
+  endif
+  :Update health tracking history;
+repeat while (Continue monitoring?) is (yes)
+->no;
+stop
+@enduml

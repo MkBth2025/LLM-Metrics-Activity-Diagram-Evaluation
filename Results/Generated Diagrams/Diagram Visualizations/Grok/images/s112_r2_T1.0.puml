@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:Launch ALFRED;
+:Navigate to Cultural Content section;
+:Request information on art exhibitions or museums;
+
+if (Prefer exhibitions or museums?) then (Exhibitions)
+  :Search for current art exhibitions;
+  :Display list of exhibitions (with dates, locations);
+else (Museums)
+  :Search for nearby museums;
+  :Display list of museums (with opening hours, highlights);
+endif
+
+:Select specific item from list;
+:View detailed information;
+:ALFRED presents content in accessible format\n(large text, voice narration);
+
+if (Explore more content?) then (yes)
+  :Access additional resources\n(images, descriptions, audio guides);
+  :Continue learning;
+else (no)
+  :Return to main menu;
+endif
+
+stop
+@enduml
+```

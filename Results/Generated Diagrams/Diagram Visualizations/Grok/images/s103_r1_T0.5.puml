@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Admin Panel;
+:Navigate to User Management;
+:Select Target User;
+:Enter Max Uncontrolled Transactions Limit;
+if (Is input valid?) then (yes)
+  :Save limit to user profile;
+  :Update system risk parameters;
+  :Log configuration change;
+  :Notify admin of success;
+else (no)
+  :Display validation error;
+  :Prompt admin to correct value;
+endif
+stop
+@enduml
+```

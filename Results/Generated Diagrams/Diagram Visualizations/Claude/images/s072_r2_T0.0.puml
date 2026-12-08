@@ -1,0 +1,62 @@
+```plantuml
+@startuml
+start
+
+:Research evaluation manager initiates data review;
+:Retrieve research data and publications;
+
+if (Data has affiliation information?) then (yes)
+  :Check affiliation details;
+  if (Affiliation matches our institution?) then (yes)
+    :Mark data as properly attributed;
+    :Include data in citation metrics calculation;
+    if (Citation metrics updated successfully?) then (yes)
+      :Generate citation metrics report;
+      :Notify stakeholders of updated metrics;
+    else (no)
+      :Log metrics update error;
+      :Escalate to system administrator;
+    endif
+  else (no)
+    :Flag data for affiliation correction;
+    :Contact data owner or author;
+    :Request affiliation update;
+    if (Author updates affiliation?) then (yes)
+      :Verify updated affiliation;
+      :Re-process data for citation metrics;
+    else (no)
+      :Document unresolved affiliation issue;
+      :Exclude data from citation metrics;
+    endif
+  endif
+else (no)
+  :Flag data as missing affiliation;
+  :Search for author affiliation in records;
+  if (Affiliation found in records?) then (yes)
+    :Add affiliation to data;
+    :Validate affiliation accuracy;
+  else (no)
+    :Contact author for affiliation details;
+    if (Author provides affiliation?) then (yes)
+      :Add provided affiliation to data;
+    else (no)
+      :Mark data as unattributed;
+      :Exclude from citation metrics;
+    endif
+  endif
+endif
+
+:Save attribution audit log;
+:Review overall attribution compliance;
+
+if (All data properly attributed?) then (yes)
+  :Finalize citation metrics report;
+  :Submit report to management;
+else (no)
+  :Generate list of unresolved attribution issues;
+  :Schedule follow-up review;
+endif
+
+stop
+@enduml
+```

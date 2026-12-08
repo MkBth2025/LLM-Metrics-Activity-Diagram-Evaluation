@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Review product goals and key metrics;
+:Identify potential workflow candidates;
+:Analyze usage data, error rates and user feedback;
+if (Is data sufficient?) then (yes)
+else (no)
+  :Collect additional data\n(surveys/interviews);
+endif
+:Score workflows by impact and frequency;
+:Rank and prioritize candidates;
+:Output prioritized list of\nworkflows to test;
+stop
+@enduml
+```

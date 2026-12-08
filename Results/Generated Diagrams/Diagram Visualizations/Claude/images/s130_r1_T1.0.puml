@@ -1,0 +1,66 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses the library management system;
+:Admin navigates to the waiting list management section;
+:Admin searches for a specific book;
+
+if (Book found in system?) then (yes)
+  if (Book is available?) then (yes)
+    :Display book availability status;
+    :No waiting list action needed;
+  else (no)
+    :Display book as unavailable;
+    :Admin checks current waiting list for the book;
+    if (Patron wants to join waiting list?) then (yes)
+      :Admin enters patron details;
+      if (Patron already on waiting list?) then (yes)
+        :Display error - Patron already on waiting list;
+      else (no)
+        :Add patron to waiting list;
+        :Assign position number in queue;
+        :Send confirmation notification to patron;
+        :Update waiting list records;
+      endif
+    else (no)
+      if (Admin wants to remove patron from waiting list?) then (yes)
+        :Admin selects patron from waiting list;
+        if (Patron exists on waiting list?) then (yes)
+          :Remove patron from waiting list;
+          :Reorder remaining queue positions;
+          :Send cancellation notification to patron;
+          :Update waiting list records;
+        else (no)
+          :Display error - Patron not found on waiting list;
+        endif
+      else (no)
+        :Admin reviews waiting list;
+        :Display all patrons in queue order;
+      endif
+    endif
+    if (Book becomes available?) then (yes)
+      :Notify first patron on waiting list;
+      :Set reservation hold period;
+      if (Patron claims book within hold period?) then (yes)
+        :Remove patron from waiting list;
+        :Process book checkout;
+        :Update book availability status;
+      else (no)
+        :Remove patron from waiting list;
+        :Move to next patron in queue;
+        :Notify next patron;
+      endif
+    else (no)
+      :Waiting list remains active;
+    endif
+  endif
+else (no)
+  :Display error - Book not found in system;
+  :Admin may add book to system;
+endif
+
+:Save and update all waiting list changes;
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+@startuml
+start
+:Navigate to Courses page;
+:Retrieve upcoming courses;
+:Display list of upcoming courses;
+:Browse courses;
+if (Filter or search required?) then (yes)
+  :Apply search criteria or filters;
+  :Refresh course list;
+  :Browse updated list;
+else (no)
+endif
+if (Suitable course found?) then (yes)
+  :Select course;
+  :View course details;
+else (no)
+  :Leave courses page;
+endif
+stop
+@enduml

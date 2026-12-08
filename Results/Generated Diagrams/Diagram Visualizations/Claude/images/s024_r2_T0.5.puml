@@ -1,0 +1,32 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses the system;
+:Admin navigates to loan management;
+:System retrieves list of borrowed items;
+:Admin selects a borrowed item to review;
+:System checks return date;
+
+if (Is item returned late?) then (yes)
+  :System calculates fine amount based on overdue days;
+  :Admin reviews fine details;
+  if (Admin confirms fine application?) then (yes)
+    :System applies fine to borrower account;
+    :System updates loan record with fine status;
+    :System sends notification to borrower;
+    :Fine successfully recorded;
+  else (no)
+    :Admin cancels fine application;
+    :No fine applied;
+  endif
+else (no)
+  :System displays no fine required message;
+  :Item returned on time, no action needed;
+endif
+
+:Admin reviews updated loan records;
+
+stop
+@enduml
+```

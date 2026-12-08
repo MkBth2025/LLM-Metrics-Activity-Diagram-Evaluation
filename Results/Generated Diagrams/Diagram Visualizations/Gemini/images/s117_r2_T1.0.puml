@@ -1,0 +1,15 @@
+@startuml
+start
+:Access work record in library system;
+:Initiate supplementary file upload;
+:Select supplementary file (e.g., dataset, slideshow);
+if (Does the file have a DOI?) then (yes)
+  :Enter DOI for the supplementary file;
+else (no)
+  :Proceed without DOI;
+endif
+:Submit upload request;
+:System processes file and metadata;
+:System associates supplementary file and DOI with the work;
+stop
+@enduml

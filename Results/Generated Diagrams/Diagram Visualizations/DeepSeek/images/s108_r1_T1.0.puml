@@ -1,0 +1,16 @@
+@startuml
+start
+:Access "Recommend Collection" feature;
+:Fill in collection details\n(title, description, research purpose);
+note right: Mandatory fields are marked with *
+:Upload supporting documents\n(optional);
+:Submit recommendation;
+if (All mandatory fields completed?) then (yes)
+  :Save recommendation to repository system;
+  :Send confirmation email to faculty member;
+  stop
+else (no)
+  :Display error: missing required fields;
+  -> :Fill in collection details\n(title, description, research purpose);
+endif
+@enduml

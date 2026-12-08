@@ -1,0 +1,14 @@
+@startuml
+start
+:User subscribes to discount notifications;
+:System starts monitoring;
+repeat
+  :Check for discounted courses;
+  if (Discounted course found?) then (yes)
+    :Send notification to user;
+  else (no)
+  endif
+repeat while (User still subscribed?) is (yes)
+-> yes;
+stop
+@enduml

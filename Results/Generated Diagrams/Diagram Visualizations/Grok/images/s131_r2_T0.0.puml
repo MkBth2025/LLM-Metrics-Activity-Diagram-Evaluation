@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Access Archival Description Management;
+
+if (Choose operation?) then (create)
+  :Enter new description details;
+  :Validate input;
+  if (Valid?) then (yes)
+    :Save to repository;
+    :Confirm creation;
+  else (no)
+    :Show validation errors;
+  endif
+elseif (update) then
+  :Search and select existing description;
+  :Load and modify details;
+  :Validate changes;
+  if (Valid?) then (yes)
+    :Update record in repository;
+    :Confirm update;
+  else (no)
+    :Show validation errors;
+  endif
+else (delete)
+  :Search and select description;
+  :Review details;
+  if (Confirm deletion?) then (yes)
+    :Delete from repository;
+    :Confirm deletion;
+  else (no)
+    :Cancel operation;
+  endif
+endif
+
+:View updated repository records;
+stop
+@enduml
+```

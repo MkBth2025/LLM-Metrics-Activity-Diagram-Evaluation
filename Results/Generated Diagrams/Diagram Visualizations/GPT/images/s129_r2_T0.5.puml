@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Identify dataset for potential reuse;
+:Determine required information for reuse;
+:Check available documentation and metadata;
+
+if (Are all necessary details available?) then (yes)
+  :Confirm dataset is ready for reuse;
+  :Inform data manager that required information is complete;
+else (no)
+  :Identify missing information;
+  :Request or collect additional details;
+  :Update documentation and metadata;
+  if (Are all necessary details now available?) then (yes)
+    :Confirm dataset is ready for reuse;
+    :Inform data manager that required information is complete;
+  else (no)
+    :Flag dataset as not ready for reuse;
+    :Inform data manager of remaining gaps;
+  endif
+endif
+
+stop
+@enduml

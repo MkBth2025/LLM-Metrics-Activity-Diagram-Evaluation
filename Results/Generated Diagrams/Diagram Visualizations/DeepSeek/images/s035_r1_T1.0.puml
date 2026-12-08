@@ -1,0 +1,19 @@
+@startuml
+start
+:Identify all assignments with deadline passed;
+repeat
+  :Select next assignment;
+  :Get list of students enrolled in this assignment;
+  repeat
+    :Select next student;
+    if (Student submitted the assignment?) then (no)
+      :Notify student about missed deadline;
+    else (yes)
+      :No action;
+    endif
+  repeat while (More students in list?) is (yes)
+  -> no;
+repeat while (More assignments?) is (yes)
+-> no;
+stop
+@enduml

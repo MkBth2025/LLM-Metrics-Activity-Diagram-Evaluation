@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Complete current level;
+:Submit score;
+:Update player progress and statistics;
+:Load latest leaderboard data;
+if (Leaderboard loaded successfully?) then (yes)
+  :Display leaderboard;
+  :Highlight player's rank and progress;
+  :Player views performance metrics;
+else (no)
+  :Show error notification;
+  :Display local/cached progress only;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:User submits help-wanted ad;
+:System saves ad as "pending review";
+:Admin reviews ad;
+if (Approved?) then (yes)
+  :Publish ad;
+  stop
+else (no)
+  :Reject ad;
+  stop
+endif
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:View instructor's answer;
+:Review answer content;
+:Select quality rating;
+if (Add comments?) then (yes)
+  :Enter feedback comments;
+else (no)
+endif
+:Submit rating and feedback;
+:System records the feedback;
+:Display confirmation;
+stop
+@enduml
+```

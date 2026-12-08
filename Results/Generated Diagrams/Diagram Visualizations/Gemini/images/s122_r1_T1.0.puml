@@ -1,0 +1,18 @@
+@startuml
+start
+:Open health tracking application;
+:Navigate to Health Progress section;
+:Select specific progress data to share;
+:Choose "Share" option;
+if (Select sharing method) then (Social Media)
+  :Select social media platform;
+  :Add motivational message;
+  :Post progress update;
+else (Direct Contacts)
+  :Select friends or family contacts;
+  :Add personal message;
+  :Send progress directly;
+endif
+:Display sharing success confirmation;
+stop
+@enduml

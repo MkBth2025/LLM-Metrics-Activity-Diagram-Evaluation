@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify data asset to be reused;
+:Determine required information for data reuse;
+:Review currently available data details;
+if (Are all necessary details available?) then (yes)
+  :Confirm data readiness;
+else (no)
+  :Identify missing information;
+  :Gather missing details from sources;
+endif
+:Ensure all necessary details are documented;
+stop
+@enduml

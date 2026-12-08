@@ -1,0 +1,46 @@
+@startuml
+start
+
+:Access application submission portal;
+:Begin new application;
+:Enter personal and application information;
+:Upload required documents;
+
+if (All required information\nand documents provided?) then (yes)
+  :Review application details;
+  :Submit application;
+  :System validates submission;
+  if (Submission valid?) then (yes)
+    :System records application;
+    :System initiates county transaction;
+    :Receive submission confirmation;
+  else (no)
+    :Receive validation errors;
+    :Correct information or documents;
+    :Resubmit application;
+    :System records application;
+    :System initiates county transaction;
+    :Receive submission confirmation;
+  endif
+else (no)
+  :Receive prompt to complete missing\ninformation or documents;
+  :Provide missing information/documents;
+  :Review application details;
+  :Submit application;
+  :System validates submission;
+  if (Submission valid?) then (yes)
+    :System records application;
+    :System initiates county transaction;
+    :Receive submission confirmation;
+  else (no)
+    :Receive validation errors;
+    :Correct information or documents;
+    :Resubmit application;
+    :System records application;
+    :System initiates county transaction;
+    :Receive submission confirmation;
+  endif
+endif
+
+stop
+@enduml

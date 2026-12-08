@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Identify doubt/question;
+:Access course platform;
+:Navigate to Q&A section;
+:Compose question;
+if (Question is clear and complete?) then (yes)
+  :Submit question;
+  :Instructor is notified;
+  :Instructor reviews question;
+  :Instructor provides answer;
+  :User receives answer;
+  :Review answer;
+  :Doubts clarified;
+else (no)
+  :Revise question;
+endif
+stop
+@enduml
+```

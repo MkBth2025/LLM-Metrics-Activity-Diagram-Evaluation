@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Record new BMI value;
+:Retrieve previous BMI value;
+
+if (Previous BMI exists?) then (yes)
+  :Calculate BMI change;
+  if (Change is significant?) then (yes)
+    :Generate notification;
+    :Send notification to user;
+    :User receives BMI change alert;
+  else (no)
+    :Do not send notification;
+  endif
+else (no)
+  :Store BMI as baseline;
+endif
+
+stop
+@enduml

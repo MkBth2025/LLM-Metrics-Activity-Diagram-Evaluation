@@ -1,0 +1,19 @@
+@startuml
+start
+:Archivist begins managing scans;
+if (Action?) then (Create new scan)
+  :Digitize archival material;
+  :Enter metadata\n(educational visit, tags, description);
+  :Store scan in repository;
+else (Find existing scan)
+  :Enter search criteria;
+  :Query repository;
+  if (Matching scans found?) then (yes)
+    :Select scan for reuse;
+    :Download or link for future educational visit;
+  else (no)
+    :No matching scans;
+  endif
+endif
+stop
+@enduml

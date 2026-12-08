@@ -1,0 +1,19 @@
+@startuml
+start
+:Administrator logs in;
+:View camp schedule;
+:Select scheduled task or event;
+:Modify details\n(time, date, resources);
+:Submit modifications;
+if (Are changes valid?) then (yes)
+  :Confirm update;
+  :Save changes to schedule;
+  :Show updated schedule;
+  stop
+else (no)
+  :Display validation errors;
+  :Return to modify details;
+  note right: Loop for corrections
+  -> Modify details;
+endif
+@enduml

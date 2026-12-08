@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Collect research output data;
+:Review authorship and affiliation details;
+
+if (Affiliation correctly attributed?) then (yes)
+  :Validate data for citation tracking;
+  :Include data in citation metrics;
+else (no)
+  :Identify missing or incorrect affiliation;
+  :Request correction from author or data source;
+  :Update affiliation information;
+  :Revalidate corrected data;
+  :Include data in citation metrics;
+endif
+
+stop
+@enduml

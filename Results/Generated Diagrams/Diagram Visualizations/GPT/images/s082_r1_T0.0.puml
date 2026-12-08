@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Launch game;
+:Detect hardware components;
+:Identify CPU;
+:Identify GPU;
+:Identify RAM;
+:Check display capabilities;
+
+:Analyze hardware profile;
+:Compare hardware profile with settings database;
+
+if (Hardware detected successfully?) then (yes)
+  :Determine optimal graphics settings;
+  :Generate recommended preset;
+  :Display suggested graphics settings to player;
+  
+  if (Player accepts suggested settings?) then (yes)
+    :Apply recommended graphics settings;
+  else (no)
+    :Allow player to customize settings manually;
+    :Apply selected custom settings;
+  endif
+else (no)
+  :Use default graphics settings;
+  :Notify player that hardware detection failed;
+endif
+
+:Save graphics settings;
+stop
+@enduml

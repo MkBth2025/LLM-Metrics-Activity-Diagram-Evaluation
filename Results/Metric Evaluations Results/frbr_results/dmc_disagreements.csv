@@ -1,0 +1,6 @@
+model,temperature,run,excel_row,repairs,unreachable_nodes,has_fork,has_jump,unreachable_statements
+DeepSeek,T 0.5,2,153,IMPLICIT_CLOSE_FORK,join,True,True,0
+DeepSeek,T 1.0,1,166,,join,True,False,0
+DeepSeek,T 1.0,2,181,DUPLICATE_ELSE,connector:note: loop back to start not shown for simplicity,False,True,0
+DeepSeek,T 0.5,2,191,IMPLICIT_CLOSE_REPEAT,decision | decision,False,False,0
+DeepSeek,T 0.0,2,275,IMPLICIT_CLOSE_REPEAT,decision,False,False,0

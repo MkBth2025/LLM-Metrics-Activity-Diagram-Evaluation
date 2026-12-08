@@ -1,0 +1,15 @@
+@startuml
+start
+:Navigate to System Messages management;
+:Initiate new system-wide message;
+:Enter message content (e.g., downtime notification);
+:Select start date and time;
+:Select end date and time;
+if (Are dates and times valid?) then (yes)
+  :Save message schedule;
+  :System confirms message scheduled;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

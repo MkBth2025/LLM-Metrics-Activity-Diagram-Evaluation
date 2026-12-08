@@ -1,0 +1,14 @@
+@startuml
+start
+:Prepare FABS for go-live;
+:Load historical financial assistance data;
+if (Data loaded successfully?) then (yes)
+  :Enable system access;
+  :Agency user accesses FABS;
+  :View complete historical records;
+else (no)
+  :Log load error;
+  :Troubleshoot and reload data;
+endif
+stop
+@enduml

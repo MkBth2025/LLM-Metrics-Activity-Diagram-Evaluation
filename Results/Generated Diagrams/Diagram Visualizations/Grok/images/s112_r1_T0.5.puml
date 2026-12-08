@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+
+:Launch ALFRED;
+:Request information about\nart exhibitions or museums;
+
+if (Choose exhibitions?) then (yes)
+  :Retrieve upcoming art exhibitions;
+  :Display list with simple descriptions;
+else (museums)
+  :Retrieve nearby or recommended museums;
+  :Display list with easy navigation;
+endif
+
+:Select specific exhibition or museum;
+:Present detailed cultural content\n(images, audio description, large text);
+
+if (Want to explore more?) then (yes)
+  :Provide additional recommendations\nor virtual tour option;
+  :Continue exploring;
+else (no)
+  :End learning session;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to Workout Plan section;
+:Retrieve weekly workout plan;
+if (Workout plan exists?) then (yes)
+  :Display weekly workout plan;
+  :Review weekly routine;
+else (no)
+  :Display "No workout plan found" message;
+  :Prompt to create a new workout plan;
+endif
+stop
+@enduml

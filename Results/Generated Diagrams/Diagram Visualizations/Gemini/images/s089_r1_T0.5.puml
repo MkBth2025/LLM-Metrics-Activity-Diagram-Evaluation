@@ -1,0 +1,14 @@
+@startuml
+start
+:Open search interface;
+:Select search target (Reports or Datasets);
+:Input search terms (Keywords or Titles);
+:Submit search request;
+if (Are matching results found?) then (yes)
+  :Display search results;
+  :Locate needed information;
+else (no)
+  :Display "No results found" message;
+endif
+stop
+@enduml

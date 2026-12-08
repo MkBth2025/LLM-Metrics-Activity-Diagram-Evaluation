@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:Player requests to save game;
+
+:System checks available storage;
+
+if (Storage available?) then (yes)
+  :Capture current game state;
+  :Serialize game data;
+  if (Save slot selected?) then (yes)
+    :Write data to selected slot;
+  else (no)
+    :Prompt player to choose save slot;
+    if (Player selects a slot?) then (yes)
+      :Write data to selected slot;
+    else (no)
+      :Cancel save operation;
+      stop
+    endif
+  endif
+  :Confirm save successful;
+  :Display success message to player;
+else (no)
+  :Display error message;
+  :Notify player of insufficient storage;
+  stop
+endif
+
+:Player continues game;
+
+stop
+@enduml
+```

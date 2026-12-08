@@ -1,0 +1,19 @@
+@startuml
+start
+:Customer uses the app;
+if (Customer provides feedback?) then (yes)
+  :Customer submits feedback form;
+  :System saves feedback data;
+  :Developer opens feedback monitor;
+  :Developer reviews collected feedback;
+  if (Does feedback require app improvement?) then (yes)
+    :Developer plans updates;
+    :Developer implements changes to the app;
+  else (no)
+    :Developer archives feedback;
+  endif
+else (no)
+  :Customer continues using the app;
+endif
+stop
+@enduml

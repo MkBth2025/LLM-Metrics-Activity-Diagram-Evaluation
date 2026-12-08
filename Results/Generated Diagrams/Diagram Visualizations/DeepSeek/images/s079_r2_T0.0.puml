@@ -1,0 +1,19 @@
+@startuml
+start
+:Visit web archive search page;
+label enter_criteria
+:Enter search criteria;
+:Submit search query;
+:System queries archive;
+:Display results;
+if (Results found?) then (yes)
+  :Browse results;
+  :Select desired data;
+  :View/Download data;
+  stop
+else (no)
+  :Inform user no results found;
+  :Refine search criteria;
+  -> enter_criteria;
+endif
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+:Access Health Progress;
+:Choose "Share Progress" option;
+:Display sharing options;
+if (Share publicly?) then (yes)
+  :Select public platform (e.g., Facebook, Twitter);
+  :Compose public post;
+  :Share public post;
+else (no)
+  :Select recipients (contacts);
+  :Compose private message;
+  :Share privately;
+endif
+if (Sharing successful?) then (yes)
+  :Show confirmation;
+  stop
+else (no)
+  :Display error;
+  if (Retry?) then (yes)
+    :Return to sharing step;
+    note right: Go back to appropriate\ncompose/share step
+    stop
+  else (no)
+    :Cancel sharing;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+start
+:User requests content recommendations;
+if (Location known?) then (yes)
+  :Retrieve user's location;
+else (no)
+  :Prompt user to enter location;
+  :User provides location;
+endif
+:Fetch relevant news events for that location;
+if (Relevant news events found?) then (yes)
+  :Generate content recommendations based on news events;
+  :Display recommendations to user;
+else (no)
+  :Display message: "No relevant news events available";
+endif
+stop
+@enduml

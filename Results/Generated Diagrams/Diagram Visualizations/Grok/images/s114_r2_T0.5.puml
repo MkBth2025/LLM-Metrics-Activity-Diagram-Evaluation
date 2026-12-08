@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:Review hearing schedule and case details;
+:Prepare required documents and evidence;
+:Setup hearing environment\n(physical or virtual);
+:Notify all participants with details and instructions;
+
+if (All requirements met?) then (yes)
+  :Confirm participant readiness\nand availability;
+else (no)
+  :Address missing requirements;
+  :Update preparations;
+  -> back to requirements check;
+endif
+
+if (Participants ready?) then (yes)
+  :Support hearing execution;
+  :Monitor proceedings and provide assistance;
+  :Handle any real-time issues;
+else (no)
+  :Assist participants to meet readiness criteria;
+  -> back to participant confirmation;
+endif
+
+:Complete post-hearing documentation;
+stop
+@enduml
+```

@@ -1,0 +1,29 @@
+@startuml
+start
+:Repository Manager initiates collection composition;
+if (Composition method?) then (Shared Provenance)
+  :Define provenance criteria (creator, source, date, etc.);
+  :Search repository for objects matching provenance;
+  if (Matching objects found?) then (yes)
+    :Select objects to include;
+  else (no)
+    :Notify: no matching objects;
+    stop
+  endif
+else (Combine existing Collections / Objects)
+  :Select existing collections;
+  :Optionally add individual objects;
+  :Specify combination logic (union, intersection, difference);
+  :Preview combined set;
+  if (Preview acceptable?) then (yes)
+    :Proceed;
+  else (no)
+    :Adjust selection/logic;
+  endif
+endif
+:Create and name new collection;
+:Organize metadata and display order;
+:Save collection;
+:Collection composed and ready for use;
+stop
+@enduml

@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Review hearing schedule and case details;
+:Gather and organize required documents;
+:Prepare exhibits, evidence, and materials;
+:Notify all participants (parties, witnesses, counsel);
+:Send reminders and confirm attendance;
+
+if (All requirements met\nand participants ready?) then (yes)
+  :Set up hearing environment\n(physical room or virtual platform);
+  :Support hearing execution;
+  :Monitor proceedings and assist as needed;
+  :Record decisions and key outcomes;
+else (no)
+  :Address missing items or follow up with participants;
+  :Update preparations;
+endif
+
+:Finalize and archive hearing records;
+stop
+@enduml
+```

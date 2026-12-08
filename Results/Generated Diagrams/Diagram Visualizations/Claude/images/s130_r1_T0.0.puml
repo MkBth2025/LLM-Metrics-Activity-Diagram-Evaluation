@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses the book management system;
+:Admin searches for a specific book;
+
+if (Book found in system?) then (yes)
+  if (Book is available?) then (yes)
+    :Display book as available;
+    :No waiting list action needed;
+  else (no)
+    :Display book as unavailable;
+    :Admin accesses waiting list for the book;
+    if (Patron requests to be added to waiting list?) then (yes)
+      :Admin adds patron to waiting list;
+      :System records patron position in queue;
+      :System notifies patron of their position;
+      if (Book becomes available?) then (yes)
+        :System identifies next patron on waiting list;
+        :System notifies patron that book is available;
+        :Admin reserves book for patron;
+        if (Patron confirms reservation?) then (yes)
+          :Book is checked out to patron;
+          :Patron is removed from waiting list;
+        else (no)
+          :Patron is removed from waiting list;
+          :System moves to next patron in queue;
+        endif
+      else (no)
+        :Patron remains on waiting list;
+        :Admin monitors waiting list demand;
+      endif
+    else (no)
+      :Admin reviews current waiting list;
+      if (Admin wants to remove a patron?) then (yes)
+        :Admin selects patron to remove;
+        :Patron is removed from waiting list;
+        :Waiting list positions are updated;
+      else (no)
+        :Admin views waiting list statistics;
+        :Admin assesses demand for the book;
+      endif
+    endif
+  endif
+else (no)
+  :Display book not found message;
+  :Admin verifies book details;
+endif
+
+:Admin saves changes to the system;
+stop
+@enduml
+```

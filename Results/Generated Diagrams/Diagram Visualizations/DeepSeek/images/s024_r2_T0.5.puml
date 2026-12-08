@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin selects a late return;
+:Retrieve borrowing details;
+if (Is return late?) then (yes)
+  :Calculate days overdue;
+  :Calculate fine amount (days * rate);
+  if (Fine exceeds maximum?) then (yes)
+    :Set fine to maximum cap;
+  else (no)
+  endif
+  :Apply fine to member account;
+  :Update borrowing record;
+  :Notify member about fine;
+else (no)
+  :No fine applied;
+endif
+stop
+@enduml

@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:User initiates dataset creation;
+:User fills in dataset details and metadata;
+:User selects "Hidden" state for the dataset;
+:System validates dataset information;
+
+if (Validation successful?) then (yes)
+  :System saves dataset in hidden state;
+  :Dataset is not publicly discoverable;
+  :User receives confirmation of hidden dataset creation;
+  
+  if (User wants to continue editing?) then (yes)
+    :User edits dataset content and metadata;
+    
+    if (User ready to publish?) then (yes)
+      :User changes dataset state to "Public";
+      :System publishes dataset;
+      :Dataset becomes publicly discoverable;
+    else (no)
+      :Dataset remains in hidden state;
+    endif
+    
+  else (no)
+    :Dataset remains saved in hidden state;
+  endif
+
+else (no)
+  :System displays validation errors;
+  :User corrects dataset information;
+  :User resubmits dataset;
+  :System re-validates dataset information;
+  
+  if (Re-validation successful?) then (yes)
+    :System saves dataset in hidden state;
+    :User receives confirmation of hidden dataset creation;
+  else (no)
+    :User cancels dataset creation;
+  endif
+endif
+
+stop
+@enduml
+```

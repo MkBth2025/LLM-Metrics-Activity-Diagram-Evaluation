@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:User finishes or views a course;
+:System identifies the course topic/area;
+:System retrieves user's learning history;
+:System queries for related courses in same area;
+
+if (Related uncompleted courses found?) then (yes)
+  :Filter out completed courses;
+  :Rank by relevance, difficulty and popularity;
+  :Display personalized recommendations;
+else (no)
+  :Fetch popular courses in similar areas;
+  :Display alternative recommendations;
+endif
+
+:User receives and views recommendations;
+stop
+@enduml
+```

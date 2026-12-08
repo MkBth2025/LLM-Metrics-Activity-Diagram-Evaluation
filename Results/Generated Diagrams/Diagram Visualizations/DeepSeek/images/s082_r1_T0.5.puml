@@ -1,0 +1,15 @@
+@startuml
+start
+:Detect system hardware (CPU, GPU, RAM);
+if (Meets Ultra requirements?) then (Yes)
+  :Suggest Ultra graphics settings;
+elseif (Meets Recommended requirements?) then (Yes)
+  :Suggest High graphics settings;
+elseif (Meets Minimum requirements?) then (Yes)
+  :Suggest Medium graphics settings;
+else (No)
+  :Suggest Low graphics settings;
+endif
+:Display suggested settings to player;
+stop
+@enduml

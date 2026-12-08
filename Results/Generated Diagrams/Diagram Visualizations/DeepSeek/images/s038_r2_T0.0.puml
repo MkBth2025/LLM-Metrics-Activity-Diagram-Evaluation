@@ -1,0 +1,33 @@
+@startuml
+|API User|
+start
+:Request publisher status for user;
+
+|System|
+:Receive request;
+:Validate user ID;
+if (Valid?) then (yes)
+  :Fetch user permissions;
+  if (Has publisher role?) then (yes)
+    :Set isPublisher = true;
+  else (no)
+    :Set isPublisher = false;
+  endif
+  :Return success response with isPublisher;
+else (no)
+  :Return error response;
+endif
+
+|API User|
+:Receive response;
+if (Is error?) then (yes)
+  :Handle error;
+else (no)
+  if (isPublisher is true?) then (yes)
+    :Enable publisher functionality;
+  else (no)
+    :Enable standard functionality;
+  endif
+endif
+stop
+@enduml

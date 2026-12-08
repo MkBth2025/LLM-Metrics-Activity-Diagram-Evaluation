@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Open application or platform;
+:Navigate to cryptocurrency trends section;
+:Request growth trend data;
+
+if (Data available?) then (yes)
+  :Retrieve historical cryptocurrency data;
+  :Generate growth trend visualization;
+  :Display charts, metrics, and trend indicators;
+  :Review growth trends;
+  if (User wants more details?) then (yes)
+    :Select specific cryptocurrency or time range;
+    :Refresh visualization with filtered data;
+    :Analyze detailed growth trends;
+  else (no)
+  endif
+  :Make informed investment decision;
+else (no)
+  :Display data unavailable or error message;
+endif
+
+stop
+@enduml

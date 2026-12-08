@@ -1,0 +1,69 @@
+```plantuml
+@startuml
+start
+
+:Pipeline Designer initiates pipeline creation;
+:System validates pipeline configuration;
+
+if (Configuration syntax valid?) then (yes)
+  :Load dataset schemas;
+  if (All datasets found?) then (yes)
+    :Check dataset compatibility;
+    if (Schemas are compatible?) then (yes)
+      :Validate data types and formats;
+      if (Data types match?) then (yes)
+        :Check column mappings;
+        if (Column mappings valid?) then (yes)
+          :Validate transformation rules;
+          if (Transformations compatible?) then (yes)
+            :Create pipeline successfully;
+            :Display success confirmation to designer;
+          else (no)
+            :Identify incompatible transformation;
+            :Generate error message with transformation details;
+            :Suggest compatible transformation alternatives;
+            :Display transformation incompatibility error;
+          endif
+        else (no)
+          :Identify mismatched column mappings;
+          :Generate error message with column details;
+          :Highlight affected columns and expected mappings;
+          :Display column mapping error to designer;
+        endif
+      else (no)
+        :Identify mismatched data types;
+        :Generate error message with type mismatch details;
+        :Show expected vs actual data types;
+        :Display data type incompatibility error;
+      endif
+    else (no)
+      :Identify schema conflicts;
+      :Generate detailed schema incompatibility report;
+      :List conflicting fields and schemas;
+      :Suggest schema fixes or transformations;
+      :Display schema incompatibility error;
+    endif
+  else (no)
+    :Identify missing datasets;
+    :Generate error message listing missing datasets;
+    :Display dataset not found error;
+  endif
+else (no)
+  :Identify configuration syntax errors;
+  :Generate error message with line and field details;
+  :Display configuration syntax error;
+endif
+
+:Designer reviews error message;
+
+if (Designer wants to fix issue?) then (yes)
+  :Designer corrects identified issue;
+  :Retry pipeline creation;
+  stop
+else (no)
+  :Designer cancels pipeline creation;
+  stop
+endif
+
+@enduml
+```

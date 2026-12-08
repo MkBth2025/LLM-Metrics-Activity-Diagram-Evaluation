@@ -1,0 +1,34 @@
+```plantuml
+@startuml
+start
+
+:User performs an activity;
+:System tracks user progress;
+:System checks milestone criteria;
+
+if (Milestone achieved?) then (yes)
+  :System identifies the corresponding badge;
+  if (Badge already awarded?) then (yes)
+    :Skip badge award;
+  else (no)
+    :System awards badge to user;
+    :System saves badge to user profile;
+    :System sends notification to user;
+    :User receives badge notification;
+    :User views earned badge;
+    if (User shares badge?) then (yes)
+      :Badge shared on platform;
+    else (no)
+      :User continues activity;
+    endif
+  endif
+else (no)
+  :System updates progress tracker;
+  :Display progress toward next milestone;
+endif
+
+:User continues using the platform;
+
+stop
+@enduml
+```

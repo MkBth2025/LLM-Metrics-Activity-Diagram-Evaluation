@@ -1,0 +1,32 @@
+@startuml
+start
+:Administrator initiates backup;
+:Determine backup scope based on policy;
+if (Backup destination available?) then (yes)
+  :Check storage capacity;
+  if (Sufficient storage capacity?) then (yes)
+    :Evaluate backup type based on schedule;
+    if (Last backup older than threshold?) then (yes)
+      :Perform full backup;
+    else (no)
+      :Perform incremental backup;
+    endif
+    :Verify backup integrity;
+    if (Verification successful?) then (yes)
+      :Log backup completion;
+      :Notify administrator of success;
+      stop
+    else (no)
+      :Log verification failure;
+      :Alert administrator of failure;
+      stop
+    endif
+  else (no)
+    :Alert administrator (insufficient capacity);
+    stop
+  endif
+else (no)
+  :Alert administrator (destination unavailable);
+  stop
+endif
+@enduml

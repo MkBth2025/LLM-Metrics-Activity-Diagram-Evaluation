@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Receive digital asset;
+:Create primary copy;
+:Store primary copy in main storage;
+:Generate redundant copies;
+fork
+:Store copy in backup location 1;
+fork again
+:Store copy in backup location 2;
+end fork
+:Monitor copy integrity;
+if (Is a copy lost or corrupted?) then (yes)
+:Recover data from valid redundant copy;
+:Restore affected copy;
+else (no)
+:Confirm asset stored redundantly;
+endif
+stop
+@enduml
+```

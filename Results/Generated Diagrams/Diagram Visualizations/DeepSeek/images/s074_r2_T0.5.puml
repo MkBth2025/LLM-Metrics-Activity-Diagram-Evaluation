@@ -1,0 +1,24 @@
+@startuml
+start
+:IT administrator requests full data export;
+:Select "Export All Data" option;
+:Choose target system and format (e.g., CSV, JSON, XML);
+:System gathers all data from all modules;
+if (Data collection complete?) then (yes)
+  :Package data for export;
+  :Transfer data to target system;
+  if (Transfer successful?) then (yes)
+    :Log successful export;
+    :Notify administrator of completion;
+    stop
+  else (no)
+    :Log error details;
+    :Notify administrator of failure;
+    stop
+  endif
+else (no)
+  :Log incomplete data error;
+  :Notify administrator;
+  stop
+endif
+@enduml

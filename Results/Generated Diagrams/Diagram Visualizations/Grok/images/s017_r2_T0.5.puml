@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Student submits a question;
+:Teacher reviews the question;
+:Teacher prepares and submits an answer;
+:System records the answer;
+if (Is answer valid?) then (yes)
+  :Publish the answer;
+  :Send notification to the student;
+  :Student receives notification;
+  :Student views the answer;
+else (no)
+  :Request teacher to revise the answer;
+endif
+stop
+@enduml
+```

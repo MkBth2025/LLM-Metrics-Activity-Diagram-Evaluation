@@ -1,0 +1,15 @@
+@startuml
+start
+:Receive data update request;
+:Send data to third-party validation service;
+partition "Third-party Service" {
+  :Validate data;
+}
+if (Valid?) then (yes)
+  :Apply update to repository;
+  stop
+else (no)
+  :Reject update with error message;
+  stop
+endif
+@enduml

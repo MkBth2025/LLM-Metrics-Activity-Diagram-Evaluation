@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open website;
+:Navigate to upcoming courses page;
+:System retrieves list of upcoming courses;
+:Display upcoming courses list;
+
+while (Browse more courses?) is (yes)
+  :View course summaries;
+  if (Select a course to inspect?) then (yes)
+    :Open course details;
+    :Review course information;
+  else (no)
+  endif
+endwhile (no)
+
+:Choose the most suitable course;
+stop
+
+@enduml

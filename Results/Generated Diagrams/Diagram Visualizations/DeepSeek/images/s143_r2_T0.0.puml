@@ -1,0 +1,35 @@
+@startuml
+start
+:Player sets objective;
+:Calculate optimal path to objective;
+:Display path to player;
+
+repeat
+  :Player navigates along path;
+  
+  if (Has player reached objective?) then (yes)
+    :Notify player: objective reached;
+    stop
+  else (no)
+    :Monitor environment and player position;
+    
+    if (Path obstruction detected\nor new optimal route available?) then (yes)
+      :Recalculate optimal path\nfrom current position to objective;
+      :Update displayed path;
+    else (no)
+      :Continue on current path;
+    endif
+    
+    if (Objective changed\nby player?) then (yes)
+      :Update objective;
+      :Recalculate optimal path;
+      :Display new path;
+    else (no)
+      :Maintain current objective;
+    endif
+  endif
+
+repeat while (Objective not reached?) is (yes)
+
+stop
+@enduml

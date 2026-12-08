@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Player requests to save game;
+
+:System checks available storage;
+
+if (Sufficient storage available?) then (yes)
+  :System captures current game state;
+  :System serializes game data;
+  if (Existing save file present?) then (yes)
+    :Prompt player to overwrite or create new save;
+    if (Player chooses to overwrite?) then (yes)
+      :Overwrite existing save file;
+    else (no)
+      :Create new save file;
+    endif
+  else (no)
+    :Create new save file;
+  endif
+  :Write game data to save file;
+  if (Save successful?) then (yes)
+    :Display success message to player;
+    :Player continues playing;
+  else (no)
+    :Display error message to player;
+    :Player retries or cancels save;
+  endif
+else (no)
+  :Display insufficient storage warning;
+  :Prompt player to free up storage;
+  if (Player frees up storage?) then (yes)
+    :Retry save process;
+  else (no)
+    :Cancel save operation;
+    :Player continues playing without saving;
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,16 @@
+@startuml
+start
+:User logs into profile;
+:Navigate to "Request new book";
+:Enter book details (title, author, etc.);
+:Submit request;
+if (Request is valid?) then (yes)
+  :System processes request;
+  :Notify user of acceptance;
+  stop
+else (no)
+  :Show error message;
+  :Allow user to correct;
+  stop
+endif
+@enduml

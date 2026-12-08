@@ -1,0 +1,26 @@
+@startuml
+start
+:Admin accesses waiting list management;
+if (Action?) then (Add patron)
+  :Select book;
+  :Check waiting list;
+  :Add patron (name, contact);
+  :Save waiting list;
+elseif (Remove patron) then (Remove patron)
+  :Select book;
+  :Select patron from waitlist;
+  :Remove patron;
+else (Book returned)
+  :Enter book ID;
+  :Check waiting list for book;
+  if (List empty?) then (yes)
+    :Mark book available for lending;
+  else (no)
+    :Get next patron in line;
+    :Notify patron;
+    :Remove patron from list;
+    :Assign book to patron;
+  endif
+endif
+stop
+@enduml

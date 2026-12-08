@@ -1,0 +1,19 @@
+@startuml
+start
+:Technical issue occurs;
+:Admin drafts technical issue notification;
+:Admin selects "Send to all users";
+if (Confirm send?) then (yes)
+  :System retrieves all user records;
+  if (Users found?) then (yes)
+    :System dispatches notifications to all users;
+    :Users are informed promptly;
+    :System logs successful broadcast;
+  else (no)
+    :System displays "No users to notify";
+  endif
+else (no)
+  :Cancel notification;
+endif
+stop
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+start
+
+:Open app;
+:Navigate to health progress section;
+:Select "Share Progress";
+
+if (Choose content to share?) then (yes)
+  :Select health progress details;
+else (no)
+  :Cancel sharing;
+  stop
+endif
+
+:Choose sharing method;
+
+if (Share via app/platform?) then (yes)
+  :Select recipients or community;
+else (no)
+  :Generate shareable link or export summary;
+endif
+
+:Preview shared content;
+
+if (Confirm sharing?) then (yes)
+  :Share health progress;
+  :Recipients/community receive shared progress;
+  :User feels motivated and connected;
+else (no)
+  :Edit or cancel sharing;
+endif
+
+stop
+@enduml

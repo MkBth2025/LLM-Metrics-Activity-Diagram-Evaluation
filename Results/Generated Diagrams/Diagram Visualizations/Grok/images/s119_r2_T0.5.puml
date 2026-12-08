@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Access Schedule Module;
+:View current tasks and events;
+:Select item to modify;
+:Edit item details\n(time, description, location, participants);
+:Submit modifications;
+if (Schedule conflicts detected?) then (yes)
+  :Resolve conflicts\n(reschedule or notify);
+  :Re-validate updated schedule;
+else (no)
+  :Validate changes;
+endif
+:Save updated schedule;
+:Notify affected staff and campers;
+stop
+@enduml
+```

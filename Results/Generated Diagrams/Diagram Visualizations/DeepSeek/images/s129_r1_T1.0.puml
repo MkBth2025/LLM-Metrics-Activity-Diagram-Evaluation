@@ -1,0 +1,16 @@
+@startuml
+start
+:Identify reuse context (domain, purpose);
+:Query standards/repository for required metadata and data attributes;
+:Compile list of required information;
+:Inspect dataset and identify missing details;
+while (Any missing details remain?) is (yes)
+  :Select one missing detail;
+  :Collect/retrieve that detail
+  (e.g., add provenance, licensing);
+  :Update missing details list;
+endwhile (no)
+:All required details are present;
+:Data is reusable;
+stop
+@enduml

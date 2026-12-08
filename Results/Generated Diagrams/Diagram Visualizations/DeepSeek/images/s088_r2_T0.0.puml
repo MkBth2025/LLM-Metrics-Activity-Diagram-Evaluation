@@ -1,0 +1,12 @@
+@startuml
+start
+:Student selects "View My Courses";
+:System determines current semester;
+:System retrieves courses for that semester;
+if (Courses exist?) then (yes)
+  :Display course list;
+else (no)
+  :Display "No courses for this semester";
+endif
+stop
+@enduml

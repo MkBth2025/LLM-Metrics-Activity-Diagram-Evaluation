@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Researcher selects a specific file;
+
+if (File exists and is accessible?) then (yes)
+  :System loads and processes the file;
+  :System extracts content from the file;
+  if (Content extraction successful?) then (yes)
+    :System indexes file content;
+    :Researcher enters a question about the file;
+    if (Question is valid and not empty?) then (yes)
+      :System analyzes the question;
+      :System searches file content for relevant information;
+      if (Relevant information found?) then (yes)
+        :System generates answer based on file content;
+        :System displays answer to researcher;
+        if (Researcher wants to ask another question?) then (yes)
+          :Researcher enters a new question;
+          :System analyzes the new question;
+          :System searches file content for relevant information;
+          :System generates and displays answer;
+        else (no)
+        endif
+        :Researcher reviews the answers;
+      else (no)
+        :System notifies researcher that no relevant information was found;
+      endif
+    else (no)
+      :System prompts researcher to enter a valid question;
+    endif
+  else (no)
+    :System displays content extraction error message;
+  endif
+else (no)
+  :System displays file not found or access denied error;
+endif
+
+stop
+@enduml
+```

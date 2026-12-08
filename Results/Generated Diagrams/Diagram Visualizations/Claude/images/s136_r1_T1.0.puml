@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Researcher attempts to access data remotely;
+
+if (Has valid credentials?) then (yes)
+  :Enter username and password;
+  if (Authentication successful?) then (yes)
+    :Establish secure remote connection;
+    if (Has permission to access requested data?) then (yes)
+      :Load researcher's data;
+      :Display data to researcher;
+      fork
+        :View data;
+      fork again
+        :Download data;
+      fork again
+        :Edit/Update data;
+      end fork
+      :Save any changes made;
+      :Log access activity;
+      :Researcher completes work off-site;
+    else (no)
+      :Display access denied message;
+      :Notify data administrator;
+    endif
+  else (no)
+    :Display authentication error;
+    if (Exceeded max login attempts?) then (yes)
+      :Lock account temporarily;
+      :Send alert to researcher;
+    else (no)
+      :Prompt to retry login;
+    endif
+  endif
+else (no)
+  :Redirect to registration/credential setup;
+  :Create researcher account;
+  :Set up access permissions;
+  :Send credentials to researcher;
+endif
+
+:End remote session;
+
+stop
+@enduml
+```

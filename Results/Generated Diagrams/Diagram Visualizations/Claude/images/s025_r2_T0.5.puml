@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:Employer submits help-wanted ad;
+:System receives ad submission;
+:System notifies site admin of pending ad;
+:Site admin reviews the ad;
+
+if (Ad meets quality standards?) then (yes)
+  :Site admin approves the ad;
+  :System publishes the ad on the site;
+  :System notifies employer of approval;
+else (no)
+  :Site admin rejects the ad;
+  if (Provide feedback to employer?) then (yes)
+    :Site admin writes rejection reason;
+    :System sends rejection notice with feedback to employer;
+  else (no)
+    :System sends rejection notice to employer;
+  endif
+  if (Employer wants to resubmit?) then (yes)
+    :Employer revises and resubmits the ad;
+    :System receives revised ad submission;
+    :System notifies site admin of revised pending ad;
+    :Site admin reviews the revised ad;
+    if (Revised ad meets quality standards?) then (yes)
+      :Site admin approves the revised ad;
+      :System publishes the ad on the site;
+      :System notifies employer of approval;
+    else (no)
+      :Site admin rejects the revised ad;
+      :System notifies employer of final rejection;
+    endif
+  else (no)
+    :Ad submission process ends;
+  endif
+endif
+
+stop
+@enduml
+```

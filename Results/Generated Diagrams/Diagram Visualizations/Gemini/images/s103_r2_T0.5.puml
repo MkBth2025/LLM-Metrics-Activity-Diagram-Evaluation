@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin configures transaction limits per user;
+:User requests a new transaction;
+:System retrieves user's current transaction metrics;
+if (Does transaction exceed limit?) then (yes)
+  :Reject transaction;
+  :Log system risk event;
+else (no)
+  :Process transaction;
+  :Update transaction metrics;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Retrieve FABS data;
+:Retrieve FPDS data;
+:Combine and transform data;
+:Generate D File;
+:Validate D File;
+if (D File valid?) then (yes)
+  :Accept D File;
+  stop
+else (no)
+  :Report validation errors;
+  :Fix data issues;
+  -> "Generate D File";
+endif
+@enduml

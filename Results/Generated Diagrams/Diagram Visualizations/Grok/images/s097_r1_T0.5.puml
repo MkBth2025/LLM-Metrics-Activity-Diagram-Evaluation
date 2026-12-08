@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Select item from source collection;
+:Choose target collection;
+if (Is mapping valid?) then (yes)
+  :Create mapping link;
+  :Update item visibility;
+  :Verify item appears in both collections;
+else (no)
+  :Display validation error;
+  stop
+endif
+:Notify success to user;
+stop
+@enduml
+```

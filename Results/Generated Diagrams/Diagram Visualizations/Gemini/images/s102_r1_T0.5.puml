@@ -1,0 +1,16 @@
+@startuml
+start
+:Select repository item;
+if (Financial responsibility assigned?) then (yes)
+  :Review financial responsibility;
+else (no)
+  :Assign financial responsibility;
+endif
+if (Contact details exist?) then (yes)
+  :Update contact details;
+else (no)
+  :Enter contact details;
+endif
+:Save accountability record;
+stop
+@enduml

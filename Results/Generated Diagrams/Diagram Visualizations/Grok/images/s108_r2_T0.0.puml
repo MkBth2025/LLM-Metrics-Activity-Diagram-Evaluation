@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Identify research need for digital collection;
+:Gather supporting information and resources;
+:Access institutional repository system;
+:Navigate to "Recommend New Collection" feature;
+:Fill out recommendation form\n(title, description, scope, research justification);
+:Attach any supporting materials;
+:Submit recommendation;
+if (Is submission valid?) then (yes)
+  :Receive confirmation of submission;
+  :Await review and collection build;
+  :Receive notification when collection is available;
+  :Access new digital collection for research;
+else (no)
+  :Review error messages;
+  :Update recommendation details;
+endif
+stop
+@enduml
+```

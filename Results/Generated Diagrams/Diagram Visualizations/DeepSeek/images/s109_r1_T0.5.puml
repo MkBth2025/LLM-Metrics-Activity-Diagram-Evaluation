@@ -1,0 +1,17 @@
+@startuml
+start
+:Deploy new version requested;
+:Retrieve app's dataset type definition;
+:Retrieve all dataset instances;
+while (Unprocessed instances remain?) is (yes)
+  :Select next instance;
+  :Get current dataset type of the instance;
+  if (Instance type matches app's dataset type?) then (yes)
+    :Instance is consistent;
+  else (no)
+    :Align instance to app's dataset type\n(e.g., apply migration or update schema);
+  endif
+endwhile (no)
+:Deployment completed successfully;
+stop
+@enduml

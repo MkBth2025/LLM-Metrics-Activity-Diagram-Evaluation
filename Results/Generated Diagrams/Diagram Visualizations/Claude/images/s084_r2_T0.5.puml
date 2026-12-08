@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:User prepares to leave the house;
+:ALFRED detects departure intent;
+
+if (Is departure detected?) then (yes)
+  :ALFRED checks user's checklist/profile;
+  :ALFRED compiles list of important items;
+  
+  if (Are there items to remind about?) then (yes)
+    :ALFRED sends reminder notification to user;
+    :User reviews reminder list;
+    
+    if (Does user acknowledge reminder?) then (yes)
+      :User checks for required items;
+      
+      if (Does user confirm all items collected?) then (yes)
+        :ALFRED confirms user is ready to leave;
+        :User leaves the house;
+      else (no)
+        :ALFRED repeats reminder for missing items;
+        :User collects missing items;
+        :User confirms all items collected;
+        :User leaves the house;
+      endif
+      
+    else (no)
+      :ALFRED resends reminder after short delay;
+      :User acknowledges reminder;
+      :User checks for required items;
+      :User leaves the house;
+    endif
+    
+  else (no)
+    :ALFRED notifies user no reminders needed;
+    :User leaves the house;
+  endif
+  
+else (no)
+  :ALFRED continues monitoring;
+  :Wait for departure intent;
+endif
+
+stop
+@enduml
+```

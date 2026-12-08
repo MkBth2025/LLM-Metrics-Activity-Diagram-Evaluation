@@ -1,0 +1,23 @@
+@startuml
+start
+:Access System Message Console;
+:Select Create New Message;
+:Input message content (e.g., downtime notification);
+:Set scheduled start time;
+:Set scheduled end time;
+:Submit message schedule;
+if (Is the schedule valid?) then (yes)
+  :Save scheduled message;
+  if (Is current time >= start time?) then (yes)
+    :Activate message immediately;
+  else (no)
+    :Wait until start time;
+  endif
+  :Display system-wide message to users;
+  :Wait until end time;
+  :Remove message from display;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

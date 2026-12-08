@@ -1,0 +1,11 @@
+@startuml
+start
+:User indicates intent to leave / System detects leaving event;
+if (Are any items needed based on context?) then (yes)
+  :ALFRED determines required items\n(calendar, weather, habits);
+  :ALFRED delivers reminder\n(voice, app notification);
+else (no)
+  :No specific items needed;
+endif
+stop
+@enduml

@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses transaction limit settings;
+:Admin defines transaction limit per user;
+:System saves transaction limit configuration;
+
+:User initiates a transaction;
+:System retrieves user transaction history;
+:System calculates current transaction count/amount;
+
+if (Transaction count/amount within limit?) then (yes)
+  :System approves transaction;
+  :Transaction is processed;
+  :System updates user transaction record;
+else (no)
+  :System flags transaction as exceeding limit;
+  if (Override authorization available?) then (yes)
+    :Admin reviews flagged transaction;
+    if (Admin approves override?) then (yes)
+      :System processes transaction with override;
+      :System logs override action;
+    else (no)
+      :System rejects transaction;
+      :User is notified of rejection;
+    endif
+  else (no)
+    :System automatically rejects transaction;
+    :User is notified of limit exceeded;
+    :System logs rejected transaction;
+  endif
+endif
+
+:System generates transaction risk report;
+:Admin reviews risk report;
+
+if (Limit adjustment needed?) then (yes)
+  :Admin updates transaction limit settings;
+  :System saves new configuration;
+else (no)
+  :Current limits remain in effect;
+endif
+
+stop
+@enduml
+```

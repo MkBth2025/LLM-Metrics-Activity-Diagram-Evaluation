@@ -1,0 +1,22 @@
+@startuml
+start
+:Student selects additional elective course;
+:System evaluates total credits;
+if (Exceeds credit limit?) then (yes)
+  :Prompt student for credit overload request;
+  :Student submits overload request;
+  :Advisor reviews request;
+  if (Request approved?) then (yes)
+    :Override credit limit;
+    :Enroll student in elective course;
+    :Notify student of successful enrollment;
+  else (no)
+    :Deny enrollment;
+    :Notify student of denial;
+  endif
+else (no)
+  :Enroll student in elective course;
+  :Notify student of successful enrollment;
+endif
+stop
+@enduml

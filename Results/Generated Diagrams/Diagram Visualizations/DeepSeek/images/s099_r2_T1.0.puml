@@ -1,0 +1,15 @@
+@startuml
+start
+:部署开始;
+:获取所有数据集实例;
+repeat
+  :获取下一个实例;
+  if (实例由当前应用创建?) then (是)
+    :更新实例的共享数据集类型引用;
+  else (否)
+    :保持实例不变;
+  endif
+repeat while (还有未处理实例?) is (是)
+-> 否;
+stop
+@enduml

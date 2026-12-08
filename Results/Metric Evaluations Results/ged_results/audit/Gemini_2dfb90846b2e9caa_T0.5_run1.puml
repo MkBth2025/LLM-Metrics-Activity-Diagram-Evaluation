@@ -1,0 +1,16 @@
+@startuml
+start
+:Prepare data package;
+:Authenticate with CKAN;
+:Upload data package;
+if (Is data package valid?) then (yes)
+  :Publish data package to CKAN;
+  :Index data package;
+  :Make data discoverable;
+  :Expose data via API;
+else (no)
+  :Display validation errors;
+  :Prompt to correct and resubmit;
+endif
+stop
+@enduml

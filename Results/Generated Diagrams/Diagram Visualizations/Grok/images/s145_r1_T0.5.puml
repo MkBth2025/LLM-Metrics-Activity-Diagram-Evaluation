@@ -1,0 +1,31 @@
+```plantuml
+@startuml
+start
+:Request password update;
+:Enter current password;
+if (Is current password valid?) then (yes)
+  repeat
+    :Enter new password;
+    :Confirm new password;
+    if (Do passwords match?) then (yes)
+      if (Does password meet complexity rules?) then (yes)
+        if (Has password been used recently?) then (yes)
+          :Show error: Cannot reuse recent passwords;
+        else (no)
+          :Update password;
+          :Show success message;
+          break
+        endif
+      else (no)
+        :Show error: Password does not meet requirements;
+      endif
+    else (no)
+      :Show error: Passwords do not match;
+    endif
+  repeat while (Retry with new password?) is (yes)
+else (no)
+  :Show error: Invalid current password;
+endif
+stop
+@enduml
+```

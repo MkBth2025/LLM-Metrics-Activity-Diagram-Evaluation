@@ -1,0 +1,66 @@
+```plantuml
+@startuml
+start
+
+:Planning staff member initiates plan amendment or planning study;
+
+if (Is this a new request?) then (yes)
+  :Create new record for plan amendment or planning study;
+  :Enter basic details (title, type, description);
+else (no)
+  :Retrieve existing record;
+endif
+
+:Assign responsible staff member(s);
+
+:Set study or amendment status to "In Progress";
+
+:Record location-based information;
+
+if (Is spatial/geographic data available?) then (yes)
+  :Attach maps and geographic data to record;
+  :Define affected area or zone;
+else (no)
+  :Note location description in record;
+endif
+
+:Conduct research and analysis;
+
+:Document interim findings and ongoing work;
+
+if (Are public consultations required?) then (yes)
+  :Schedule and conduct public consultations;
+  :Record public feedback and submissions;
+else (no)
+  :Proceed with internal review;
+endif
+
+:Prepare draft outcomes and recommendations;
+
+if (Does draft require revision?) then (yes)
+  :Revise draft based on feedback;
+  :Update record with revised outcomes;
+else (no)
+  :Finalize outcomes and recommendations;
+endif
+
+:Record final outcomes in the system;
+
+:Update plan amendment or planning study status;
+
+if (Amendment approved?) then (yes)
+  :Apply changes to relevant plans;
+  :Update planning documents and records;
+  :Set status to "Completed";
+else (no)
+  :Record reason for rejection or deferral;
+  :Set status to "Deferred" or "Rejected";
+endif
+
+:Generate summary report of plan amendment or study;
+
+:Archive record with all associated documents and location data;
+
+stop
+@enduml
+```

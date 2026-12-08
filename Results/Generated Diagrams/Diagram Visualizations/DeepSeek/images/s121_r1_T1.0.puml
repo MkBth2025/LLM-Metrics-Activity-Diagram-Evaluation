@@ -1,0 +1,17 @@
+@startuml
+start
+repeat
+  :Designer selects datasets and configures pipeline;
+  :System checks dataset compatibility;
+  if (Datasets compatible?) then (yes)
+    :Pipeline creation successful;
+    stop
+  else (no)
+    :Generate meaningful error message(s)
+(schema mismatch, missing fields, etc.);
+    :Display error details to pipeline designer;
+    :Designer reviews and fixes
+schema or configuration issues;
+  endif
+repeat while (Not yet compatible?) is (yes)
+@enduml

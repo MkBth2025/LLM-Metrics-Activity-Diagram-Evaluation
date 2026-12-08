@@ -1,0 +1,13 @@
+@startuml
+start
+:Review dataset during project lifecycle;
+:Evaluate description for accuracy and completeness;
+if (Is description accurate and complete?) then (yes)
+  :Confirm description is up-to-date;
+else (no)
+  :Draft required updates;
+  :Apply changes to dataset description;
+  :Save updated description;
+endif
+stop
+@enduml

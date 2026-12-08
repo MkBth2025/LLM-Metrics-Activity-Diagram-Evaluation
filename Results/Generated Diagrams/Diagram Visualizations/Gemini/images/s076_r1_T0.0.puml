@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in as Repository Manager;
+:Navigate to System Messages;
+:Create new system-wide message;
+:Enter event details (e.g., downtime);
+:Set start time for message display;
+:Set end time for message display;
+:Submit scheduled message;
+if (Is schedule and content valid?) then (yes)
+  :Store message in database;
+  :Display message to users during specified time period;
+else (no)
+  :Show validation error;
+  :Request schedule correction;
+endif
+stop
+@enduml

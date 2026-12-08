@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Open system-wide message scheduling feature;
+:Enter message content;
+:Set display start time;
+:Set display end time;
+
+if (Is the schedule valid?) then (yes)
+  :Save scheduled message;
+  :System stores schedule;
+  :System displays message during specified time period;
+  stop
+else (no)
+  :Show validation error;
+  :Correct message content or time period;
+  :Resubmit schedule;
+  if (Is the corrected schedule valid?) then (yes)
+    :Save scheduled message;
+    :System stores schedule;
+    :System displays message during specified time period;
+    stop
+  else (no)
+    :Cancel scheduling or retry later;
+    stop
+  endif
+endif
+
+@enduml

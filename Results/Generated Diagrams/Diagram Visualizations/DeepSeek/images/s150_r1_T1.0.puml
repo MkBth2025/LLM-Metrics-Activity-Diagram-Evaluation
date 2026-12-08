@@ -1,0 +1,18 @@
+@startuml
+start
+:Staff member accesses Bond Management System;
+:Select bond to manage;
+:View bond details;
+while (Bond not released?) is (true)
+  :Update bond information;
+  :Evaluate release criteria;
+  if (Release criteria met?) then (yes)
+    :Initiate bond release;
+    :Confirm release;
+    stop
+  else (no)
+    :Continue tracking;
+  endif
+endwhile (false)
+stop
+@enduml

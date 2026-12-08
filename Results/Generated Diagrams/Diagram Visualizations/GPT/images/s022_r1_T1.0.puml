@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Moderator opens login page;
+:Selects "Forgot Password";
+:Enters email address;
+:Submit password reminder request;
+
+if (Is email associated with a moderator account?) then (yes)
+  :Generate password reminder/reset token;
+  :Compose password reminder email;
+  :Send email to moderator;
+  :Display confirmation message;
+else (no)
+  :Display message that email is not recognized;
+endif
+
+stop
+@enduml

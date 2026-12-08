@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses transaction limit settings;
+:Admin selects user or user group;
+
+if (User/group exists?) then (yes)
+  :Admin sets transaction limit parameters;
+  :Admin specifies limit type (daily/weekly/monthly);
+  :Admin enters maximum transaction amount;
+  :Admin enters maximum transaction count;
+  
+  if (Limit parameters valid?) then (yes)
+    :System saves transaction limits for user;
+    :System activates limit enforcement;
+    
+    :User attempts a transaction;
+    
+    if (Transaction within set limits?) then (yes)
+      :System approves transaction;
+      :Transaction is processed;
+      :System updates user transaction count/amount;
+    else (no)
+      :System blocks transaction;
+      :System notifies user of limit breach;
+      :System logs blocked transaction attempt;
+      
+      if (Alert admin on breach?) then (yes)
+        :System sends alert notification to admin;
+      else (no)
+        :No admin alert sent;
+      endif
+    endif
+    
+    :System generates transaction limit report;
+  else (no)
+    :System displays validation error;
+    :Admin corrects limit parameters;
+  endif
+
+else (no)
+  :System displays user not found error;
+  :Admin verifies user details;
+endif
+
+stop
+@enduml
+```

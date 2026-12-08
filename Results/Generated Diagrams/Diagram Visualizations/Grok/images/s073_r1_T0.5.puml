@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+
+:Access course management;
+:Select exercises from library\nor create new ones;
+:Set deadline for submission;
+
+:Choose target class or students;
+
+if (All details valid?) then (yes)
+  :Publish assignment;
+  :Notify students with deadline;
+else (no)
+  :Show validation error;
+  :Return to edit details;
+endif
+
+stop
+@enduml
+```

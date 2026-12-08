@@ -1,0 +1,15 @@
+@startuml
+start
+:User opens app;
+:User selects cryptocurrency;
+:User selects time period;
+if (Data available?) then (yes)
+  :Fetch historical data;
+  :Calculate growth trends;
+  :Display chart;
+else (no)
+  :Display error message;
+endif
+:User views trend information;
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+start
+:Request user permissions;
+if (Is user a publisher?) then (yes)
+  :Enable publisher functionality;
+else (no)
+  :Restrict publisher functionality;
+endif
+stop
+@enduml

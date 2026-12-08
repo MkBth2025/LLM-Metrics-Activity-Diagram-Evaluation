@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User logs into profile;
+:Navigate to Buy Cryptocurrency section;
+:Select cryptocurrency type;
+:Enter purchase amount;
+
+if (Sufficient funds in account?) then (yes)
+  :Confirm purchase details;
+  if (User confirms transaction?) then (yes)
+    :Process payment;
+    if (Transaction successful?) then (yes)
+      :Update user portfolio;
+      :Send confirmation notification;
+      :Display success message;
+    else (no)
+      :Display transaction failure message;
+      :Prompt user to retry or contact support;
+    endif
+  else (no)
+    :Cancel transaction;
+    :Return to Buy Cryptocurrency section;
+  endif
+else (no)
+  :Display insufficient funds message;
+  if (User wants to add funds?) then (yes)
+    :Redirect to Add Funds page;
+    :User adds funds to account;
+    :Return to Buy Cryptocurrency section;
+  else (no)
+    :Exit purchase process;
+  endif
+endif
+
+stop
+@enduml
+```

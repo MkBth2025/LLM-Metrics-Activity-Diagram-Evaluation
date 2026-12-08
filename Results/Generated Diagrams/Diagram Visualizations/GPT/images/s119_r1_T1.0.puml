@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Camp administrator reviews current schedule;
+:Select scheduled task or event to modify;
+:Open edit details;
+
+if (Task or event exists?) then (yes)
+  :Update task/event details;
+  if (Changes valid?) then (yes)
+    :Save modifications;
+    :Update schedule;
+    :Notify affected participants/staff;
+  else (no)
+    :Display validation errors;
+    :Correct details;
+    :Save modifications;
+    :Update schedule;
+    :Notify affected participants/staff;
+  endif
+else (no)
+  :Display item not found message;
+endif
+
+stop
+@enduml

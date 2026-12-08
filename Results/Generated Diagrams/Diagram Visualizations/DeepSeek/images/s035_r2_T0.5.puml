@@ -1,0 +1,16 @@
+@startuml
+start
+:Teacher selects course;
+:Teacher triggers "Notify missed deadlines";
+:System retrieves all students' deadlines and submissions;
+while (Has more students?) is (yes)
+    :Check if student missed deadline;
+    if (Deadline missed?) then (yes)
+        :Send notification to student;
+    else (no)
+        :Skip;
+    endif
+endwhile (no)
+:Display notification summary;
+stop
+@enduml

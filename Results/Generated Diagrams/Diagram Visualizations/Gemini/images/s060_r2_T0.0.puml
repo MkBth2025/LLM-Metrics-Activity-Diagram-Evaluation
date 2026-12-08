@@ -1,0 +1,16 @@
+@startuml
+start
+:Navigate to Error Logs dashboard;
+:System retrieves and displays user error logs;
+:Filter or search for specific user errors;
+:Select an error log entry;
+:View error log details;
+:Analyze log to identify the issue;
+if (Is the issue resolvable?) then (yes)
+  :Apply resolution to fix the issue;
+  :Mark the error log as resolved;
+else (no)
+  :Escalate the issue to the development team;
+endif
+stop
+@enduml

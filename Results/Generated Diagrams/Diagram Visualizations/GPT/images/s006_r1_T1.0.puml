@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Donor representative accesses collection;
+:Request to view scanned images;
+:System retrieves collection items with scanned images;
+
+if (Scanned images available?) then (yes)
+  :Display list/gallery of scanned images;
+  :Select an image;
+  :View scanned image details/full image;
+  :Use image for exhibits and reports;
+else (no)
+  :Show message "No scanned images available in collection";
+endif
+
+stop
+@enduml

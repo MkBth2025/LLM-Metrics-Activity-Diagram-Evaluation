@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Policy is applied to an object or component;
+:Track policy expiration date;
+
+if (Is expiration date approaching?) then (Yes)
+  :Notify DAMS manager that policy is due to expire;
+  :Review object/component and policy status;
+  if (Is action required?) then (Yes)
+    :Take appropriate action;
+  else (No)
+    :No action needed at this time;
+  endif
+else (No)
+  :Continue monitoring policy expiration;
+endif
+
+stop
+@enduml

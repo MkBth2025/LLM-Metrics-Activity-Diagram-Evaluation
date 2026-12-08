@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Archivist logs into the system;
+:Navigates to Educational Visits section;
+
+if (Does a scan already exist?) then (yes)
+  :Search for existing scans;
+  if (Scan found?) then (yes)
+    :View scan details;
+    if (Scan needs updating?) then (yes)
+      :Edit scan metadata or replace file;
+      :Save updated scan;
+    else (no)
+      :Select scan for reuse;
+    endif
+  else (no)
+    :Upload new scan of archival material;
+    :Enter scan metadata (title, date, description, tags);
+    :Associate scan with educational visit;
+    :Save new scan to system;
+  endif
+else (no)
+  :Upload new scan of archival material;
+  :Enter scan metadata (title, date, description, tags);
+  :Associate scan with educational visit;
+  :Save new scan to system;
+endif
+
+if (Assign scan to future visit?) then (yes)
+  :Search for upcoming educational visit;
+  if (Visit found?) then (yes)
+    :Link scan to selected visit;
+    :Confirm association;
+  else (no)
+    :Create new educational visit entry;
+    :Link scan to new visit;
+    :Save visit details;
+  endif
+else (no)
+  :Store scan in archive library for later use;
+endif
+
+:Review and verify scan is accessible;
+
+if (Scan accessible and correct?) then (yes)
+  :Mark scan as ready for use;
+else (no)
+  :Flag scan for review;
+  :Notify relevant staff;
+endif
+
+stop
+@enduml
+```

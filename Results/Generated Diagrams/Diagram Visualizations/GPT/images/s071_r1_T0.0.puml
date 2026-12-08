@@ -1,0 +1,18 @@
+@startuml
+start
+
+:User reviews borrowed book details;
+:User selects "Extend Return Deadline";
+:System checks book loan status;
+:System checks renewal eligibility;
+
+if (Eligible for extension?) then (yes)
+  :System calculates new return deadline;
+  :System updates loan record;
+  :System displays confirmation with new deadline;
+else (no)
+  :System displays extension not allowed message;
+endif
+
+stop
+@enduml

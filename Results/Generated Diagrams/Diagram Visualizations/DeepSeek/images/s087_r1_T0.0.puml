@@ -1,0 +1,17 @@
+@startuml
+start
+:User navigates to Growth Trends feature;
+:System presents list of supported cryptocurrencies;
+:User selects a cryptocurrency;
+:User selects time period (e.g., 7 days, 30 days);
+:System checks data availability;
+if (Data available for selected crypto?) then (yes)
+  :Retrieve historical price data from data source;
+  :Calculate growth metrics (percentage change over period);
+  :Render growth trend chart;
+  :Display trend to user;
+else (no)
+  :Show error: "No data available for this asset";
+endif
+stop
+@enduml

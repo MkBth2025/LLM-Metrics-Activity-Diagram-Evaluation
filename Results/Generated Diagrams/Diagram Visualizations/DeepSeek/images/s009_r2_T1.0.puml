@@ -1,0 +1,13 @@
+@startuml
+start
+:Weekly report trigger\n(Time-based event);
+:Retrieve user's workout data\nfor the past week;
+if (Workouts exist?) then (yes)
+  :Compile workout statistics\nand performance summary;
+else (no)
+  :Create empty report\nwith "No workouts this week" message;
+endif
+:Generate formatted report;
+:Send report to user\nvia email/notification;
+stop
+@enduml

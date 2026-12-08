@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Teacher views student questions;
+
+if (Are there new student questions?) then (yes)
+  :Select a student question;
+  :Read and understand the question;
+  :Prepare an appropriate response;
+  :Send response to student;
+  :Student receives answer;
+else (no)
+  :Continue monitoring for questions;
+endif
+
+stop
+@enduml

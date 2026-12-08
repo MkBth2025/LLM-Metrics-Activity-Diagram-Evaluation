@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify similar organizations;
+:Research content management practices of identified organizations;
+:Analyze gathered data;
+if (Are effective practices clearly identified?) then (yes)
+  :Document effective practices;
+else (no)
+  :Expand research to broader industry standards;
+  :Identify potential practices;
+endif
+:Make informed decisions about content management;
+:Implement effective practices on the site;
+stop
+@enduml

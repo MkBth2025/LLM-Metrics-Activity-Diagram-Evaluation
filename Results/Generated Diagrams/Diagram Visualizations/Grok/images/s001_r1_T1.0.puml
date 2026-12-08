@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Player plays the game;
+if (Player dies or gets stuck?) then (yes)
+  :Trigger reload from last safe checkpoint;
+  :Load checkpoint data;
+  :Restore player position and state;
+  :Resume gameplay from checkpoint;
+else (no)
+  :Continue normal gameplay;
+endif
+stop
+@enduml
+```

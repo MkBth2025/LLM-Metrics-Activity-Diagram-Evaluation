@@ -1,0 +1,6 @@
+model,pairs,failures,median_traces,max_traces,mean_bigrams,reduced_loop_bound,pairs_with_deadlocks
+GPT,450,0,3.0,517,12.12,0,0
+Claude,450,1,7.0,16840,27.678173719376392,0,0
+DeepSeek,450,2,3.0,5220,10.786830357142858,0,0
+Gemini,450,0,2.0,39,9.835555555555555,0,0
+Grok,450,0,2.0,155,11.46,0,0

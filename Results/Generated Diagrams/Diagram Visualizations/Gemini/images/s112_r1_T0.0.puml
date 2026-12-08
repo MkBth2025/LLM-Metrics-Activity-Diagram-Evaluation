@@ -1,0 +1,14 @@
+@startuml
+start
+:Open ALFRED application;
+:Navigate to cultural content section;
+if (Choose topic of interest) then (Art Exhibitions)
+  :Search for art exhibitions;
+  :Display exhibition details;
+else (Museums)
+  :Search for museums;
+  :Display museum details;
+endif
+:Read and explore cultural information;
+stop
+@enduml

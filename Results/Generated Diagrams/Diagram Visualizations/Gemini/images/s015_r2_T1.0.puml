@@ -1,0 +1,14 @@
+@startuml
+start
+:Identify potential workflow candidates;
+:Assess importance and impact of each candidate;
+:Prioritize candidates based on assessment;
+:Generate prioritized list of workflow candidates;
+if (Are there high-priority candidates to test?) then (yes)
+  :Select the most important workflows;
+  :Focus user testing on selected areas;
+else (no)
+  :Expand search for new workflow candidates;
+endif
+stop
+@enduml

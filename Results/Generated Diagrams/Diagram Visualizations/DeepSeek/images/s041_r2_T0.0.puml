@@ -1,0 +1,18 @@
+@startuml
+|Team Member|
+start
+:Request updated roadmap;
+|Acquisitions Manager|
+:Gather current acquisition data;
+:Draft updated acquisitions roadmap;
+:Initial Review of roadmap;
+while (Roadmap approved?) is (no)
+  :Revise roadmap based on feedback;
+  :Re-review roadmap;
+endwhile (yes)
+:Publish roadmap to team;
+|Team Member|
+:Access updated roadmap;
+:Plan work based on roadmap;
+stop
+@enduml

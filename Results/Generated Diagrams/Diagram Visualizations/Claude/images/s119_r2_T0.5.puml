@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Camp Administrator logs into system;
+:Navigate to Schedule Management;
+:View current scheduled tasks and events;
+
+:Select task or event to modify;
+
+if (Task/Event exists?) then (yes)
+  :Open task/event details;
+  :Edit task/event information;
+  
+  if (What to modify?) then (date/time)
+    :Update date and time;
+  else if (details)
+    :Update title, description, or location;
+  else (participants/resources)
+    :Update assigned participants or resources;
+  end if
+  
+  :Review changes;
+  
+  if (Changes are correct?) then (yes)
+    :Save updated task/event;
+    
+    if (Notify participants?) then (yes)
+      :Send notifications to affected participants;
+      :Notifications sent successfully;
+    else (no)
+      :Skip notifications;
+    end if
+    
+    :Schedule updated successfully;
+    :Display confirmation message;
+  else (no)
+    :Discard changes;
+    :Return to edit form;
+  end if
+
+else (no)
+  :Display error message - Task/Event not found;
+  :Return to schedule view;
+end if
+
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:View unanswered questions;
+:Select a question to answer;
+repeat
+  :Enter answer;
+  :Submit answer;
+repeat while (Submission failed?) is (yes)
+-> no;
+:Notify student about the answer;
+:Display confirmation to teacher;
+stop
+@enduml

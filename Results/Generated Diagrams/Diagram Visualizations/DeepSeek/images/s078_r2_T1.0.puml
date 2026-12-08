@@ -1,0 +1,17 @@
+@startuml
+start
+:User attempts login;
+:Credentials provided;
+if (Valid credentials?) then (yes)
+  :Retrieve user's active sessions;
+  if (User has active session?) then (yes)
+    :Terminate all existing sessions for user;
+  endif
+  :Create new session;
+  :Login successful;
+  stop
+else (no)
+  :Login failed;
+  stop
+endif
+@enduml

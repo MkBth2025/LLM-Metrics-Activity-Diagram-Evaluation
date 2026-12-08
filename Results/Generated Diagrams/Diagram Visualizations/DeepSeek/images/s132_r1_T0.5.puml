@@ -1,0 +1,13 @@
+@startuml
+start
+fork
+  :Active session (player interacting with game/screen);
+  note right: User activity prevents timeout
+fork again
+  :Inactivity timer;
+  :Wait for timeout (e.g., 5 minutes);
+  detach
+end fork
+:Return to main menu;
+stop
+@enduml

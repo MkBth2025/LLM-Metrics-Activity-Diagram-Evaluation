@@ -1,0 +1,1021 @@
+model,story_id,temperature,run,cond_id,kind,marker,predicate,level,pred_score,l3,evidence_node,evidence_label
+GPT,bec19122683620cf,T 0.0,1,C1,temporal,after,each level,1,1.0,0.0,1,complete level
+GPT,bec19122683620cf,T 0.0,2,C1,temporal,after,each level,1,1.0,0.0,1,complete level
+GPT,bec19122683620cf,T 0.5,1,C1,temporal,after,each level,1,1.0,0.0,1,complete level
+GPT,bec19122683620cf,T 0.5,2,C1,temporal,after,each level,3,1.0,1.0,1,complete level
+GPT,bec19122683620cf,T 1.0,1,C1,temporal,after,each level,3,1.0,1.0,1,complete level
+GPT,bec19122683620cf,T 1.0,2,C1,temporal,after,each level,1,1.0,0.0,1,complete level
+GPT,1ae15581641c60b7,T 0.0,1,C1,conditional,when,new shop items are available,3,1.0,1.0,1,new shop items become available
+GPT,1ae15581641c60b7,T 0.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,2,new shop items available? yes no
+GPT,1ae15581641c60b7,T 0.5,1,C1,conditional,when,new shop items are available,3,1.0,1.0,1,new shop items become available
+GPT,1ae15581641c60b7,T 0.5,2,C1,conditional,when,new shop items are available,3,1.0,1.0,1,new shop items become available
+GPT,1ae15581641c60b7,T 1.0,1,C1,conditional,when,new shop items are available,3,1.0,1.0,1,new shop items become available
+GPT,1ae15581641c60b7,T 1.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,2,new shop items available? yes no
+GPT,cbeecba2300073cd,T 0.0,1,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,cbeecba2300073cd,T 0.0,2,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,cbeecba2300073cd,T 0.5,1,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,cbeecba2300073cd,T 0.5,2,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,cbeecba2300073cd,T 1.0,1,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,cbeecba2300073cd,T 1.0,2,C1,conditional,when,I answer their questions,3,1.0,1.0,1,teacher answers student's question
+GPT,f66bcdc5eac4ebf9,T 0.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,is user progressing toward milestones? yes no
+GPT,f66bcdc5eac4ebf9,T 0.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,progressing toward milestones? yes no
+GPT,f66bcdc5eac4ebf9,T 0.5,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,progressing toward milestones? yes no
+GPT,f66bcdc5eac4ebf9,T 0.5,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,progressing toward milestones? yes no
+GPT,f66bcdc5eac4ebf9,T 1.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,progressing toward milestones? yes no
+GPT,f66bcdc5eac4ebf9,T 1.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,3,progressing toward milestones? yes no
+GPT,50ac2714bdd678d9,T 0.0,1,C1,temporal,before,publication,3,0.8,1.0,4,publish ad
+GPT,50ac2714bdd678d9,T 0.0,2,C1,temporal,before,publication,3,0.8,1.0,4,publish ad
+GPT,50ac2714bdd678d9,T 0.5,1,C1,temporal,before,publication,3,0.8,1.0,4,publish ad
+GPT,50ac2714bdd678d9,T 0.5,2,C1,temporal,before,publication,3,0.8,1.0,4,publish ad
+GPT,50ac2714bdd678d9,T 1.0,1,C1,temporal,before,publication,3,0.8,1.0,4,publish ad
+GPT,50ac2714bdd678d9,T 1.0,2,C1,temporal,before,publication,3,0.8,1.0,7,publish ad
+GPT,b6dca494ed53c7b8,T 0.0,1,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,2,reserved book becomes available? yes no
+GPT,b6dca494ed53c7b8,T 0.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,1,book becomes available
+GPT,b6dca494ed53c7b8,T 0.5,1,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,3,book available for reserved user? yes no
+GPT,b6dca494ed53c7b8,T 0.5,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,1,book becomes available
+GPT,b6dca494ed53c7b8,T 1.0,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,2,book has reservations? yes no
+GPT,b6dca494ed53c7b8,T 1.0,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,2,reserved book becomes available? yes no
+GPT,1146e47a0c289620,T 0.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,2,book returned late? yes no
+GPT,1146e47a0c289620,T 0.0,2,C1,conditional,when,books are returned late,3,1.0,1.0,2,book returned late? yes no
+GPT,1146e47a0c289620,T 0.5,1,C1,conditional,when,books are returned late,3,1.0,1.0,2,book returned late? yes no
+GPT,1146e47a0c289620,T 0.5,2,C1,conditional,when,books are returned late,3,1.0,1.0,3,book returned late? yes no
+GPT,1146e47a0c289620,T 1.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,2,book returned late? yes no
+GPT,1146e47a0c289620,T 1.0,2,C1,conditional,when,books are returned late,3,1.0,1.0,2,book returned late? yes no
+GPT,b3ce97f9a8e78ecb,T 0.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,total calories > calorie limit? yes no
+GPT,b3ce97f9a8e78ecb,T 0.0,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories > calorie limit? yes no
+GPT,b3ce97f9a8e78ecb,T 0.5,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories > calorie limit? yes no
+GPT,b3ce97f9a8e78ecb,T 0.5,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,total calories > calorie limit? yes no
+GPT,b3ce97f9a8e78ecb,T 1.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,total calories > calorie limit? yes no
+GPT,b3ce97f9a8e78ecb,T 1.0,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories consumed > calorie limit? yes no
+GPT,2bf6b7b07eb5facb,T 0.0,1,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies borrowed books nearing return deadline
+GPT,2bf6b7b07eb5facb,T 0.0,2,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies borrowed books nearing return deadline
+GPT,2bf6b7b07eb5facb,T 0.5,1,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies borrowed books nearing return deadline
+GPT,2bf6b7b07eb5facb,T 0.5,2,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies borrowed books nearing return deadline
+GPT,2bf6b7b07eb5facb,T 1.0,1,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies borrowed books nearing return deadline
+GPT,2bf6b7b07eb5facb,T 1.0,2,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin identifies books nearing return deadline
+GPT,f265175971fbabce,T 0.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.95,0.0,4,set credit limit above standard
+GPT,f265175971fbabce,T 0.0,2,C1,quantitative,exceed,exceed standard credit limits,1,0.95,0.0,4,set credit limit above standard
+GPT,f265175971fbabce,T 0.5,1,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,allow student to exceed standard credit limits
+GPT,f265175971fbabce,T 0.5,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,6,keep standard credit limit
+GPT,f265175971fbabce,T 1.0,1,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,allow student to exceed standard credit limit
+GPT,f265175971fbabce,T 1.0,2,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,allow student to exceed standard credit limit
+GPT,6dcbaae885a2d168,T 0.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,6dcbaae885a2d168,T 0.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,6dcbaae885a2d168,T 0.5,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,6dcbaae885a2d168,T 0.5,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,6dcbaae885a2d168,T 1.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,6dcbaae885a2d168,T 1.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any students missed deadlines? yes no
+GPT,9dfbdf1d1db9edb3,T 0.0,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,class capacity reached? yes no
+GPT,9dfbdf1d1db9edb3,T 0.0,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,class capacity reached? yes no
+GPT,9dfbdf1d1db9edb3,T 0.5,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,class capacity reached? yes no
+GPT,9dfbdf1d1db9edb3,T 0.5,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,class capacity reached? yes no
+GPT,9dfbdf1d1db9edb3,T 1.0,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,4,is current enrollment < class capacity? yes no
+GPT,9dfbdf1d1db9edb3,T 1.0,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,class capacity reached? yes no
+GPT,8837d621862e1a59,T 0.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+GPT,8837d621862e1a59,T 0.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+GPT,8837d621862e1a59,T 0.5,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+GPT,8837d621862e1a59,T 0.5,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+GPT,8837d621862e1a59,T 1.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+GPT,8837d621862e1a59,T 1.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+GPT,e3f410a73034096b,T 0.0,1,C1,temporal,upon,course completion,3,1.0,1.0,2,course completion verified? yes no
+GPT,e3f410a73034096b,T 0.0,2,C1,temporal,upon,course completion,3,1.0,1.0,2,course completion verified? yes no
+GPT,e3f410a73034096b,T 0.5,1,C1,temporal,upon,course completion,3,1.0,1.0,2,course completion criteria met? yes no
+GPT,e3f410a73034096b,T 0.5,2,C1,temporal,upon,course completion,3,1.0,1.0,2,system verifies course completion
+GPT,e3f410a73034096b,T 1.0,1,C1,temporal,upon,course completion,3,0.9,1.0,2,course completed? yes no
+GPT,e3f410a73034096b,T 1.0,2,C1,temporal,upon,course completion,3,1.0,1.0,2,course completion criteria met? yes no
+GPT,43b6be93c56f6a68,T 0.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies a technical issue
+GPT,43b6be93c56f6a68,T 0.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+GPT,43b6be93c56f6a68,T 0.5,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies a technical issue
+GPT,43b6be93c56f6a68,T 0.5,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+GPT,43b6be93c56f6a68,T 1.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+GPT,43b6be93c56f6a68,T 1.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+GPT,b39dd52180b66b41,T 0.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,task completed? yes no
+GPT,b39dd52180b66b41,T 0.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,2,task completed successfully? yes no
+GPT,b39dd52180b66b41,T 0.5,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,task completed? yes no
+GPT,b39dd52180b66b41,T 0.5,2,C1,temporal,after,completing tasks,3,1.0,1.0,3,required tasks completed? yes no
+GPT,b39dd52180b66b41,T 1.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,4,required tasks completed? yes no
+GPT,b39dd52180b66b41,T 1.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,3,task completed successfully? yes no
+GPT,13aec6612839ea0e,T 0.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,13aec6612839ea0e,T 0.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,13aec6612839ea0e,T 0.5,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,13aec6612839ea0e,T 0.5,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,13aec6612839ea0e,T 1.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,13aec6612839ea0e,T 1.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+GPT,f8d04179a1a78bc7,T 0.0,1,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,5,action type? publish unpublish
+GPT,f8d04179a1a78bc7,T 0.0,2,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,8,action = publish? yes no
+GPT,f8d04179a1a78bc7,T 0.5,1,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,8,action = publish? yes no
+GPT,f8d04179a1a78bc7,T 0.5,2,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,2,action type? publish unpublish
+GPT,f8d04179a1a78bc7,T 1.0,1,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,13,action = publish? yes no
+GPT,f8d04179a1a78bc7,T 1.0,2,C1,conditional,when,a publication is published or unpublished,3,0.9333333333333332,1.0,2,action type? publish unpublish
+GPT,9929bb255f7ecd30,T 0.0,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,8,system displays message during specified time period
+GPT,9929bb255f7ecd30,T 0.0,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,8,system displays message during specified time period
+GPT,9929bb255f7ecd30,T 0.5,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,8,system displays message during specified time period
+GPT,9929bb255f7ecd30,T 0.5,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,7,system stores message and active time period
+GPT,9929bb255f7ecd30,T 1.0,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,4,set start time
+GPT,9929bb255f7ecd30,T 1.0,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,5,time period valid? yes no
+GPT,2fc70c6e387af389,T 0.0,1,C1,conditional,when,new versions of reports or datasets are available,1,1.0,0.0,20,patron receives email notifications when new report or dataset versions are available
+GPT,2fc70c6e387af389,T 0.0,2,C1,conditional,when,new versions of reports or datasets are available,1,1.0,0.0,9,receive notifications when new report or dataset versions are available
+GPT,2fc70c6e387af389,T 0.5,1,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,9,patron can receive email notifications for new report or dataset versions
+GPT,2fc70c6e387af389,T 0.5,2,C1,conditional,when,new versions of reports or datasets are available,0,0.16,,2,enter personal account details
+GPT,2fc70c6e387af389,T 1.0,1,C1,conditional,when,new versions of reports or datasets are available,0,0.16,,1,open account registration page
+GPT,2fc70c6e387af389,T 1.0,2,C1,conditional,when,new versions of reports or datasets are available,3,0.8,1.0,6,enable email notifications for new report or dataset versions
+GPT,5dcbd6ed492f09a5,T 0.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,calculate bmi change
+GPT,5dcbd6ed492f09a5,T 0.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+GPT,5dcbd6ed492f09a5,T 0.5,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,5,bmi change is significant? yes no
+GPT,5dcbd6ed492f09a5,T 0.5,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,calculate bmi change
+GPT,5dcbd6ed492f09a5,T 1.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+GPT,5dcbd6ed492f09a5,T 1.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,significant bmi change? yes no
+GPT,65a5341bbb10ffe5,T 0.0,1,C1,temporal,during,processing,3,1.0,1.0,2,view files during processing
+GPT,65a5341bbb10ffe5,T 0.0,2,C1,temporal,during,processing,3,1.0,1.0,2,view files during processing
+GPT,65a5341bbb10ffe5,T 0.5,1,C1,temporal,during,processing,3,1.0,1.0,2,view files during processing
+GPT,65a5341bbb10ffe5,T 0.5,2,C1,temporal,during,processing,3,1.0,1.0,2,view files and folders during processing
+GPT,65a5341bbb10ffe5,T 1.0,1,C1,temporal,during,processing,3,1.0,1.0,2,view files during processing
+GPT,65a5341bbb10ffe5,T 1.0,2,C1,temporal,during,processing,3,1.0,1.0,2,view files during processing
+GPT,c1265907a4394115,T 0.0,1,C1,conditional,when,leaving the house,3,1.0,1.0,1,detect that the older person is leaving the house
+GPT,c1265907a4394115,T 0.0,2,C1,conditional,when,leaving the house,3,1.0,1.0,1,detect that the older person is leaving the house
+GPT,c1265907a4394115,T 0.5,1,C1,conditional,when,leaving the house,3,1.0,1.0,1,detect that the older person is leaving the house
+GPT,c1265907a4394115,T 0.5,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+GPT,c1265907a4394115,T 1.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+GPT,c1265907a4394115,T 1.0,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+GPT,798848e6fbb13c8e,T 0.0,1,C1,temporal,upon,deployment,1,0.8,0.0,1,deploy app update
+GPT,798848e6fbb13c8e,T 0.0,2,C1,temporal,upon,deployment,3,1.0,1.0,12,complete deployment processing
+GPT,798848e6fbb13c8e,T 0.5,1,C1,temporal,upon,deployment,1,0.8,0.0,1,deploy app update
+GPT,798848e6fbb13c8e,T 0.5,2,C1,temporal,upon,deployment,1,0.8,0.0,1,deploy app update
+GPT,798848e6fbb13c8e,T 1.0,1,C1,temporal,upon,deployment,3,1.0,1.0,3,identify shared dataset types updated in this deployment
+GPT,798848e6fbb13c8e,T 1.0,2,C1,temporal,upon,deployment,3,0.8,1.0,1,deploy app update
+GPT,cb9640851c30ab04,T 0.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects or components
+GPT,cb9640851c30ab04,T 0.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects or components
+GPT,cb9640851c30ab04,T 0.5,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects or components
+GPT,cb9640851c30ab04,T 0.5,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects or components
+GPT,cb9640851c30ab04,T 1.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,policy is applied to an object or component
+GPT,cb9640851c30ab04,T 1.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects or components
+GPT,cad06e24cb03f589,T 0.0,1,C1,conditional,unless,payment is made,3,1.0,1.0,3,has payment been made? yes no
+GPT,cad06e24cb03f589,T 0.0,2,C1,conditional,unless,payment is made,3,1.0,1.0,3,has payment been made? yes no
+GPT,cad06e24cb03f589,T 0.5,1,C1,conditional,unless,payment is made,3,1.0,1.0,3,has payment been made? yes no
+GPT,cad06e24cb03f589,T 0.5,2,C1,conditional,unless,payment is made,3,1.0,1.0,3,has payment been made? yes no
+GPT,cad06e24cb03f589,T 1.0,1,C1,conditional,unless,payment is made,2,1.0,0.0,3,has payment been made? yes no
+GPT,cad06e24cb03f589,T 1.0,2,C1,conditional,unless,payment is made,3,1.0,1.0,2,has valid payment? yes no
+GPT,6670d65ab3dbd739,T 0.0,1,C1,temporal,during,the semester,0,0.0,,4,within drop period? yes no
+GPT,6670d65ab3dbd739,T 0.0,2,C1,temporal,during,the semester,0,0.0,,4,within drop period? yes no
+GPT,6670d65ab3dbd739,T 0.5,1,C1,temporal,during,the semester,0,0.0,,5,within drop period? yes no
+GPT,6670d65ab3dbd739,T 0.5,2,C1,temporal,during,the semester,0,0.0,,3,within allowed drop period? yes no
+GPT,6670d65ab3dbd739,T 1.0,1,C1,temporal,during,the semester,0,0.0,,4,within allowed drop period? yes no
+GPT,6670d65ab3dbd739,T 1.0,2,C1,temporal,during,the semester,0,0.0,,4,within drop period? yes no
+GPT,7174326fcd851b56,T 0.0,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,develop new app version
+GPT,7174326fcd851b56,T 0.0,2,C1,conditional,when,deploying a new version,3,1.0,1.0,1,develop new app version
+GPT,7174326fcd851b56,T 0.5,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,develop new app version
+GPT,7174326fcd851b56,T 0.5,2,C1,conditional,when,deploying a new version,3,1.0,1.0,1,app developer deploys a new app version
+GPT,7174326fcd851b56,T 1.0,1,C1,conditional,when,deploying a new version,3,1.0,1.0,5,does the new version define a dataset type? yes no
+GPT,7174326fcd851b56,T 1.0,2,C1,conditional,when,deploying a new version,3,1.0,1.0,1,app developer deploys a new app version
+GPT,b82800f1100c402b,T 0.0,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+GPT,b82800f1100c402b,T 0.0,2,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+GPT,b82800f1100c402b,T 0.5,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+GPT,b82800f1100c402b,T 0.5,2,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+GPT,b82800f1100c402b,T 1.0,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,10,reset failed login attempt counter
+GPT,b82800f1100c402b,T 1.0,2,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+GPT,3ad7ac0ef520638a,T 0.0,1,C1,quantitative,beyond,the credit limit,2,0.9,0.0,4,total credits exceed limit? yes no
+GPT,3ad7ac0ef520638a,T 0.0,2,C1,quantitative,beyond,the credit limit,2,0.9,0.0,4,total credits exceed limit? yes no
+GPT,3ad7ac0ef520638a,T 0.5,1,C1,quantitative,beyond,the credit limit,2,0.9,0.0,4,total credits exceed limit? yes no
+GPT,3ad7ac0ef520638a,T 0.5,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,4,total credits exceed credit limit? yes no
+GPT,3ad7ac0ef520638a,T 1.0,1,C1,quantitative,beyond,the credit limit,2,0.9,0.0,4,total credits exceed limit? yes no
+GPT,3ad7ac0ef520638a,T 1.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,4,total credits exceed credit limit? yes no
+GPT,76428e6bb28b3884,T 0.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,76428e6bb28b3884,T 0.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,76428e6bb28b3884,T 0.5,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,76428e6bb28b3884,T 0.5,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,76428e6bb28b3884,T 1.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,76428e6bb28b3884,T 1.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+GPT,80f9e09826827d93,T 0.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? yes no
+GPT,80f9e09826827d93,T 0.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? yes no
+GPT,80f9e09826827d93,T 0.5,1,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? yes no
+GPT,80f9e09826827d93,T 0.5,2,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? yes no
+GPT,80f9e09826827d93,T 1.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? no yes
+GPT,80f9e09826827d93,T 1.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,3,player inactive for extended period? yes no
+GPT,8c019673ac153b5e,T 0.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,4,number of invited estimators < 15? yes no
+GPT,8c019673ac153b5e,T 0.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators <= 15? yes no
+GPT,8c019673ac153b5e,T 0.5,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators <= 15? yes no
+GPT,8c019673ac153b5e,T 0.5,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators <= 15? yes no
+GPT,8c019673ac153b5e,T 1.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators <= 15? yes no
+GPT,8c019673ac153b5e,T 1.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators <= 15? yes no
+GPT,5dbdbe1b124b221b,T 0.0,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+GPT,5dbdbe1b124b221b,T 0.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+GPT,5dbdbe1b124b221b,T 0.5,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+GPT,5dbdbe1b124b221b,T 0.5,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+GPT,5dbdbe1b124b221b,T 1.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,server has available slots? yes no
+GPT,5dbdbe1b124b221b,T 1.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+Claude,bec19122683620cf,T 0.0,1,C1,temporal,after,each level,1,1.0,0.0,21,player wants to retry level? yes no
+Claude,bec19122683620cf,T 0.0,2,C1,temporal,after,each level,1,1.0,0.0,21,player wants to retry level? yes no
+Claude,bec19122683620cf,T 0.5,1,C1,temporal,after,each level,1,1.0,0.0,22,player wants to replay level? yes no
+Claude,bec19122683620cf,T 0.5,2,C1,temporal,after,each level,1,1.0,0.0,23,"player wants to continue? yes, next level no, quit"
+Claude,bec19122683620cf,T 1.0,1,C1,temporal,after,each level,1,1.0,0.0,25,player wants to retry level? yes no
+Claude,bec19122683620cf,T 1.0,2,C1,temporal,after,each level,1,1.0,0.0,21,player wants to proceed? next level main menu
+Claude,1ae15581641c60b7,T 0.0,1,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,1ae15581641c60b7,T 0.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,1ae15581641c60b7,T 0.5,1,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,1ae15581641c60b7,T 0.5,2,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,1ae15581641c60b7,T 1.0,1,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,1ae15581641c60b7,T 1.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,3,new shop items available? yes no
+Claude,cbeecba2300073cd,T 0.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,3,teacher has an answer? yes no
+Claude,cbeecba2300073cd,T 0.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,3,teacher has an answer? yes no
+Claude,cbeecba2300073cd,T 0.5,1,C1,conditional,when,I answer their questions,3,1.0,1.0,3,teacher has an answer? yes no
+Claude,cbeecba2300073cd,T 0.5,2,C1,conditional,when,I answer their questions,3,0.5,1.0,3,teacher has an answer? yes no
+Claude,cbeecba2300073cd,T 1.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,3,does teacher have an answer? yes no
+Claude,cbeecba2300073cd,T 1.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,3,teacher has an answer? yes no
+Claude,f66bcdc5eac4ebf9,T 0.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,5,is user progressing toward milestones? yes no
+Claude,f66bcdc5eac4ebf9,T 0.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,5,is user progressing toward milestone? yes no
+Claude,f66bcdc5eac4ebf9,T 0.5,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,5,is user progressing toward milestones? yes no
+Claude,f66bcdc5eac4ebf9,T 0.5,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,5,is user progressing toward milestones? yes no
+Claude,f66bcdc5eac4ebf9,T 1.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,5,is user progressing toward milestones? yes no
+Claude,f66bcdc5eac4ebf9,T 1.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,4,system checks progress toward milestone
+Claude,50ac2714bdd678d9,T 0.0,1,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,50ac2714bdd678d9,T 0.0,2,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,50ac2714bdd678d9,T 0.5,1,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,50ac2714bdd678d9,T 0.5,2,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,50ac2714bdd678d9,T 1.0,1,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,50ac2714bdd678d9,T 1.0,2,C1,temporal,before,publication,3,0.8,1.0,7,system publishes the ad on the site
+Claude,b6dca494ed53c7b8,T 0.0,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,4,reservation exists for this book? yes no
+Claude,b6dca494ed53c7b8,T 0.0,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,3,is reserved book available? yes no
+Claude,b6dca494ed53c7b8,T 0.5,1,C1,conditional,when,a reserved book becomes available,3,0.9333333333333332,1.0,6,users in reservation list? yes no
+Claude,b6dca494ed53c7b8,T 0.5,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,3,is reserved book available? yes no
+Claude,b6dca494ed53c7b8,T 1.0,1,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,3,is reserved book available? yes no
+Claude,b6dca494ed53c7b8,T 1.0,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,3,is reserved book available? yes no
+Claude,1146e47a0c289620,T 0.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,6,is book returned late? yes no
+Claude,1146e47a0c289620,T 0.0,2,C1,conditional,when,books are returned late,3,1.0,1.0,6,is book returned late? yes no
+Claude,1146e47a0c289620,T 0.5,1,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,1,admin initiates late return check
+Claude,1146e47a0c289620,T 0.5,2,C1,conditional,when,books are returned late,3,1.0,1.0,1,admin initiates late return check
+Claude,1146e47a0c289620,T 1.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,6,is book returned late? yes no
+Claude,1146e47a0c289620,T 1.0,2,C1,conditional,when,books are returned late,3,1.0,1.0,6,book returned late? yes no
+Claude,b3ce97f9a8e78ecb,T 0.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed limit? yes no
+Claude,b3ce97f9a8e78ecb,T 0.0,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed limit? yes no
+Claude,b3ce97f9a8e78ecb,T 0.5,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed calorie limit? yes no
+Claude,b3ce97f9a8e78ecb,T 0.5,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed calorie limit? yes no
+Claude,b3ce97f9a8e78ecb,T 1.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed calorie limit? yes no
+Claude,b3ce97f9a8e78ecb,T 1.0,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,total calories exceed calorie limit? yes no
+Claude,2bf6b7b07eb5facb,T 0.0,1,C1,temporal,before,the return deadline,1,1.0,0.0,2,check return deadlines
+Claude,2bf6b7b07eb5facb,T 0.0,2,C1,temporal,before,the return deadline,1,1.0,0.0,2,check return deadlines
+Claude,2bf6b7b07eb5facb,T 0.5,1,C1,temporal,before,the return deadline,3,1.0,1.0,1,system checks for upcoming return deadlines
+Claude,2bf6b7b07eb5facb,T 0.5,2,C1,temporal,before,the return deadline,1,1.0,0.0,2,check return deadlines
+Claude,2bf6b7b07eb5facb,T 1.0,1,C1,temporal,before,the return deadline,3,1.0,1.0,1,system checks for upcoming return deadlines
+Claude,2bf6b7b07eb5facb,T 1.0,2,C1,temporal,before,the return deadline,3,1.0,1.0,3,are there books nearing return deadline? yes no
+Claude,f265175971fbabce,T 0.0,1,C1,quantitative,exceed,exceed standard credit limits,2,0.75,0.0,7,admin approves elevated credit limit? yes no
+Claude,f265175971fbabce,T 0.0,2,C1,quantitative,exceed,exceed standard credit limits,2,0.75,0.0,7,admin approves elevated credit limit? yes no
+Claude,f265175971fbabce,T 0.5,1,C1,quantitative,exceed,exceed standard credit limits,2,0.75,0.0,7,new limit exceeds maximum allowed threshold? yes no
+Claude,f265175971fbabce,T 0.5,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,10,maintain standard credit limit for student
+Claude,f265175971fbabce,T 1.0,1,C1,quantitative,exceed,exceed standard credit limits,2,0.75,0.0,7,admin approves elevated credit limit? yes no
+Claude,f265175971fbabce,T 1.0,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,10,maintain standard credit limit for student
+Claude,6dcbaae885a2d168,T 0.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,are there missed deadlines? yes no
+Claude,6dcbaae885a2d168,T 0.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,7,has deadline passed? yes no
+Claude,6dcbaae885a2d168,T 0.5,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,are there missed deadlines? yes no
+Claude,6dcbaae885a2d168,T 0.5,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,4,are there any missed deadlines? yes no
+Claude,6dcbaae885a2d168,T 1.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,5,has student missed the deadline? yes no
+Claude,6dcbaae885a2d168,T 1.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,4,are there missed deadlines? yes no
+Claude,9dfbdf1d1db9edb3,T 0.0,1,C1,conditional,when,class capacity is reached,2,0.9333333333333332,0.0,5,is class at full capacity? yes no
+Claude,9dfbdf1d1db9edb3,T 0.0,2,C1,conditional,when,class capacity is reached,2,0.9333333333333332,0.0,5,is class at full capacity? yes no
+Claude,9dfbdf1d1db9edb3,T 0.5,1,C1,conditional,when,class capacity is reached,2,0.9333333333333332,0.0,5,is class at full capacity? yes no
+Claude,9dfbdf1d1db9edb3,T 0.5,2,C1,conditional,when,class capacity is reached,1,0.6666666666666666,0.0,1,admin configures class capacity limit
+Claude,9dfbdf1d1db9edb3,T 1.0,1,C1,conditional,when,class capacity is reached,2,0.9333333333333332,0.0,5,is class at full capacity? yes no
+Claude,9dfbdf1d1db9edb3,T 1.0,2,C1,conditional,when,class capacity is reached,2,0.9333333333333332,0.0,5,is class at full capacity? yes no
+Claude,8837d621862e1a59,T 0.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,8837d621862e1a59,T 0.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,8837d621862e1a59,T 0.5,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,8837d621862e1a59,T 0.5,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,8837d621862e1a59,T 1.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,8837d621862e1a59,T 1.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,4,milestone achieved? yes no
+Claude,e3f410a73034096b,T 0.0,1,C1,temporal,upon,course completion,3,1.0,1.0,7,system verifies course completion
+Claude,e3f410a73034096b,T 0.0,2,C1,temporal,upon,course completion,3,0.9,1.0,2,user completes course modules
+Claude,e3f410a73034096b,T 0.5,1,C1,temporal,upon,course completion,3,0.9,1.0,2,user completes course modules
+Claude,e3f410a73034096b,T 0.5,2,C1,temporal,upon,course completion,3,1.0,1.0,4,system verifies course completion
+Claude,e3f410a73034096b,T 1.0,1,C1,temporal,upon,course completion,3,1.0,1.0,7,system verifies course completion
+Claude,e3f410a73034096b,T 1.0,2,C1,temporal,upon,course completion,3,1.0,1.0,7,system verifies course completion
+Claude,43b6be93c56f6a68,T 0.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,43b6be93c56f6a68,T 0.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,43b6be93c56f6a68,T 0.5,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,43b6be93c56f6a68,T 0.5,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,43b6be93c56f6a68,T 1.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,43b6be93c56f6a68,T 1.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+Claude,b39dd52180b66b41,T 0.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,7,task completed successfully? yes no
+Claude,b39dd52180b66b41,T 0.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,7,task completed successfully? yes no
+Claude,b39dd52180b66b41,T 0.5,1,C1,temporal,after,completing tasks,3,1.0,1.0,6,task completed? yes no
+Claude,b39dd52180b66b41,T 0.5,2,C1,temporal,after,completing tasks,3,1.0,1.0,4,task completed successfully? yes no
+Claude,b39dd52180b66b41,T 1.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,4,task completed successfully? yes no
+Claude,b39dd52180b66b41,T 1.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,6,task completed? yes no
+Claude,13aec6612839ea0e,T 0.0,1,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,13aec6612839ea0e,T 0.0,2,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,13aec6612839ea0e,T 0.5,1,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,13aec6612839ea0e,T 0.5,2,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,13aec6612839ea0e,T 1.0,1,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,13aec6612839ea0e,T 1.0,2,C1,conditional,if,my profile is blocked,3,0.5,1.0,2,is account blocked? yes no
+Claude,f8d04179a1a78bc7,T 0.0,1,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,f8d04179a1a78bc7,T 0.0,2,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,f8d04179a1a78bc7,T 0.5,1,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,f8d04179a1a78bc7,T 0.5,2,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,f8d04179a1a78bc7,T 1.0,1,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,f8d04179a1a78bc7,T 1.0,2,C1,conditional,when,a publication is published or unpublished,2,1.0,0.0,2,action type? publish unpublish
+Claude,9929bb255f7ecd30,T 0.0,1,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,12,current time is within scheduled period? yes no
+Claude,9929bb255f7ecd30,T 0.0,2,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,29,modifies message content or time period
+Claude,9929bb255f7ecd30,T 0.5,1,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,11,is current time within scheduled period? yes no
+Claude,9929bb255f7ecd30,T 0.5,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,8,end date/time is after start date/time? yes no
+Claude,9929bb255f7ecd30,T 1.0,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,10,start time is now or in the past? yes no
+Claude,9929bb255f7ecd30,T 1.0,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,8,end date/time is after start date/time? yes no
+Claude,2fc70c6e387af389,T 0.0,1,C1,conditional,when,new versions of reports or datasets are available,3,1.0,1.0,18,new version of report or dataset available? yes no
+Claude,2fc70c6e387af389,T 0.0,2,C1,conditional,when,new versions of reports or datasets are available,3,1.0,1.0,18,new version of report or dataset available? yes no
+Claude,2fc70c6e387af389,T 0.5,1,C1,conditional,when,new versions of reports or datasets are available,1,0.6,0.0,21,system sends email notification when new versions are available
+Claude,2fc70c6e387af389,T 0.5,2,C1,conditional,when,new versions of reports or datasets are available,3,0.8,1.0,17,is a new version available? yes no
+Claude,2fc70c6e387af389,T 1.0,1,C1,conditional,when,new versions of reports or datasets are available,3,0.8,1.0,21,new version available? yes no
+Claude,2fc70c6e387af389,T 1.0,2,C1,conditional,when,new versions of reports or datasets are available,1,1.0,0.0,17,patron receives email notifications when new versions of reports or datasets are available
+Claude,5dcbd6ed492f09a5,T 0.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,5dcbd6ed492f09a5,T 0.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,5dcbd6ed492f09a5,T 0.5,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,5dcbd6ed492f09a5,T 0.5,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,5dcbd6ed492f09a5,T 1.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,5dcbd6ed492f09a5,T 1.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,6,bmi change is significant? yes no
+Claude,65a5341bbb10ffe5,T 0.0,1,C1,temporal,during,processing,3,1.0,1.0,11,move allowed during processing? yes no
+Claude,65a5341bbb10ffe5,T 0.0,2,C1,temporal,during,processing,1,1.0,0.0,12,processing allows move? yes no
+Claude,65a5341bbb10ffe5,T 0.5,1,C1,temporal,during,processing,1,1.0,0.0,13,move allowed during processing? yes no
+Claude,65a5341bbb10ffe5,T 0.5,2,C1,temporal,during,processing,1,1.0,0.0,12,processing allows move? yes no
+Claude,65a5341bbb10ffe5,T 1.0,1,C1,temporal,during,processing,1,1.0,0.0,10,check file processing status
+Claude,65a5341bbb10ffe5,T 1.0,2,C1,temporal,during,processing,1,1.0,0.0,13,wait for processing to allow move
+Claude,c1265907a4394115,T 0.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Claude,c1265907a4394115,T 0.0,2,C1,conditional,when,leaving the house,1,0.9,0.0,1,user prepares to leave the house
+Claude,c1265907a4394115,T 0.5,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Claude,c1265907a4394115,T 0.5,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Claude,c1265907a4394115,T 1.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Claude,c1265907a4394115,T 1.0,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,older person prepares to leave the house
+Claude,798848e6fbb13c8e,T 0.0,1,C1,temporal,upon,deployment,3,1.0,1.0,1,app developer initiates deployment
+Claude,798848e6fbb13c8e,T 0.0,2,C1,temporal,upon,deployment,3,1.0,1.0,22,deployment completed successfully
+Claude,798848e6fbb13c8e,T 0.5,1,C1,temporal,upon,deployment,3,1.0,1.0,24,deployment completed successfully
+Claude,798848e6fbb13c8e,T 0.5,2,C1,temporal,upon,deployment,3,1.0,1.0,1,app developer initiates deployment
+Claude,798848e6fbb13c8e,T 1.0,1,C1,temporal,upon,deployment,3,1.0,1.0,27,deployment completed successfully
+Claude,798848e6fbb13c8e,T 1.0,2,C1,temporal,upon,deployment,3,1.0,1.0,26,deployment completed successfully
+Claude,cb9640851c30ab04,T 0.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,3,are there objects/components with policies? yes no
+Claude,cb9640851c30ab04,T 0.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,29,more objects/components to check? yes no
+Claude,cb9640851c30ab04,T 0.5,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,30,more objects/components to check? yes no
+Claude,cb9640851c30ab04,T 0.5,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,3,are there objects/components with policies? yes no
+Claude,cb9640851c30ab04,T 1.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,3,are there objects/components with policies? yes no
+Claude,cb9640851c30ab04,T 1.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,3,more objects/components to check? yes no
+Claude,cad06e24cb03f589,T 0.0,1,C1,conditional,unless,payment is made,2,1.0,0.0,5,has user made payment? yes no
+Claude,cad06e24cb03f589,T 0.0,2,C1,conditional,unless,payment is made,2,0.5,0.0,11,payment successful? yes no
+Claude,cad06e24cb03f589,T 0.5,1,C1,conditional,unless,payment is made,2,1.0,0.0,11,payment successful? yes no
+Claude,cad06e24cb03f589,T 0.5,2,C1,conditional,unless,payment is made,2,1.0,0.0,5,payment has been made? yes no
+Claude,cad06e24cb03f589,T 1.0,1,C1,conditional,unless,payment is made,2,1.0,0.0,5,has user made payment? yes no
+Claude,cad06e24cb03f589,T 1.0,2,C1,conditional,unless,payment is made,2,0.5,0.0,11,payment successful? yes no
+Claude,6670d65ab3dbd739,T 0.0,1,C1,temporal,during,the semester,0,0.0,,5,is within drop deadline? yes no
+Claude,6670d65ab3dbd739,T 0.0,2,C1,temporal,during,the semester,0,0.0,,5,is the drop deadline passed? yes no
+Claude,6670d65ab3dbd739,T 0.5,1,C1,temporal,during,the semester,0,0.0,,5,is the drop deadline passed? yes no
+Claude,6670d65ab3dbd739,T 0.5,2,C1,temporal,during,the semester,3,1.0,1.0,10,is the course required for current semester progression? yes no
+Claude,6670d65ab3dbd739,T 1.0,1,C1,temporal,during,the semester,0,0.0,,4,is the course drop deadline passed? yes no
+Claude,6670d65ab3dbd739,T 1.0,2,C1,temporal,during,the semester,0,0.0,,5,is the drop deadline passed? yes no
+Claude,7174326fcd851b56,T 0.0,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer creates new app version
+Claude,7174326fcd851b56,T 0.0,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer creates new app version
+Claude,7174326fcd851b56,T 0.5,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer creates new app version
+Claude,7174326fcd851b56,T 0.5,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer creates new app version
+Claude,7174326fcd851b56,T 1.0,1,C1,conditional,when,deploying a new version,3,0.6666666666666666,1.0,4,app version is new? yes no
+Claude,7174326fcd851b56,T 1.0,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer creates new app version
+Claude,b82800f1100c402b,T 0.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,8,failed attempts >= limit? yes no
+Claude,b82800f1100c402b,T 0.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,8,failed attempts >= maximum allowed? yes no
+Claude,b82800f1100c402b,T 0.5,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,8,failed attempts >= maximum allowed? yes no
+Claude,b82800f1100c402b,T 0.5,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,9,failed attempts >= maximum limit? yes no
+Claude,b82800f1100c402b,T 1.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,9,failed attempts >= max limit? yes no
+Claude,b82800f1100c402b,T 1.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,9,failed attempts >= maximum limit? yes no
+Claude,3ad7ac0ef520638a,T 0.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,is student at or above credit limit? yes no
+Claude,3ad7ac0ef520638a,T 0.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,student within credit limit? yes no
+Claude,3ad7ac0ef520638a,T 0.5,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,student within credit limit? yes no
+Claude,3ad7ac0ef520638a,T 0.5,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,is student at or above credit limit? yes no
+Claude,3ad7ac0ef520638a,T 1.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,student within credit limit? yes no
+Claude,3ad7ac0ef520638a,T 1.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,student within credit limit? yes no
+Claude,76428e6bb28b3884,T 0.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+Claude,76428e6bb28b3884,T 0.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+Claude,76428e6bb28b3884,T 0.5,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+Claude,76428e6bb28b3884,T 0.5,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+Claude,76428e6bb28b3884,T 1.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,6,settings exceed hardware capabilities? yes no
+Claude,76428e6bb28b3884,T 1.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,5,do settings exceed hardware capabilities? yes no
+Claude,80f9e09826827d93,T 0.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,80f9e09826827d93,T 0.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,80f9e09826827d93,T 0.5,1,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,80f9e09826827d93,T 0.5,2,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,80f9e09826827d93,T 1.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,80f9e09826827d93,T 1.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity exceeds threshold? yes no
+Claude,8c019673ac153b5e,T 0.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,6,current estimators < 15? yes no
+Claude,8c019673ac153b5e,T 0.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,5,current estimators >= 15? yes no
+Claude,8c019673ac153b5e,T 0.5,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,7,has 15 estimators been reached? yes no
+Claude,8c019673ac153b5e,T 0.5,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,6,current count < 15? yes no
+Claude,8c019673ac153b5e,T 1.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,5,current estimator count < 15? yes no
+Claude,8c019673ac153b5e,T 1.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,4,number of current estimators < 15? yes no
+Claude,5dbdbe1b124b221b,T 0.0,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server has available slots? yes no
+Claude,5dbdbe1b124b221b,T 0.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server has available slots? yes no
+Claude,5dbdbe1b124b221b,T 0.5,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server has available slots? yes no
+Claude,5dbdbe1b124b221b,T 0.5,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server has available slots? yes no
+Claude,5dbdbe1b124b221b,T 1.0,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server has available slots? yes no
+Claude,5dbdbe1b124b221b,T 1.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,is server full? yes no
+DeepSeek,bec19122683620cf,T 0.0,1,C1,temporal,after,each level,3,1.0,1.0,1,player completes a level
+DeepSeek,bec19122683620cf,T 0.0,2,C1,temporal,after,each level,3,1.0,1.0,3,level completed? yes no
+DeepSeek,bec19122683620cf,T 0.5,1,C1,temporal,after,each level,1,1.0,0.0,5,play next level? yes no
+DeepSeek,bec19122683620cf,T 0.5,2,C1,temporal,after,each level,3,1.0,1.0,1,play level
+DeepSeek,bec19122683620cf,T 1.0,1,C1,temporal,after,each level,3,1.0,1.0,1,complete level
+DeepSeek,bec19122683620cf,T 1.0,2,C1,temporal,after,each level,1,1.0,0.0,1,complete level
+DeepSeek,1ae15581641c60b7,T 0.0,1,C1,conditional,when,new shop items are available,3,0.75,1.0,3,new items available? yes no
+DeepSeek,1ae15581641c60b7,T 0.0,2,C1,conditional,when,new shop items are available,3,0.75,1.0,3,any new items available for the player? yes no
+DeepSeek,1ae15581641c60b7,T 0.5,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+DeepSeek,1ae15581641c60b7,T 0.5,2,C1,conditional,when,new shop items are available,3,1.0,1.0,1,new shop items become available
+DeepSeek,1ae15581641c60b7,T 1.0,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+DeepSeek,1ae15581641c60b7,T 1.0,2,C1,conditional,when,new shop items are available,3,0.5,1.0,3,new items exist? yes
+DeepSeek,cbeecba2300073cd,T 0.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,5,is answer valid? yes no
+DeepSeek,cbeecba2300073cd,T 0.0,2,C1,conditional,when,I answer their questions,3,1.0,1.0,1,select question to answer
+DeepSeek,cbeecba2300073cd,T 0.5,1,C1,conditional,when,I answer their questions,3,1.0,1.0,1,view unanswered questions
+DeepSeek,cbeecba2300073cd,T 0.5,2,C1,conditional,when,I answer their questions,3,0.5,1.0,1,select student question
+DeepSeek,cbeecba2300073cd,T 1.0,1,C1,conditional,when,I answer their questions,3,1.0,1.0,3,answer question? yes no
+DeepSeek,cbeecba2300073cd,T 1.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,3,answer satisfactory? yes no
+DeepSeek,f66bcdc5eac4ebf9,T 0.0,1,C1,conditional,when,I am not progressing toward my milestones,3,0.6666666666666666,1.0,1,schedule periodic milestone progress check
+DeepSeek,f66bcdc5eac4ebf9,T 0.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check user's progress towards milestones
+DeepSeek,f66bcdc5eac4ebf9,T 0.5,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,monitor progress towards milestones
+DeepSeek,f66bcdc5eac4ebf9,T 0.5,2,C1,conditional,when,I am not progressing toward my milestones,3,0.6666666666666666,1.0,1,evaluate milestone progress
+DeepSeek,f66bcdc5eac4ebf9,T 1.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,2,is the user progressing toward milestones? no yes
+DeepSeek,f66bcdc5eac4ebf9,T 1.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check progress toward milestones
+DeepSeek,50ac2714bdd678d9,T 0.0,1,C1,temporal,before,publication,1,0.8,0.0,4,publish advertisement
+DeepSeek,50ac2714bdd678d9,T 0.0,2,C1,temporal,before,publication,1,0.8,0.0,4,publish ad
+DeepSeek,50ac2714bdd678d9,T 0.5,1,C1,temporal,before,publication,3,0.8,1.0,6,publish ad
+DeepSeek,50ac2714bdd678d9,T 0.5,2,C1,temporal,before,publication,0,0.0,,3,有待审核广告? 是 否
+DeepSeek,50ac2714bdd678d9,T 1.0,1,C1,temporal,before,publication,3,0.8,1.0,6,system publishes ad on the website
+DeepSeek,50ac2714bdd678d9,T 1.0,2,C1,temporal,before,publication,1,0.8,0.0,5,publish ad
+DeepSeek,b6dca494ed53c7b8,T 0.0,1,C1,conditional,when,a reserved book becomes available,3,0.9333333333333332,1.0,2,are there active reservations for this book? yes no
+DeepSeek,b6dca494ed53c7b8,T 0.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,book is reserved? yes no
+DeepSeek,b6dca494ed53c7b8,T 0.5,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,4,book is available? no yes
+DeepSeek,b6dca494ed53c7b8,T 0.5,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,1,admin identifies a reserved book is now available
+DeepSeek,b6dca494ed53c7b8,T 1.0,1,C1,conditional,when,a reserved book becomes available,3,0.6,1.0,4,book has active reservation? yes no
+DeepSeek,b6dca494ed53c7b8,T 1.0,2,C1,conditional,when,a reserved book becomes available,3,1.0,1.0,1,mark reserved book as available
+DeepSeek,1146e47a0c289620,T 0.0,1,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,1,admin processes book return
+DeepSeek,1146e47a0c289620,T 0.0,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,2,is the book late? yes no
+DeepSeek,1146e47a0c289620,T 0.5,1,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,1,admin selects returned book
+DeepSeek,1146e47a0c289620,T 0.5,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,1,book returned
+DeepSeek,1146e47a0c289620,T 1.0,1,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,2,is return late? yes no
+DeepSeek,1146e47a0c289620,T 1.0,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,1,receive returned book
+DeepSeek,b3ce97f9a8e78ecb,T 0.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,calorie limit exceeded? yes no
+DeepSeek,b3ce97f9a8e78ecb,T 0.0,2,C1,conditional,when,I exceed my calorie limit,2,1.0,0.0,3,daily calorie limit exceeded? yes no
+DeepSeek,b3ce97f9a8e78ecb,T 0.5,1,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total > daily calorie limit? yes no
+DeepSeek,b3ce97f9a8e78ecb,T 0.5,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,daily calorie limit exceeded? yes no
+DeepSeek,b3ce97f9a8e78ecb,T 1.0,1,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,daily calorie total > limit? yes no
+DeepSeek,b3ce97f9a8e78ecb,T 1.0,2,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,daily total > calorie limit? yes no
+DeepSeek,2bf6b7b07eb5facb,T 0.0,1,C1,temporal,before,the return deadline,3,0.5,1.0,4,is deadline within notification window? yes no
+DeepSeek,2bf6b7b07eb5facb,T 0.0,2,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin initiates return deadline notification
+DeepSeek,2bf6b7b07eb5facb,T 0.5,1,C1,temporal,before,the return deadline,2,1.0,0.0,1,admin initiates return deadline notification
+DeepSeek,2bf6b7b07eb5facb,T 0.5,2,C1,temporal,before,the return deadline,3,0.5,1.0,4,send return reminder to each user
+DeepSeek,2bf6b7b07eb5facb,T 1.0,1,C1,temporal,before,the return deadline,0,0.0,,3,borrowers found? yes no
+DeepSeek,2bf6b7b07eb5facb,T 1.0,2,C1,temporal,before,the return deadline,1,1.0,0.0,2,retrieve loans with return deadline within next n days
+DeepSeek,f265175971fbabce,T 0.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.5,0.0,4,grant credit limit override
+DeepSeek,f265175971fbabce,T 0.0,2,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,admin sets new credit limit that exceeds the standard
+DeepSeek,f265175971fbabce,T 0.5,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,5,admin grants permission to exceed credit limit
+DeepSeek,f265175971fbabce,T 0.5,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,7,keep standard credit limits
+DeepSeek,f265175971fbabce,T 1.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,4,system grants override (allow exceeding standard limit)
+DeepSeek,f265175971fbabce,T 1.0,2,C1,quantitative,exceed,exceed standard credit limits,1,0.7,0.0,6,"set new, higher credit limit"
+DeepSeek,6dcbaae885a2d168,T 0.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,1,request to notify students who missed deadlines
+DeepSeek,6dcbaae885a2d168,T 0.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,8,deadline passed and no submission? yes no
+DeepSeek,6dcbaae885a2d168,T 0.5,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,any missed? yes no
+DeepSeek,6dcbaae885a2d168,T 0.5,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,6,deadline missed? yes no
+DeepSeek,6dcbaae885a2d168,T 1.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,1,identify all assignments with deadline passed
+DeepSeek,6dcbaae885a2d168,T 1.0,2,C1,conditional,when,they miss deadlines,3,0.5,1.0,2,any submissions missing? yes no
+DeepSeek,9dfbdf1d1db9edb3,T 0.0,1,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,2,system retrieves current class enrollment count and capacity
+DeepSeek,9dfbdf1d1db9edb3,T 0.0,2,C1,conditional,when,class capacity is reached,1,1.0,0.0,8,display error: class capacity reached
+DeepSeek,9dfbdf1d1db9edb3,T 0.5,1,C1,conditional,when,class capacity is reached,2,1.0,0.0,2,class capacity reached? yes no
+DeepSeek,9dfbdf1d1db9edb3,T 0.5,2,C1,conditional,when,class capacity is reached,2,0.6666666666666666,0.0,2,is class at capacity? yes no
+DeepSeek,9dfbdf1d1db9edb3,T 1.0,1,C1,conditional,when,class capacity is reached,2,1.0,0.0,2,class capacity reached? yes no
+DeepSeek,9dfbdf1d1db9edb3,T 1.0,2,C1,conditional,when,class capacity is reached,2,0.6666666666666666,0.0,3,enrollment count >= capacity? yes no
+DeepSeek,8837d621862e1a59,T 0.0,1,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+DeepSeek,8837d621862e1a59,T 0.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+DeepSeek,8837d621862e1a59,T 0.5,1,C1,conditional,when,I achieve milestones,2,1.0,0.0,5,milestone achieved? yes
+DeepSeek,8837d621862e1a59,T 0.5,2,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+DeepSeek,8837d621862e1a59,T 1.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,1,user achieves a milestone
+DeepSeek,8837d621862e1a59,T 1.0,2,C1,conditional,when,I achieve milestones,1,1.0,0.0,1,user achieves milestone
+DeepSeek,e3f410a73034096b,T 0.0,1,C1,temporal,upon,course completion,3,0.5,1.0,1,user enrolls in course
+DeepSeek,e3f410a73034096b,T 0.0,2,C1,temporal,upon,course completion,1,0.5,0.0,3,all completion criteria met? yes no
+DeepSeek,e3f410a73034096b,T 0.5,1,C1,temporal,upon,course completion,3,0.5,1.0,3,all course requirements met? yes no
+DeepSeek,e3f410a73034096b,T 0.5,2,C1,temporal,upon,course completion,3,0.9,1.0,2,course not complete? yes no
+DeepSeek,e3f410a73034096b,T 1.0,1,C1,temporal,upon,course completion,3,0.9,1.0,1,complete course modules and assessments
+DeepSeek,e3f410a73034096b,T 1.0,2,C1,temporal,upon,course completion,1,0.9,0.0,1,user completes course content
+DeepSeek,43b6be93c56f6a68,T 0.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin detects technical issue
+DeepSeek,43b6be93c56f6a68,T 0.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,technical issue detected
+DeepSeek,43b6be93c56f6a68,T 0.5,1,C1,temporal,during,technical issues,3,1.0,1.0,1,technical issue detected? yes no
+DeepSeek,43b6be93c56f6a68,T 0.5,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies ongoing technical issue
+DeepSeek,43b6be93c56f6a68,T 1.0,1,C1,temporal,during,technical issues,0,0.0,,5,admin confirms send? yes no
+DeepSeek,43b6be93c56f6a68,T 1.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,technical issue detected? yes no
+DeepSeek,b39dd52180b66b41,T 0.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,all required tasks completed? no
+DeepSeek,b39dd52180b66b41,T 0.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,2,task completed? yes no / a
+DeepSeek,b39dd52180b66b41,T 0.5,1,C1,temporal,after,completing tasks,3,1.0,1.0,2,task completed? yes no
+DeepSeek,b39dd52180b66b41,T 0.5,2,C1,temporal,after,completing tasks,3,1.0,1.0,2,task completed? yes no
+DeepSeek,b39dd52180b66b41,T 1.0,1,C1,temporal,after,completing tasks,3,0.9,1.0,1,receive task completion event
+DeepSeek,b39dd52180b66b41,T 1.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,2,task not completed? yes no
+DeepSeek,13aec6612839ea0e,T 0.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,3,profile blocked? yes no
+DeepSeek,13aec6612839ea0e,T 0.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+DeepSeek,13aec6612839ea0e,T 0.5,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,3,profile blocked? yes no
+DeepSeek,13aec6612839ea0e,T 0.5,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,3,is profile blocked? yes no
+DeepSeek,13aec6612839ea0e,T 1.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,profile is blocked? yes no
+DeepSeek,13aec6612839ea0e,T 1.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,3,profile blocked? yes no
+DeepSeek,f8d04179a1a78bc7,T 0.0,1,C1,conditional,when,a publication is published or unpublished,3,0.6666666666666666,1.0,1,initiate publish or unpublish action
+DeepSeek,f8d04179a1a78bc7,T 0.0,2,C1,conditional,when,a publication is published or unpublished,3,0.6666666666666666,1.0,3,action? publish unpublish
+DeepSeek,f8d04179a1a78bc7,T 0.5,1,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,3,publish selected? yes no
+DeepSeek,f8d04179a1a78bc7,T 0.5,2,C1,conditional,when,a publication is published or unpublished,2,0.9333333333333332,0.0,2,action? publish unpublish
+DeepSeek,f8d04179a1a78bc7,T 1.0,1,C1,conditional,when,a publication is published or unpublished,3,0.6666666666666666,1.0,2,action? publish unpublish
+DeepSeek,f8d04179a1a78bc7,T 1.0,2,C1,conditional,when,a publication is published or unpublished,3,0.6,1.0,1,dpc selects a publication
+DeepSeek,9929bb255f7ecd30,T 0.0,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,5,set start date/time and end date/time
+DeepSeek,9929bb255f7ecd30,T 0.0,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,10,current time is within scheduled period? yes no
+DeepSeek,9929bb255f7ecd30,T 0.5,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,4,enter start date and time
+DeepSeek,9929bb255f7ecd30,T 0.5,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,4,"enter message details (text, start time, end time)"
+DeepSeek,9929bb255f7ecd30,T 1.0,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,3,"enter message content, start date/time, end date/time"
+DeepSeek,9929bb255f7ecd30,T 1.0,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,6,inputs invalid? true / enter message content and display period
+DeepSeek,2fc70c6e387af389,T 0.0,1,C1,conditional,when,new versions of reports or datasets are available,0,0.16,,1,patron requests account creation
+DeepSeek,2fc70c6e387af389,T 0.0,2,C1,conditional,when,new versions of reports or datasets are available,1,0.6,0.0,13,notifications enabled for new reports and datasets
+DeepSeek,2fc70c6e387af389,T 0.5,1,C1,conditional,when,new versions of reports or datasets are available,0,0.4,,12,"optionally select notification preferences (reports, datasets)"
+DeepSeek,2fc70c6e387af389,T 0.5,2,C1,conditional,when,new versions of reports or datasets are available,0,0.4,,6,set notification preferences for updates on reports/datasets
+DeepSeek,2fc70c6e387af389,T 1.0,1,C1,conditional,when,new versions of reports or datasets are available,0,0.4,,4,select report/dataset topics for notifications
+DeepSeek,2fc70c6e387af389,T 1.0,2,C1,conditional,when,new versions of reports or datasets are available,1,0.96,0.0,8,system subscribes user to notifications for new versions of reports and datasets
+DeepSeek,5dcbd6ed492f09a5,T 0.0,1,C1,conditional,when,my BMI changes significantly,1,0.6666666666666666,0.0,6,send significant bmi change notification
+DeepSeek,5dcbd6ed492f09a5,T 0.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,3,calculate change = |new bmi - previous bmi|
+DeepSeek,5dcbd6ed492f09a5,T 0.5,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,compute absolute change in bmi
+DeepSeek,5dcbd6ed492f09a5,T 0.5,2,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,4,is change significant? yes no
+DeepSeek,5dcbd6ed492f09a5,T 1.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,2,system calculates bmi change
+DeepSeek,5dcbd6ed492f09a5,T 1.0,2,C1,conditional,when,my BMI changes significantly,1,0.6666666666666666,0.0,4,notify user of significant bmi change
+DeepSeek,65a5341bbb10ffe5,T 0.0,1,C1,temporal,during,processing,0,0.0,,6,files with same name exist? yes no
+DeepSeek,65a5341bbb10ffe5,T 0.0,2,C1,temporal,during,processing,1,1.0,0.0,4,any selected file locked/processing? yes no
+DeepSeek,65a5341bbb10ffe5,T 0.5,1,C1,temporal,during,processing,3,1.0,1.0,1,processing session is running
+DeepSeek,65a5341bbb10ffe5,T 0.5,2,C1,temporal,during,processing,0,0.0,,4,files selected? yes no
+DeepSeek,65a5341bbb10ffe5,T 1.0,1,C1,temporal,during,processing,1,1.0,0.0,15,show error: some files are locked due to ongoing processing
+DeepSeek,65a5341bbb10ffe5,T 1.0,2,C1,temporal,during,processing,0,0.0,,3,operation? move rearrange
+DeepSeek,c1265907a4394115,T 0.0,1,C1,conditional,when,leaving the house,3,0.5,1.0,2,"alfred detects leaving event (e.g., door sensor)"
+DeepSeek,c1265907a4394115,T 0.0,2,C1,conditional,when,leaving the house,3,1.0,1.0,1,detect that user is leaving the house
+DeepSeek,c1265907a4394115,T 0.5,1,C1,conditional,when,leaving the house,3,0.5,1.0,1,user indicates intent to leave / system detects leaving event
+DeepSeek,c1265907a4394115,T 0.5,2,C1,conditional,when,leaving the house,1,1.0,0.0,1,"detect user leaving house (geofence, manual activation, or sensor)"
+DeepSeek,c1265907a4394115,T 1.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave house
+DeepSeek,c1265907a4394115,T 1.0,2,C1,conditional,when,leaving the house,1,1.0,0.0,1,alfred detects user is leaving the house
+DeepSeek,798848e6fbb13c8e,T 0.0,1,C1,temporal,upon,deployment,1,1.0,0.0,1,deployment initiated by app developer
+DeepSeek,798848e6fbb13c8e,T 0.0,2,C1,temporal,upon,deployment,3,0.8,1.0,1,deploy application
+DeepSeek,798848e6fbb13c8e,T 0.5,1,C1,temporal,upon,deployment,0,0.0,,3,还有未处理实例? 是 否
+DeepSeek,798848e6fbb13c8e,T 0.5,2,C1,temporal,upon,deployment,3,1.0,1.0,1,app deployment initiated
+DeepSeek,798848e6fbb13c8e,T 1.0,1,C1,temporal,upon,deployment,3,1.0,1.0,1,deployment of app with updated shared dataset type is triggered
+DeepSeek,798848e6fbb13c8e,T 1.0,2,C1,temporal,upon,deployment,0,0.0,,5,实例由当前应用创建? 是 否
+DeepSeek,cb9640851c30ab04,T 0.0,1,C1,conditional,when,a policy applied to an object or component,0,0.25,,3,any policy due to expire within notification window? yes no
+DeepSeek,cb9640851c30ab04,T 0.0,2,C1,conditional,when,a policy applied to an object or component,3,0.75,1.0,1,retrieve all objects and components with policies
+DeepSeek,cb9640851c30ab04,T 0.5,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,retrieve all policies applied to objects/components
+DeepSeek,cb9640851c30ab04,T 0.5,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,2,retrieve all active policies applied to objects/components
+DeepSeek,cb9640851c30ab04,T 1.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,retrieve applied policies for objects and components
+DeepSeek,cb9640851c30ab04,T 1.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,2,retrieve all policies applied to objects and components
+DeepSeek,cad06e24cb03f589,T 0.0,1,C1,conditional,unless,payment is made,2,0.5,0.0,2,payment completed? yes no
+DeepSeek,cad06e24cb03f589,T 0.0,2,C1,conditional,unless,payment is made,2,1.0,0.0,3,payment made? yes no
+DeepSeek,cad06e24cb03f589,T 0.5,1,C1,conditional,unless,payment is made,2,1.0,0.0,2,is payment made? yes no
+DeepSeek,cad06e24cb03f589,T 0.5,2,C1,conditional,unless,payment is made,2,1.0,0.0,3,payment already made? yes no
+DeepSeek,cad06e24cb03f589,T 1.0,1,C1,conditional,unless,payment is made,2,0.5,0.0,8,payment successful? yes no
+DeepSeek,cad06e24cb03f589,T 1.0,2,C1,conditional,unless,payment is made,2,1.0,0.0,2,has payment been made? no yes
+DeepSeek,6670d65ab3dbd739,T 0.0,1,C1,temporal,during,the semester,0,0.0,,3,is student enrolled in course? yes no
+DeepSeek,6670d65ab3dbd739,T 0.0,2,C1,temporal,during,the semester,0,0.0,,4,drop deadline passed? yes no
+DeepSeek,6670d65ab3dbd739,T 0.5,1,C1,temporal,during,the semester,0,0.0,,4,within drop period? yes no
+DeepSeek,6670d65ab3dbd739,T 0.5,2,C1,temporal,during,the semester,0,0.0,,3,is within drop period? yes no
+DeepSeek,6670d65ab3dbd739,T 1.0,1,C1,temporal,during,the semester,0,0.0,,6,is drop deadline passed? yes no
+DeepSeek,6670d65ab3dbd739,T 1.0,2,C1,temporal,during,the semester,0,0.0,,5,is drop deadline passed? yes no
+DeepSeek,7174326fcd851b56,T 0.0,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,deploy new app version
+DeepSeek,7174326fcd851b56,T 0.0,2,C1,conditional,when,deploying a new version,0,0.0,,3,more dataset instances? yes no
+DeepSeek,7174326fcd851b56,T 0.5,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,deploy new version requested
+DeepSeek,7174326fcd851b56,T 0.5,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer triggers deployment of new app version
+DeepSeek,7174326fcd851b56,T 1.0,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,trigger deployment of new app version
+DeepSeek,7174326fcd851b56,T 1.0,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,app developer initiates deployment of new version
+DeepSeek,b82800f1100c402b,T 0.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,7,failed attempts >= limit? yes no
+DeepSeek,b82800f1100c402b,T 0.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,12,failed attempts >= max? yes no
+DeepSeek,b82800f1100c402b,T 0.5,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,2,failed attempts < 3? yes no
+DeepSeek,b82800f1100c402b,T 0.5,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,11,failed attempts >= maximum? yes no
+DeepSeek,b82800f1100c402b,T 1.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,7,failed attempts >= max? yes no
+DeepSeek,b82800f1100c402b,T 1.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,11,failed attempts >= limit? yes no
+DeepSeek,3ad7ac0ef520638a,T 0.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,will total credits exceed limit? no yes
+DeepSeek,3ad7ac0ef520638a,T 0.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,4,projected total > credit limit? yes no
+DeepSeek,3ad7ac0ef520638a,T 0.5,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,credit limit exceeded? yes no
+DeepSeek,3ad7ac0ef520638a,T 0.5,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,total credits > credit limit? yes no
+DeepSeek,3ad7ac0ef520638a,T 1.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,exceeds credit limit? yes no
+DeepSeek,3ad7ac0ef520638a,T 1.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,total credits within limit? yes no
+DeepSeek,76428e6bb28b3884,T 0.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,4,settings exceed capabilities? yes no
+DeepSeek,76428e6bb28b3884,T 0.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,4,settings exceed capabilities? yes no
+DeepSeek,76428e6bb28b3884,T 0.5,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+DeepSeek,76428e6bb28b3884,T 0.5,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,1.0,1.0,4,graphics settings exceed hardware capabilities? yes no
+DeepSeek,76428e6bb28b3884,T 1.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+DeepSeek,76428e6bb28b3884,T 1.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+DeepSeek,80f9e09826827d93,T 0.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,2,inactivity exceeds threshold? yes no
+DeepSeek,80f9e09826827d93,T 0.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,3,has inactivity timeout passed? no yes
+DeepSeek,80f9e09826827d93,T 0.5,1,C1,temporal,after,extended inactivity,1,0.5,0.0,3,inactivity timer
+DeepSeek,80f9e09826827d93,T 0.5,2,C1,temporal,after,extended inactivity,3,0.5,1.0,4,player inactive for extended period? yes no
+DeepSeek,80f9e09826827d93,T 1.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,3,inactivity timeout reached? yes no
+DeepSeek,80f9e09826827d93,T 1.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,2,inactivity timeout reached? yes
+DeepSeek,8c019673ac153b5e,T 0.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,3,number of selected estimators > 15? yes no
+DeepSeek,8c019673ac153b5e,T 0.0,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,current count >= 15? yes no
+DeepSeek,8c019673ac153b5e,T 0.5,1,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,5,current + selected <= 15? yes no
+DeepSeek,8c019673ac153b5e,T 0.5,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,current estimators count < 15? yes no
+DeepSeek,8c019673ac153b5e,T 1.0,1,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,4,total estimators + new invitees > 15? yes no
+DeepSeek,8c019673ac153b5e,T 1.0,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,total invited estimators (existing + new) ≤ 15? ≤ 15 > 15
+DeepSeek,5dbdbe1b124b221b,T 0.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,server full? yes no
+DeepSeek,5dbdbe1b124b221b,T 0.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server is full? yes
+DeepSeek,5dbdbe1b124b221b,T 0.5,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server is full? yes no
+DeepSeek,5dbdbe1b124b221b,T 0.5,2,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes
+DeepSeek,5dbdbe1b124b221b,T 1.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+DeepSeek,5dbdbe1b124b221b,T 1.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,is server full? yes no
+Gemini,bec19122683620cf,T 0.0,1,C1,temporal,after,each level,3,1.0,1.0,10,continue to next level? yes no
+Gemini,bec19122683620cf,T 0.0,2,C1,temporal,after,each level,3,1.0,1.0,7,play another level? yes no
+Gemini,bec19122683620cf,T 0.5,1,C1,temporal,after,each level,1,1.0,0.0,6,play next level? yes no
+Gemini,bec19122683620cf,T 0.5,2,C1,temporal,after,each level,3,1.0,1.0,2,level completed? yes no
+Gemini,bec19122683620cf,T 1.0,1,C1,temporal,after,each level,3,1.0,1.0,2,level completed successfully? yes no
+Gemini,bec19122683620cf,T 1.0,2,C1,temporal,after,each level,3,1.0,1.0,2,level completed? yes no
+Gemini,1ae15581641c60b7,T 0.0,1,C1,conditional,when,new shop items are available,3,1.0,1.0,2,are new shop items available? yes no
+Gemini,1ae15581641c60b7,T 0.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,2,are new shop items available? yes no
+Gemini,1ae15581641c60b7,T 0.5,1,C1,conditional,when,new shop items are available,3,1.0,1.0,2,new shop items available? yes no
+Gemini,1ae15581641c60b7,T 0.5,2,C1,conditional,when,new shop items are available,3,1.0,1.0,2,are new shop items available? yes no
+Gemini,1ae15581641c60b7,T 1.0,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Gemini,1ae15581641c60b7,T 1.0,2,C1,conditional,when,new shop items are available,3,1.0,1.0,2,are new shop items available? yes no
+Gemini,cbeecba2300073cd,T 0.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,3,is the answer valid? yes no
+Gemini,cbeecba2300073cd,T 0.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,3,is the answer valid? yes no
+Gemini,cbeecba2300073cd,T 0.5,1,C1,conditional,when,I answer their questions,3,0.5,1.0,4,is answer successfully submitted? yes no
+Gemini,cbeecba2300073cd,T 0.5,2,C1,conditional,when,I answer their questions,3,1.0,1.0,4,is the answer submission valid? yes no
+Gemini,cbeecba2300073cd,T 1.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,3,is answer valid and not empty? yes no
+Gemini,cbeecba2300073cd,T 1.0,2,C1,conditional,when,I answer their questions,3,1.0,1.0,3,is answer valid? yes no
+Gemini,f66bcdc5eac4ebf9,T 0.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check user progress toward milestones
+Gemini,f66bcdc5eac4ebf9,T 0.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check user progress toward milestones
+Gemini,f66bcdc5eac4ebf9,T 0.5,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,evaluate progress toward milestones
+Gemini,f66bcdc5eac4ebf9,T 0.5,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check progress toward milestones
+Gemini,f66bcdc5eac4ebf9,T 1.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,check user progress toward milestones
+Gemini,f66bcdc5eac4ebf9,T 1.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,track progress toward milestones
+Gemini,50ac2714bdd678d9,T 0.0,1,C1,temporal,before,publication,3,0.8,1.0,5,publish ad
+Gemini,50ac2714bdd678d9,T 0.0,2,C1,temporal,before,publication,3,0.8,1.0,6,publish ad to job listings
+Gemini,50ac2714bdd678d9,T 0.5,1,C1,temporal,before,publication,3,0.8,1.0,5,publish ad
+Gemini,50ac2714bdd678d9,T 0.5,2,C1,temporal,before,publication,3,0.8,1.0,6,publish ad to job listings
+Gemini,50ac2714bdd678d9,T 1.0,1,C1,temporal,before,publication,3,0.8,1.0,5,publish help-wanted ad
+Gemini,50ac2714bdd678d9,T 1.0,2,C1,temporal,before,publication,3,0.8,1.0,5,publish ad to job listings
+Gemini,b6dca494ed53c7b8,T 0.0,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,is the book reserved? yes no
+Gemini,b6dca494ed53c7b8,T 0.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,is the book reserved? yes no
+Gemini,b6dca494ed53c7b8,T 0.5,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,2,are there pending reservations for the book? yes no
+Gemini,b6dca494ed53c7b8,T 0.5,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,2,is the book reserved? yes no
+Gemini,b6dca494ed53c7b8,T 1.0,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,is the book reserved? yes no
+Gemini,b6dca494ed53c7b8,T 1.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,is the book reserved? yes no
+Gemini,1146e47a0c289620,T 0.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,3,is the book returned late? yes no
+Gemini,1146e47a0c289620,T 0.0,2,C1,conditional,when,books are returned late,3,1.0,1.0,3,is the book returned late? yes no
+Gemini,1146e47a0c289620,T 0.5,1,C1,conditional,when,books are returned late,3,1.0,1.0,2,is the book returned late? yes no
+Gemini,1146e47a0c289620,T 0.5,2,C1,conditional,when,books are returned late,3,1.0,1.0,3,is the book returned late? yes no
+Gemini,1146e47a0c289620,T 1.0,1,C1,conditional,when,books are returned late,2,1.0,0.0,2,is the book returned late? yes no
+Gemini,1146e47a0c289620,T 1.0,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,2,is the book returned after the due date? yes no
+Gemini,b3ce97f9a8e78ecb,T 0.0,1,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total calories > calorie limit? yes no
+Gemini,b3ce97f9a8e78ecb,T 0.0,2,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total calories > calorie limit? yes no
+Gemini,b3ce97f9a8e78ecb,T 0.5,1,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total calories > calorie limit? yes no
+Gemini,b3ce97f9a8e78ecb,T 0.5,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,total calories exceed limit? yes no
+Gemini,b3ce97f9a8e78ecb,T 1.0,1,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total calories > calorie limit? yes no
+Gemini,b3ce97f9a8e78ecb,T 1.0,2,C1,conditional,when,I exceed my calorie limit,3,0.9333333333333332,1.0,3,total consumed > calorie limit? yes no
+Gemini,2bf6b7b07eb5facb,T 0.0,1,C1,temporal,before,the return deadline,1,1.0,0.0,5,is return deadline approaching? yes no
+Gemini,2bf6b7b07eb5facb,T 0.0,2,C1,temporal,before,the return deadline,3,1.0,1.0,5,check return deadline
+Gemini,2bf6b7b07eb5facb,T 0.5,1,C1,temporal,before,the return deadline,3,1.0,1.0,5,is return deadline approaching? yes no
+Gemini,2bf6b7b07eb5facb,T 0.5,2,C1,temporal,before,the return deadline,1,1.0,0.0,4,check return deadline
+Gemini,2bf6b7b07eb5facb,T 1.0,1,C1,temporal,before,the return deadline,2,1.0,0.0,3,is return deadline approaching? yes no
+Gemini,2bf6b7b07eb5facb,T 1.0,2,C1,temporal,before,the return deadline,2,1.0,0.0,2,is return deadline approaching? yes no
+Gemini,f265175971fbabce,T 0.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,7,system enforces standard credit limit
+Gemini,f265175971fbabce,T 0.0,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,7,system enforces standard credit limit
+Gemini,f265175971fbabce,T 0.5,1,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,allow exceeding standard credit limit
+Gemini,f265175971fbabce,T 0.5,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,8,system enforces standard credit limit
+Gemini,f265175971fbabce,T 1.0,1,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,5,allow student to exceed standard credit limit
+Gemini,f265175971fbabce,T 1.0,2,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,5,allow student to exceed standard credit limit
+Gemini,6dcbaae885a2d168,T 0.0,1,C1,conditional,when,they miss deadlines,2,1.0,0.0,2,is assignment past deadline and not submitted? yes no
+Gemini,6dcbaae885a2d168,T 0.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,did student miss deadline? yes no
+Gemini,6dcbaae885a2d168,T 0.5,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,did student miss deadline? yes no
+Gemini,6dcbaae885a2d168,T 0.5,2,C1,conditional,when,they miss deadlines,2,1.0,0.0,2,is assignment past deadline? yes no
+Gemini,6dcbaae885a2d168,T 1.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,is deadline passed? yes no
+Gemini,6dcbaae885a2d168,T 1.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,has student missed the deadline? yes no
+Gemini,9dfbdf1d1db9edb3,T 0.0,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,9dfbdf1d1db9edb3,T 0.0,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,9dfbdf1d1db9edb3,T 0.5,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,9dfbdf1d1db9edb3,T 0.5,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,9dfbdf1d1db9edb3,T 1.0,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,9dfbdf1d1db9edb3,T 1.0,2,C1,conditional,when,class capacity is reached,3,1.0,1.0,3,is class capacity reached? yes no
+Gemini,8837d621862e1a59,T 0.0,1,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+Gemini,8837d621862e1a59,T 0.0,2,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+Gemini,8837d621862e1a59,T 0.5,1,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+Gemini,8837d621862e1a59,T 0.5,2,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+Gemini,8837d621862e1a59,T 1.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,is milestone achieved? yes no
+Gemini,8837d621862e1a59,T 1.0,2,C1,conditional,when,I achieve milestones,2,1.0,0.0,3,milestone achieved? yes no
+Gemini,e3f410a73034096b,T 0.0,1,C1,temporal,upon,course completion,3,0.9,1.0,2,is course fully completed? yes no
+Gemini,e3f410a73034096b,T 0.0,2,C1,temporal,upon,course completion,3,0.9,1.0,2,is course completed? yes no
+Gemini,e3f410a73034096b,T 0.5,1,C1,temporal,upon,course completion,3,0.9,1.0,2,is the course fully completed? yes no
+Gemini,e3f410a73034096b,T 0.5,2,C1,temporal,upon,course completion,3,0.9,1.0,1,user completes course modules
+Gemini,e3f410a73034096b,T 1.0,1,C1,temporal,upon,course completion,3,0.9,1.0,2,is course completed? yes no
+Gemini,e3f410a73034096b,T 1.0,2,C1,temporal,upon,course completion,3,0.9,1.0,2,is course completed? yes no
+Gemini,43b6be93c56f6a68,T 0.0,1,C1,temporal,during,technical issues,1,1.0,0.0,1,technical issue occurs
+Gemini,43b6be93c56f6a68,T 0.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,detect technical issue
+Gemini,43b6be93c56f6a68,T 0.5,1,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+Gemini,43b6be93c56f6a68,T 0.5,2,C1,temporal,during,technical issues,3,1.0,1.0,1,admin identifies technical issue
+Gemini,43b6be93c56f6a68,T 1.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,technical issue occurs
+Gemini,43b6be93c56f6a68,T 1.0,2,C1,temporal,during,technical issues,1,1.0,0.0,1,identify technical issue
+Gemini,b39dd52180b66b41,T 0.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,mark task as completed
+Gemini,b39dd52180b66b41,T 0.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,3,is task completed? yes no
+Gemini,b39dd52180b66b41,T 0.5,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,is task completed? yes no
+Gemini,b39dd52180b66b41,T 0.5,2,C1,temporal,after,completing tasks,3,1.0,1.0,3,is the task fully completed? yes no
+Gemini,b39dd52180b66b41,T 1.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,3,is task completed? yes no
+Gemini,b39dd52180b66b41,T 1.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,3,is task completed? yes no
+Gemini,13aec6612839ea0e,T 0.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,13aec6612839ea0e,T 0.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,13aec6612839ea0e,T 0.5,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,13aec6612839ea0e,T 0.5,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,13aec6612839ea0e,T 1.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,13aec6612839ea0e,T 1.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Gemini,f8d04179a1a78bc7,T 0.0,1,C1,conditional,when,a publication is published or unpublished,2,0.6,0.0,2,action type? publish unpublish
+Gemini,f8d04179a1a78bc7,T 0.0,2,C1,conditional,when,a publication is published or unpublished,2,0.6,0.0,2,action type? publish unpublish
+Gemini,f8d04179a1a78bc7,T 0.5,1,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,2,action to perform? publish unpublish
+Gemini,f8d04179a1a78bc7,T 0.5,2,C1,conditional,when,a publication is published or unpublished,3,0.6666666666666666,1.0,2,action to perform? publish unpublish
+Gemini,f8d04179a1a78bc7,T 1.0,1,C1,conditional,when,a publication is published or unpublished,2,0.6,0.0,2,action to perform? publish unpublish
+Gemini,f8d04179a1a78bc7,T 1.0,2,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,2,action? publish unpublish
+Gemini,9929bb255f7ecd30,T 0.0,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,10,display message to users during specified time period
+Gemini,9929bb255f7ecd30,T 0.0,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,10,display message to users during specified time period
+Gemini,9929bb255f7ecd30,T 0.5,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,8,are time period and content valid? yes no
+Gemini,9929bb255f7ecd30,T 0.5,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,4,select start date and time
+Gemini,9929bb255f7ecd30,T 1.0,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,11,display invalid time period error
+Gemini,9929bb255f7ecd30,T 1.0,2,C1,temporal,during,specific time periods,0,0.3333333333333333,,9,is current time >= start time? yes no
+Gemini,2fc70c6e387af389,T 0.0,1,C1,conditional,when,new versions of reports or datasets are available,2,1.0,0.0,7,is a new version of a tracked report or dataset available? yes no
+Gemini,2fc70c6e387af389,T 0.0,2,C1,conditional,when,new versions of reports or datasets are available,2,1.0,0.0,7,is a new version of a tracked report or dataset available? yes no
+Gemini,2fc70c6e387af389,T 0.5,1,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,3,patron opts to receive email notifications for new versions of reports or datasets
+Gemini,2fc70c6e387af389,T 0.5,2,C1,conditional,when,new versions of reports or datasets are available,0,0.4,,6,select reports or datasets to monitor
+Gemini,2fc70c6e387af389,T 1.0,1,C1,conditional,when,new versions of reports or datasets are available,0,0.4,,8,patron selects specific reports and datasets
+Gemini,2fc70c6e387af389,T 1.0,2,C1,conditional,when,new versions of reports or datasets are available,3,0.6,1.0,9,is a new version available? yes no
+Gemini,5dcbd6ed492f09a5,T 0.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,is bmi change significant? yes no
+Gemini,5dcbd6ed492f09a5,T 0.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,is bmi change significant? yes no
+Gemini,5dcbd6ed492f09a5,T 0.5,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,5,generate bmi change alert
+Gemini,5dcbd6ed492f09a5,T 0.5,2,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,3,is change significant? yes no
+Gemini,5dcbd6ed492f09a5,T 1.0,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,4,is bmi change significant? yes no
+Gemini,5dcbd6ed492f09a5,T 1.0,2,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,5,is bmi change significant? yes no
+Gemini,65a5341bbb10ffe5,T 0.0,1,C1,temporal,during,processing,3,1.0,1.0,4,are files locked by background processing? yes no
+Gemini,65a5341bbb10ffe5,T 0.0,2,C1,temporal,during,processing,3,1.0,1.0,4,are files locked by background processing? yes no
+Gemini,65a5341bbb10ffe5,T 0.5,1,C1,temporal,during,processing,1,1.0,0.0,7,update file references for ongoing processing
+Gemini,65a5341bbb10ffe5,T 0.5,2,C1,temporal,during,processing,3,1.0,1.0,2,view files during ongoing processing
+Gemini,65a5341bbb10ffe5,T 1.0,1,C1,temporal,during,processing,1,1.0,0.0,7,resolve any path dependencies for ongoing processing
+Gemini,65a5341bbb10ffe5,T 1.0,2,C1,temporal,during,processing,1,1.0,0.0,7,update file paths seamlessly during active processing
+Gemini,c1265907a4394115,T 0.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Gemini,c1265907a4394115,T 0.0,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Gemini,c1265907a4394115,T 0.5,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Gemini,c1265907a4394115,T 0.5,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,alfred detects user preparing to leave the house
+Gemini,c1265907a4394115,T 1.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Gemini,c1265907a4394115,T 1.0,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,user prepares to leave the house
+Gemini,798848e6fbb13c8e,T 0.0,1,C1,temporal,upon,deployment,3,1.0,1.0,1,initiate app deployment
+Gemini,798848e6fbb13c8e,T 0.0,2,C1,temporal,upon,deployment,3,1.0,1.0,1,initiate app deployment
+Gemini,798848e6fbb13c8e,T 0.5,1,C1,temporal,upon,deployment,3,1.0,1.0,1,initiate app deployment
+Gemini,798848e6fbb13c8e,T 0.5,2,C1,temporal,upon,deployment,3,1.0,1.0,1,initiate app deployment
+Gemini,798848e6fbb13c8e,T 1.0,1,C1,temporal,upon,deployment,3,1.0,1.0,8,complete app deployment
+Gemini,798848e6fbb13c8e,T 1.0,2,C1,temporal,upon,deployment,3,1.0,1.0,1,app developer initiates deployment
+Gemini,cb9640851c30ab04,T 0.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects and components
+Gemini,cb9640851c30ab04,T 0.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,monitor policies applied to objects and components
+Gemini,cb9640851c30ab04,T 0.5,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,system retrieves policies applied to objects and components
+Gemini,cb9640851c30ab04,T 0.5,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,system checks policies applied to objects and components
+Gemini,cb9640851c30ab04,T 1.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,system checks policies applied to objects and components
+Gemini,cb9640851c30ab04,T 1.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,system checks policies applied to objects and components
+Gemini,cad06e24cb03f589,T 0.0,1,C1,conditional,unless,payment is made,3,1.0,1.0,2,is payment made? yes no
+Gemini,cad06e24cb03f589,T 0.0,2,C1,conditional,unless,payment is made,3,1.0,1.0,2,is payment made? yes no
+Gemini,cad06e24cb03f589,T 0.5,1,C1,conditional,unless,payment is made,2,1.0,0.0,2,has payment been made? yes no
+Gemini,cad06e24cb03f589,T 0.5,2,C1,conditional,unless,payment is made,2,1.0,0.0,3,has payment been made? yes no
+Gemini,cad06e24cb03f589,T 1.0,1,C1,conditional,unless,payment is made,3,1.0,1.0,2,has payment been made? yes no
+Gemini,cad06e24cb03f589,T 1.0,2,C1,conditional,unless,payment is made,2,1.0,0.0,3,has payment been made? yes no
+Gemini,6670d65ab3dbd739,T 0.0,1,C1,temporal,during,the semester,0,0.0,,4,is it past the drop deadline? yes no
+Gemini,6670d65ab3dbd739,T 0.0,2,C1,temporal,during,the semester,0,0.0,,4,is it past the drop deadline? yes no
+Gemini,6670d65ab3dbd739,T 0.5,1,C1,temporal,during,the semester,3,1.0,1.0,2,navigate to current semester schedule
+Gemini,6670d65ab3dbd739,T 0.5,2,C1,temporal,during,the semester,0,0.0,,4,is within drop deadline? yes no
+Gemini,6670d65ab3dbd739,T 1.0,1,C1,temporal,during,the semester,0,0.0,,4,is drop deadline passed? yes no
+Gemini,6670d65ab3dbd739,T 1.0,2,C1,temporal,during,the semester,0,0.0,,4,is within drop deadline? yes no
+Gemini,7174326fcd851b56,T 0.0,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,initiate deployment of new app version
+Gemini,7174326fcd851b56,T 0.0,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,initiate deployment of new app version
+Gemini,7174326fcd851b56,T 0.5,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,deploy new version of the app
+Gemini,7174326fcd851b56,T 0.5,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,initiate deployment of new app version
+Gemini,7174326fcd851b56,T 1.0,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,initiate deployment of new app version
+Gemini,7174326fcd851b56,T 1.0,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,trigger deployment of new app version
+Gemini,b82800f1100c402b,T 0.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,7,failed attempts >= max allowed limit? yes no
+Gemini,b82800f1100c402b,T 0.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,7,failed attempts >= max allowed limit? yes no
+Gemini,b82800f1100c402b,T 0.5,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,7,record failed login attempt
+Gemini,b82800f1100c402b,T 0.5,2,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,10,notify user of failed login attempt
+Gemini,b82800f1100c402b,T 1.0,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,4,reset failed login attempt counter
+Gemini,b82800f1100c402b,T 1.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,7,failed attempts >= maximum limit? yes no
+Gemini,3ad7ac0ef520638a,T 0.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,exceeds credit limit? yes no
+Gemini,3ad7ac0ef520638a,T 0.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,exceeds credit limit? yes no
+Gemini,3ad7ac0ef520638a,T 0.5,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,will exceed credit limit? yes no
+Gemini,3ad7ac0ef520638a,T 0.5,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,will exceed credit limit? yes no
+Gemini,3ad7ac0ef520638a,T 1.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,4,course exceeds credit limit? yes no
+Gemini,3ad7ac0ef520638a,T 1.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,total credits exceed credit limit? yes no
+Gemini,76428e6bb28b3884,T 0.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+Gemini,76428e6bb28b3884,T 0.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+Gemini,76428e6bb28b3884,T 0.5,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,do settings exceed hardware capabilities? yes no
+Gemini,76428e6bb28b3884,T 0.5,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,3,settings exceed capabilities? yes no
+Gemini,76428e6bb28b3884,T 1.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+Gemini,76428e6bb28b3884,T 1.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+Gemini,80f9e09826827d93,T 0.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,2,is player inactive for extended period? yes no
+Gemini,80f9e09826827d93,T 0.0,2,C1,temporal,after,extended inactivity,3,1.0,1.0,2,has extended inactivity period elapsed? yes no
+Gemini,80f9e09826827d93,T 0.5,1,C1,temporal,after,extended inactivity,3,1.0,1.0,6,extended inactivity reached? yes no
+Gemini,80f9e09826827d93,T 0.5,2,C1,temporal,after,extended inactivity,3,1.0,1.0,2,extended inactivity detected? yes no
+Gemini,80f9e09826827d93,T 1.0,1,C1,temporal,after,extended inactivity,3,1.0,1.0,2,has extended inactivity occurred? yes no
+Gemini,80f9e09826827d93,T 1.0,2,C1,temporal,after,extended inactivity,3,1.0,1.0,2,extended inactivity detected? yes no
+Gemini,8c019673ac153b5e,T 0.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,4,number of selected estimators <= 15? yes no
+Gemini,8c019673ac153b5e,T 0.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,4,number of selected estimators <= 15? yes no
+Gemini,8c019673ac153b5e,T 0.5,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,2,current invited estimators < 15? yes no
+Gemini,8c019673ac153b5e,T 0.5,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,2,total invited estimators <= 15? yes no
+Gemini,8c019673ac153b5e,T 1.0,1,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,2,number of selected estimators <= 15? yes no
+Gemini,8c019673ac153b5e,T 1.0,2,C1,quantitative,up,up to 15 estimators,3,1.0,1.0,2,number of selected estimators <= 15? yes no
+Gemini,5dbdbe1b124b221b,T 0.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Gemini,5dbdbe1b124b221b,T 0.0,2,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Gemini,5dbdbe1b124b221b,T 0.5,1,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Gemini,5dbdbe1b124b221b,T 0.5,2,C1,conditional,when,servers are full,3,1.0,1.0,2,are servers full? yes no
+Gemini,5dbdbe1b124b221b,T 1.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Gemini,5dbdbe1b124b221b,T 1.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,is server full? yes no
+Grok,bec19122683620cf,T 0.0,1,C1,temporal,after,each level,3,1.0,1.0,6,play next level? yes no
+Grok,bec19122683620cf,T 0.0,2,C1,temporal,after,each level,1,1.0,0.0,7,more levels remaining? yes no
+Grok,bec19122683620cf,T 0.5,1,C1,temporal,after,each level,3,1.0,1.0,1,complete current level
+Grok,bec19122683620cf,T 0.5,2,C1,temporal,after,each level,3,1.0,1.0,1,complete current level
+Grok,bec19122683620cf,T 1.0,1,C1,temporal,after,each level,3,1.0,1.0,1,complete current level
+Grok,bec19122683620cf,T 1.0,2,C1,temporal,after,each level,3,1.0,1.0,1,complete current level
+Grok,1ae15581641c60b7,T 0.0,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,1ae15581641c60b7,T 0.0,2,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,1ae15581641c60b7,T 0.5,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,1ae15581641c60b7,T 0.5,2,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,1ae15581641c60b7,T 1.0,1,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,1ae15581641c60b7,T 1.0,2,C1,conditional,when,new shop items are available,3,0.75,1.0,2,new items available? yes no
+Grok,cbeecba2300073cd,T 0.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,4,is answer ready? yes no
+Grok,cbeecba2300073cd,T 0.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,1,teacher views student's question
+Grok,cbeecba2300073cd,T 0.5,1,C1,conditional,when,I answer their questions,3,0.5,1.0,3,is answer valid? yes no
+Grok,cbeecba2300073cd,T 0.5,2,C1,conditional,when,I answer their questions,3,0.5,1.0,5,is answer valid? yes no
+Grok,cbeecba2300073cd,T 1.0,1,C1,conditional,when,I answer their questions,3,0.5,1.0,1,student submits question
+Grok,cbeecba2300073cd,T 1.0,2,C1,conditional,when,I answer their questions,3,0.5,1.0,4,is answer valid? yes no
+Grok,f66bcdc5eac4ebf9,T 0.0,1,C1,conditional,when,I am not progressing toward my milestones,3,0.6666666666666666,1.0,1,check progress against milestones
+Grok,f66bcdc5eac4ebf9,T 0.0,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,monitor user progress towards milestones
+Grok,f66bcdc5eac4ebf9,T 0.5,1,C1,conditional,when,I am not progressing toward my milestones,3,0.6666666666666666,1.0,2,evaluate progress against milestones
+Grok,f66bcdc5eac4ebf9,T 0.5,2,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,1,monitor user's progress towards milestones
+Grok,f66bcdc5eac4ebf9,T 1.0,1,C1,conditional,when,I am not progressing toward my milestones,3,1.0,1.0,2,evaluate progress towards milestones
+Grok,f66bcdc5eac4ebf9,T 1.0,2,C1,conditional,when,I am not progressing toward my milestones,3,0.6666666666666666,1.0,1,monitor user progress on milestones
+Grok,50ac2714bdd678d9,T 0.0,1,C1,temporal,before,publication,3,0.8,1.0,5,publish the ad
+Grok,50ac2714bdd678d9,T 0.0,2,C1,temporal,before,publication,3,0.8,1.0,5,publish ad
+Grok,50ac2714bdd678d9,T 0.5,1,C1,temporal,before,publication,3,0.8,1.0,5,publish ad
+Grok,50ac2714bdd678d9,T 0.5,2,C1,temporal,before,publication,3,0.8,1.0,6,publish ad
+Grok,50ac2714bdd678d9,T 1.0,1,C1,temporal,before,publication,3,0.8,1.0,6,publish the ad
+Grok,50ac2714bdd678d9,T 1.0,2,C1,temporal,before,publication,3,0.8,1.0,5,publish ad
+Grok,b6dca494ed53c7b8,T 0.0,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,2,update book status to available
+Grok,b6dca494ed53c7b8,T 0.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,4,identify next user in reservation queue
+Grok,b6dca494ed53c7b8,T 0.5,1,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,2,check for active reservations on book
+Grok,b6dca494ed53c7b8,T 0.5,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,check for active reservations on this book
+Grok,b6dca494ed53c7b8,T 1.0,1,C1,conditional,when,a reserved book becomes available,3,0.9333333333333332,1.0,1,book becomes available (e.g. returned or reservation expired)
+Grok,b6dca494ed53c7b8,T 1.0,2,C1,conditional,when,a reserved book becomes available,3,0.6666666666666666,1.0,3,check for pending reservations on this book
+Grok,1146e47a0c289620,T 0.0,1,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,3,late returns found? yes no
+Grok,1146e47a0c289620,T 0.0,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,3,is return late? yes no
+Grok,1146e47a0c289620,T 0.5,1,C1,conditional,when,books are returned late,2,0.6666666666666666,0.0,3,late returns found? yes no
+Grok,1146e47a0c289620,T 0.5,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,3,any late returns? yes no
+Grok,1146e47a0c289620,T 1.0,1,C1,conditional,when,books are returned late,3,1.0,1.0,2,any books returned late? yes no
+Grok,1146e47a0c289620,T 1.0,2,C1,conditional,when,books are returned late,3,0.6666666666666666,1.0,3,returned late? yes no
+Grok,b3ce97f9a8e78ecb,T 0.0,1,C1,conditional,when,I exceed my calorie limit,3,0.6666666666666666,1.0,3,exceeds limit? yes no
+Grok,b3ce97f9a8e78ecb,T 0.0,2,C1,conditional,when,I exceed my calorie limit,3,0.6666666666666666,1.0,3,exceeds limit? yes no
+Grok,b3ce97f9a8e78ecb,T 0.5,1,C1,conditional,when,I exceed my calorie limit,3,0.6666666666666666,1.0,3,exceeds limit? yes no
+Grok,b3ce97f9a8e78ecb,T 0.5,2,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,4,exceeds calorie limit? yes no
+Grok,b3ce97f9a8e78ecb,T 1.0,1,C1,conditional,when,I exceed my calorie limit,3,1.0,1.0,3,exceeded calorie limit? yes no
+Grok,b3ce97f9a8e78ecb,T 1.0,2,C1,conditional,when,I exceed my calorie limit,3,0.6666666666666666,1.0,3,exceeds limit? yes no
+Grok,2bf6b7b07eb5facb,T 0.0,1,C1,temporal,before,the return deadline,2,1.0,0.0,2,retrieve active loans nearing return deadline
+Grok,2bf6b7b07eb5facb,T 0.0,2,C1,temporal,before,the return deadline,1,1.0,0.0,2,query loans with upcoming return deadlines
+Grok,2bf6b7b07eb5facb,T 0.5,1,C1,temporal,before,the return deadline,2,0.5,0.0,2,retrieve active loans nearing deadline
+Grok,2bf6b7b07eb5facb,T 0.5,2,C1,temporal,before,the return deadline,2,1.0,0.0,2,query loans nearing return deadline
+Grok,2bf6b7b07eb5facb,T 1.0,1,C1,temporal,before,the return deadline,2,1.0,0.0,3,query database for active loans nearing return deadline
+Grok,2bf6b7b07eb5facb,T 1.0,2,C1,temporal,before,the return deadline,2,1.0,0.0,2,query loans with return deadline in 3 days
+Grok,f265175971fbabce,T 0.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,5,override standard credit limit
+Grok,f265175971fbabce,T 0.0,2,C1,quantitative,exceed,exceed standard credit limits,1,1.0,0.0,4,grant permission to exceed standard credit limits
+Grok,f265175971fbabce,T 0.5,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,4,grant permission to exceed credit limit
+Grok,f265175971fbabce,T 0.5,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,10,retain standard credit limit
+Grok,f265175971fbabce,T 1.0,1,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,5,grant permission to exceed credit limit
+Grok,f265175971fbabce,T 1.0,2,C1,quantitative,exceed,exceed standard credit limits,1,0.75,0.0,5,grant exception to exceed credit limit
+Grok,6dcbaae885a2d168,T 0.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,any missed deadlines? yes no
+Grok,6dcbaae885a2d168,T 0.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,missed deadlines found? yes no
+Grok,6dcbaae885a2d168,T 0.5,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,missed deadlines found? yes no
+Grok,6dcbaae885a2d168,T 0.5,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any missed deadlines? yes no
+Grok,6dcbaae885a2d168,T 1.0,1,C1,conditional,when,they miss deadlines,3,1.0,1.0,2,any deadlines missed? yes no
+Grok,6dcbaae885a2d168,T 1.0,2,C1,conditional,when,they miss deadlines,3,1.0,1.0,3,any deadlines missed? yes no
+Grok,9dfbdf1d1db9edb3,T 0.0,1,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,3,capacity reached? yes no
+Grok,9dfbdf1d1db9edb3,T 0.0,2,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,4,capacity reached? yes no
+Grok,9dfbdf1d1db9edb3,T 0.5,1,C1,conditional,when,class capacity is reached,3,1.0,1.0,4,current count >= capacity? yes no
+Grok,9dfbdf1d1db9edb3,T 0.5,2,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,3,capacity reached? yes no
+Grok,9dfbdf1d1db9edb3,T 1.0,1,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,3,capacity reached? yes no
+Grok,9dfbdf1d1db9edb3,T 1.0,2,C1,conditional,when,class capacity is reached,3,0.6666666666666666,1.0,3,capacity reached? yes no
+Grok,8837d621862e1a59,T 0.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,8837d621862e1a59,T 0.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,8837d621862e1a59,T 0.5,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,8837d621862e1a59,T 0.5,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,8837d621862e1a59,T 1.0,1,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,8837d621862e1a59,T 1.0,2,C1,conditional,when,I achieve milestones,3,1.0,1.0,3,milestone achieved? yes no
+Grok,e3f410a73034096b,T 0.0,1,C1,temporal,upon,course completion,3,0.9,1.0,1,complete all course lessons and assessments
+Grok,e3f410a73034096b,T 0.0,2,C1,temporal,upon,course completion,3,0.9,1.0,1,complete all course modules and assessments
+Grok,e3f410a73034096b,T 0.5,1,C1,temporal,upon,course completion,3,0.9,1.0,1,complete all course modules and assessments
+Grok,e3f410a73034096b,T 0.5,2,C1,temporal,upon,course completion,3,0.9,1.0,1,complete all course modules
+Grok,e3f410a73034096b,T 1.0,1,C1,temporal,upon,course completion,3,1.0,1.0,2,submit course for completion
+Grok,e3f410a73034096b,T 1.0,2,C1,temporal,upon,course completion,3,0.9,1.0,1,complete all course activities
+Grok,43b6be93c56f6a68,T 0.0,1,C1,temporal,during,technical issues,3,1.0,1.0,1,detect technical issue
+Grok,43b6be93c56f6a68,T 0.0,2,C1,temporal,during,technical issues,1,1.0,0.0,1,identify technical issue
+Grok,43b6be93c56f6a68,T 0.5,1,C1,temporal,during,technical issues,3,1.0,1.0,4,input message about technical issue
+Grok,43b6be93c56f6a68,T 0.5,2,C1,temporal,during,technical issues,3,1.0,1.0,2,technical issue detected? yes no
+Grok,43b6be93c56f6a68,T 1.0,1,C1,temporal,during,technical issues,3,1.0,1.0,2,technical issue detected? yes no
+Grok,43b6be93c56f6a68,T 1.0,2,C1,temporal,during,technical issues,3,1.0,1.0,1,detect technical issue
+Grok,b39dd52180b66b41,T 0.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,1,player completes a task
+Grok,b39dd52180b66b41,T 0.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,1,player completes a task
+Grok,b39dd52180b66b41,T 0.5,1,C1,temporal,after,completing tasks,3,1.0,1.0,1,player completes a task
+Grok,b39dd52180b66b41,T 0.5,2,C1,temporal,after,completing tasks,3,1.0,1.0,1,player completes task
+Grok,b39dd52180b66b41,T 1.0,1,C1,temporal,after,completing tasks,3,1.0,1.0,2,complete task
+Grok,b39dd52180b66b41,T 1.0,2,C1,temporal,after,completing tasks,3,1.0,1.0,2,task completed? yes no
+Grok,13aec6612839ea0e,T 0.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,13aec6612839ea0e,T 0.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,13aec6612839ea0e,T 0.5,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,13aec6612839ea0e,T 0.5,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,13aec6612839ea0e,T 1.0,1,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,13aec6612839ea0e,T 1.0,2,C1,conditional,if,my profile is blocked,3,1.0,1.0,2,is profile blocked? yes no
+Grok,f8d04179a1a78bc7,T 0.0,1,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,3,action? publish unpublish
+Grok,f8d04179a1a78bc7,T 0.0,2,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,2,action type? publish unpublish
+Grok,f8d04179a1a78bc7,T 0.5,1,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,4,action is publish? yes no
+Grok,f8d04179a1a78bc7,T 0.5,2,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,3,action? publish unpublish
+Grok,f8d04179a1a78bc7,T 1.0,1,C1,conditional,when,a publication is published or unpublished,2,0.6666666666666666,0.0,2,action? publish unpublish
+Grok,f8d04179a1a78bc7,T 1.0,2,C1,conditional,when,a publication is published or unpublished,2,0.9333333333333332,0.0,3,action? publish unpublish
+Grok,9929bb255f7ecd30,T 0.0,1,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,7,is time period valid? yes no
+Grok,9929bb255f7ecd30,T 0.0,2,C1,temporal,during,specific time periods,3,0.6666666666666666,1.0,6,is time period valid? yes no
+Grok,9929bb255f7ecd30,T 0.5,1,C1,temporal,during,specific time periods,0,0.3333333333333333,,6,end time > start time? yes no
+Grok,9929bb255f7ecd30,T 0.5,2,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,10,system stores message with time period
+Grok,9929bb255f7ecd30,T 1.0,1,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,6,is time period valid? (start < end and future dates) yes no
+Grok,9929bb255f7ecd30,T 1.0,2,C1,temporal,during,specific time periods,1,0.6666666666666666,0.0,6,valid time period and content? yes no
+Grok,2fc70c6e387af389,T 0.0,1,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,3,opt-in for email notifications (new report/dataset versions)
+Grok,2fc70c6e387af389,T 0.0,2,C1,conditional,when,new versions of reports or datasets are available,3,0.8,1.0,4,opt-in for email notifications on new report/dataset versions
+Grok,2fc70c6e387af389,T 0.5,1,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,3,opt-in for email notifications on new report/dataset versions
+Grok,2fc70c6e387af389,T 0.5,2,C1,conditional,when,new versions of reports or datasets are available,3,0.8,1.0,4,opt-in for email notifications on new report/dataset versions
+Grok,2fc70c6e387af389,T 1.0,1,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,3,opt-in for email notifications on new report/dataset versions
+Grok,2fc70c6e387af389,T 1.0,2,C1,conditional,when,new versions of reports or datasets are available,1,0.8,0.0,4,opt-in to receive email notifications for new report/dataset versions
+Grok,5dcbd6ed492f09a5,T 0.0,1,C1,conditional,when,my BMI changes significantly,3,1.0,1.0,4,bmi changed significantly? yes no
+Grok,5dcbd6ed492f09a5,T 0.0,2,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,4,significant change? (|current - previous| > threshold) yes no
+Grok,5dcbd6ed492f09a5,T 0.5,1,C1,conditional,when,my BMI changes significantly,3,0.6666666666666666,1.0,3,significant change from previous bmi? yes
+Grok,5dcbd6ed492f09a5,T 0.5,2,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,4,significant change? yes no
+Grok,5dcbd6ed492f09a5,T 1.0,1,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,5,is change significant? yes no
+Grok,5dcbd6ed492f09a5,T 1.0,2,C1,conditional,when,my BMI changes significantly,0,0.3333333333333333,,5,change is significant? yes no
+Grok,65a5341bbb10ffe5,T 0.0,1,C1,temporal,during,processing,3,1.0,1.0,3,view files during processing
+Grok,65a5341bbb10ffe5,T 0.0,2,C1,temporal,during,processing,1,1.0,0.0,6,execute move during processing
+Grok,65a5341bbb10ffe5,T 0.5,1,C1,temporal,during,processing,1,1.0,0.0,12,continue data processing
+Grok,65a5341bbb10ffe5,T 0.5,2,C1,temporal,during,processing,1,1.0,0.0,3,view files during active processing
+Grok,65a5341bbb10ffe5,T 1.0,1,C1,temporal,during,processing,3,1.0,1.0,10,apply changes during background processing
+Grok,65a5341bbb10ffe5,T 1.0,2,C1,temporal,during,processing,1,1.0,0.0,7,during active processing? yes no
+Grok,c1265907a4394115,T 0.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+Grok,c1265907a4394115,T 0.0,2,C1,conditional,when,leaving the house,1,0.9,0.0,1,prepare to leave the house
+Grok,c1265907a4394115,T 0.5,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+Grok,c1265907a4394115,T 0.5,2,C1,conditional,when,leaving the house,3,0.9,1.0,1,prepare to leave the house
+Grok,c1265907a4394115,T 1.0,1,C1,conditional,when,leaving the house,3,0.9,1.0,1,decide to leave the house
+Grok,c1265907a4394115,T 1.0,2,C1,conditional,when,leaving the house,1,0.9,0.0,1,prepare to leave the house
+Grok,798848e6fbb13c8e,T 0.0,1,C1,temporal,upon,deployment,3,0.8,1.0,1,deploy app with updated shared dataset types
+Grok,798848e6fbb13c8e,T 0.0,2,C1,temporal,upon,deployment,3,0.8,1.0,2,deploy my app
+Grok,798848e6fbb13c8e,T 0.5,1,C1,temporal,upon,deployment,3,0.8,1.0,2,deploy app
+Grok,798848e6fbb13c8e,T 0.5,2,C1,temporal,upon,deployment,3,0.8,1.0,2,deploy my app
+Grok,798848e6fbb13c8e,T 1.0,1,C1,temporal,upon,deployment,3,0.8,1.0,2,deploy my application
+Grok,798848e6fbb13c8e,T 1.0,2,C1,temporal,upon,deployment,3,0.8,1.0,2,deploy application
+Grok,cb9640851c30ab04,T 0.0,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,retrieve applied policies for objects/components
+Grok,cb9640851c30ab04,T 0.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,retrieve all applied policies for objects and components
+Grok,cb9640851c30ab04,T 0.5,1,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,1,apply policy to object/component
+Grok,cb9640851c30ab04,T 0.5,2,C1,conditional,when,a policy applied to an object or component,3,0.5,1.0,2,retrieve all objects and components
+Grok,cb9640851c30ab04,T 1.0,1,C1,conditional,when,a policy applied to an object or component,1,1.0,0.0,1,retrieve objects/components with applied policies
+Grok,cb9640851c30ab04,T 1.0,2,C1,conditional,when,a policy applied to an object or component,3,1.0,1.0,2,retrieve objects/components with applied policies
+Grok,cad06e24cb03f589,T 0.0,1,C1,conditional,unless,payment is made,2,0.5,0.0,2,content requires payment? no yes
+Grok,cad06e24cb03f589,T 0.0,2,C1,conditional,unless,payment is made,2,0.5,0.0,2,content requires payment? no yes
+Grok,cad06e24cb03f589,T 0.5,1,C1,conditional,unless,payment is made,1,0.5,0.0,7,show payment prompt
+Grok,cad06e24cb03f589,T 0.5,2,C1,conditional,unless,payment is made,1,0.5,0.0,9,redirect to payment
+Grok,cad06e24cb03f589,T 1.0,1,C1,conditional,unless,payment is made,1,0.5,0.0,7,show paywall / prompt for payment
+Grok,cad06e24cb03f589,T 1.0,2,C1,conditional,unless,payment is made,2,0.5,0.0,8,payment successful? yes no
+Grok,6670d65ab3dbd739,T 0.0,1,C1,temporal,during,the semester,0,0.0,,5,within drop deadline and eligible? yes no
+Grok,6670d65ab3dbd739,T 0.0,2,C1,temporal,during,the semester,0,0.0,,5,is within drop period? yes no
+Grok,6670d65ab3dbd739,T 0.5,1,C1,temporal,during,the semester,0,0.0,,5,is within drop period and no restrictions? yes no
+Grok,6670d65ab3dbd739,T 0.5,2,C1,temporal,during,the semester,0,0.0,,5,within drop deadline and no holds? yes no
+Grok,6670d65ab3dbd739,T 1.0,1,C1,temporal,during,the semester,0,0.0,,5,within drop deadline and no holds? yes no
+Grok,6670d65ab3dbd739,T 1.0,2,C1,temporal,during,the semester,3,1.0,1.0,5,"is drop allowed (within semester deadline, no holds)? yes no"
+Grok,7174326fcd851b56,T 0.0,1,C1,conditional,when,deploying a new version,3,1.0,1.0,1,initiate deployment of new app version
+Grok,7174326fcd851b56,T 0.0,2,C1,conditional,when,deploying a new version,3,1.0,1.0,1,initiate deployment of new app version
+Grok,7174326fcd851b56,T 0.5,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,2,prepare new app version for deployment
+Grok,7174326fcd851b56,T 0.5,2,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,developer initiates deployment of new app version
+Grok,7174326fcd851b56,T 1.0,1,C1,conditional,when,deploying a new version,3,0.9333333333333332,1.0,1,initiate deployment of new app version
+Grok,7174326fcd851b56,T 1.0,2,C1,conditional,when,deploying a new version,3,1.0,1.0,1,initiate deployment of new app version
+Grok,b82800f1100c402b,T 0.0,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,12,failed attempts >= max limit? yes no
+Grok,b82800f1100c402b,T 0.0,2,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,15,display account locked after multiple failed attempts
+Grok,b82800f1100c402b,T 0.5,1,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,12,failed attempts >= threshold? yes no
+Grok,b82800f1100c402b,T 0.5,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,8,failed attempts >= 3? yes no
+Grok,b82800f1100c402b,T 1.0,1,C1,temporal,after,multiple failed login attempts,3,0.75,1.0,6,increment failed login attempts
+Grok,b82800f1100c402b,T 1.0,2,C1,temporal,after,multiple failed login attempts,3,0.5,1.0,10,failed attempts >= max? yes no
+Grok,3ad7ac0ef520638a,T 0.0,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,exceeds credit limit? yes no
+Grok,3ad7ac0ef520638a,T 0.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,6,exceeds credit limit? yes no
+Grok,3ad7ac0ef520638a,T 0.5,1,C1,quantitative,beyond,the credit limit,2,1.0,0.0,5,exceeds credit limit? yes no
+Grok,3ad7ac0ef520638a,T 0.5,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,3,exceeds credit limit? yes no
+Grok,3ad7ac0ef520638a,T 1.0,1,C1,quantitative,beyond,the credit limit,1,1.0,0.0,3,select additional courses beyond credit limit
+Grok,3ad7ac0ef520638a,T 1.0,2,C1,quantitative,beyond,the credit limit,2,1.0,0.0,4,exceeds credit limit? yes no
+Grok,76428e6bb28b3884,T 0.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,3,settings exceed hardware limits? yes no
+Grok,76428e6bb28b3884,T 0.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,3,settings exceed capabilities? yes no
+Grok,76428e6bb28b3884,T 0.5,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,3,settings exceed hardware capabilities? yes no
+Grok,76428e6bb28b3884,T 0.5,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,3,settings exceed hardware limits? yes no
+Grok,76428e6bb28b3884,T 1.0,1,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.8,1.0,4,settings exceed hardware capabilities? yes no
+Grok,76428e6bb28b3884,T 1.0,2,C1,conditional,when,graphics settings exceed my hardware capabilities,3,0.6,1.0,3,settings exceed hardware limits? yes no
+Grok,80f9e09826827d93,T 0.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,8,inactivity threshold reached? yes
+Grok,80f9e09826827d93,T 0.0,2,C1,temporal,after,extended inactivity,3,1.0,1.0,3,extended inactivity detected? no yes
+Grok,80f9e09826827d93,T 0.5,1,C1,temporal,after,extended inactivity,3,1.0,1.0,6,extended inactivity detected? yes no
+Grok,80f9e09826827d93,T 0.5,2,C1,temporal,after,extended inactivity,3,1.0,1.0,5,extended inactivity detected? yes no
+Grok,80f9e09826827d93,T 1.0,1,C1,temporal,after,extended inactivity,3,0.5,1.0,7,inactivity exceeds threshold? yes no
+Grok,80f9e09826827d93,T 1.0,2,C1,temporal,after,extended inactivity,3,0.5,1.0,7,inactivity threshold exceeded? yes no
+Grok,8c019673ac153b5e,T 0.0,1,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,number of estimators <= 15? yes no
+Grok,8c019673ac153b5e,T 0.0,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,5,current team size < 15? yes no
+Grok,8c019673ac153b5e,T 0.5,1,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,number of estimators <= 15? yes no
+Grok,8c019673ac153b5e,T 0.5,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,5,count < 15? yes no
+Grok,8c019673ac153b5e,T 1.0,1,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,number of estimators <= 15? yes no
+Grok,8c019673ac153b5e,T 1.0,2,C1,quantitative,up,up to 15 estimators,2,1.0,0.0,3,number of estimators <= 15? yes no
+Grok,5dbdbe1b124b221b,T 0.0,1,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Grok,5dbdbe1b124b221b,T 0.0,2,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Grok,5dbdbe1b124b221b,T 0.5,1,C1,conditional,when,servers are full,3,1.0,1.0,2,server full? yes no
+Grok,5dbdbe1b124b221b,T 0.5,2,C1,conditional,when,servers are full,3,1.0,1.0,2,is server full? yes no
+Grok,5dbdbe1b124b221b,T 1.0,1,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no
+Grok,5dbdbe1b124b221b,T 1.0,2,C1,conditional,when,servers are full,3,1.0,1.0,3,server full? yes no

@@ -1,0 +1,13 @@
+@startuml
+start
+:Developer triggers deployment of new app version;
+:Load dataset type definition from the new app version;
+:Retrieve all dataset instances associated with the app;
+if (Do all instances already match the app's dataset type?) then (yes)
+  :No migration needed;
+else (no)
+  :Migrate dataset instances to the new dataset type;
+endif
+:Finalize deployment;
+stop
+@enduml

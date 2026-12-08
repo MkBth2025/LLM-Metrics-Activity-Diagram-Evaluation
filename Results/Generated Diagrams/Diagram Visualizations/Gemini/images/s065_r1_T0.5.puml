@@ -1,0 +1,15 @@
+@startuml
+start
+:Trigger FABS go-live event;
+:Identify historical financial assistance data;
+:Extract historical data from legacy systems;
+:Load historical data into FABS;
+if (Is data load successful?) then (yes)
+  :Enable FABS access for Agency User;
+  :Agency User accesses complete historical records;
+else (no)
+  :Log data load errors;
+  :System Administrators resolve data issues;
+endif
+stop
+@enduml

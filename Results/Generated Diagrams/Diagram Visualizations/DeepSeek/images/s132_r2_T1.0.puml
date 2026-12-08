@@ -1,0 +1,10 @@
+@startuml
+start
+:Monitor player activity as monitor;
+if (Inactivity timeout reached?) then (yes)
+  :Return to main menu;
+  stop
+else (no)
+  -> monitor;
+endif
+@enduml

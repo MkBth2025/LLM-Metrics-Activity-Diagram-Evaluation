@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Access User Profile;
+:Navigate to Buy Cryptocurrency;
+:Select cryptocurrency;
+:Enter purchase amount;
+:Select payment method;
+:Review transaction details;
+
+if (Confirm purchase?) then (yes)
+  :Process payment;
+  if (Transaction approved?) then (yes)
+    :Update portfolio;
+    :Display success confirmation;
+  else (no)
+    :Display error message;
+  endif
+else (no)
+  :Cancel transaction;
+  :Return to profile;
+endif
+
+stop
+@enduml
+```

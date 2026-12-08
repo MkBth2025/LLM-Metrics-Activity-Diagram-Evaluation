@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:IT Service Provider initiates data export;
+:Select target system or format;
+:Configure export settings;
+
+if (Export format supported?) then (yes)
+  :Validate data integrity;
+  if (Data validation successful?) then (yes)
+    :Prepare data for export;
+    :Convert data to target format;
+    if (Conversion successful?) then (yes)
+      :Transfer data to target system;
+      if (Transfer successful?) then (yes)
+        :Verify data in target system;
+        if (Verification successful?) then (yes)
+          :Log successful export;
+          :Notify IT provider of success;
+        else (no)
+          :Log verification failure;
+          :Notify IT provider of verification error;
+          :Rollback or retry transfer;
+        endif
+      else (no)
+        :Log transfer failure;
+        :Notify IT provider of transfer error;
+        :Retry or abort transfer;
+      endif
+    else (no)
+      :Log conversion error;
+      :Notify IT provider of conversion failure;
+    endif
+  else (no)
+    :Log validation errors;
+    :Notify IT provider of data issues;
+    :Request data correction;
+  endif
+else (no)
+  :Display unsupported format error;
+  :Suggest supported formats;
+  :Prompt to select different format;
+endif
+
+:Generate export report;
+stop
+
+@enduml
+```

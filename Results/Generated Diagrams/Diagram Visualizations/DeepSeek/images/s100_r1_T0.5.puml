@@ -1,0 +1,13 @@
+@startuml
+start
+:Retrieve all policies applied to objects/components;
+repeat
+  :Get next policy;
+  if (Policy expires within notification period?) then (yes)
+    :Send expiration alert to DAMS manager;
+  else (no)
+  endif
+repeat while (More policies to check?) is (yes)
+->no;
+stop
+@enduml

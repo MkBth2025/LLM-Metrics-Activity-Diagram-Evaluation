@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Admin initiates late return check;
+:System retrieves all borrowed books;
+:System checks due dates for each book;
+
+if (Are there any overdue books?) then (yes)
+  :Identify users with late returns;
+  :Calculate overdue duration for each book;
+  :Generate late return notification;
+  
+  if (Is user email available?) then (yes)
+    :Send email notification to user;
+  else (no)
+    :Log notification failure;
+    :Flag user account for manual contact;
+  endif
+  
+  :Record late return violation in system;
+  
+  if (Is fine applicable?) then (yes)
+    :Calculate fine amount based on overdue days;
+    :Apply fine to user account;
+    :Include fine details in notification;
+  else (no)
+    :Send warning notification only;
+  endif
+  
+  :Update violation history for user;
+  :Admin reviews notification report;
+  
+  if (Does admin confirm notifications sent?) then (yes)
+    :Mark notifications as delivered;
+  else (no)
+    :Retry sending notifications;
+  endif
+
+else (no)
+  :No overdue books found;
+  :System logs check as complete;
+endif
+
+:Process complete;
+stop
+@enduml
+```

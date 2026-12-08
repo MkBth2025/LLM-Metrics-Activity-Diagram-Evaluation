@@ -1,0 +1,16 @@
+@startuml
+start
+:Researcher requests remote access to data;
+if (VPN connection established?) then (no)
+  :Connect to VPN;
+endif
+:Enter authentication credentials;
+if (Credentials valid?) then (yes)
+  :Grant access to data;
+  :Researcher works with data remotely;
+  stop
+else (no)
+  :Display "Access denied" error;
+  stop
+endif
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Admin accesses course performance dashboard;
+:Retrieve list of courses;
+
+while (More courses to evaluate?) is (yes)
+  :Select course;
+  :Fetch student performance data for course;
+
+  if (Performance data available?) then (yes)
+    :Calculate rankings based on performance metrics;
+    :Identify top-performing student(s);
+    :Store/display top-performing student(s) for the course;
+  else (no)
+    :Mark course as having insufficient data;
+  endif
+
+endwhile (no)
+
+:Generate summary of top-performing students by course;
+:Present results to admin;
+stop
+
+@enduml

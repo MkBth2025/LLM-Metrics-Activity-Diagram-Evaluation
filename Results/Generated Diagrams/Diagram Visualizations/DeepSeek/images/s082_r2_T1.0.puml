@@ -1,0 +1,27 @@
+@startuml
+start
+:Launch game;
+:Detect hardware;
+if (Detection successful?) then (yes)
+  :Analyze hardware components;
+  :Calculate optimal graphics settings;
+  :Show recommended settings to player;
+  if (Player accepts?) then (yes)
+    :Apply settings;
+  else (no)
+    :Player adjusts settings manually;
+    :Apply settings;
+  endif
+else (no)
+  :Notify player of detection failure;
+  :Load default graphics settings;
+  :Show default settings;
+  if (Player accepts?) then (yes)
+    :Apply settings;
+  else (no)
+    :Player adjusts settings manually;
+    :Apply settings;
+  endif
+endif
+stop
+@enduml

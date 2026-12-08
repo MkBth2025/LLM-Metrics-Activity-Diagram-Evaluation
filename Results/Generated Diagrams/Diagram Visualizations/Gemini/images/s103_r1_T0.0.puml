@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin accesses user management dashboard;
+:Admin selects a user profile;
+:Admin configures transaction limits for the user;
+:System validates the limit configuration;
+if (Is configuration valid?) then (yes)
+  :System applies transaction limits to user account;
+  :System confirms risk reduction settings saved;
+else (no)
+  :System displays validation error;
+endif
+stop
+@enduml

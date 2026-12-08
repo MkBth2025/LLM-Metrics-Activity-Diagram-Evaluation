@@ -1,0 +1,16 @@
+@startuml
+start
+:Request remote access to research data;
+:Prompt for authentication credentials;
+:Submit credentials;
+:Validate credentials;
+if (Are credentials valid?) then (yes)
+  :Establish secure remote connection;
+  :Grant access to research data;
+  :Work effectively off-site;
+else (no)
+  :Display authentication error;
+  :Deny remote access;
+endif
+stop
+@enduml

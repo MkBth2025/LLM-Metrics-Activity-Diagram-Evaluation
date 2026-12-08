@@ -1,0 +1,39 @@
+@startuml
+start
+
+:Repository manager identifies repository item;
+:Enter or update financial responsibility details for the item;
+:Record responsible person or organization;
+:Enter contact details;
+
+if (Are contact details complete?) then (yes)
+  :Validate financial responsibility information;
+  if (Is information valid?) then (yes)
+    :Save responsibility and contact details;
+    :Link responsibility record to repository item;
+    :Accountability is clearly defined;
+  else (no)
+    :Correct invalid financial responsibility information;
+    :Re-enter contact details;
+    :Save responsibility and contact details;
+    :Link responsibility record to repository item;
+    :Accountability is clearly defined;
+  endif
+else (no)
+  :Request or add missing contact details;
+  :Complete contact information;
+  :Validate financial responsibility information;
+  if (Is information valid?) then (yes)
+    :Save responsibility and contact details;
+    :Link responsibility record to repository item;
+    :Accountability is clearly defined;
+  else (no)
+    :Correct invalid financial responsibility information;
+    :Save responsibility and contact details;
+    :Link responsibility record to repository item;
+    :Accountability is clearly defined;
+  endif
+endif
+
+stop
+@enduml

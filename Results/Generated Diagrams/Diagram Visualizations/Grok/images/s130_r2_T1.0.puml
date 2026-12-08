@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Receive request for book;
+:Identify the book title;
+if (Is book available?) then (yes)
+  :Issue book to requester;
+else (no)
+  if (Does waiting list exist?) then (yes)
+    :Add requester to end of waiting list;
+  else (no)
+    :Create new waiting list for book;
+    :Add requester to waiting list;
+  endif
+  :Record requester details and position;
+  :Update demand statistics;
+  :Notify requester of wait status;
+endif
+stop
+@enduml
+```

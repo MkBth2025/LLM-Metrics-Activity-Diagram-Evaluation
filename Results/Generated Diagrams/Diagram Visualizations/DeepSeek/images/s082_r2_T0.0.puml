@@ -1,0 +1,33 @@
+@startuml
+start
+:Launch Game;
+:Detect System Hardware;
+:Collect CPU, GPU, RAM, and VRAM specs;
+:Analyze Hardware Capabilities
+against benchmark database;
+if (Hardware Performance Tier?) then (Low-end)
+    :Recommend Low Graphics Preset
+    (720p, Low details, 30 FPS cap);
+elseif (Mid-range)
+    :Recommend Medium Graphics Preset
+    (1080p, Medium details, 60 FPS cap);
+elseif (High-end)
+    :Recommend High Graphics Preset
+    (1440p, High details, 60+ FPS);
+else (Ultra)
+    :Recommend Ultra Graphics Preset
+    (4K, Ultra details, 120+ FPS);
+endif
+:Display Optimal Settings
+Recommendation to Player;
+if (Player accepts recommendation?) then (Yes)
+    :Apply Recommended Settings;
+else (No)
+    :Player customizes individual settings
+    (resolution, shadows, textures, etc.);
+    :Apply Customized Settings;
+endif
+:Save Configuration;
+:Start Game with Optimized Settings;
+stop
+@enduml

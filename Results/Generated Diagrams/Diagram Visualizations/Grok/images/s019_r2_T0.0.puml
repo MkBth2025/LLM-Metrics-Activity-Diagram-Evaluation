@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Check schedule for month end;
+if (Is it end of month?) then (yes)
+  :Query database for all borrowed books;
+  :Compile monthly usage statistics;
+  :Generate borrowed books report;
+  :Deliver report to Admin;
+  :Admin receives monthly report;
+  :Admin monitors library usage;
+else (no)
+  :Continue normal library operations;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Player initiates save during gameplay;
+:Capture current game state;
+:Serialize game data;
+if (Write to storage successful?) then (yes)
+  :Display "Game saved successfully";
+else (no)
+  :Display "Save failed - try again";
+endif
+stop
+@enduml
+```

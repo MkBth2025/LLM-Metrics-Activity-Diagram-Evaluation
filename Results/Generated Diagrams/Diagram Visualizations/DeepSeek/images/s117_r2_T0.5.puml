@@ -1,0 +1,15 @@
+@startuml
+start
+:Staff logs in;
+:Select work item;
+:Choose "Upload Supplementary File";
+:Upload file (dataset/slideshow);
+if (Does the file already have a DOI?) then (yes)
+  :Enter existing DOI;
+else (no)
+  :System generates new DOI;
+endif
+:Associate DOI with file and work;
+:Save and confirm;
+stop
+@enduml

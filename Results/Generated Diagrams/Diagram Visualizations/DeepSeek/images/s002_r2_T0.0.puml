@@ -1,0 +1,11 @@
+@startuml
+start
+:User selects a category;
+:System retrieves books for the selected category;
+if (Books found?) then (yes)
+  :Display list of books;
+else (no)
+  :Display "No books found" message;
+endif
+stop
+@enduml

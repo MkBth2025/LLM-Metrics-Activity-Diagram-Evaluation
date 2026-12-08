@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+|Student|
+:Access Student Portal;
+:Navigate to "My Courses" or "Current Semester";
+
+|System|
+:Determine current semester;
+:Retrieve student's enrolled courses;
+
+if (Courses found?) then (yes)
+  :Display list of courses with schedule details;
+  |Student|
+  :View and track schedule;
+else (no)
+  :Display "No courses enrolled this semester";
+  |Student|
+  :Review message;
+endif
+
+stop
+@enduml
+```

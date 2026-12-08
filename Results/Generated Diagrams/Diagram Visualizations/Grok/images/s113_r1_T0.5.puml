@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+if (User authenticated?) then (yes)
+else (no)
+  :Authenticate user (login);
+endif
+
+:Navigate to Grades section;
+:Select "View Previous Grades";
+
+:System retrieves student's grade history;
+
+if (Grades available?) then (yes)
+  :Display grade history with details;
+  :Student reviews and monitors performance;
+else (no)
+  :Display "No previous grades found" message;
+endif
+
+stop
+@enduml
+```

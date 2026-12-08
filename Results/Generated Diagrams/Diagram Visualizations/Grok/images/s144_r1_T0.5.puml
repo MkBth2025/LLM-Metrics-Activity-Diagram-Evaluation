@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Start Game;
+if (Has previous autosave?) then (yes)
+  :Load from last critical autosave;
+else (no)
+  :Start new game;
+endif
+repeat
+  :Play game;
+  if (Key moment reached?) then (yes)
+    :Autosave game state;
+  else (no)
+  endif
+repeat while (Continue playing?) is (yes)
+-> (no);
+stop
+@enduml
+```

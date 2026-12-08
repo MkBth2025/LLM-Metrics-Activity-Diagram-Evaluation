@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Open ALFRED;
+:Access cultural content section;
+:Browse art exhibitions or museums;
+
+if (Search or browse by category?) then (Search)
+  :Enter keywords or location;
+  :View matching exhibitions or museums;
+else (Browse)
+  :Select category or recommendations;
+  :View listed exhibitions or museums;
+endif
+
+:Select an exhibition or museum;
+:View details, description,\nlocation, dates, and accessibility info;
+
+if (Want more information?) then (Yes)
+  :Explore additional cultural content;
+else (No)
+endif
+
+:Learn about the selected art exhibition or museum;
+stop
+
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Open fitness goals section;
+:Set milestone type;
+
+if (Daily or Weekly?) then (Daily)
+  :Enter daily milestone details;
+  :Validate daily milestone;
+  if (Valid?) then (Yes)
+    :Save daily milestone;
+  else (No)
+    :Show validation error;
+    stop
+  endif
+else (Weekly)
+  :Enter weekly milestone details;
+  :Validate weekly milestone;
+  if (Valid?) then (Yes)
+    :Save weekly milestone;
+  else (No)
+    :Show validation error;
+    stop
+  endif
+endif
+
+:Confirm milestone is set;
+stop
+
+@enduml

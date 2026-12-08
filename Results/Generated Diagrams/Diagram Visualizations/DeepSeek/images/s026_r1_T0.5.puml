@@ -1,0 +1,20 @@
+@startuml
+start
+:Admin logs into system;
+:Admin selects "Notify Users" option;
+:Admin enters book identifier;
+if (Book is available?) then (no)
+  :Display error: Book not available;
+  stop
+else (yes)
+  if (Book has active reservations?) then (yes)
+    :Fetch list of users with reservations;
+    :Send notification to each user;
+    :Display confirmation;
+    stop
+  else (no)
+    :Display message: No reservations found;
+    stop
+  endif
+endif
+@enduml

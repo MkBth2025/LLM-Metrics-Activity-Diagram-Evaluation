@@ -1,0 +1,14 @@
+@startuml
+start
+:User navigates to class selection;
+:User selects a specific class;
+:System retrieves class details (title, trainers, location, schedule, skill level, availability);
+:System displays dedicated class page with registration link;
+:User evaluates class details;
+if (Is it the right class?) then (yes)
+  :User clicks registration link;
+else (no)
+  :User returns to browse other classes;
+endif
+stop
+@enduml

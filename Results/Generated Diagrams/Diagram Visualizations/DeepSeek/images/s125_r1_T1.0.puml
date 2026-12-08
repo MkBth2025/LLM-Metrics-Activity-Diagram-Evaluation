@@ -1,0 +1,27 @@
+@startuml
+start
+:Prepare data package (metadata, resources);
+:Authenticate to CKAN API;
+if (Authentication successful?) then (yes)
+else (no)
+  :Handle authentication failure;
+  stop
+endif
+:Check if dataset already exists (by name/ID);
+if (Dataset exists?) then (yes)
+  :Retrieve existing dataset;
+  :Update metadata;
+else (no)
+  :Create new dataset definition;
+endif
+:Upload resources to dataset;
+if (Resource upload successful?) then (yes)
+else (no)
+  :Handle upload error;
+  stop
+endif
+:Set dataset visibility (public/private);
+:Publish/activate dataset;
+:Data package is discoverable and accessible via CKAN API;
+stop
+@enduml

@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Admin monitors reserved books;
+:Check if reserved book is returned or available;
+
+if (Is reserved book available?) then (yes)
+  :Identify users who reserved the book;
+  if (Are there users with reservations?) then (yes)
+    :Retrieve contact information of first user in queue;
+    :Send notification to user;
+    if (Notification sent successfully?) then (yes)
+      :Mark notification as sent;
+      :Set reservation status to "Pending Pickup";
+      :Start pickup deadline timer;
+      if (User picks up book within deadline?) then (yes)
+        :Process borrowing transaction;
+        :Update book status to "Borrowed";
+        :Remove reservation from queue;
+      else (no)
+        :Cancel reservation for current user;
+        :Notify next user in queue;
+        :Update reservation queue;
+      endif
+    else (no)
+      :Log notification failure;
+      :Retry sending notification;
+    endif
+  else (no)
+    :Mark book as available on shelf;
+    :Update book status in system;
+  endif
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+@enduml
+```

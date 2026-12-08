@@ -1,0 +1,20 @@
+@startuml
+start
+:Receive question from student;
+if (Understand question?) then (yes)
+  if (Know the answer?) then (yes)
+    :Provide answer;
+  else (no)
+    :Research / consult resources;
+    :Provide answer;
+  endif
+  :Confirm student understood;
+else (no)
+  :Ask for clarification;
+  note right
+    Return to
+    receiving clarification
+  endnote
+endif
+stop
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+start
+:User selects "Set Milestone";
+:System asks to choose milestone type: Daily or Weekly;
+:User chooses type;
+if (type?) then (Daily)
+  :Display form for daily milestone details\n(e.g., step goal, distance);
+else (Weekly)
+  :Display form for weekly milestone details\n(e.g., total steps, workouts);
+endif
+repeat
+  :User enters details;
+  :System validates input\n(required fields, valid numbers);
+  if (validation failed?) then (yes)
+    :Display error message;
+  endif
+repeat while (validation failed?)
+:System saves the milestone;
+:Display confirmation message;
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Teacher selects a pending question;
+:Teacher writes and submits an answer;
+if (Is the answer valid?) then (yes)
+  :System saves the answer;
+  :System identifies the student who asked the question;
+  :System generates a notification;
+  :System sends the notification to the student;
+else (no)
+  :System displays an error message to the Teacher;
+endif
+stop
+@enduml

@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Select scholarly work to update;
+:Choose supplementary file\nto upload (e.g. dataset, slideshow);
+:Upload file to repository;
+:Enter DOI for the supplementary file;
+
+if (File and DOI valid?) then (yes)
+  :Associate file with work\nusing DOI;
+  :Update work record;
+  :Confirm complete representation\nof the work;
+else (no)
+  :Display validation error;
+  :Request corrected file/DOI;
+  detach
+endif
+
+stop
+@enduml
+```

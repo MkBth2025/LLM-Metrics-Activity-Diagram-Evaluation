@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Prepare to leave the house;
+:Trigger ALFRED reminder service;
+:ALFRED retrieves context-specific item list;
+if (Important items to take?) then (yes)
+  :Generate personalized reminders;
+  :Deliver reminders (voice/display);
+  :User receives and acknowledges reminders;
+  :Collect required items;
+else (no)
+  :No reminders needed;
+endif
+:Leave the house;
+stop
+@enduml
+```

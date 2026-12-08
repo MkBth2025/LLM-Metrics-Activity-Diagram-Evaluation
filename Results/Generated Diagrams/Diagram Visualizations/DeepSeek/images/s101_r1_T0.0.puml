@@ -1,0 +1,21 @@
+@startuml
+start
+:Project initiated: identify datasets;
+:Create initial dataset descriptions;
+:Publish initial descriptions;
+while (Project is active?) is (yes)
+  :Monitor for triggers
+  (periodic review, change request, new data);
+  :Review current dataset description;
+  if (Is description accurate and complete?) then (yes)
+    :No update required;
+  else (no)
+    :Collect missing/incorrect details;
+    :Update dataset description;
+    :Validate with stakeholders;
+    :Publish updated description;
+  endif
+endwhile (no)
+:Archive final descriptions;
+stop
+@enduml

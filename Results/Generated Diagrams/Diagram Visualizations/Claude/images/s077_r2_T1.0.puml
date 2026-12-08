@@ -1,0 +1,57 @@
+```plantuml
+@startuml
+start
+
+:Patron visits the website;
+:Patron clicks on "Create Account";
+:Patron fills in personal details
+(name, email, password);
+
+if (Are all required fields filled?) then (yes)
+  if (Is email format valid?) then (yes)
+    if (Does email already exist?) then (no)
+      :System creates personal account;
+      :System sends verification email;
+      :Patron opens email and clicks verification link;
+      if (Is verification link valid/not expired?) then (yes)
+        :Account is activated;
+        :Patron logs into account;
+        :Patron navigates to notification settings;
+        :Patron subscribes to email notifications
+        for reports and datasets;
+        :System saves notification preferences;
+        :System sends confirmation of subscription;
+        :Patron receives email notifications
+        when new versions of reports
+        or datasets are available;
+        stop
+      else (no)
+        :System displays error
+        "Verification link expired";
+        :System offers to resend verification email;
+        stop
+      endif
+    else (yes)
+      :System displays error
+      "Email already registered";
+      :Patron is prompted to log in
+      or reset password;
+      stop
+    endif
+  else (no)
+    :System displays error
+    "Invalid email format";
+    :Patron is prompted to
+    correct the email;
+    stop
+  endif
+else (no)
+  :System displays error
+  "Please fill in all required fields";
+  :Patron is prompted to
+  complete the form;
+  stop
+endif
+
+@enduml
+```

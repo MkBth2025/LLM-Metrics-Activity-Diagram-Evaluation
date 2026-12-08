@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to cryptocurrency trends page;
+:Fetch historical market data;
+:Render growth trend charts;
+:Analyze growth trends;
+if (Are trends favorable?) then (yes)
+  :Make informed investment decision;
+else (no)
+  :Wait for better market conditions;
+endif
+stop
+@enduml

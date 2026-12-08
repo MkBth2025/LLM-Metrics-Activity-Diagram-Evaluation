@@ -1,0 +1,12 @@
+@startuml
+start
+:Track user activity;
+:Evaluate progress against milestones;
+if (Milestone achieved?) then (yes)
+  :Unlock badge;
+  :Add badge to user profile;
+  :Send reward notification to user;
+else (no)
+endif
+stop
+@enduml

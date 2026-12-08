@@ -1,0 +1,13 @@
+@startuml
+start
+:Researcher initiates new metadata entry;
+if (Use pre-populated template?) then (yes)
+  :Select template from available list;
+  :System pre-fills metadata fields with common values;
+else (no)
+  :Manually enter all metadata fields;
+endif
+:Review and optionally modify metadata;
+:Save metadata entry;
+stop
+@enduml

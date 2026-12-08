@@ -1,0 +1,18 @@
+@startuml
+start
+:Log in as Admin;
+:Select a news video;
+while (Are there video segments to process?) is (yes)
+  :Identify video segment;
+  :Annotate video segment;
+  if (Are specific topics identifiable?) then (yes)
+    :Assign specific topics to segment;
+  else (no)
+    :Assign general/misc topic to segment;
+  endif
+endwhile (no)
+:Save video annotations and topics;
+:Categorize content based on topics;
+:Enable effective content analysis;
+stop
+@enduml

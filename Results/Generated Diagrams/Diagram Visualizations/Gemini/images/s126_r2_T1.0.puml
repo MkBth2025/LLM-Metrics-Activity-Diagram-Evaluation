@@ -1,0 +1,15 @@
+@startuml
+start
+:Prepare materials for educational visit;
+:Search system for archival material scans;
+if (Scan already exists?) then (yes)
+  :Review existing scan details;
+else (no)
+  :Create new scan of archival material;
+  :Upload new scan to the system;
+  :Add metadata and educational tags;
+endif
+:Select scan for reuse;
+:Link scan to educational visit collection;
+stop
+@enduml

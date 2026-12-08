@@ -1,0 +1,14 @@
+@startuml
+start
+:Team member needs to plan work;
+if (Is acquisitions roadmap updated?) then (yes)
+  :Plan work using current roadmap;
+else (no)
+  :Trigger roadmap update;
+  :Gather acquisitions data;
+  :Update roadmap items and priorities;
+  :Publish updated roadmap;
+  :Plan work using updated roadmap;
+endif
+stop
+@enduml

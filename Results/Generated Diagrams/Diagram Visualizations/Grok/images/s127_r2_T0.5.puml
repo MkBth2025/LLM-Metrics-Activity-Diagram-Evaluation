@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Admin accesses enrollment management;
+:Select student or apply rule globally;
+:Retrieve student's GPA;
+if (GPA below threshold?) then (yes)
+  :Set restricted maximum credits;
+  :Apply limit to enrollment;
+else (no)
+  :Allow standard maximum credits;
+endif
+:Update student's enrollment profile;
+:Notify affected student(s);
+stop
+@enduml
+```

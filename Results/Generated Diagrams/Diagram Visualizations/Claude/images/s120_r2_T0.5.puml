@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:API User sends request to access datasets;
+
+:Authenticate API User;
+
+if (Authentication successful?) then (yes)
+  :Retrieve list of available datasets;
+  :API User selects datasets to access;
+  
+  if (Datasets exist?) then (yes)
+    :Validate API User permissions for selected datasets;
+    
+    if (User has permission?) then (yes)
+      :Fetch data from Dataset 1;
+      :Fetch data from Dataset 2;
+      
+      if (More datasets selected?) then (yes)
+        :Fetch data from additional datasets;
+      else (no)
+      endif
+      
+      :Combine fetched data from all datasets;
+      
+      if (Data combination successful?) then (yes)
+        :Format combined data response;
+        :Return combined data to API User;
+        :API User builds richer user experience;
+      else (no)
+        :Return data combination error message;
+      endif
+      
+    else (no)
+      :Return permission denied error;
+    endif
+    
+  else (no)
+    :Return dataset not found error;
+  endif
+  
+else (no)
+  :Return authentication failure error;
+endif
+
+stop
+@enduml
+```

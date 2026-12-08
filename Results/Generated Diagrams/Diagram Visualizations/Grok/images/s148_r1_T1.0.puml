@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Identify travel need and destination;
+:Open senior-friendly taxi support app;
+:Provide destination (voice or simplified input);
+:Specify preferred pickup time for on-time arrival;
+:System searches for available taxis;
+if (Taxi available at preferred time?) then (yes)
+  :Review and confirm booking with support assistance;
+  :Receive confirmation and driver details;
+  :Taxi arrives on schedule;
+  :Travel reliably to destination;
+else (no)
+  :Support suggests alternative times or nearby options;
+  :Adjust time or destination;
+  :Repeat search;
+endif
+stop
+@enduml
+```

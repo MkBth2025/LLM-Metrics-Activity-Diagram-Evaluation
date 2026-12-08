@@ -1,0 +1,15 @@
+@startuml
+start
+:Visit registration page;
+:Enter personal details (name, email);
+:Submit registration form;
+if (Form valid?) then (yes)
+  :Create personal account;
+  :Set notification preferences\nfor updates on reports/datasets;
+  :Send confirmation email;
+  stop
+else (no)
+  :Show validation errors;
+endif
+-> :Enter personal details;
+@enduml

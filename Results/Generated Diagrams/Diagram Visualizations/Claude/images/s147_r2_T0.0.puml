@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:User activates health monitoring;
+:System initializes heart rate sensor;
+
+if (Sensor available?) then (yes)
+  :Begin continuous heart rate monitoring;
+  :Collect heart rate data;
+  :Process and analyze heart rate readings;
+  
+  if (Heart rate within normal range?) then (yes)
+    :Log normal heart rate data;
+    :Display current heart rate to user;
+  else (no)
+    :Log abnormal heart rate data;
+    :Trigger health alert notification;
+    :Display warning to user;
+    
+    if (User acknowledges alert?) then (yes)
+      :Record user acknowledgment;
+    else (no)
+      :Escalate alert;
+      :Send emergency notification;
+    endif
+  endif
+  
+  :Update health tracking history;
+  :Store data to user health profile;
+  
+  if (User stops monitoring?) then (yes)
+    :Stop heart rate monitoring;
+    :Generate health summary report;
+    :Display summary to user;
+  else (no)
+    :Continue monitoring;
+  endif
+
+else (no)
+  :Display sensor unavailable error;
+  :Prompt user to check device;
+endif
+
+stop
+@enduml
+```

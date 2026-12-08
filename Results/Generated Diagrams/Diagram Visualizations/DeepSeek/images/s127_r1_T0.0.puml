@@ -1,0 +1,19 @@
+@startuml
+start
+:Student requests to enroll;
+:Retrieve student's GPA;
+if (GPA below threshold?) then (yes)
+  :Apply reduced credit limit;
+else (no)
+  :Apply standard credit limit;
+endif
+:Student selects courses;
+:Calculate total attempted credits;
+if (Total credits ≤ limit?) then (yes)
+  :Enroll student in selected courses;
+else (no)
+  :Reject enrollment;
+  :Display error message;
+endif
+stop
+@enduml

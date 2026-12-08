@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Authenticate with API;
+:Select multiple datasets;
+:Request data from Dataset 1;
+if (Access granted?) then (yes)
+  :Receive Dataset 1;
+else (no)
+  :Return access error;
+  stop
+endif
+:Request data from Dataset 2;
+if (Access granted?) then (yes)
+  :Receive Dataset 2;
+else (no)
+  :Return access error;
+  stop
+endif
+:Combine data from datasets;
+:Return combined result;
+:Build richer user experiences;
+stop
+@enduml
+```

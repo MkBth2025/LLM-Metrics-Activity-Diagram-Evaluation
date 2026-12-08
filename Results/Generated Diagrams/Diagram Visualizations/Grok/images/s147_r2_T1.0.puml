@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Initialize heart rate monitor;
+while (Continue monitoring?) is (yes)
+  :Read current heart rate;
+  if (Valid reading?) then (yes)
+    :Record heart rate data;
+    if (Heart rate out of range?) then (yes)
+      :Alert user/medical contact;
+      :Update health tracking log;
+    else (no)
+      :Update health tracking metrics;
+    endif
+    :Display current heart rate;
+  else (no)
+    :Log sensor error;
+  endif
+  :Wait for next sampling interval;
+endwhile (no)
+:Finalize and store health report;
+stop
+@enduml
+```

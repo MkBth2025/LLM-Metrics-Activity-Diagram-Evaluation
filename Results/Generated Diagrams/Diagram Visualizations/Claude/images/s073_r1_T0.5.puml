@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Navigate to course management;
+:Select a course;
+:Choose option to assign exercise;
+:Enter exercise details (title, description, instructions);
+:Set deadline for the exercise;
+
+if (Are all required fields filled?) then (yes)
+  if (Is the deadline valid (future date)?) then (yes)
+    :Save exercise assignment;
+    if (Notify students?) then (yes)
+      :Send notification to enrolled students;
+    else (no)
+      :Skip notification;
+    endif
+    :Exercise successfully assigned with deadline;
+    :Display confirmation message;
+  else (no)
+    :Display error - invalid deadline;
+    :Prompt teacher to enter a valid future date;
+    :Return to deadline input;
+  endif
+else (no)
+  :Display error - missing required fields;
+  :Highlight incomplete fields;
+  :Prompt teacher to complete all fields;
+endif
+
+if (Assign another exercise?) then (yes)
+  :Return to exercise assignment form;
+else (no)
+  :Return to course management dashboard;
+endif
+
+stop
+@enduml
+```

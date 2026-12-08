@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Player starts game session;
+:Game loads player data;
+
+repeat
+  :Player performs action;
+  
+  if (Key moment reached?) then (yes)
+    :Trigger autosave;
+    :Capture current game state;
+    :Write save data to storage;
+    
+    if (Save successful?) then (yes)
+      :Display autosave notification;
+    else (no)
+      :Log save error;
+      :Notify player of save failure;
+    endif
+    
+  else (no)
+    :Continue gameplay;
+  endif
+  
+  if (Player chooses to exit?) then (yes)
+    :Prompt to save before exit;
+    
+    if (Unsaved progress exists?) then (yes)
+      :Perform final autosave;
+      :Confirm save complete;
+    else (no)
+      :Skip save;
+    endif
+    
+    :Exit game session;
+  else (no)
+    :Continue gameplay loop;
+  endif
+
+repeat while (Game session active?) is (yes)
+
+:Player resumes game;
+:Load most recent autosave;
+
+if (Autosave found?) then (yes)
+  :Restore game state from autosave;
+  :Player resumes from critical point;
+else (no)
+  :Start from last manual save;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,38 @@
+@startuml
+start
+
+:System administrator initiates managed backup protocol;
+:Identify data and system components to back up;
+:Validate backup configuration and schedule;
+
+if (Configuration valid?) then (yes)
+  :Prepare backup destination and resources;
+  :Start backup process;
+  :Monitor backup execution;
+  
+  if (Backup successful?) then (yes)
+    :Verify backup integrity;
+    
+    if (Integrity verified?) then (yes)
+      :Store backup metadata and logs;
+      :Notify system administrator of successful backup;
+    else (no)
+      :Mark backup as invalid;
+      :Log verification failure;
+      :Notify system administrator of verification failure;
+      :Initiate corrective action or re-run backup;
+    endif
+    
+  else (no)
+    :Log backup failure;
+    :Notify system administrator of backup failure;
+    :Initiate retry or troubleshooting procedure;
+  endif
+
+else (no)
+  :Log configuration error;
+  :Notify system administrator to correct configuration;
+endif
+
+stop
+@enduml

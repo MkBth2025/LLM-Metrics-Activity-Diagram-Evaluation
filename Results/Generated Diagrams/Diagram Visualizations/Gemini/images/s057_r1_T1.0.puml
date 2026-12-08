@@ -1,0 +1,16 @@
+@startuml
+start
+:Technical issue occurs;
+:Admin accesses notification system;
+:Admin drafts technical issue alert;
+:Admin selects all users as recipients;
+:Admin sends notification;
+if (System delivery successful?) then (yes)
+  :System distributes message to all users;
+  :Users are informed promptly;
+else (no)
+  :System alerts Admin of delivery failure;
+  :Admin investigates and retries;
+endif
+stop
+@enduml

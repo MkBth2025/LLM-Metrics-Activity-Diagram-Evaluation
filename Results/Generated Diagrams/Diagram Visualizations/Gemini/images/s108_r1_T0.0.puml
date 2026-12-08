@@ -1,0 +1,17 @@
+@startuml
+start
+:Access repository system;
+:Navigate to "Recommend Digital Collection";
+:Fill out recommendation form;
+:Include research support justification;
+:Submit recommendation;
+if (Is form data valid?) then (yes)
+  :Save recommendation;
+  :Notify repository administrators;
+  :Display confirmation message;
+else (no)
+  :Display validation errors;
+  :Return to form for correction;
+endif
+stop
+@enduml

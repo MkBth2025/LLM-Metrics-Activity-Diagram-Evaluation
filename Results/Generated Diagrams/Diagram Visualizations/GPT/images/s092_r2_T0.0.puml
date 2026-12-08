@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Open application;
+:Determine user's area;
+:Fetch relevant local news events;
+
+if (Relevant news events found?) then (yes)
+  :Analyze news events;
+  :Match events to available content;
+  :Generate personalized recommendations;
+  :Display content recommendations to user;
+else (no)
+  :Display message: No local recommendations available;
+endif
+
+stop
+@enduml

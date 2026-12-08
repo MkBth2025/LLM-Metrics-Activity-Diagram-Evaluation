@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Open app;
+:Navigate to health progress section;
+:Select "Share Progress";
+
+if (Progress data available?) then (yes)
+  :Choose progress details to share;
+  :Select sharing method;
+
+  if (Share via app/social platform?) then (yes)
+    :Choose recipient or platform;
+    :Add optional message;
+    :Confirm sharing;
+    :Send shared progress;
+    :Receive sharing confirmation;
+  else (no)
+    :Cancel sharing;
+  endif
+
+else (no)
+  :Display "No progress available to share";
+endif
+
+stop
+@enduml

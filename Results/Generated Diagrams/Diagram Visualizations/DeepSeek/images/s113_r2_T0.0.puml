@@ -1,0 +1,15 @@
+@startuml
+start
+:Request to view previous grades;
+if (User authenticated?) then (yes)
+else (no)
+  :Login;
+endif
+:Retrieve past grades;
+if (Records found?) then (yes)
+  :Display grades;
+else (no)
+  :Display "No grades found" message;
+endif
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+:Access UI SME interface;
+:Create new schedule;
+while (Add more UI improvement tasks?) is (yes)
+  :Select task;
+  :Estimate duration;
+  :Set dependencies;
+endwhile (no)
+:Display overall timeline;
+while (Timeline satisfactory?) is (no)
+  :Adjust parameters;
+  :Update timeline display;
+endwhile (yes)
+:Finalize and save schedule;
+stop
+@enduml

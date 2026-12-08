@@ -1,0 +1,26 @@
+@startuml
+start
+:User opens application;
+if (User authenticated?) then (yes)
+  :Display course list;
+else (no)
+  :Redirect to login;
+  :User authenticates;
+  :Display course list;
+endif
+:User selects a course to view progress;
+:System retrieves progress data for selected course;
+:Display progress details
+(percentage, modules completed, etc.);
+repeat
+  if (View another course?) then (yes)
+    :Show course list again;
+    :User selects another course;
+    :System retrieves progress data;
+    :Display progress;
+  else (no)
+    :User exits or returns to dashboard;
+    stop
+  endif
+repeat while (View another course?) is (yes) not (no)
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Login;
+if (Valid credentials?) then (yes)
+  :Access Donor Collection;
+else (no)
+  :Display Error;
+  stop
+endif
+:Select Collection;
+if (Images available?) then (yes)
+  :Browse Scanned Images;
+  :Choose Image to View;
+  :Display Image;
+  stop
+else (no)
+  :Show "No images available";
+  stop
+@enduml

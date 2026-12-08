@@ -1,0 +1,17 @@
+@startuml
+start
+:User accesses learning dashboard or course page;
+:System identifies user's current or completed courses;
+:System analyzes course categories and tags;
+:System queries database for related courses in the same area;
+if (Are related courses found?) then (yes)
+  :System generates list of related course recommendations;
+  :System displays related recommendations to User;
+else (no)
+  :System generates list of general popular courses;
+  :System displays general recommendations to User;
+endif
+:User reviews recommended courses;
+:User selects a course to continue learning;
+stop
+@enduml

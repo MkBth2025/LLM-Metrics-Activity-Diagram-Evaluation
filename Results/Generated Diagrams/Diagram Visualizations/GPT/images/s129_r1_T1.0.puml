@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Data manager identifies a dataset for reuse;
+:Determine required information for data reuse;
+
+:Check dataset documentation and metadata;
+
+if (Are all necessary details available?) then (yes)
+  :Confirm dataset is ready for reuse;
+  :Proceed with reuse planning;
+else (no)
+  :Identify missing information;
+  :Request or collect additional details;
+  :Update documentation and metadata;
+  
+  if (Are all necessary details available now?) then (yes)
+    :Confirm dataset is ready for reuse;
+    :Proceed with reuse planning;
+  else (no)
+    :Flag dataset as incomplete for reuse;
+  endif
+endif
+
+stop
+@enduml

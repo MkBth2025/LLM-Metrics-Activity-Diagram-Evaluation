@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Site administrator identifies need to understand content management practices;
+:Define criteria for similar organizations;
+:Search for similar organizations;
+
+if (Similar organizations found?) then (yes)
+  :Compile list of similar organizations;
+  :Research each organization's content management approach;
+  :Gather data on tools, workflows, and policies used;
+  :Analyze content structure and organization methods;
+  
+  if (Sufficient data collected?) then (yes)
+    :Compare practices across organizations;
+    :Identify common patterns and best practices;
+    :Evaluate effectiveness of each practice;
+    
+    if (Practices applicable to own organization?) then (yes)
+      :Document relevant findings;
+      :Prioritize practices to adopt;
+      :Create implementation recommendations;
+      :Present findings to stakeholders;
+      
+      if (Stakeholders approve recommendations?) then (yes)
+        :Develop action plan for adopting effective practices;
+        :Implement selected content management practices;
+        :Monitor and evaluate results;
+      else (no)
+        :Revise recommendations based on feedback;
+        :Present updated recommendations;
+      endif
+      
+    else (no)
+      :Note inapplicable practices for future reference;
+      :Search for additional organizations to study;
+    endif
+    
+  else (no)
+    :Expand research scope;
+    :Gather more data from additional sources;
+  endif
+  
+else (no)
+  :Broaden definition of similar organizations;
+  :Consult industry reports and case studies;
+  :Seek expert consultation;
+endif
+
+:Document lessons learned;
+stop
+
+@enduml
+```

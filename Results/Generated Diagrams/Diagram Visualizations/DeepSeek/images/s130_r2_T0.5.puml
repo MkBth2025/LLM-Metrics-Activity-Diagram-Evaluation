@@ -1,0 +1,44 @@
+@startuml
+start
+:Admin opens waiting list management;
+:Search for book;
+if (Book found?) then (yes)
+  if (Book unavailable?) then (yes)
+    :Display waiting list;
+  else (no)
+    :Show "Book is available,\nno waiting list";
+    stop
+  endif
+else (no)
+  :Show error "Book not found";
+  stop
+endif
+
+start
+:Book becomes available;
+:System alerts admin;
+:Admin opens management for the book;
+:Display waiting list;
+
+repeat
+  :Choose action;
+  if (Add patron?) then (yes)
+    :Enter patron info;
+    :Add to waiting list;
+  elseif (Remove patron?) then (yes)
+    :Select patron;
+    :Remove from list;
+  elseif (Notify next?) then (yes)
+    if (Waiting list empty?) then (yes)
+      :Show "No patrons waiting";
+      stop
+    else (no)
+      :Notify next patron;
+      :Remove patron from list;
+    endif
+  elseif (Exit?) then (yes)
+    stop
+  endif
+repeat while (More actions?) is (yes)
+-> no;
+@enduml

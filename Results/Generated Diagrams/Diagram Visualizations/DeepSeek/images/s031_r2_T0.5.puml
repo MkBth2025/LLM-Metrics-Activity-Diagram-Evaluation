@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin initiates notification process;
+:System retrieves all active loans;
+if (Any loan due within next 2 days?) then (yes)
+  :Send return reminder to each user;
+  stop
+else (no)
+  :No notifications needed;
+  stop
+@enduml

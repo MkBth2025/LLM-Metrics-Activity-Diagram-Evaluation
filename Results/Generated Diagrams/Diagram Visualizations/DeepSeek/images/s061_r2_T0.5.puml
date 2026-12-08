@@ -1,0 +1,13 @@
+@startuml
+start
+:User provides health data;
+:Validate input data;
+if (Data valid?) then (yes)
+  :Generate personalized diet plan;
+  :Display diet plan to user;
+  stop
+else (no)
+  :Show error message;
+  :Request data correction;
+  stop
+@enduml

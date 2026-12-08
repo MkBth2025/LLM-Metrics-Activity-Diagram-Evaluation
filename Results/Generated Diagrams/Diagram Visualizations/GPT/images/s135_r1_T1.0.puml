@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Moderator decides to invite estimators;
+:Enter/select estimators to invite;
+
+if (Number of selected estimators <= 15?) then (yes)
+  :Send invitations to selected estimators;
+  :Invitations recorded;
+else (no)
+  :Display validation error;
+  :Reduce selection to 15 or fewer estimators;
+endif
+
+stop
+@enduml

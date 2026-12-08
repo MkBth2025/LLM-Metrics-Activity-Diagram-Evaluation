@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Identify dataset requiring description update;
+:Review current dataset description;
+:Collect latest dataset information;
+
+if (Is the description accurate and complete?) then (yes)
+  :Confirm description is up to date;
+else (no)
+  :Update dataset description;
+  :Validate updated description for accuracy and completeness;
+  
+  if (Validation successful?) then (yes)
+    :Save updated dataset description;
+  else (no)
+    :Revise dataset description;
+    :Re-validate updated description;
+    :Save updated dataset description;
+  endif
+endif
+
+:Maintain description throughout project lifecycle;
+stop
+@enduml

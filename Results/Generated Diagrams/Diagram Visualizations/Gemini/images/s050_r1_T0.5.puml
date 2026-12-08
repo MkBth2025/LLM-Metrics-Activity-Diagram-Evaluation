@@ -1,0 +1,14 @@
+@startuml
+start
+:System checks appointments;
+if (Is there an upcoming appointment?) then (yes)
+  if (Is it time to send a reminder?) then (yes)
+    :System sends reminder;
+    :Older person receives reminder;
+    :Older person remembers appointment;
+  else (no)
+  endif
+else (no)
+endif
+stop
+@enduml

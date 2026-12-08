@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin selects student profile;
+:Admin evaluates student performance metrics;
+if (Is student high-performing?) then (yes)
+  :Admin approves credit limit override;
+  :System increases student credit limit;
+else (no)
+  :Admin rejects credit limit override;
+  :System enforces standard credit limit;
+endif
+:System saves updated student record;
+stop
+@enduml

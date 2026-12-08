@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Open Application;
+:Navigate to Leaderboard;
+:Request Leaderboard Data;
+if (Data Retrieved Successfully?) then (yes)
+  :Display Ranked Leaderboard;
+  :Highlight User's Position;
+  :View Progress Comparison;
+  :Evaluate Personal Performance;
+else (no)
+  :Display Error Message;
+  :Suggest Retry;
+endif
+stop
+@enduml
+```

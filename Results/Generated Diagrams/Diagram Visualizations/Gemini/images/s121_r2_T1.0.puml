@@ -1,0 +1,17 @@
+@startuml
+start
+:Initiate pipeline creation;
+:Check dataset compatibility;
+if (Is dataset compatible?) then (yes)
+  :Create pipeline;
+  :Display success message;
+else (no)
+  :Fail pipeline creation;
+  :Generate meaningful error message;
+  :Display error detailing schema and configuration issues;
+  :Read error message;
+  :Identify specific dataset incompatibility;
+  :Fix schema or configuration issue;
+endif
+stop
+@enduml

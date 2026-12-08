@@ -1,0 +1,17 @@
+@startuml
+title Activity Diagram: View and Approve Pending Classes
+
+start
+:Admin requests to view pending classes;
+:System queries database for classes with status "pending";
+if (Pending classes exist?) then (yes)
+  :Display list of pending classes;
+  :Admin selects a class to review;
+  :Review class details;
+  :Approve class;
+  stop
+else (no)
+  :Display "No pending classes found";
+  stop
+endif
+@enduml

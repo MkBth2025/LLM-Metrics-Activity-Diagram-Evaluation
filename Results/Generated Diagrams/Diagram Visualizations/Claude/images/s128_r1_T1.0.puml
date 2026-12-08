@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:User navigates to course progress page;
+:System displays course progress and achievements;
+
+if (User is logged in?) then (yes)
+  :User clicks "Share Progress" button;
+  :System generates progress summary;
+  :System displays sharing options;
+  
+  if (User selects sharing platform?) then (Social Media)
+    :System connects to social media platform;
+    if (Authorization granted?) then (yes)
+      :System posts progress to social media;
+      :System displays success message;
+    else (no)
+      :System prompts user to authorize;
+      if (User authorizes?) then (yes)
+        :System posts progress to social media;
+        :System displays success message;
+      else (no)
+        :System displays authorization failure message;
+        stop
+      endif
+    endif
+  else (Copy Link)
+    :System generates shareable link;
+    :System copies link to clipboard;
+    :System displays "Link copied" confirmation;
+  endif
+  
+  :User shares progress with others;
+  :Achievements showcased to audience;
+  :User feels motivated;
+
+else (no)
+  :System prompts user to log in;
+  if (User logs in?) then (yes)
+    :User navigates back to course progress page;
+  else (no)
+    :System displays login required message;
+    stop
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,58 @@
+{
+  "version": "DMC-3.0",
+  "script_sha256": "6060e5a5d8f48550cfcc9df9f006babb155fd683c2eb93fc98d8cdf4e10a9f52",
+  "inputs": [
+    {
+      "model": "GPT",
+      "path": "/mnt/user-data/uploads/1793868019664_UserStories_Chatgpt.xlsx",
+      "sha256": "986d247204efbca0c4966c606034d7ba26c4997fd7ae860112670a1439466e7e"
+    },
+    {
+      "model": "Claude",
+      "path": "/mnt/user-data/uploads/1793868070913_UserStories_Claude.xlsx",
+      "sha256": "010aa1da833926286084ff804670fd09a9bafb541b50e8431ed15f97b0d44e03"
+    },
+    {
+      "model": "DeepSeek",
+      "path": "/mnt/user-data/uploads/1793868102461_UserStories_DeepSeek.xlsx",
+      "sha256": "2a344de4f3471ab00ab130e4e6b532df62b30d49ea7983f9fe3c073202f12561"
+    },
+    {
+      "model": "Gemini",
+      "path": "/mnt/user-data/uploads/1793868132794_UserStories_Gemini.xlsx",
+      "sha256": "77182ac8405f426b44dc585d70477c30365e31521f7ea5e6f4439548279e3126"
+    },
+    {
+      "model": "Grok",
+      "path": "/mnt/user-data/uploads/1793868159280_UserStories_Grok.xlsx",
+      "sha256": "68d83115c73b48df4c0544ea0400da48c64dd57846dd662aa18439cae72fafd6"
+    }
+  ],
+  "options": {
+    "input": [
+      "GPT=/mnt/user-data/uploads/1793868019664_UserStories_Chatgpt.xlsx",
+      "Claude=/mnt/user-data/uploads/1793868070913_UserStories_Claude.xlsx",
+      "DeepSeek=/mnt/user-data/uploads/1793868102461_UserStories_DeepSeek.xlsx",
+      "Gemini=/mnt/user-data/uploads/1793868132794_UserStories_Gemini.xlsx",
+      "Grok=/mnt/user-data/uploads/1793868159280_UserStories_Grok.xlsx"
+    ],
+    "sheet": "auto",
+    "output": "/home/claude/final/results/dmc_results",
+    "plantuml_jar": null,
+    "java": "java",
+    "bootstrap": 2000,
+    "seed": 2026,
+    "no_figures": false,
+    "self_test": false
+  },
+  "n_diagrams": 4500,
+  "n_pairs": 2250,
+  "n_stories": 150,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  }
+}

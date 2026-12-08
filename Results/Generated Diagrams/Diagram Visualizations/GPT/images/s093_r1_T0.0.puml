@@ -1,0 +1,27 @@
+@startuml
+start
+
+:Open profile;
+:Select "Purchase Cryptocurrency";
+:View available cryptocurrencies;
+:Choose cryptocurrency;
+:Enter purchase amount;
+:Select payment method;
+:Review purchase details;
+
+if (Confirm purchase?) then (yes)
+  :Submit purchase request;
+  :Validate payment and account details;
+  if (Validation successful?) then (yes)
+    :Process cryptocurrency purchase;
+    :Update user portfolio and balance;
+    :Display purchase confirmation;
+  else (no)
+    :Display validation error;
+  endif
+else (no)
+  :Cancel purchase;
+endif
+
+stop
+@enduml

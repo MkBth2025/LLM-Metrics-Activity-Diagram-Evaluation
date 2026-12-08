@@ -1,0 +1,50 @@
+```plantuml
+@startuml
+start
+
+:Teacher receives student question;
+
+if (Is question visible/accessible?) then (yes)
+  :Teacher reviews the question;
+  if (Does teacher understand the question?) then (yes)
+    if (Does teacher know the answer?) then (yes)
+      :Teacher composes a response;
+      :Teacher submits the response;
+      :Student receives the response;
+      if (Is student satisfied with the response?) then (yes)
+        :Learning is supported;
+      else (no)
+        :Student asks follow-up question;
+        :Teacher receives follow-up question;
+        :Teacher composes additional explanation;
+        :Teacher submits additional response;
+        :Learning is supported;
+      endif
+    else (no)
+      :Teacher researches the topic;
+      if (Is answer found?) then (yes)
+        :Teacher composes a response;
+        :Teacher submits the response;
+        :Student receives the response;
+        :Learning is supported;
+      else (no)
+        :Teacher refers student to additional resources;
+        :Teacher notifies student of referral;
+      endif
+    endif
+  else (no)
+    :Teacher requests clarification from student;
+    :Student provides clarification;
+    :Teacher reviews clarified question;
+    :Teacher composes a response;
+    :Teacher submits the response;
+    :Learning is supported;
+  endif
+else (no)
+  :Teacher notifies student of issue;
+  :Student resubmits question;
+endif
+
+stop
+@enduml
+```

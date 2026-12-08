@@ -1,0 +1,12 @@
+@startuml
+start
+:Player attempts to connect to server;
+if (Is server full?) then (yes)
+  :Notify player that server is full;
+  :Add player to queue;
+  :Wait for a slot to become available;
+  :Notify player that a slot is open;
+endif
+:Player connects successfully;
+stop
+@enduml

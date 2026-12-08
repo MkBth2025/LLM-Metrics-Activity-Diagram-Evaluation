@@ -1,0 +1,17 @@
+@startuml
+start
+:Student logs into the system;
+:Navigate to "Current Semester Courses";
+if (Authenticated?) then (yes)
+  :Retrieve current semester enrollment;
+  if (Courses found?) then (yes)
+    :Display current semester courses;
+    :Student reviews schedule;
+  else (no)
+    :Display message "No courses found for current semester";
+  endif
+else (no)
+  :Display login error or redirect to login;
+endif
+stop
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Faculty member logs in;
+:Fill out digital collection proposal;
+:Submit proposal;
+
+if (Proposal valid?) then (yes)
+  :System sends proposal for review;
+  :Collection manager evaluates;
+  if (Approved?) then (yes)
+    :Build digital collection;
+    :Notify faculty of success;
+    stop
+  else (no)
+    :Notify faculty of rejection;
+    stop
+  endif
+else (no)
+  :Display validation errors;
+  :Faculty corrects errors;
+  -> "Submit proposal";
+endif
+
+@enduml

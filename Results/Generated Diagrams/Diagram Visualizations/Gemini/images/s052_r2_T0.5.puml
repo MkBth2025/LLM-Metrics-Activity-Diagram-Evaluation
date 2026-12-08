@@ -1,0 +1,13 @@
+@startuml
+start
+if (Choose image input method?) then (Take a picture)
+  :Take a picture using device camera;
+else (Upload an image)
+  :Upload an existing image from device;
+endif
+:Submit image;
+:Analyze image content;
+:Generate related video recommendations;
+:Receive and view video recommendations;
+stop
+@enduml

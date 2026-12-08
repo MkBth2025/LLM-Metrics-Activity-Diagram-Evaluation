@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Track food intake and calories consumed;
+:Calculate total calories for the period;
+:Retrieve user's calorie limit;
+
+if (Total calories > calorie limit?) then (yes)
+  :Generate calorie limit exceeded notification;
+  :Send notification to user;
+  :User reviews notification;
+  :User adjusts behavior;
+else (no)
+  :No notification sent;
+endif
+
+stop
+@enduml

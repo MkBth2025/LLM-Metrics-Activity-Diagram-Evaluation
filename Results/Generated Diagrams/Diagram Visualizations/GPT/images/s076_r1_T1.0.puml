@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Repository manager accesses
+system-wide message scheduling;
+
+:Create or edit message;
+:Enter message content;
+:Set start time;
+:Set end time;
+
+if (Is the schedule valid?) then (yes)
+  :Save scheduled message;
+  :System stores message and schedule;
+  :At start time, display message to users;
+  :During scheduled period,
+  keep message visible;
+  :At end time, remove message;
+else (no)
+  :Show validation error;
+  :Correct message content or schedule;
+endif
+
+stop
+@enduml

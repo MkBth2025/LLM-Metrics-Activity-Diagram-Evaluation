@@ -1,0 +1,13 @@
+@startuml
+start
+:API receives request to combine
+data from multiple datasets;
+while (More datasets to fetch?) is (yes)
+  :Fetch data from next dataset;
+  :Add data to collected set;
+endwhile (no)
+:Combine collected data into
+a unified result;
+:Return combined result to user;
+stop
+@enduml

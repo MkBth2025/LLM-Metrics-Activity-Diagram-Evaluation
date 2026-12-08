@@ -1,0 +1,24 @@
+@startuml
+title Load Historical Financial Assistance Data at FABS Go-Live
+start
+:System retrieves historical data from legacy sources;
+:System validates data completeness and accuracy;
+if (Is data valid?) then (yes)
+  :Transform data to FABS format;
+  :Load data into FABS database;
+  :Verify load (record counts, samples);
+  if (Load verified?) then (yes)
+    :Set load status to complete;
+    :Notify agency users that historical data is accessible;
+    stop
+  else (no)
+    :Rollback incomplete load;
+    :Log load error and notify support team;
+    stop
+  endif
+else (no)
+  :Log validation errors;
+  :Notify data owners to correct issues;
+  stop
+endif
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Donor Representative logs in;
+if (Authentication successful?) then (yes)
+  :Display list of collections;
+  :Select a collection;
+  :Display thumbnails of scanned images;
+  :Select image to view;
+  :Display full-resolution image;
+  :View image details;
+  if (View another image?) then (yes)
+  else (no)
+    stop
+  endif
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

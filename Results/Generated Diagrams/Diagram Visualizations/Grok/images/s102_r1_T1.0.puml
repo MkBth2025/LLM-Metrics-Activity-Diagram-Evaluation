@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Select Repository Item;
+:Identify Financial Responsible Party;
+:Enter Contact Details;
+if (Is Information Complete?) then (yes)
+  :Assign Financial Responsibility;
+  :Update Accountability Record;
+else (no)
+  :Request Additional Information;
+  :Revise Contact Details;
+endif
+:Confirm Accountability Tracking;
+stop
+@enduml
+```

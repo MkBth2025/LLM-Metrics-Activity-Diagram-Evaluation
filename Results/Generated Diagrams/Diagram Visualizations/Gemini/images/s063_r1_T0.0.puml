@@ -1,0 +1,15 @@
+@startuml
+start
+:Start application process;
+:Provide applicant information;
+:Provide required documents;
+:Review application;
+if (Is application complete and valid?) then (yes)
+  :Submit application;
+  :Initiate transaction with the county;
+else (no)
+  :Display missing requirements;
+  :Save application draft;
+endif
+stop
+@enduml

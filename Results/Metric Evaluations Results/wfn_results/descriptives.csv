@@ -1,0 +1,261 @@
+model,temperature,metric,n,mean,ci_low,ci_high
+GPT,T 0.0,unsound_uml,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_uml,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_uml,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_uml,300,0.0,0.0,0.0
+Claude,T 0.5,unsound_uml,300,0.0,0.0,0.0
+Claude,T 1.0,unsound_uml,300,0.0,0.0,0.0
+DeepSeek,T 0.0,unsound_uml,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 0.5,unsound_uml,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,unsound_uml,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,unsound_uml,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_uml,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_uml,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_uml,300,0.0,0.0,0.0
+Grok,T 0.5,unsound_uml,300,0.0,0.0,0.0
+Grok,T 1.0,unsound_uml,300,0.0,0.0,0.0
+GPT,T 0.0,unsound_classical,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_classical,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_classical,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_classical,300,0.0,0.0,0.0
+Claude,T 0.5,unsound_classical,300,0.0,0.0,0.0
+Claude,T 1.0,unsound_classical,300,0.0,0.0,0.0
+DeepSeek,T 0.0,unsound_classical,300,0.013333333333333334,0.0033333333333333335,0.02666666666666667
+DeepSeek,T 0.5,unsound_classical,300,0.013333333333333334,0.0033333333333333335,0.02666666666666667
+DeepSeek,T 1.0,unsound_classical,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,unsound_classical,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_classical,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_classical,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_classical,300,0.0,0.0,0.0
+Grok,T 0.5,unsound_classical,300,0.0,0.0,0.0
+Grok,T 1.0,unsound_classical,300,0.0,0.0,0.0
+GPT,T 0.0,unsound_uml_sens,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_uml_sens,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_uml_sens,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_uml_sens,300,0.0,0.0,0.0
+Claude,T 0.5,unsound_uml_sens,300,0.0,0.0,0.0
+Claude,T 1.0,unsound_uml_sens,300,0.0,0.0,0.0
+DeepSeek,T 0.0,unsound_uml_sens,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,unsound_uml_sens,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,unsound_uml_sens,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,unsound_uml_sens,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_uml_sens,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_uml_sens,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_uml_sens,300,0.0,0.0,0.0
+Grok,T 0.5,unsound_uml_sens,300,0.0,0.0,0.0
+Grok,T 1.0,unsound_uml_sens,300,0.0,0.0,0.0
+GPT,T 0.0,viol_wf_structure,300,0.0,0.0,0.0
+GPT,T 0.5,viol_wf_structure,300,0.0,0.0,0.0
+GPT,T 1.0,viol_wf_structure,300,0.0,0.0,0.0
+Claude,T 0.0,viol_wf_structure,300,0.0,0.0,0.0
+Claude,T 0.5,viol_wf_structure,300,0.0,0.0,0.0
+Claude,T 1.0,viol_wf_structure,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_wf_structure,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,viol_wf_structure,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,viol_wf_structure,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,viol_wf_structure,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_wf_structure,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_wf_structure,300,0.0,0.0,0.0
+Grok,T 0.0,viol_wf_structure,300,0.0,0.0,0.0
+Grok,T 0.5,viol_wf_structure,300,0.0,0.0,0.0
+Grok,T 1.0,viol_wf_structure,300,0.0,0.0,0.0
+GPT,T 0.0,viol_uml_option,300,0.0,0.0,0.0
+GPT,T 0.5,viol_uml_option,300,0.0,0.0,0.0
+GPT,T 1.0,viol_uml_option,300,0.0,0.0,0.0
+Claude,T 0.0,viol_uml_option,300,0.0,0.0,0.0
+Claude,T 0.5,viol_uml_option,300,0.0,0.0,0.0
+Claude,T 1.0,viol_uml_option,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_uml_option,299,0.0,0.0,0.0
+DeepSeek,T 0.5,viol_uml_option,300,0.0,0.0,0.0
+DeepSeek,T 1.0,viol_uml_option,300,0.0,0.0,0.0
+Gemini,T 0.0,viol_uml_option,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_uml_option,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_uml_option,300,0.0,0.0,0.0
+Grok,T 0.0,viol_uml_option,300,0.0,0.0,0.0
+Grok,T 0.5,viol_uml_option,300,0.0,0.0,0.0
+Grok,T 1.0,viol_uml_option,300,0.0,0.0,0.0
+GPT,T 0.0,viol_uml_no_dead,300,0.0,0.0,0.0
+GPT,T 0.5,viol_uml_no_dead,300,0.0,0.0,0.0
+GPT,T 1.0,viol_uml_no_dead,300,0.0,0.0,0.0
+Claude,T 0.0,viol_uml_no_dead,300,0.0,0.0,0.0
+Claude,T 0.5,viol_uml_no_dead,300,0.0,0.0,0.0
+Claude,T 1.0,viol_uml_no_dead,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_uml_no_dead,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,viol_uml_no_dead,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,viol_uml_no_dead,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,viol_uml_no_dead,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_uml_no_dead,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_uml_no_dead,300,0.0,0.0,0.0
+Grok,T 0.0,viol_uml_no_dead,300,0.0,0.0,0.0
+Grok,T 0.5,viol_uml_no_dead,300,0.0,0.0,0.0
+Grok,T 1.0,viol_uml_no_dead,300,0.0,0.0,0.0
+GPT,T 0.0,viol_classical_option,300,0.0,0.0,0.0
+GPT,T 0.5,viol_classical_option,300,0.0,0.0,0.0
+GPT,T 1.0,viol_classical_option,300,0.0,0.0,0.0
+Claude,T 0.0,viol_classical_option,300,0.0,0.0,0.0
+Claude,T 0.5,viol_classical_option,300,0.0,0.0,0.0
+Claude,T 1.0,viol_classical_option,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_classical_option,299,0.0033444816053511705,0.0,0.010067114093959731
+DeepSeek,T 0.5,viol_classical_option,300,0.006666666666666667,0.0,0.016666666666666666
+DeepSeek,T 1.0,viol_classical_option,300,0.0033333333333333335,0.0,0.01
+Gemini,T 0.0,viol_classical_option,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_classical_option,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_classical_option,300,0.0,0.0,0.0
+Grok,T 0.0,viol_classical_option,300,0.0,0.0,0.0
+Grok,T 0.5,viol_classical_option,300,0.0,0.0,0.0
+Grok,T 1.0,viol_classical_option,300,0.0,0.0,0.0
+GPT,T 0.0,viol_classical_proper,300,0.0,0.0,0.0
+GPT,T 0.5,viol_classical_proper,300,0.0,0.0,0.0
+GPT,T 1.0,viol_classical_proper,300,0.0,0.0,0.0
+Claude,T 0.0,viol_classical_proper,300,0.0,0.0,0.0
+Claude,T 0.5,viol_classical_proper,300,0.0,0.0,0.0
+Claude,T 1.0,viol_classical_proper,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_classical_proper,299,0.0033444816053511705,0.0,0.010067114093959731
+DeepSeek,T 0.5,viol_classical_proper,300,0.006666666666666667,0.0,0.016666666666666666
+DeepSeek,T 1.0,viol_classical_proper,300,0.0033333333333333335,0.0,0.01
+Gemini,T 0.0,viol_classical_proper,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_classical_proper,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_classical_proper,300,0.0,0.0,0.0
+Grok,T 0.0,viol_classical_proper,300,0.0,0.0,0.0
+Grok,T 0.5,viol_classical_proper,300,0.0,0.0,0.0
+Grok,T 1.0,viol_classical_proper,300,0.0,0.0,0.0
+GPT,T 0.0,viol_classical_no_dead,300,0.0,0.0,0.0
+GPT,T 0.5,viol_classical_no_dead,300,0.0,0.0,0.0
+GPT,T 1.0,viol_classical_no_dead,300,0.0,0.0,0.0
+Claude,T 0.0,viol_classical_no_dead,300,0.0,0.0,0.0
+Claude,T 0.5,viol_classical_no_dead,300,0.0,0.0,0.0
+Claude,T 1.0,viol_classical_no_dead,300,0.0,0.0,0.0
+DeepSeek,T 0.0,viol_classical_no_dead,299,0.006688963210702341,0.0,0.016722408026755852
+DeepSeek,T 0.5,viol_classical_no_dead,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,viol_classical_no_dead,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,viol_classical_no_dead,300,0.0,0.0,0.0
+Gemini,T 0.5,viol_classical_no_dead,300,0.0,0.0,0.0
+Gemini,T 1.0,viol_classical_no_dead,300,0.0,0.0,0.0
+Grok,T 0.0,viol_classical_no_dead,300,0.0,0.0,0.0
+Grok,T 0.5,viol_classical_no_dead,300,0.0,0.0,0.0
+Grok,T 1.0,viol_classical_no_dead,300,0.0,0.0,0.0
+GPT,T 0.0,uml_cancellation,300,0.0,0.0,0.0
+GPT,T 0.5,uml_cancellation,300,0.0,0.0,0.0
+GPT,T 1.0,uml_cancellation,300,0.0,0.0,0.0
+Claude,T 0.0,uml_cancellation,300,0.0,0.0,0.0
+Claude,T 0.5,uml_cancellation,300,0.0,0.0,0.0
+Claude,T 1.0,uml_cancellation,300,0.0,0.0,0.0
+DeepSeek,T 0.0,uml_cancellation,299,0.0033444816053511705,0.0,0.010067114093959731
+DeepSeek,T 0.5,uml_cancellation,300,0.006666666666666667,0.0,0.016666666666666666
+DeepSeek,T 1.0,uml_cancellation,300,0.0033333333333333335,0.0,0.01
+Gemini,T 0.0,uml_cancellation,300,0.0,0.0,0.0
+Gemini,T 0.5,uml_cancellation,300,0.0,0.0,0.0
+Gemini,T 1.0,uml_cancellation,300,0.0,0.0,0.0
+Grok,T 0.0,uml_cancellation,300,0.0,0.0,0.0
+Grok,T 0.5,uml_cancellation,300,0.0,0.0,0.0
+Grok,T 1.0,uml_cancellation,300,0.0,0.0,0.0
+GPT,T 0.0,unsound_or_repaired,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_or_repaired,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_or_repaired,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_or_repaired,300,0.013333333333333334,0.0,0.03
+Claude,T 0.5,unsound_or_repaired,300,0.0033333333333333335,0.0,0.01
+Claude,T 1.0,unsound_or_repaired,300,0.006666666666666667,0.0,0.016666666666666666
+DeepSeek,T 0.0,unsound_or_repaired,300,0.043333333333333335,0.02,0.07
+DeepSeek,T 0.5,unsound_or_repaired,300,0.03,0.01,0.05333333333333334
+DeepSeek,T 1.0,unsound_or_repaired,300,0.03666666666666667,0.016666666666666666,0.06
+Gemini,T 0.0,unsound_or_repaired,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_or_repaired,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_or_repaired,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_or_repaired,300,0.0033333333333333335,0.0,0.01
+Grok,T 0.5,unsound_or_repaired,300,0.01,0.0,0.023333333333333334
+Grok,T 1.0,unsound_or_repaired,300,0.0,0.0,0.0
+GPT,T 0.0,unsound_unrepaired,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_unrepaired,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_unrepaired,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_unrepaired,296,0.0,0.0,0.0
+Claude,T 0.5,unsound_unrepaired,299,0.0,0.0,0.0
+Claude,T 1.0,unsound_unrepaired,298,0.0,0.0,0.0
+DeepSeek,T 0.0,unsound_unrepaired,287,0.0,0.0,0.0
+DeepSeek,T 0.5,unsound_unrepaired,291,0.0,0.0,0.0
+DeepSeek,T 1.0,unsound_unrepaired,291,0.006872852233676976,0.0,0.01730103806228374
+Gemini,T 0.0,unsound_unrepaired,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_unrepaired,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_unrepaired,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_unrepaired,299,0.0,0.0,0.0
+Grok,T 0.5,unsound_unrepaired,297,0.0,0.0,0.0
+Grok,T 1.0,unsound_unrepaired,300,0.0,0.0,0.0
+GPT,T 0.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+GPT,T 0.5,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+GPT,T 1.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Claude,T 0.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Claude,T 0.5,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Claude,T 1.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+DeepSeek,T 0.0,unsound_uml_incl_inconclusive,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 0.5,unsound_uml_incl_inconclusive,300,0.01,0.0,0.023333333333333334
+DeepSeek,T 1.0,unsound_uml_incl_inconclusive,300,0.01,0.0,0.023333333333333334
+Gemini,T 0.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Gemini,T 0.5,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Gemini,T 1.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Grok,T 0.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Grok,T 0.5,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+Grok,T 1.0,unsound_uml_incl_inconclusive,300,0.0,0.0,0.0
+GPT,all,unsound_uml,900,0.0,0.0,0.0
+Claude,all,unsound_uml,900,0.0,0.0,0.0
+DeepSeek,all,unsound_uml,900,0.01,0.0044444444444444444,0.016666666666666666
+Gemini,all,unsound_uml,900,0.0,0.0,0.0
+Grok,all,unsound_uml,900,0.0,0.0,0.0
+GPT,all,unsound_classical,900,0.0,0.0,0.0
+Claude,all,unsound_classical,900,0.0,0.0,0.0
+DeepSeek,all,unsound_classical,900,0.012222222222222223,0.005555555555555556,0.02
+Gemini,all,unsound_classical,900,0.0,0.0,0.0
+Grok,all,unsound_classical,900,0.0,0.0,0.0
+GPT,all,unsound_uml_sens,900,0.0,0.0,0.0
+Claude,all,unsound_uml_sens,900,0.0,0.0,0.0
+DeepSeek,all,unsound_uml_sens,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,unsound_uml_sens,900,0.0,0.0,0.0
+Grok,all,unsound_uml_sens,900,0.0,0.0,0.0
+GPT,all,viol_wf_structure,900,0.0,0.0,0.0
+Claude,all,viol_wf_structure,900,0.0,0.0,0.0
+DeepSeek,all,viol_wf_structure,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,viol_wf_structure,900,0.0,0.0,0.0
+Grok,all,viol_wf_structure,900,0.0,0.0,0.0
+GPT,all,viol_uml_option,900,0.0,0.0,0.0
+Claude,all,viol_uml_option,900,0.0,0.0,0.0
+DeepSeek,all,viol_uml_option,899,0.0,0.0,0.0
+Gemini,all,viol_uml_option,900,0.0,0.0,0.0
+Grok,all,viol_uml_option,900,0.0,0.0,0.0
+GPT,all,viol_uml_no_dead,900,0.0,0.0,0.0
+Claude,all,viol_uml_no_dead,900,0.0,0.0,0.0
+DeepSeek,all,viol_uml_no_dead,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,viol_uml_no_dead,900,0.0,0.0,0.0
+Grok,all,viol_uml_no_dead,900,0.0,0.0,0.0
+GPT,all,viol_classical_option,900,0.0,0.0,0.0
+Claude,all,viol_classical_option,900,0.0,0.0,0.0
+DeepSeek,all,viol_classical_option,899,0.004449388209121246,0.0,0.011111111111111112
+Gemini,all,viol_classical_option,900,0.0,0.0,0.0
+Grok,all,viol_classical_option,900,0.0,0.0,0.0
+GPT,all,viol_classical_proper,900,0.0,0.0,0.0
+Claude,all,viol_classical_proper,900,0.0,0.0,0.0
+DeepSeek,all,viol_classical_proper,899,0.004449388209121246,0.0,0.011111111111111112
+Gemini,all,viol_classical_proper,900,0.0,0.0,0.0
+Grok,all,viol_classical_proper,900,0.0,0.0,0.0
+GPT,all,viol_classical_no_dead,900,0.0,0.0,0.0
+Claude,all,viol_classical_no_dead,900,0.0,0.0,0.0
+DeepSeek,all,viol_classical_no_dead,899,0.008898776418242492,0.0033370411568409346,0.01557285873192436
+Gemini,all,viol_classical_no_dead,900,0.0,0.0,0.0
+Grok,all,viol_classical_no_dead,900,0.0,0.0,0.0
+GPT,all,uml_cancellation,900,0.0,0.0,0.0
+Claude,all,uml_cancellation,900,0.0,0.0,0.0
+DeepSeek,all,uml_cancellation,899,0.004449388209121246,0.0,0.011111111111111112
+Gemini,all,uml_cancellation,900,0.0,0.0,0.0
+Grok,all,uml_cancellation,900,0.0,0.0,0.0
+GPT,all,unsound_or_repaired,900,0.0,0.0,0.0
+Claude,all,unsound_or_repaired,900,0.0077777777777777776,0.0011111111111111111,0.015555555555555555
+DeepSeek,all,unsound_or_repaired,900,0.03666666666666667,0.024444444444444446,0.051111111111111114
+Gemini,all,unsound_or_repaired,900,0.0,0.0,0.0
+Grok,all,unsound_or_repaired,900,0.0044444444444444444,0.0011111111111111111,0.008888888888888889
+GPT,all,unsound_unrepaired,900,0.0,0.0,0.0
+Claude,all,unsound_unrepaired,893,0.0,0.0,0.0
+DeepSeek,all,unsound_unrepaired,869,0.0023014959723820483,0.0,0.005780346820809248
+Gemini,all,unsound_unrepaired,900,0.0,0.0,0.0
+Grok,all,unsound_unrepaired,896,0.0,0.0,0.0
+GPT,all,unsound_uml_incl_inconclusive,900,0.0,0.0,0.0
+Claude,all,unsound_uml_incl_inconclusive,900,0.0,0.0,0.0
+DeepSeek,all,unsound_uml_incl_inconclusive,900,0.01,0.0044444444444444444,0.016666666666666666
+Gemini,all,unsound_uml_incl_inconclusive,900,0.0,0.0,0.0
+Grok,all,unsound_uml_incl_inconclusive,900,0.0,0.0,0.0

@@ -1,0 +1,26 @@
+@startuml
+title Activity Diagram: Limit Simultaneous Crypto Purchases
+
+|Admin|
+start
+:Set maximum number of simultaneous cryptocurrencies per user;
+
+|System|
+:Store limit in system configuration;
+
+|User|
+:Request to purchase a new cryptocurrency;
+
+|System|
+:Retrieve user's current count of active cryptocurrencies;
+if (Count < limit?) then (yes)
+  :Process purchase;
+  :Increment user's active crypto count;
+  stop
+else (no)
+  :Reject purchase;
+  :Show error "Simultaneous purchase limit reached";
+  stop
+endif
+
+@enduml

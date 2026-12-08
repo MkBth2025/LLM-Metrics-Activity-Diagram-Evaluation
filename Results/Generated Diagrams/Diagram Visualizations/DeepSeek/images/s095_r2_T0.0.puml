@@ -1,0 +1,22 @@
+@startuml
+start
+:User navigates to Asset Management;
+:User selects "Add Asset";
+repeat
+  :User selects desired currency;
+  if (Is currency supported?) then (yes)
+    :User inputs asset amount;
+    if (Is amount a valid positive number?) then (yes)
+      :System calculates equivalent value in base currency;
+      :System stores the asset record;
+      :System displays success message;
+    else (no)
+      :System displays error: Invalid amount;
+    endif
+  else (no)
+    :System displays error: Unsupported currency;
+  endif
+repeat while (User wants to add another asset?) is (yes)
+-> no;
+stop
+@enduml

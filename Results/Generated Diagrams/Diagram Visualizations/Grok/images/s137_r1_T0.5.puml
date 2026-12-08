@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Log in as Admin;
+:Access Reports Module;
+:Select "Identify Top Performers";
+:Retrieve list of active courses;
+while (Courses remaining?) is (yes)
+  :Select next course;
+  :Fetch enrolled students and grades;
+  if (Students enrolled?) then (yes)
+    :Calculate performance scores;
+    :Rank students by score;
+    :Identify top performers\n(top 10% or threshold);
+    :Record top students for course;
+  else (no)
+    :Log no enrollments;
+  endif
+endwhile (no)
+:Compile consolidated report;
+:Display report to Admin;
+:Share achievements with instructors;
+stop
+@enduml
+```

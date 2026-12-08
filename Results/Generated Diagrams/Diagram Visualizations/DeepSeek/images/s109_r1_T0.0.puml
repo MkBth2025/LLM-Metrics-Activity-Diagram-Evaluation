@@ -1,0 +1,15 @@
+@startuml
+start
+:Deploy new app version;
+:Retrieve dataset type definitions from app;
+:Check dataset instances against
+app type definitions;
+if (All dataset instances \nmatch app type?) then (yes)
+  :Proceed with deployment;
+else (no)
+  :Align mismatched dataset instances
+to app type;
+  :Proceed with deployment;
+endif
+stop
+@enduml

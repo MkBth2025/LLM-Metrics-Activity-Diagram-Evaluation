@@ -1,0 +1,22 @@
+@startuml
+start
+:Initiate data export process;
+:Select "Export All Data" option;
+:Select target system or format;
+:System gathers all university data;
+if (Data gathered successfully?) then (yes)
+  :Format data for target system;
+  :Initiate data transfer;
+  if (Transfer successful?) then (yes)
+    :Log successful export;
+    :Display success message;
+  else (no)
+    :Log transfer error;
+    :Display transfer failure message;
+  endif
+else (no)
+  :Log data gathering error;
+  :Display gathering failure message;
+endif
+stop
+@enduml

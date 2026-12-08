@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:User navigates to Profile;
+:User selects "Change Account Type" option;
+:System displays available account types;
+:User selects desired account type;
+
+if (Selected account type is different from current?) then (yes)
+  :System prompts for confirmation;
+  if (User confirms change?) then (yes)
+    if (Account type requires verification?) then (yes)
+      :System requests additional verification info;
+      :User provides verification info;
+      if (Verification successful?) then (yes)
+        :System updates account type;
+        :System displays success message;
+      else (no)
+        :System displays verification failed message;
+        :Account type remains unchanged;
+      endif
+    else (no)
+      :System updates account type;
+      :System displays success message;
+    endif
+  else (no)
+    :System cancels operation;
+    :User returned to Profile;
+  endif
+else (no)
+  :System displays message that selected type is already active;
+endif
+
+stop
+@enduml
+```

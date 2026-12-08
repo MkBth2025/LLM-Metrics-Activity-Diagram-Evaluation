@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Repository manager selects a specific component;
+:Indicate whether a statute applies to the component;
+
+if (Does the statute apply\nto the component?) then (Yes)
+  :Mark statute as applicable\nto the specific component;
+else (No)
+  :Mark statute as not applicable\nto the specific component;
+endif
+
+:Distinguish component-level statute\nfrom object-level statute applicability;
+
+stop
+@enduml

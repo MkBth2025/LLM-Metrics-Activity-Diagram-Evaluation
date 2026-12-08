@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Access Application Portal;
+:Fill in Personal Information;
+:Fill in Required Details;
+
+if (All required fields completed?) then (yes)
+  :Attach Required Documents;
+  if (All required documents uploaded?) then (yes)
+    :Review Application Summary;
+    if (Information is correct?) then (yes)
+      :Submit Application;
+      :Receive Confirmation Number;
+      :Receive Confirmation Email;
+      stop
+    else (no)
+      :Edit Application;
+      :Review Application Summary;
+      :Submit Application;
+      :Receive Confirmation Number;
+      :Receive Confirmation Email;
+      stop
+    endif
+  else (no)
+    :Notify Applicant of Missing Documents;
+    :Upload Missing Documents;
+    :Review Application Summary;
+    :Submit Application;
+    :Receive Confirmation Number;
+    :Receive Confirmation Email;
+    stop
+  endif
+else (no)
+  :Display Error Messages for Missing Fields;
+  :Complete Missing Required Fields;
+  :Attach Required Documents;
+  :Review Application Summary;
+  :Submit Application;
+  :Receive Confirmation Number;
+  :Receive Confirmation Email;
+  stop
+endif
+
+@enduml
+```

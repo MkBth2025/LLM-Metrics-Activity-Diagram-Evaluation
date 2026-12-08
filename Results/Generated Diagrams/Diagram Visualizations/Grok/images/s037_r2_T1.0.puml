@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Select master file;
+:Select checksum method;
+:Compute/generate checksum;
+if (Is checksum valid?) then (yes)
+  :Record checksum value;
+  :Record checksum method;
+  :Associate with master file metadata;
+  :Save to DAMS repository;
+else (no)
+  :Display error;
+  :Log validation failure;
+endif
+stop
+@enduml
+```

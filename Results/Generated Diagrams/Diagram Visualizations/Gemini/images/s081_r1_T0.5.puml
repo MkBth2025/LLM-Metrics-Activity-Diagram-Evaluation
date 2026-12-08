@@ -1,0 +1,12 @@
+@startuml
+start
+:Record new BMI value;
+:Retrieve previous BMI value;
+:Calculate difference between new and previous BMI;
+if (Is difference >= significant threshold?) then (yes)
+  :Generate BMI change alert;
+  :Send notification to user;
+else (no)
+endif
+stop
+@enduml

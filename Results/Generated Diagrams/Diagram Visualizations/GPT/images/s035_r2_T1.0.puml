@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Teacher reviews assignment deadlines;
+:Identify students with missed deadlines;
+
+if (Any students missed deadlines?) then (yes)
+  :Prepare notification message;
+  :Send notification to students;
+  :Students receive missed deadline notification;
+else (no)
+  :No notification needed;
+endif
+
+stop
+@enduml

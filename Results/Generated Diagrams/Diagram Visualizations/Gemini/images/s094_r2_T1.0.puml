@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate fitness goal setup;
+:Define overall fitness goal;
+if (Set daily milestone?) then (yes)
+  :Enter daily milestone details;
+else (no)
+endif
+if (Set weekly milestone?) then (yes)
+  :Enter weekly milestone details;
+else (no)
+endif
+:Save fitness goals and milestones;
+stop
+@enduml

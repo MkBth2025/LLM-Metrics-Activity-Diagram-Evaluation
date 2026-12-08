@@ -1,0 +1,60 @@
+@startuml
+start
+
+:Admin logs in to the system;
+
+:Validate admin credentials;
+if (Credentials valid?) then (no)
+  :Display error message;
+  :Prompt to retry;
+  stop
+else (yes)
+  :Display admin dashboard;
+endif
+
+:Admin navigates to "Teacher Performance" section;
+:Select "View Teacher Rankings";
+
+:Retrieve student ratings from database;
+
+if (Ratings data exists?) then (no)
+  :Display "No ratings available yet";
+  stop
+else (yes)
+  :Calculate average rating for each teacher;
+  :Sort teachers by average rating in descending order;
+endif
+
+:Generate ranked list of teachers;
+
+:Display ranked list with:
+- Teacher name
+- Average rating
+- Number of ratings
+- Rank position;
+
+if (Apply filters?) then (yes)
+  :Admin selects filter criteria
+(e.g., department, date range);
+  :Re-filter and re-rank results;
+  :Display updated ranked list;
+endif
+
+if (Search for specific teacher?) then (yes)
+  :Admin enters teacher name or ID;
+  :Highlight teacher in ranking;
+  :Display teacher details with rating breakdown;
+endif
+
+:Admin evaluates teacher performance
+based on rankings;
+
+if (Export or print report?) then (yes)
+  :Generate downloadable report;
+  :Save or print report;
+endif
+
+:Admin logs out;
+
+stop
+@enduml

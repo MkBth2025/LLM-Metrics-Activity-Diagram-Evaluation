@@ -1,0 +1,8 @@
+@startuml
+start
+:Complete Level;
+:Calculate Score;
+:Update Leaderboard;
+:Display Leaderboard with Player Progress;
+stop
+@enduml

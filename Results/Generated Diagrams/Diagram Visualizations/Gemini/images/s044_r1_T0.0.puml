@@ -1,0 +1,12 @@
+@startuml
+start
+:User performs activity;
+:System updates user progress;
+if (Milestone achieved?) then (yes)
+  :System unlocks badge;
+  :Award badge to User;
+  :Display reward notification;
+else (no)
+endif
+stop
+@enduml

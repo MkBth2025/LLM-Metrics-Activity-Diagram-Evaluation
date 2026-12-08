@@ -1,0 +1,18 @@
+@startuml
+start
+:Start Monitoring;
+repeat
+  :Read Heart Rate Sensor;
+  :Validate Data;
+  if (Heart rate within normal range?) then (yes)
+    :Log reading to health record;
+    :Update health trends;
+  else (no)
+    :Trigger Alert;
+    :Log emergency event;
+    :Notify healthcare provider;
+  endif
+  :Wait for next measurement interval;
+repeat while (Continue monitoring?) is (yes)
+->stop;
+@enduml

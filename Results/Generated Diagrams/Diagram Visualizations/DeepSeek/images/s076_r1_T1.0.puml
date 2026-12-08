@@ -1,0 +1,21 @@
+@startuml
+start
+:Repository Manager logs in;
+:Navigate to "Schedule System Message" form;
+:Enter message content, start date/time, end date/time;
+:Click Submit;
+:Validate inputs;
+if (Valid?) then (yes)
+  :Save message to database;
+  :Display success confirmation;
+  stop
+else (no)
+  :Display validation errors;
+  :Correct fields;
+  if (Continue editing?) then (yes)
+    -> "Enter message content, start date/time, end date/time";
+  else (no)
+    stop
+  endif
+endif
+@enduml

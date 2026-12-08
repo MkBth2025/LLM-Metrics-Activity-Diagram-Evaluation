@@ -1,0 +1,27 @@
+@startuml
+start
+:Donor Representative logs in;
+:Enter credentials;
+if (Valid credentials?) then (yes)
+  :Display list of collections;
+  :Select a collection;
+  :Retrieve scanned images for collection;
+  if (Images found?) then (yes)
+    :Display list of scanned images;
+    :Select an image to view;
+    :Display full image;
+    :Offer option to download/export;
+    if (Download?) then (yes)
+      :Generate downloadable file;
+      :Download image;
+    else (no)
+      :Continue viewing;
+    endif
+  else (no)
+    :Display "No scanned images available";
+  endif
+else (no)
+  :Display error message;
+endif
+stop
+@enduml

@@ -1,0 +1,41 @@
+```plantuml
+@startuml
+start
+
+:Player completes a level;
+:Calculate player score for the level;
+:Update player progress data;
+
+:Retrieve leaderboard data;
+
+if (Player has an existing record?) then (yes)
+  :Compare new score with previous score;
+  if (New score is higher?) then (yes)
+    :Update player record with new score;
+  else (no)
+    :Keep existing record unchanged;
+  endif
+else (no)
+  :Create new player record on leaderboard;
+endif
+
+:Sort leaderboard by scores;
+:Display leaderboard to player;
+:Highlight player's current position;
+
+if (Player wants to see more details?) then (yes)
+  :Show detailed performance statistics;
+  :Display history of previous scores;
+else (no)
+  :Stay on main leaderboard view;
+endif
+
+if (Player wants to proceed?) then (next level)
+  :Load next level;
+else (main menu)
+  :Return to main menu;
+endif
+
+stop
+@enduml
+```

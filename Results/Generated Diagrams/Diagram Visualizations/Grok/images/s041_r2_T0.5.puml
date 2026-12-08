@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Access acquisitions roadmap;
+if (Is roadmap updated?) then (yes)
+  :Review roadmap;
+else (no)
+  :Collect latest acquisition data;
+  :Update roadmap;
+  :Validate changes;
+endif
+:Plan work based on roadmap;
+stop
+@enduml
+```

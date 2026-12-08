@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Site admin reviews submitted help-wanted ad;
+
+if (Ad meets quality standards?) then (yes)
+  :Approve ad;
+  :Publish ad;
+else (no)
+  :Reject ad;
+  :Notify submitter of rejection;
+endif
+
+stop
+@enduml

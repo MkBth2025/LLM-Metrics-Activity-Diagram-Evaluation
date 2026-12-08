@@ -1,0 +1,13 @@
+@startuml
+start
+:User requests visualization;
+:Retrieve available years from data;
+if (Multiple years exist?) then (yes)
+  :Determine most recent year;
+  :Set default filter to most recent year;
+else (no)
+  :Set default filter to only available year;
+endif
+:Render visualization with default year;
+stop
+@enduml

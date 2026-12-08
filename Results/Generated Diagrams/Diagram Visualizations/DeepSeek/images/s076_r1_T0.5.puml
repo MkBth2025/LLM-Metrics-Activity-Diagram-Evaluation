@@ -1,0 +1,15 @@
+@startuml
+start
+:Manager selects "Schedule System-Wide Message";
+repeat
+  :Enter message text;
+  :Enter start date and time;
+  :Enter end date and time;
+  :Submit request;
+  :System validates inputs;
+repeat while (All inputs valid?) is (no)
+-> (yes)
+:System saves scheduled message;
+:Display success message;
+stop
+@enduml

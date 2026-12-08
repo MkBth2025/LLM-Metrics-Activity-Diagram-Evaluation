@@ -1,0 +1,18 @@
+@startuml
+start
+
+:Use the application;
+:Perform activities and make progress;
+
+if (Milestone achieved?) then (yes)
+  :Identify achieved milestone;
+  :Award corresponding badge;
+  :Update user profile with badge;
+  :Notify user of badge earned;
+  :User feels motivated and rewarded;
+else (no)
+  :Continue using the application;
+endif
+
+stop
+@enduml

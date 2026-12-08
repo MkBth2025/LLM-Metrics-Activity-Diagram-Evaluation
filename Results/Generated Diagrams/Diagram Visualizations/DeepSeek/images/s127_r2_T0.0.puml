@@ -1,0 +1,13 @@
+@startuml
+start
+:Student initiates enrollment for maximum credits;
+:Retrieve student's GPA;
+if (GPA below threshold?) then (yes)
+  :Deny maximum credits enrollment;
+  :Enforce reduced credit limit;
+else (no)
+  :Approve maximum credits enrollment;
+endif
+:Complete enrollment process;
+stop
+@enduml

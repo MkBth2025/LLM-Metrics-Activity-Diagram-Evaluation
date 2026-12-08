@@ -1,0 +1,53 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to the Reports section;
+:Admin selects "Top-Performing Students" report;
+:Admin selects a specific course;
+:System retrieves student enrollment data for the course;
+
+if (Students enrolled in the course?) then (yes)
+  :System retrieves grades and performance metrics for all students;
+  :System calculates performance scores for each student;
+  :System ranks students based on performance scores;
+
+  if (Performance data available?) then (yes)
+    :System identifies top-performing students;
+    :System generates list of top-performing students with scores;
+    :Admin reviews the list of top-performing students;
+
+    if (Admin wants to filter results?) then (yes)
+      :Admin applies filters (e.g., top 10%, grade threshold);
+      :System updates the list based on filters;
+    else (no)
+    endif
+
+    :System displays final top-performing students list;
+
+    if (Admin wants to export the report?) then (yes)
+      :Admin selects export format (PDF, CSV, etc.);
+      :System generates and downloads the report;
+    else (no)
+    endif
+
+    if (Admin wants to notify instructors?) then (yes)
+      :System sends report to course instructor(s);
+      :Instructor receives top-performing students list;
+      :Instructor recognizes student achievements;
+    else (no)
+    endif
+
+    :Process completed successfully;
+  else (no)
+    :System displays "No performance data available" message;
+  endif
+
+else (no)
+  :System displays "No students enrolled in this course" message;
+endif
+
+stop
+@enduml
+```

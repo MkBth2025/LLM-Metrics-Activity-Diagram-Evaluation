@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Agency user accesses FABS at go-live;
+:Initiate historical financial assistance data load;
+:Retrieve all historical financial assistance records;
+:Validate retrieved historical data;
+
+if (Historical data valid?) then (yes)
+  :Load historical financial assistance data into FABS;
+  :Make complete records available to agency user;
+else (no)
+  :Identify and log data issues;
+  :Correct or reprocess historical data;
+  :Reload corrected historical financial assistance data into FABS;
+  :Make complete records available to agency user;
+endif
+
+stop
+@enduml

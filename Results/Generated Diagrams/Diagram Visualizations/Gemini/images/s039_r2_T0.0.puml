@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin selects user account;
+:Admin reviews book return history;
+if (Has user repeatedly returned books late?) then (yes)
+  :Block user account;
+else (no)
+  :Keep user account active;
+endif
+stop
+@enduml

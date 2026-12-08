@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open borrowed books list;
+:Select borrowed book;
+:Request return deadline extension;
+
+if (Book eligible for extension?) then (Yes)
+  if (Maximum number of extensions reached?) then (Yes)
+    :Show extension denied message;
+  else (No)
+    :Calculate new return deadline;
+    :Update loan record;
+    :Show new return deadline;
+  endif
+else (No)
+  :Show extension denied message;
+endif
+
+stop
+@enduml

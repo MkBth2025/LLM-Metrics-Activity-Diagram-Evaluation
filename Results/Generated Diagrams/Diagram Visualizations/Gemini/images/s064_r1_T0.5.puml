@@ -1,0 +1,14 @@
+@startuml
+start
+:Player performs game action;
+:System evaluates task conditions;
+if (Is task completed?) then (yes)
+  :Mark task as complete;
+  :Identify associated reward;
+  :Unlock in-game item;
+  :Notify player of unlocked item;
+else (no)
+  :Update task progress;
+endif
+stop
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Researcher requests metadata for a dataset;
+if (Standardized metadata exists?) then (yes)
+  :Display standardized metadata;
+  stop
+else (no)
+  :Extract raw metadata from dataset;
+  :Apply standardization rules;
+  :Store standardized metadata;
+  :Display standardized metadata;
+  stop
+endif
+@enduml

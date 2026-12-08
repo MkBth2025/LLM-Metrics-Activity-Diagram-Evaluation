@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Older person has an appointment scheduled;
+:Store appointment details;
+:Monitor time until appointment;
+
+if (Is reminder time reached?) then (yes)
+  :Send appointment reminder;
+  :Older person receives reminder;
+else (no)
+  :Wait until reminder time;
+endif
+
+stop
+@enduml

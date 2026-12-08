@@ -1,0 +1,11 @@
+@startuml
+start
+:Admin login;
+if (Authentication successful?) then (yes)
+  :View all courses and instructors information;
+  stop
+else (no)
+  :Display login error;
+  stop
+endif
+@enduml

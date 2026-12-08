@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Deploy app with updated\nshared dataset types;
+:Load updated shared types;
+:Retrieve dataset instances;
+if (Instance created by this app?) then (yes)
+  :Update instance to use\nnew shared dataset type;
+else (no)
+  :Leave instance unchanged;
+endif
+:Verify my app consistency;
+:Confirm no impact on\nexternal apps/instances;
+stop
+@enduml
+```

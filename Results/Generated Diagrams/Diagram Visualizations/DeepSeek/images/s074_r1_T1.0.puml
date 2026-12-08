@@ -1,0 +1,24 @@
+@startuml
+start
+:IT service provider requests export of all data;
+:Specify export parameters (format, target system);
+if (Is user authorized?) then (yes)
+  :Retrieve all data;
+  if (Data available?) then (yes)
+    :Transform data to chosen format;
+    :Transmit data to target system;
+    if (Transmission successful?) then (yes)
+      :Log successful export;
+      :Notify provider of completion;
+    else (no)
+      :Log transmission failure;
+      :Notify provider of error;
+    endif
+  else (no)
+    :Notify provider: no data to export;
+  endif
+else (no)
+  :Notify provider: insufficient permissions;
+endif
+stop
+@enduml

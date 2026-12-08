@@ -1,0 +1,11 @@
+@startuml
+start
+:Student selects "View Current Semester Courses";
+:Retrieve current semester courses from database;
+if (Are there any courses?) then (yes)
+  :Display course list with schedule details;
+else (no)
+  :Display message: "No courses found for current semester";
+endif
+stop
+@enduml

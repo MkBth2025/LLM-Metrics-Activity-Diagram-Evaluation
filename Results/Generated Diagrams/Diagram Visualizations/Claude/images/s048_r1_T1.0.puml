@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Monitor player activity;
+:Analyze gameplay data;
+
+if (Cheating detected?) then (yes)
+  :Log cheating incident;
+  :Identify offender account;
+  :Send notification to offender;
+  
+  if (First offense?) then (yes)
+    :Issue warning to account;
+    :Record warning in system;
+  else (no)
+    if (Multiple offenses?) then (yes)
+      :Permanently ban account;
+      :Notify admin team;
+    else (no)
+      :Temporarily suspend account;
+      :Set suspension duration;
+    endif
+  endif
+  
+  :Update account status in database;
+  :Generate cheating report;
+  
+  if (Appeal submitted by offender?) then (yes)
+    :Review appeal;
+    if (Appeal valid?) then (yes)
+      :Reinstate account;
+      :Notify offender of reinstatement;
+    else (no)
+      :Reject appeal;
+      :Notify offender of rejection;
+    endif
+  else (no)
+    :Maintain account suspension;
+  endif
+
+else (no)
+  :Continue monitoring;
+endif
+
+:Update fair play records;
+stop
+@enduml
+```

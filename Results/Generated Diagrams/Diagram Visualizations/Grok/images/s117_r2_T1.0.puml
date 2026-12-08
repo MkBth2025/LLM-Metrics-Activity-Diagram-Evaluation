@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Locate work record in system;
+:Navigate to supplementary files section;
+:Select file from local system\n(dataset, slideshow, etc.);
+:Enter associated DOI;
+if (Is file selected and\nDOI valid?) then (yes)
+  :Upload file to repository;
+  :Associate DOI with file;
+  :Link to primary work record;
+  :Update metadata for complete representation;
+  :Display success confirmation;
+else (no)
+  :Show validation error;
+  :Prompt for corrections;
+endif
+stop
+@enduml
+```

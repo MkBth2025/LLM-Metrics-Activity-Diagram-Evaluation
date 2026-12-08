@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Select item from repository;
+if (Financial responsibility assigned?) then (yes)
+  :Review current assignment;
+else (no)
+  :Assign responsible party;
+endif
+:Record contact details;
+if (Information complete\nand valid?) then (yes)
+  :Save to repository;
+  :Confirm accountability defined;
+else (no)
+  :Flag missing data;
+  :Request corrections;
+  :Update contact details;
+endif
+stop
+@enduml
+```

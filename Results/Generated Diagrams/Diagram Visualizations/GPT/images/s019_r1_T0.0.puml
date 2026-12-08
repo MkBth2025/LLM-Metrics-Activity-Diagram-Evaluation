@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Month ends;
+:System gathers borrowed books data for the month;
+if (Borrowed books data available?) then (yes)
+  :Generate monthly borrowed books report;
+  :Send report to admin;
+  :Admin receives monthly report;
+else (no)
+  :Generate empty or no-activity report;
+  :Send report to admin;
+  :Admin receives monthly report;
+endif
+
+stop
+@enduml

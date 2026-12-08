@@ -1,0 +1,58 @@
+```plantuml
+@startuml
+start
+
+:User navigates to course progress page;
+:System displays course progress and achievements;
+
+if (User is logged in?) then (yes)
+  :User clicks "Share Progress" button;
+  :System generates progress summary;
+  
+  if (User selects sharing platform?) then (Social Media)
+    :System connects to social media API;
+    if (Connection successful?) then (yes)
+      :System posts progress to social media;
+      :System displays success message;
+    else (no)
+      :System displays connection error;
+      :User retries or cancels;
+    endif
+  else (Copy Link)
+    :System generates shareable link;
+    :System copies link to clipboard;
+    :System displays confirmation message;
+  endif
+  
+  if (User wants to add a personal message?) then (yes)
+    :User types personal message;
+    :System attaches message to share;
+  else (no)
+    :System uses default progress message;
+  endif
+  
+  :System records sharing activity;
+  :System awards sharing badge if applicable;
+  
+  if (Badge earned?) then (yes)
+    :System notifies user of new badge;
+    :User views badge achievement;
+  else (no)
+    :System confirms share completion;
+  endif
+
+else (no)
+  :System prompts user to log in;
+  if (User logs in?) then (yes)
+    :System redirects to course progress page;
+  else (no)
+    :System displays login required message;
+    stop
+  endif
+endif
+
+:User views sharing confirmation;
+
+stop
+@enduml
+```

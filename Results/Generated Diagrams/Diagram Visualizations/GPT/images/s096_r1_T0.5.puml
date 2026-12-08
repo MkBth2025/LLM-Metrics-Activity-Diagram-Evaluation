@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Library staff member identifies researcher support need;
+:Provide information about Cornell's repository system;
+:Explain archiving and sharing capabilities;
+
+if (Does the researcher have research outputs to archive?) then (yes)
+  :Describe repository submission process;
+  :Explain metadata and deposit requirements;
+else (no)
+  :Inform researcher about future use of the repository;
+endif
+
+if (Are there funder requirements to comply with?) then (yes)
+  :Review relevant funder archiving and sharing requirements;
+  :Explain how the repository supports compliance;
+else (no)
+  :Provide general repository guidance;
+endif
+
+:Answer researcher questions;
+:Direct researcher to repository resources or next steps;
+
+stop
+@enduml

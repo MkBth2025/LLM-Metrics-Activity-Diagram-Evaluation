@@ -1,0 +1,52 @@
+```plantuml
+@startuml
+start
+
+:Admin configures transaction limits per user;
+
+:System receives transaction request from user;
+
+:Retrieve user transaction history;
+
+:Calculate total transactions in current period;
+
+if (Transaction limit configured for user?) then (yes)
+  if (User has reached transaction limit?) then (yes)
+    :Block transaction;
+    :Notify user of limit exceeded;
+    :Log blocked transaction attempt;
+    stop
+  else (no)
+    :Allow transaction to proceed;
+  endif
+else (no)
+  if (Default system limit exists?) then (yes)
+    if (User has reached default limit?) then (yes)
+      :Block transaction;
+      :Notify user of limit exceeded;
+      :Log blocked transaction attempt;
+      stop
+    else (no)
+      :Allow transaction to proceed;
+    endif
+  else (no)
+    :Allow transaction to proceed;
+  endif
+endif
+
+:Process transaction;
+
+:Update user transaction count;
+
+if (Transaction count approaching limit?) then (yes)
+  :Send warning notification to user;
+  :Notify admin of high transaction activity;
+else (no)
+  :Log successful transaction;
+endif
+
+:Generate transaction report for admin;
+
+stop
+@enduml
+```

@@ -1,0 +1,75 @@
+```plantuml
+@startuml
+start
+
+:Developer initiates D File generation process;
+
+:Identify data source (FABS or FPDS);
+
+if (Data source is FABS?) then (yes)
+  :Extract FABS financial assistance data;
+  :Apply FABS-specific formatting rules;
+else (no)
+  :Extract FPDS procurement data;
+  :Apply FPDS-specific formatting rules;
+endif
+
+:Compile raw data for D File;
+
+:Apply agency-specific filters and parameters;
+
+:Generate D File from compiled data;
+
+:Perform initial format validation;
+
+if (Format validation passed?) then (yes)
+  :Proceed to data accuracy checks;
+else (no)
+  :Log format errors;
+  :Return to data compilation step;
+  stop
+endif
+
+:Validate data fields against schema;
+
+if (Schema validation passed?) then (yes)
+  :Perform cross-reference checks;
+else (no)
+  :Log schema validation errors;
+  :Notify developer of schema issues;
+  stop
+endif
+
+:Cross-reference D File data with source records;
+
+if (Cross-reference check passed?) then (yes)
+  :Perform consistency checks between FABS and FPDS data;
+else (no)
+  :Log cross-reference discrepancies;
+  :Flag records with mismatches;
+endif
+
+if (Consistency checks passed?) then (yes)
+  :Mark D File as validated;
+else (no)
+  :Log consistency errors;
+  :Trigger data reconciliation process;
+  :Reconcile inconsistencies between FABS and FPDS;
+  :Re-run consistency checks;
+  if (Re-validation passed?) then (yes)
+    :Mark D File as validated;
+  else (no)
+    :Escalate errors to data team;
+    stop
+  endif
+endif
+
+:Submit validated D File to agency system;
+
+:Record generation and validation metadata;
+
+:Notify stakeholders of successful D File generation;
+
+stop
+@enduml
+```

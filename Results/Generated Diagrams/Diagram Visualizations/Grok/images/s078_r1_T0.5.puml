@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Receive login request;
+:Authenticate credentials;
+if (Authentication successful?) then (yes)
+  :Check for existing active sessions;
+  if (Active sessions exist?) then (yes)
+    :Detect simultaneous login;
+    :Terminate existing sessions;
+    :Log security event;
+  else (no)
+  endif
+  :Create new session;
+  :Grant access;
+else (no)
+  :Reject login;
+endif
+stop
+@enduml
+```

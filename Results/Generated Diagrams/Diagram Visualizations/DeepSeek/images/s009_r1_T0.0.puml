@@ -1,0 +1,11 @@
+@startuml
+start
+:Retrieve user's workouts for the past week;
+if (Workouts found?) then (yes)
+  :Generate report with workout details;
+else (no)
+  :Generate empty report;
+endif
+:Send report to user;
+stop
+@enduml

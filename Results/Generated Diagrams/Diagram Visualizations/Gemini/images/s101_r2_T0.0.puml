@@ -1,0 +1,14 @@
+@startuml
+start
+:Trigger lifecycle review phase;
+:Select dataset;
+:Review dataset description;
+if (Is description accurate and complete?) then (yes)
+  :Verify description;
+else (no)
+  :Update dataset description;
+  :Save updated description;
+endif
+:Log review to ensure accuracy and completeness;
+stop
+@enduml

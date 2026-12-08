@@ -1,0 +1,18 @@
+@startuml
+start
+:Student submits enrollment request;
+:System retrieves student's GPA;
+if (GPA below threshold?) then (yes)
+  :Set maximum credits to reduced limit;
+else (no)
+  :Set maximum credits to standard limit;
+endif
+:Student selects courses;
+:System calculates total selected credits;
+while (Total credits > maximum credits?) is (yes)
+  :Display error: exceeds credit limit;
+  :Student adjusts course selection;
+endwhile (no)
+:Enroll student in selected courses;
+stop
+@enduml

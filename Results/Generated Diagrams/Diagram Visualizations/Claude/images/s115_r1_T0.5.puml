@@ -1,0 +1,45 @@
+```plantuml
+@startuml
+start
+
+:Student enters specific research topic;
+:System searches Cornell researcher database;
+
+if (Results found?) then (yes)
+  :Display list of researchers working on topic;
+  :Student reviews researcher profiles;
+  if (Student wants more details?) then (yes)
+    :Student selects a researcher;
+    :Display researcher details (publications, projects, contact);
+    if (Student interested in researcher?) then (yes)
+      :Student saves or notes researcher information;
+    else (no)
+      :Student returns to results list;
+    endif
+  else (no)
+    :Student reviews summary list only;
+  endif
+  if (Student wants to refine search?) then (yes)
+    :Student modifies search topic or keywords;
+    :System searches Cornell researcher database;
+  else (no)
+    :Student evaluates overall research landscape at Cornell;
+  endif
+  if (Sufficient researchers found on topic?) then (yes)
+    :Student decides to pursue studies or research at Cornell;
+  else (no)
+    :Student decides not to pursue studies or research at Cornell;
+  endif
+else (no)
+  :Display no results message;
+  if (Student wants to try different topic?) then (yes)
+    :Student enters new or broader topic;
+    :System searches Cornell researcher database;
+  else (no)
+    :Student decides not to pursue studies or research at Cornell;
+  endif
+endif
+
+stop
+@enduml
+```

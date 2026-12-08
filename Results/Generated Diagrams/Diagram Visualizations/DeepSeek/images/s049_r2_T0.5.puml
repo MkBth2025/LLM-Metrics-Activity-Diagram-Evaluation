@@ -1,0 +1,20 @@
+@startuml
+start
+:Start Game;
+:Play Game;
+:Assess Player Skill;
+if (Skill too high?) then (yes)
+  :Increase Difficulty;
+else (no)
+  if (Skill too low?) then (yes)
+    :Decrease Difficulty;
+  else (no)
+    :Maintain Difficulty;
+  endif
+endif
+if (Game Over?) then (yes)
+  stop
+else (no)
+  :Play Game;
+endif
+@enduml

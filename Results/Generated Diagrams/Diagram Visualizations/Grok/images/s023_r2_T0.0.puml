@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Access repository management interface;
+:Select object;
+:Select specific component;
+:Choose associated statute;
+if (Does statute apply to this component?) then (yes)
+  :Indicate statute applies to component;
+  :Set distinction flag from object as whole;
+else (no)
+  :Indicate statute applies to object as whole;
+endif
+:Save updated metadata;
+stop
+@enduml
+```

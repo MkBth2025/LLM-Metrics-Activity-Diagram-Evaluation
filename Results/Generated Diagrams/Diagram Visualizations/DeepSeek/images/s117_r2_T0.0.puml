@@ -1,0 +1,26 @@
+@startuml
+start
+:Library staff logs into the system;
+:Selects the main work;
+label upload_step
+:Staff selects and uploads the supplementary file;
+:System validates the file (format, size, etc.);
+if (File is valid?) then (yes)
+  :Staff enters metadata (title, description, type);
+  if (Assign DOI to this file?) then (yes)
+    :System assigns a DOI to the supplementary file;
+  else (no)
+    :Proceed without DOI;
+  endif
+  :Staff reviews and confirms upload;
+  :File is stored and linked to the work;
+  stop
+else (no)
+  :Display error message;
+  if (Retry?) then (yes)
+    -> upload_step;
+  else (no)
+    stop
+  endif
+endif
+@enduml

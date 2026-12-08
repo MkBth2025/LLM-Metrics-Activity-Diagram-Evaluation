@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Select specific file;
+:Formulate question;
+:Submit question;
+:System analyzes file;
+if (Relevant information found?) then (yes)
+  :Generate answer from file contents;
+  :Display answer;
+else (no)
+  :Display "No relevant info found";
+endif
+:Review answer;
+:Gain better understanding of contents;
+stop
+@enduml
+```

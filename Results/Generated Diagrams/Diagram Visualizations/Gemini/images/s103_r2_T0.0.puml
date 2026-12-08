@@ -1,0 +1,18 @@
+@startuml
+start
+:Admin configures transaction limits for User;
+if (Are limits valid?) then (yes)
+  :System saves limits;
+  :User initiates transaction;
+  :System evaluates transaction against limits;
+  if (Is transaction within limits?) then (yes)
+    :System processes transaction;
+  else (no)
+    :System blocks transaction;
+    :System logs risk event;
+  endif
+else (no)
+  :System displays configuration error;
+endif
+stop
+@enduml

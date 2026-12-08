@@ -1,0 +1,14 @@
+@startuml
+start
+:Student initiates enrollment process;
+:System retrieves student GPA;
+if (Is GPA below minimum threshold?) then (yes)
+  :Apply restricted credit limit;
+  :Prevent enrollment in maximum credits;
+else (no)
+  :Apply maximum credit limit;
+  :Allow standard enrollment;
+endif
+:Update student enrollment profile;
+stop
+@enduml

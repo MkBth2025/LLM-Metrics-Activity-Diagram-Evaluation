@@ -1,0 +1,17 @@
+@startuml
+start
+:Select "View Current Courses" option;
+if (Is Student Authenticated?) then (yes)
+  :Fetch Student Profile;
+  :Retrieve enrolled courses for current semester;
+  if (Are courses found?) then (yes)
+    :Display course list and schedule;
+    :Student tracks schedule;
+  else (no)
+    :Display "No courses enrolled for current semester";
+  endif
+else (no)
+  :Redirect to Login Page;
+endif
+stop
+@enduml

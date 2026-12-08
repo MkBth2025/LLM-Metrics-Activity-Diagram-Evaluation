@@ -1,0 +1,17 @@
+@startuml
+start
+:Student asks a question;
+:Teacher views the question;
+:Teacher writes an answer;
+:Teacher submits answer;
+if (Is answer valid?) then (yes)
+  :System stores answer;
+  :System sends notification to student;
+  :Student receives notification;
+  stop
+else (no)
+  :Display validation error;
+  :Teacher corrects answer;
+  repeat
+endif
+@enduml

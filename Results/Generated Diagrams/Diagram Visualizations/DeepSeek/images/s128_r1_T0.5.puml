@@ -1,0 +1,26 @@
+@startuml
+start
+:User opens app;
+if (Is user logged in?) then (Yes)
+  :View course progress;
+else (No)
+  :Prompt login;
+  :Login;
+endif
+:Display progress summary;
+if (Want to share progress?) then (Yes)
+  :Select sharing method;
+  if (Share method?) then (Social media)
+    :Generate social media post;
+  elseif (Email)
+    :Compose email;
+  else (Direct link)
+    :Generate shareable link;
+  endif
+  :Confirm share;
+  :Share progress;
+  stop
+else (No)
+  stop
+endif
+@enduml

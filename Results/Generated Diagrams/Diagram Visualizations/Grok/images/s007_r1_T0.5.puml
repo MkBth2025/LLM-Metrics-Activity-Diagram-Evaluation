@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Navigate to My Progress section;
+if (Has enrolled courses?) then (yes)
+  :Retrieve progress data for each course;
+  :Display courses with progress overview;
+  if (View detailed progress?) then (yes)
+    :Select specific course;
+    :Show detailed metrics (modules completed, scores, time spent);
+    :Track personal advancement;
+  else (no)
+    :Continue with overview;
+  endif
+else (no)
+  :Display "No enrolled courses" message;
+endif
+stop
+@enduml
+```

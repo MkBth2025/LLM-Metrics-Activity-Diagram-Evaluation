@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:User wears heart rate monitor;
+:System initializes monitoring;
+
+repeat
+  :System reads heart rate data;
+  :System records heart rate value;
+
+  if (Heart rate within normal range?) then (yes)
+    :System logs normal status;
+  else (no)
+    if (Heart rate too high?) then (yes)
+      :System triggers high heart rate alert;
+    else (no)
+      :System triggers low heart rate alert;
+    endif
+    :System notifies user of abnormal heart rate;
+  endif
+
+  :System updates health tracking dashboard;
+  :System stores data to health history;
+
+  if (User stops monitoring?) then (yes)
+    :System saves final health report;
+    stop
+  else (no)
+    :System waits for next reading interval;
+  endif
+
+repeat while (Monitoring active?) is (yes)
+
+:System generates health summary;
+:System saves session data;
+
+stop
+@enduml
+```

@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Trigger publication status change;
+
+if (Action type?) then (Publish)
+  :Record "Publication Published" event;
+else (Unpublish)
+  :Record "Publication Unpublished" event;
+endif
+
+:Capture performer identity;
+if (Comments provided?) then (Yes)
+  :Store comments with event;
+else (No)
+  :Store event without comments;
+endif
+
+:Save event to event log;
+:Enable tracking of when and why content was made unavailable;
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Trigger deployment of new app version;
+:Load dataset type definition from app;
+:Retrieve all dataset instances;
+while (Any dataset instances left?) is (yes)
+  :Get next instance;
+  if (Does instance use app's dataset type?) then (yes)
+    :No action needed;
+  else (no)
+    :Update instance to use app's dataset type;
+  endif
+endwhile (no)
+:Deployment completed - all dataset instances align with app's dataset type;
+stop
+@enduml

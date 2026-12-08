@@ -1,0 +1,14 @@
+@startuml
+start
+:Player progresses in the game;
+if (Is key moment reached?) then (yes)
+  :Initiate autosave;
+  :Capture current game state;
+  :Write save data to storage;
+  :Update latest resume point;
+else (no)
+  :Do not autosave;
+endif
+:Continue gameplay;
+stop
+@enduml

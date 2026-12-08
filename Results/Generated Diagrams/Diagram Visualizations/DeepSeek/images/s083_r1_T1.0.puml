@@ -1,0 +1,27 @@
+@startuml
+start
+fork
+  :System continuously processes data
+  (background task);
+  stop
+fork again
+  :User opens Neurohub file browser;
+  :User selects multiple files;
+  if (Are files currently movable?) then (yes)
+    :User chooses "Move" or "Rearrange" action;
+    :User selects target destination;
+    if (Is destination valid and accessible?) then (yes)
+      :System performs move/rearrange operation;
+      :Files organized successfully;
+      stop
+    else (no)
+      :Show error: invalid destination;
+      stop
+    endif
+  else (no)
+    :Show error: some files are locked
+    due to ongoing processing;
+    stop
+  endif
+end fork
+@enduml

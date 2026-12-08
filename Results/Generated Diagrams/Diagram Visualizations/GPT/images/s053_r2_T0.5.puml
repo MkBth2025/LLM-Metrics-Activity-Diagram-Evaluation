@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Library staff member searches for an item in the system;
+:System receives search query;
+:Search internal collection;
+
+if (Item found in internal collection?) then (yes)
+  :Display internal search results;
+else (no)
+  :Query external trusted systems;
+  
+  if (External trusted systems return matching digital items?) then (yes)
+    :Retrieve matching digital item metadata;
+    :Integrate external results into system search results;
+    :Display combined search results to library staff member;
+  else (no)
+    :Display no results found;
+  endif
+endif
+
+:Library staff member accesses selected result;
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:Initiate hardware detection;
+:Scan CPU, GPU, and RAM;
+:Compare hardware against performance profiles;
+if (Profile match found?) then (yes)
+  :Determine optimal graphics settings;
+else (no)
+  :Determine default safe graphics settings;
+endif
+:Display suggested settings to player;
+if (Player accepts settings?) then (yes)
+  :Apply suggested settings;
+else (no)
+  :Allow player to manually adjust settings;
+  :Apply manual settings;
+endif
+:Save configuration;
+stop
+@enduml

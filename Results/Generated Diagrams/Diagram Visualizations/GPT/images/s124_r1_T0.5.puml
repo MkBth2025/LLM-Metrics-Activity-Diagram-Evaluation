@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open Graphics Settings;
+:Select or adjust graphics options;
+:System reads current hardware capabilities;
+:System compares selected settings with hardware capabilities;
+
+if (Do settings exceed hardware capabilities?) then (yes)
+  :Display warning message;
+  :Explain potential performance issues;
+  if (Does player want to keep these settings?) then (yes)
+    :Save selected graphics settings;
+  else (no)
+    :Adjust settings to supported/recommended values;
+    :Save updated graphics settings;
+  endif
+else (no)
+  :Save selected graphics settings;
+endif
+
+stop
+@enduml

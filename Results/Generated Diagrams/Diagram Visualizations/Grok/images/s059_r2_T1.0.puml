@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Access user profile;
+:Search for desired book;
+if (Book available?) then (yes)
+  :Browse or access content;
+else (no)
+  :Enter new book details\n(title, author, reason);
+  :Submit request;
+  :Receive confirmation;
+endif
+stop
+@enduml
+```

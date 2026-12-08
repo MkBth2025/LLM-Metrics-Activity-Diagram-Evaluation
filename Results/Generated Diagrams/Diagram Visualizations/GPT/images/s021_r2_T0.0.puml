@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Admin logs into the system;
+:Access admin dashboard;
+:Request all courses and instructor information;
+
+if (Data available?) then (yes)
+  :View all courses;
+  :View instructor information;
+  :Manage academic data;
+else (no)
+  :Display no data available message;
+endif
+
+stop
+@enduml

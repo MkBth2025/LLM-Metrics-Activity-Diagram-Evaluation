@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Initialize heart rate sensor;
+:Read heart rate data;
+if (Data valid?) then (yes)
+  :Calculate BPM;
+  if (BPM within normal range?) then (yes)
+    :Log reading to health record;
+  else (no)
+    :Generate health alert;
+    :Notify user;
+  endif
+  :Update health dashboard;
+else (no)
+  :Log sensor error;
+endif
+:Schedule next reading;
+stop
+@enduml
+```

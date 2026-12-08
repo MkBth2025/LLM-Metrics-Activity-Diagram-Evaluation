@@ -1,0 +1,16 @@
+@startuml
+start
+:Identify potential workflow candidates;
+:Define importance and impact criteria;
+:Evaluate candidates against criteria;
+if (Do any candidates require more context?) then (yes)
+  :Gather additional user data;
+  :Re-evaluate candidates;
+else (no)
+endif
+:Calculate priority scores;
+:Sort list by highest priority;
+:Output prioritized workflow list;
+:Focus testing on most important areas;
+stop
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+start
+repeat
+  if (Create new scan?) then (yes)
+    :Scan archival material;
+    :Add metadata\n(visit name, date, subjects);
+    :Save scan to repository;
+  else (no)
+    if (Search for existing scans?) then (yes)
+      :Enter search criteria;
+      :Search repository;
+      if (Scan found?) then (yes)
+        :Select scan for reuse;
+        :Use scan in educational visit;
+      else (no)
+        :No scan found;
+        :Return to manage scans;
+      endif
+    else (no)
+      :Exit;
+      stop
+    endif
+  endif
+repeat while (Continue managing?) is (yes)
+stop
+@enduml

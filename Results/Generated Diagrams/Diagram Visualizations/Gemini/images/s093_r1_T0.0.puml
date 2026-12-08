@@ -1,0 +1,18 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Purchase Cryptocurrency";
+:Choose Cryptocurrency;
+:Enter Investment Amount;
+:Provide Payment Information;
+if (Is Payment Valid?) then (yes)
+  :Process Payment;
+  :Allocate Cryptocurrency to Profile;
+  :Update Digital Investment Portfolio;
+  :Display Success Message;
+else (no)
+  :Display Payment Error;
+  :Prompt to Retry;
+endif
+stop
+@enduml

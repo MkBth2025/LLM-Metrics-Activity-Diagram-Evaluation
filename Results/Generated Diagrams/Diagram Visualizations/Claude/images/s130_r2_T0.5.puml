@@ -1,0 +1,79 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses the library management system;
+:Admin navigates to the waiting list management section;
+
+:Admin searches for a specific book;
+
+if (Book found in system?) then (yes)
+  if (Book is available?) then (yes)
+    :Display book availability status;
+    :No waiting list action needed;
+  else (no)
+    :Display book as unavailable;
+    :Admin checks existing waiting list for the book;
+
+    if (Patron wants to be added to waiting list?) then (yes)
+      :Admin enters patron details;
+      :System validates patron information;
+
+      if (Patron already on waiting list?) then (yes)
+        :Display duplicate entry warning;
+        :Notify admin patron is already on the list;
+      else (no)
+        :Add patron to waiting list;
+        :Assign position number in queue;
+        :System sends confirmation notification to patron;
+        :Update waiting list records;
+      endif
+
+    else (no)
+      :No changes made to waiting list;
+    endif
+
+    :Admin reviews current waiting list;
+
+    if (Admin wants to manage existing entries?) then (yes)
+      if (Remove patron from waiting list?) then (yes)
+        :Admin selects patron to remove;
+        :Remove patron from waiting list;
+        :Update queue positions for remaining patrons;
+        :Notify removed patron;
+      else (no)
+        if (Book becomes available?) then (yes)
+          :System identifies first patron in queue;
+          :Notify patron that book is now available;
+          :Set reservation period for patron;
+
+          if (Patron responds within reservation period?) then (yes)
+            :Patron checks out the book;
+            :Remove patron from waiting list;
+            :Update waiting list positions;
+          else (no)
+            :Reservation expires;
+            :Move to next patron in queue;
+            :Notify next patron in line;
+          endif
+        else (no)
+          :Waiting list remains unchanged;
+        endif
+      endif
+    else (no)
+      :Exit waiting list management;
+    endif
+
+  endif
+
+else (no)
+  :Display book not found message;
+  :Admin can add new book to system if needed;
+endif
+
+:Admin saves all changes;
+:System updates demand management records;
+
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :System displays email input form;
+  :Moderator enters email;
+  :System checks if email exists;
+  if (Email exists?) then (yes)
+    :Send password reminder email;
+    stop
+  else (no)
+    :Display "Email not found" error;
+  endif
+repeat while (Retry?)
+stop
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+start
+:Fetch current shop items;
+:Compare with previous item list;
+if (New items exist?) then (yes)
+  :Send notification to player;
+endif
+stop
+@enduml

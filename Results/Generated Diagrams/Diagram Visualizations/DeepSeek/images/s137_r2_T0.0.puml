@@ -1,0 +1,30 @@
+@startuml
+start
+:Admin requests identification of top-performing students;
+repeat
+  :System prompts for criteria
+  (e.g., top N, grade threshold);
+  :Admin sets criteria;
+  :System validates criteria;
+  backward: Criteria invalid
+  repeat while (Criteria invalid?)
+-> (valid)
+:System retrieves list of courses;
+:Initialize result set (empty);
+while (Has more courses?) is (yes)
+  :Get grades for current course;
+  if (Course has enrolled students?) then (yes)
+    :Calculate final score for each student;
+    :Sort students by score descending;
+    :Select top N students (or above threshold);
+    :Add selected students to result set;
+  else (no)
+    :Skip course (no student data);
+  endif
+  :Move to next course in list;
+endwhile (no)
+:Compile report of top-performing students per course;
+:Notify course instructors with the results;
+:Admin receives confirmation;
+stop
+@enduml

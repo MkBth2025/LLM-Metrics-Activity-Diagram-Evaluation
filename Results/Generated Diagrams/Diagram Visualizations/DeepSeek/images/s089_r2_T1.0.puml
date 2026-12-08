@@ -1,0 +1,12 @@
+@startuml
+start
+:Enter search criteria (keywords or title);
+:Submit search;
+if (Matching reports/datasets found?) then (yes)
+  :View results;
+  stop
+else (no)
+  :Display "No results" message;
+  stop
+endif
+@enduml

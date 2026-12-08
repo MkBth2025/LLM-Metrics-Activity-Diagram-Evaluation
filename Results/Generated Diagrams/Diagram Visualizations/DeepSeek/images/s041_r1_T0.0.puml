@@ -1,0 +1,14 @@
+@startuml
+start
+:Need updated acquisitions roadmap;
+if (Is roadmap up-to-date?) then (yes)
+  :Plan work effectively;
+  stop
+else (no)
+  :Request roadmap update;
+  :Wait for updated roadmap;
+  :Receive updated roadmap;
+  :Plan work effectively;
+  stop
+endif
+@enduml

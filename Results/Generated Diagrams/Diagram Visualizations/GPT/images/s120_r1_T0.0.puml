@@ -1,0 +1,38 @@
+@startuml
+start
+
+:API user identifies required datasets;
+:Send request to access multiple datasets;
+
+if (Authentication required?) then (yes)
+  :Provide API credentials/token;
+  if (Credentials valid?) then (yes)
+  else (no)
+    :Return authentication error;
+    stop
+  endif
+endif
+
+:Authorize access to requested datasets;
+
+if (Access permitted for all datasets?) then (yes)
+  :Retrieve data from dataset A;
+  :Retrieve data from dataset B;
+  :Retrieve data from additional datasets as needed;
+
+  if (All dataset retrievals successful?) then (yes)
+    :Normalize and combine data;
+    :Return combined dataset response;
+    :Build richer user experience using combined data;
+    stop
+  else (no)
+    :Return partial data or retrieval error;
+    stop
+  endif
+
+else (no)
+  :Return authorization/access error;
+  stop
+endif
+
+@enduml

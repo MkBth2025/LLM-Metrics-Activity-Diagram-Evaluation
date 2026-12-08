@@ -1,0 +1,27 @@
+@startuml
+start
+:Staff member accesses Bond Management;
+if (Create New Bond?) then (yes)
+  :Enter bond details (e.g., ID, amount, terms);
+  :Save new bond;
+  stop
+else (no)
+  :Search for existing bond;
+  :Select bond to manage;
+  while (Bond status is not "Released"?) is (true)
+    :Display bond current status and options;
+    if (Choose action?) then (Update Status)
+      :Enter new status (e.g., Active, Under Review);
+      :Save status update;
+      note right: Bond status updated
+    elseif (View Details?) then (yes)
+      :Display full bond information;
+    else (Release Bond)
+      :Confirm release decision;
+      :Set bond status to "Released";
+      note left: Bond released, lifecycle ends
+    endif
+  endwhile (false)
+  stop
+endif
+@enduml

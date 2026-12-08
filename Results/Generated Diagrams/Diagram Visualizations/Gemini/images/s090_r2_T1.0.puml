@@ -1,0 +1,20 @@
+@startuml
+start
+:Enter Property Search Criteria;
+:Search Property Database;
+if (Property Found?) then (yes)
+  :Display Property Information Dashboard;
+  fork
+    :Access Current Ownership;
+  fork again
+    :Access Historical Ownership;
+  fork again
+    :Access Permits;
+  fork again
+    :Access Applications;
+  end fork
+else (no)
+  :Display "Property Not Found" Message;
+endif
+stop
+@enduml

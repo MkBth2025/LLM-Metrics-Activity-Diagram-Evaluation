@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Access user profile;
+:Navigate to "Request New Books" section;
+:Enter book details\n(title, author, description);
+:Submit request;
+
+if (Are all required fields filled?) then (yes)
+  :System validates request;
+  if (Book already in catalog?) then (yes)
+    :Notify user book is available\nor request to borrow instead;
+  else (no)
+    :Submit new book request to library;
+    :Send confirmation to user;
+  endif
+else (no)
+  :Display validation error;
+  :Return to enter details;
+endif
+
+stop
+@enduml
+```

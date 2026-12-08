@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log in as Administrator;
+:Access Risk Management Settings;
+:Select user or global limit configuration;
+:Enter maximum number of simultaneous cryptocurrency purchases;
+if (Is input valid?\n(positive integer within range)) then (yes)
+  :Update system configuration;
+  :Apply limit to user account(s);
+  :Log configuration change;
+  :Display success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to re-enter value;
+endif
+stop
+@enduml
+```

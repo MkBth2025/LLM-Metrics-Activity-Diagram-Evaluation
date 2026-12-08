@@ -1,0 +1,16 @@
+@startuml
+start
+:Teacher logs in;
+:Select course;
+:Create exercise description;
+repeat
+  :Enter deadline;
+  if (Deadline is valid?) then (yes)
+    :Assign exercise to selected students;
+  else (no)
+    :Display error "Deadline must be in the future";
+  endif
+repeat while (Deadline is invalid?)
+:Save assignment and notify students;
+stop
+@enduml

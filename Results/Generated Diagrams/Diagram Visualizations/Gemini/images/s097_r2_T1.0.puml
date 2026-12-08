@@ -1,0 +1,16 @@
+@startuml
+start
+:Log into repository system;
+:Locate item in source collection;
+:Select item for mapping;
+:Initiate mapping action;
+:Select target collection;
+if (Is item already mapped to target collection?) then (yes)
+  :Display warning message;
+else (no)
+  :Confirm mapping;
+  :System associates item with target collection;
+  :Item appears in both source and target collections;
+endif
+stop
+@enduml

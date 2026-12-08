@@ -1,0 +1,12 @@
+@startuml
+start
+:Launch game or adjust graphics settings;
+:Retrieve hardware capabilities;
+:Retrieve current graphics settings;
+if (Graphics settings exceed hardware capabilities?) then (yes)
+  :Display performance warning;
+else (no)
+  :Proceed without warning;
+endif
+stop
+@enduml

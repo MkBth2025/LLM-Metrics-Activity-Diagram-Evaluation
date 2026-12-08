@@ -1,0 +1,27 @@
+```plantuml
+@startuml
+start
+
+:Library Staff initiates search;
+:Enter search query;
+
+:System searches internal collection;
+
+fork
+  :Query external trusted systems;
+  :Retrieve metadata and access links;
+end fork
+
+:Aggregate results from all sources;
+if (Results found?) then (yes)
+  :Display unified search results;
+  :Staff reviews items;
+  :Select item for access;
+  :Provide seamless access\n(internal or external);
+else (no)
+  :Display "No results found";
+endif
+
+stop
+@enduml
+```

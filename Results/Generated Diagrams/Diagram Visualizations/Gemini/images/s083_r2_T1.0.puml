@@ -1,0 +1,16 @@
+@startuml
+start
+:Open Neurohub file browser;
+:Select multiple files;
+:Initiate move or rearrange action;
+:Select target destination;
+if (Is destination valid?) then (yes)
+  :Move files to target destination;
+  :Update file paths seamlessly during active processing;
+  :Refresh file browser UI;
+else (no)
+  :Display invalid destination error;
+  :Revert move action;
+endif
+stop
+@enduml

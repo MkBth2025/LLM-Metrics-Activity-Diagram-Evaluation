@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Detect that the older person is leaving the house;
+:Determine context of departure;
+:Retrieve checklist of needed items;
+
+if (Are there reminder items for this context?) then (yes)
+  :Generate reminder message;
+  :Notify the older person about needed items;
+  if (Does the older person confirm all items are taken?) then (yes)
+    :Mark reminder as completed;
+  else (no)
+    :Repeat or keep reminder active until acknowledged;
+    :Mark reminder as completed;
+  endif
+else (no)
+  :No reminder needed;
+endif
+
+stop
+@enduml

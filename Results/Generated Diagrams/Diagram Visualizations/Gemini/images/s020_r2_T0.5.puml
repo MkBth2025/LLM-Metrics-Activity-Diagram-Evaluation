@@ -1,0 +1,15 @@
+@startuml
+start
+:Log into grading system;
+:Navigate to missing assignments report;
+:Set threshold for excessive missing assignments;
+:Generate report;
+if (Are there students exceeding threshold?) then (yes)
+  :Review list of identified students;
+  :Contact students or parents;
+  :Implement academic intervention;
+else (no)
+  :Confirm academic standards are met;
+endif
+stop
+@enduml

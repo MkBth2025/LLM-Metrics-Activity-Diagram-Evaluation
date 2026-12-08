@@ -1,0 +1,18 @@
+@startuml
+|Admin|
+start
+:Initiate notification process;
+|System|
+:Retrieve loans with return deadline within next N days;
+if (Loans due soon?) then (yes)
+  :Identify users and contact details;
+  :Send return deadline reminders;
+  |Admin|
+  :Confirm notifications sent;
+  stop
+else (no)
+  |Admin|
+  :No notifications needed;
+  stop
+endif
+@enduml

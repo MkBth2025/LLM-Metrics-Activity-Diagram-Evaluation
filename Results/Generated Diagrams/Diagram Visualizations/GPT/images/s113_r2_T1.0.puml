@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Open student portal;
+:Navigate to "Previous Grades";
+
+if (Is student authenticated?) then (yes)
+  :Retrieve previous grades;
+  if (Grades available?) then (yes)
+    :Display previous grades;
+    :Review academic performance;
+  else (no)
+    :Show "No previous grades available";
+  endif
+else (no)
+  :Prompt student to log in;
+  :Authenticate student;
+  if (Authentication successful?) then (yes)
+    :Retrieve previous grades;
+    if (Grades available?) then (yes)
+      :Display previous grades;
+      :Review academic performance;
+    else (no)
+      :Show "No previous grades available";
+    endif
+  else (no)
+    :Show authentication error;
+  endif
+endif
+
+stop
+@enduml

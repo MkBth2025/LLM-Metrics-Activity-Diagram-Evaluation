@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+:Access Planning Module;
+:Select New Amendment or Study;
+if (Activity Type?) then (Amendment)
+  :Create Amendment Record;
+else (Study)
+  :Create Study Record;
+endif
+:Conduct Research & Analysis;
+:Record Ongoing Work;
+if (Work Complete?) then (yes)
+  :Record Outcomes;
+  :Add Location-Based Information;
+  :Update Tracking Status;
+  :Finalize Record;
+else (no)
+  :Update Progress Notes;
+  :Continue Activities;
+  -[dotted]-> Record Ongoing Work;
+endif
+stop
+@enduml
+```

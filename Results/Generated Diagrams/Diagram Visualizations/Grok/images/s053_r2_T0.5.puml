@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Library staff submits search query;
+:System searches local collection;
+:System queries external trusted systems;
+:Aggregate and deduplicate results;
+if (Results found?) then (yes)
+  :Display unified results\nwith seamless access links;
+  :Staff accesses item\nfrom any collection;
+else (no)
+  :Display "No items found";
+endif
+stop
+@enduml
+```

@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:Older person attempts to use ALFRED device;
+
+if (Does the user have visual impairment?) then (yes)
+  :Detect or configure visual impairment settings;
+  
+  if (What level of visual impairment?) then (mild)
+    :Increase font size;
+    :Enhance color contrast;
+    :Brighten display;
+  else (severe)
+    :Enable screen reader / voice output;
+    :Activate audio feedback for all interactions;
+    :Disable or minimize visual-only content;
+  endif
+  
+  :Apply adapted interface settings;
+  
+  if (Is text-to-speech available?) then (yes)
+    :Activate text-to-speech for all content;
+  else (no)
+    :Display error: text-to-speech unavailable;
+    :Suggest alternative accessibility options;
+  endif
+  
+  if (Does user prefer voice commands?) then (yes)
+    :Enable voice command input;
+    :Confirm voice command activation via audio feedback;
+  else (no)
+    :Enable simplified touch/gesture interface;
+    :Increase button sizes for easier navigation;
+  endif
+
+else (no)
+  :Load standard ALFRED interface;
+endif
+
+:User interacts with ALFRED device;
+
+if (Is the user comfortable with the current settings?) then (yes)
+  :Continue using ALFRED with current configuration;
+else (no)
+  :Prompt user to adjust accessibility settings;
+  :User modifies preferences;
+  :Apply updated settings;
+endif
+
+:Save user accessibility preferences for future sessions;
+
+stop
+@enduml
+```

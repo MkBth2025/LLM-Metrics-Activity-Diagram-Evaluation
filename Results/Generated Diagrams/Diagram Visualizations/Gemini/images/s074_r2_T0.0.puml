@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate data export process;
+:Select "Export All Data" option;
+:Choose target system or export format;
+:System compiles and formats data;
+if (Export successful?) then (yes)
+  :Transfer data to target system;
+  :Log successful export;
+else (no)
+  :Display error message;
+  :Log export failure;
+endif
+stop
+@enduml

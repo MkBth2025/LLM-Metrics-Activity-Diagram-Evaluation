@@ -1,0 +1,20 @@
+@startuml
+start
+:Moderator starts invitation process;
+repeat
+  if (Current estimators count < 15?) then (yes)
+    :Select estimator or enter email;
+    :Send invitation;
+    :Increment estimator count by 1;
+    if (Add another estimator?) then (yes)
+      :Continue;
+    else (no)
+      :Finish inviting;
+      stop
+    endif
+  else (no)
+    :Show limit reached message;
+    stop
+  endif
+repeat while (More to add?) is (yes) not (no)
+@enduml

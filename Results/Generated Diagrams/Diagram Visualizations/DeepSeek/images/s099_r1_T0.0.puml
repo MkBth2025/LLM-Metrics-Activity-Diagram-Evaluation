@@ -1,0 +1,27 @@
+@startuml
+start
+:Deployment initiated by app developer;
+:Detect updated shared dataset types;
+if (Updated shared dataset types found?) then (yes)
+  :Retrieve all dataset instances;
+  while (More instances to evaluate?) is (yes)
+    if (Instance created by this app?) then (yes)
+      :Update instance to reference\nupdated shared dataset type;
+      note right
+        Maintains consistency
+        within the app
+      end note
+    else (no)
+      :Preserve existing shared dataset type\n(no change);
+      note right
+        External systems
+        remain unaffected
+      end note
+    endif
+  endwhile (no)
+else (no)
+  :No action required;
+endif
+:Complete deployment;
+stop
+@enduml

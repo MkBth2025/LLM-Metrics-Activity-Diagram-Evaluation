@@ -1,0 +1,20 @@
+@startuml
+start
+:Navigate to Health Progress dashboard;
+:Select health progress data to share;
+:Choose sharing destination;
+if (Is destination connected?) then (yes)
+else (no)
+  :Prompt to connect destination;
+  if (Connection successful?) then (yes)
+  else (no)
+    :Display connection error;
+    stop
+  endif
+endif
+:Add optional motivational message;
+:Confirm share;
+:Publish health progress;
+:Display success notification;
+stop
+@enduml

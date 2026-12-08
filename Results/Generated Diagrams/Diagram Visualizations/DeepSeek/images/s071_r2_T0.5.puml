@@ -1,0 +1,18 @@
+@startuml
+start
+partition User {
+  :Request extension for borrowed book;
+}
+partition System {
+  :Retrieve loan details and
+  applicable extension rules;
+  if (Is the book eligible for extension?) then (yes)
+    :Extend due date by standard loan period;
+    :Display success confirmation;
+  else (no)
+    :Display rejection reason (e.g., overdue,
+    holds, renewal limit reached);
+  endif
+}
+stop
+@enduml

@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Admin accesses risk control settings;
+:View current cryptocurrency purchase limit policy;
+:Enter maximum number of cryptocurrencies\nallowed per simultaneous purchase;
+:Validate entered limit;
+
+if (Limit is valid?) then (yes)
+  :Save updated purchase limit policy;
+  :Apply limit to user purchase workflow;
+  :When user submits purchase request;
+  :Count selected cryptocurrencies in request;
+
+  if (Selected cryptocurrencies <= configured limit?) then (yes)
+    :Allow purchase to proceed;
+  else (no)
+    :Reject purchase request;
+    :Display message:\n"Purchase exceeds allowed number of cryptocurrencies.";
+  endif
+
+else (no)
+  :Display validation error;
+  :Prompt admin to correct limit value;
+endif
+
+stop
+@enduml

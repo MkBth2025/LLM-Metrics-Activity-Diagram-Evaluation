@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+
+:Developer defines dataset type in app definition;
+:Prepare new app version for deployment;
+:Initiate deployment of new version;
+
+:System loads app configuration;
+
+if (Is dataset type defined in app?) then (yes)
+  :Retrieve dataset type from app;
+  :Create dataset instances using app-defined type;
+else (no)
+  :Use system default dataset type;
+  :Log warning for missing type definition;
+endif
+
+:Validate consistency with previous versions;
+:Complete deployment successfully;
+
+stop
+@enduml
+```

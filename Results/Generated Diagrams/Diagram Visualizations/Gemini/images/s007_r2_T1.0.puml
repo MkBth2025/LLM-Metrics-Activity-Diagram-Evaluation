@@ -1,0 +1,14 @@
+@startuml
+start
+:User navigates to Dashboard;
+:System retrieves enrolled courses;
+if (User has enrolled courses?) then (yes)
+  :System retrieves progress data for each course;
+  :System calculates advancement;
+  :System displays course list with progress indicators;
+  :User views progress for each course;
+else (no)
+  :System displays "No enrolled courses" message;
+endif
+stop
+@enduml

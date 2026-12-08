@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:User interacts with the system;
+:Performs activities and progresses;
+if (Milestone achieved?) then (yes)
+  :System evaluates criteria;
+  :Award badge;
+  :Add badge to user profile;
+  :Notify user of new badge;
+  :User receives badge;
+  :User feels motivated and rewarded;
+else (no)
+  :Continue activities;
+endif
+stop
+@enduml
+```

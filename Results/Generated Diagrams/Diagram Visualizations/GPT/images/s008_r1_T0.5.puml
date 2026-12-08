@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Open application;
+:Navigate to weight progress section;
+:Request weight history data;
+
+if (Weight data available?) then (yes)
+  :Retrieve weight entries over time;
+  :Generate weight change visualization;
+  :Display chart/timeline of weight changes;
+  :Review progress;
+else (no)
+  :Display message "No weight data available";
+  :Prompt user to add weight entries;
+endif
+
+stop
+@enduml

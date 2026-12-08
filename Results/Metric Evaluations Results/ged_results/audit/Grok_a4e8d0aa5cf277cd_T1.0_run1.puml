@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Select "View Borrowing History";
+:System retrieves user's borrowing records;
+if (Records found?) then (yes)
+  :Sort by borrow date (chronological);
+  :Display history list\n(book, dates, status);
+  :User reviews past activity;
+else (no)
+  :Display "No borrowing history";
+endif
+stop
+@enduml
+```

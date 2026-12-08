@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Review current acquisitions roadmap;
+if (Roadmap needs updates?) then (yes)
+  :Identify new acquisitions and changes;
+  :Update roadmap details;
+  :Validate updates with relevant stakeholders;
+  if (Updates approved?) then (yes)
+    :Publish updated acquisitions roadmap;
+  else (no)
+    :Revise roadmap based on feedback;
+    :Validate updates with relevant stakeholders;
+    :Publish updated acquisitions roadmap;
+  endif
+else (no)
+  :Confirm roadmap is current;
+endif
+
+:Use updated acquisitions roadmap to plan work effectively;
+stop
+
+@enduml

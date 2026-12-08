@@ -1,0 +1,25 @@
+@startuml
+start
+:Admin navigates to Error Logs page;
+:System presents error log list with filtering options;
+if (Admin applies filter?) then (yes)
+  :Admin selects criteria;
+  :System displays filtered logs;
+else (no)
+  :System displays all logs;
+endif
+:Admin reviews log entries;
+if (Selects a specific log?) then (yes)
+  :System shows detailed error trace;
+  :Admin analyzes root cause;
+  if (Issue resolvable?) then (yes)
+    :Admin takes corrective action;
+    :System marks issue resolved;
+  else (no)
+    :Admin escalates to support team;
+  endif
+else (no)
+  :Admin exits page;
+endif
+stop
+@enduml

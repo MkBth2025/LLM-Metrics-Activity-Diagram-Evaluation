@@ -1,0 +1,12 @@
+@startuml
+start
+:Provide personal information;
+:Upload required documents;
+if (Information complete and documents valid?) then (yes)
+  :Submit application;
+  stop
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

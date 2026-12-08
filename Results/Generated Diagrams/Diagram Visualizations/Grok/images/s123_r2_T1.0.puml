@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Access Enrollment System;
+:Select Elective Courses;
+:Calculate Total Credits;
+if (Exceeds Credit Limit?) then (yes)
+  :Submit Override Request\n(with justification);
+  :Advisor/Department Reviews Request;
+  if (Request Approved?) then (yes)
+    :Enroll in Selected Courses;
+  else (no)
+    :Notify Student of Denial;
+    :Suggest Alternative Options;
+    stop
+  endif
+else (no)
+  :Enroll in Selected Courses;
+endif
+:Update Student Record;
+:Notify Student of Successful Enrollment;
+stop
+@enduml
+```

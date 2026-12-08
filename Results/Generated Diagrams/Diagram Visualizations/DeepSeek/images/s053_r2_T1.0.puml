@@ -1,0 +1,16 @@
+@startuml
+start
+:Staff member enters search terms;
+fork
+  :Search internal library catalog;
+fork again
+  :Search external trusted systems;
+endfork
+:Merge and deduplicate results;
+if (Has results?) then (yes)
+  :Display results;
+else (no)
+  :Display "No items found";
+endif
+stop
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+start
+repeat :Perform tasks;
+repeat while (All required tasks completed?) is (no)
+:Unlock item;
+stop
+@enduml

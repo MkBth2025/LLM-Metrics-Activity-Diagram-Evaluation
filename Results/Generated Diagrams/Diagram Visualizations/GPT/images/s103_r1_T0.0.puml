@@ -1,0 +1,31 @@
+@startuml
+start
+
+:Admin defines transaction control policy;
+:Specify per-user transaction limits;
+:System stores and applies limits;
+
+:User initiates transaction;
+if (User has configured limit?) then (yes)
+  :Retrieve user's transaction limit;
+  :Calculate current uncontrolled transactions;
+  if (Current uncontrolled transactions < limit?) then (yes)
+    :Allow transaction to proceed;
+    :Update uncontrolled transaction count;
+  else (no)
+    :Block transaction;
+    :Notify user/admin of limit exceeded;
+  endif
+else (no)
+  :Apply default transaction policy;
+  if (Default policy allows transaction?) then (yes)
+    :Allow transaction to proceed;
+    :Update uncontrolled transaction count;
+  else (no)
+    :Block transaction;
+    :Notify user/admin of policy restriction;
+  endif
+endif
+
+stop
+@enduml

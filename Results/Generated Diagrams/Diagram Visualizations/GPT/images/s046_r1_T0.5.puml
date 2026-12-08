@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Researcher requests dataset metadata;
+:System retrieves dataset information;
+:System map fields to metadata standard;
+if (Metadata complete and valid?) then (yes)
+  :System generate standardized metadata;
+  :System present standardized metadata to researcher;
+  :Researcher understand and share data more effectively;
+else (no)
+  :System identify missing or invalid metadata fields;
+  :System flag issues for completion or correction;
+endif
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Define research scope and objectives;
+:Identify potential workflow candidates;
+:Collect data on each workflow\n(usage, feedback, business goals);
+while (More workflows to evaluate?) is (yes)
+  :Select next workflow candidate;
+  :Assess impact and frequency;
+  :Calculate priority score;
+  :Add to candidate list with score;
+endwhile (no)
+:Sort list by priority score;
+:Review and finalize prioritized list;
+:Output prioritized list of workflow candidates;
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+start
+:Authenticate as Donor Representative;
+:Access Donor Collection;
+:Search for scanned images;
+if (Images found?) then (yes)
+  :Select image to view;
+  :System displays scanned image;
+  if (Download for external use?) then (yes)
+    :Download image file;
+    :Use image in institution exhibits and reports;
+  else (no)
+    :Review image on screen;
+  endif
+else (no)
+  :Display "No scanned images available" message;
+endif
+stop
+@enduml

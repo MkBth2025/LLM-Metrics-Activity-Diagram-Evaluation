@@ -1,0 +1,18 @@
+@startuml
+start
+:Navigate to Schedule Management;
+:View scheduled tasks and events;
+:Select task or event to modify;
+:Enter modifications;
+:Submit changes;
+:Validate modifications;
+if (Are changes valid and conflict-free?) then (yes)
+  :Update task or event;
+  :Save to database;
+  :Display success message;
+else (no)
+  :Display conflict or validation error;
+  :Prompt to resolve issue;
+endif
+stop
+@enduml

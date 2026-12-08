@@ -1,0 +1,14 @@
+@startuml
+start
+:Initiate App Deployment;
+:Retrieve dataset instances;
+while (More dataset instances to process?) is (yes)
+  if (Created by deployed app?) then (yes)
+    :Update instance to use updated shared dataset type;
+  else (no)
+    :Leave instance unchanged;
+  endif
+endwhile (no)
+:Maintain consistency without affecting external systems;
+stop
+@enduml

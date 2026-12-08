@@ -1,0 +1,14 @@
+@startuml
+start
+repeat
+  :Monitor dataset changes and periodic review triggers;
+  :Retrieve current dataset attributes;
+  if (Description is accurate and complete?) then (yes)
+    :No update needed;
+  else (no)
+    :Update dataset description;
+    :Validate for completeness;
+  endif
+repeat while (Project lifecycle is active?)
+stop
+@enduml

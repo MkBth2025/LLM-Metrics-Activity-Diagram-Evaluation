@@ -1,0 +1,28 @@
+@startuml
+|User|
+start
+:Identify doubt;
+:Formulate question;
+:Submit question;
+|Instructor|
+:Receive question;
+-> A;
+if (Is question clear?) then (no)
+  :Request clarification;
+  |User|
+  :Provide clarification;
+  |Instructor|
+  -> A;
+else (yes)
+  :Provide answer;
+endif
+|User|
+:Receive answer;
+:Read answer;
+if (Doubt clarified?) then (no)
+  :Formulate follow-up question;
+  -> A;
+else (yes)
+  stop
+endif
+@enduml

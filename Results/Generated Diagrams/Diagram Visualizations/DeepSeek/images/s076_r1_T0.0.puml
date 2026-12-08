@@ -1,0 +1,17 @@
+@startuml
+start
+:Manager opens message scheduling interface;
+:Click "Schedule New Message";
+:System displays scheduling form;
+:Enter message content; <<label: enter_content>>
+:Set start date/time and end date/time;
+:Submit form;
+if (Are dates valid?) then (yes)
+    :System saves message with schedule;
+    :Display confirmation;
+    stop
+else (no)
+    :Show error message;
+    -> enter_content;
+endif
+@enduml

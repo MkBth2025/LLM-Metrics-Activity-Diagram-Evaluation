@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Process book return;
+if (Is return late?) then (yes)
+  :Increment user's late return count;
+  if (Count >= 3?) then (yes)
+    :Block user account;
+    :Log violation;
+    :Notify user and admin;
+  else (no)
+    :Issue warning to user;
+  endif
+else (no)
+  :Record on-time return;
+endif
+stop
+@enduml
+```

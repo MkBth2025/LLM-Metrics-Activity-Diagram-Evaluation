@@ -1,0 +1,15 @@
+@startuml
+start
+:User chooses input method;
+if (Take a picture?) then (yes)
+  :Open camera;
+  :Capture image;
+else (no)
+  :Open file picker;
+  :Select image from device;
+endif
+:System analyzes image;
+:Retrieve video recommendations;
+:Display video recommendations to user;
+stop
+@enduml

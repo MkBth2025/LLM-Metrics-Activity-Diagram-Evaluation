@@ -1,0 +1,19 @@
+@startuml
+start
+:Admin identifies technical issue;
+:Admin drafts notification message;
+:Admin selects "All Users" as recipients;
+:Admin clicks Send;
+if (Confirm send?) then (Yes)
+  :System processes notification;
+  if (Delivery successful?) then (Yes)
+    :Users receive notification promptly;
+  else (No)
+    :System logs error;
+    :Admin is notified of failure;
+  endif
+else (No)
+  :Admin cancels or edits message;
+endif
+stop
+@enduml

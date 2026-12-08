@@ -1,0 +1,26 @@
+@startuml
+start
+:Faculty member logs into repository;
+:Select "Recommend Digital Collection";
+:Enter collection details\n(title, description, research purpose);
+:Submit recommendation;
+if (Form valid?) then (yes)
+  :Save recommendation as pending;
+  :Notify administrator of new recommendation;
+  partition "Administrator Review" {
+    :Administrator reviews recommendation;
+    if (Approved?) then (yes)
+      :Build digital collection;
+      :Notify faculty that collection is ready;
+      stop
+    else (no)
+      :Notify faculty of rejection with reason;
+      stop
+    endif
+  }
+else (no)
+  :Display validation errors;
+  :Allow correction;
+  -> Enter collection details;
+endif
+@enduml

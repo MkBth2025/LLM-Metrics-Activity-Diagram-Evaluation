@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Researcher requests dataset;
+:System retrieves raw dataset;
+if (Standardized metadata exists?) then (yes)
+  :Apply existing standardized metadata;
+else (no)
+  :Generate standardized metadata\nusing templates/ontologies;
+endif
+:System attaches standardized metadata;
+:System provides dataset with metadata to researcher;
+:Researcher reviews metadata for understanding;
+:Researcher shares data with metadata;
+stop
+@enduml
+```

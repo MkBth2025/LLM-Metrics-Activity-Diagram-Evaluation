@@ -1,0 +1,19 @@
+@startuml
+start
+:Log in as site admin;
+:Request list of classes in pending state;
+:Display list of pending classes;
+repeat
+  :Select a pending class;
+  :Review class details;
+  if (Approved?) then (yes)
+    :Update class status to approved;
+    :Class becomes active;
+  else (no)
+    :Do nothing (class remains pending);
+  endif
+repeat while (More pending classes to review?) is (yes)
+-> no;
+:Log out or end review session;
+stop
+@enduml

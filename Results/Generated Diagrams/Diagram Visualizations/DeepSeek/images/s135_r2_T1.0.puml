@@ -1,0 +1,12 @@
+@startuml
+start
+:Moderator selects to invite estimators;
+:Moderator enters estimator details (e.g., emails);
+if (Total invited estimators (existing + new) ≤ 15?) then (≤ 15)
+  :System sends invitations;
+  stop
+else (> 15)
+  :Display error: "Cannot invite more than 15 estimators.";
+  stop
+endif
+@enduml

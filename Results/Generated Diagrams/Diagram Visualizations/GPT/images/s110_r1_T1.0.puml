@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Open login page;
+:Enter username and password;
+:Submit login request;
+
+if (Account already locked?) then (yes)
+  :Deny login;
+  :Show account locked message;
+  stop
+else (no)
+  :Validate credentials;
+  if (Credentials valid?) then (yes)
+    :Reset failed login attempt counter;
+    :Grant access;
+    stop
+  else (no)
+    :Increment failed login attempt counter;
+    if (Failed attempts >= lock threshold?) then (yes)
+      :Temporarily lock account;
+      :Show account locked message;
+      stop
+    else (no)
+      :Deny login;
+      :Show invalid credentials message;
+      stop
+    endif
+  endif
+endif
+
+@enduml

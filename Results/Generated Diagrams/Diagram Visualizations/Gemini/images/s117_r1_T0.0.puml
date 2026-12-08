@@ -1,0 +1,19 @@
+@startuml
+start
+:Select work record;
+:Initiate supplementary file upload;
+:Select supplementary file (e.g., dataset, slideshow);
+if (Does file have a DOI?) then (yes)
+  :Enter existing DOI;
+else (no)
+  :Assign new DOI;
+endif
+:Upload file and DOI metadata;
+if (Upload successful?) then (yes)
+  :Link supplementary file to work;
+  :Provide complete representation of the work;
+else (no)
+  :Display upload error;
+endif
+stop
+@enduml

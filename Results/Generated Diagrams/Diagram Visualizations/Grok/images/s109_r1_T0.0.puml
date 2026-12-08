@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Initiate deployment of new app version;
+:Load app definition;
+:Get dataset type from app;
+if (Dataset type defined?) then (yes)
+  :Create dataset instances using app's dataset type;
+  :Deploy new version;
+  :Verify consistency across versions;
+else (no)
+  :Use default dataset type;
+  :Deploy new version;
+  :Log consistency warning;
+endif
+:Notify deployment complete;
+stop
+@enduml
+```

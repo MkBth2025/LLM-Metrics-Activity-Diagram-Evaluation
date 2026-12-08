@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Player opens graphics settings;
+:Game reads current graphics settings;
+:Game detects player hardware capabilities;
+:Compare graphics settings with hardware capabilities;
+
+if (Do settings exceed hardware capabilities?) then (Yes)
+  :Generate performance warning;
+  :Display warning to player;
+  if (Player adjusts settings?) then (Yes)
+    :Apply adjusted graphics settings;
+  else (No)
+    :Keep current graphics settings;
+  endif
+else (No)
+  :Accept graphics settings without warning;
+endif
+
+stop
+@enduml

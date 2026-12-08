@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open student portal;
+:Log in to account;
+
+if (Login successful?) then (yes)
+  :Navigate to "Previous Grades";
+  :System retrieves grade records;
+
+  if (Grades available?) then (yes)
+    :Display previous grades;
+    :Review academic performance;
+  else (no)
+    :Display "No grades available";
+  endif
+
+else (no)
+  :Display login error message;
+endif
+
+stop
+@enduml

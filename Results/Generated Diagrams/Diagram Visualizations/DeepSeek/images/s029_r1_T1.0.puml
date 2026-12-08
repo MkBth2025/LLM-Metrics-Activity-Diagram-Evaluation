@@ -1,0 +1,10 @@
+@startuml
+start
+:Book returned;
+if (Is return late?) then (yes)
+  :Notify user about violation;
+else (no)
+  :No notification;
+endif
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+start
+:Receive FABS submission update;
+if (Does update change publish status?) then (yes)
+  :Update submission publish status;
+  :Track submission state change;
+else (no)
+  :Process other updates;
+endif
+stop
+@enduml

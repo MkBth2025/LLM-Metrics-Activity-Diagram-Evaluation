@@ -1,0 +1,18 @@
+@startuml
+start
+:Select a specific file;
+if (Is file accessible?) then (yes)
+  :System reads file contents;
+  :Researcher asks a question;
+  if (Is question valid?) then (yes)
+    :System processes question against file contents;
+    :System displays answer;
+    :Researcher reads answer to understand contents;
+  else (no)
+    :System asks for question clarification;
+  endif
+else (no)
+  :System displays file access error;
+endif
+stop
+@enduml

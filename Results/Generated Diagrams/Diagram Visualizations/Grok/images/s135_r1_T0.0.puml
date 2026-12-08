@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Initiate invitation process\n(as Moderator);
+:Add estimators to the list;
+if (Number of estimators <= 15?) then (yes)
+  :Send invitations;
+  :Notify team members;
+else (no)
+  :Display error:\nMaximum 15 estimators allowed;
+  :Prompt to reduce list size;
+endif
+stop
+@enduml
+```

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Review late return reports;
+:Get list of users with violations;
+:Select user;
+:Get user's late return count;
+if (Count exceeds threshold?) then (yes)
+  :Block user account;
+  :Log blocking reason;
+  :Notify user of suspension;
+else (no)
+  :Issue warning;
+  :Continue monitoring;
+endif
+:Update system records;
+stop
+@enduml
+```

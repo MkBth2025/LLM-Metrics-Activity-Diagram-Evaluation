@@ -1,0 +1,16 @@
+@startuml
+start
+:User requests to view weight progress;
+if (Weight data exists?) then (yes)
+  :Retrieve weight records;
+  :Display weight change over time;
+  if (Filter by date range?) then (yes)
+    :Select start and end dates;
+    :Update display with filtered data;
+  else (no)
+  endif
+else (no)
+  :Show message "No weight data available";
+endif
+stop
+@enduml

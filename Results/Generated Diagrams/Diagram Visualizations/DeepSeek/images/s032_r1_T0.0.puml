@@ -1,0 +1,16 @@
+@startuml
+start
+:Receive update for FABS submission;
+:Validate update data;
+if (Is data complete and valid?) then (yes)
+  :Set publish status to "Ready to Publish";
+else (no)
+  if (Is data partially complete?) then (yes)
+    :Set publish status to "Draft";
+  else (no)
+    :Set publish status to "Rejected";
+  endif
+endif
+:Log publish status change;
+stop
+@enduml

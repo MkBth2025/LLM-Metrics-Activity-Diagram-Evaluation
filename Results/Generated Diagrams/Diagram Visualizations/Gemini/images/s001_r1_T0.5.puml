@@ -1,0 +1,17 @@
+@startuml
+start
+:Player determines they are stuck;
+:Player selects "Reload Checkpoint" from menu;
+:System intercepts reload request;
+if (Does a safe checkpoint exist?) then (yes)
+  :Retrieve last safe checkpoint data;
+  :Restore player position and state;
+  :Restore game world environment;
+else (no)
+  :Retrieve default level start data;
+  :Restart level from the beginning;
+endif
+:Clear stuck state;
+:Resume gameplay;
+stop
+@enduml

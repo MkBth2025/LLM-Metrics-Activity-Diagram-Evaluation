@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Monitor player performance metrics\n(success rate, completion time, errors);
+:Calculate player skill level;
+if (Skill Level) then (High)
+  :Increase difficulty\n(more enemies, faster timers, complex puzzles);
+elseif (Skill Level) then (Low)
+  :Decrease difficulty\n(fewer obstacles, more hints, slower pace);
+else (Balanced)
+  :Maintain current difficulty;
+endif
+:Apply updated difficulty settings\nto game mechanics;
+:Continue gameplay;
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:Access Neurohub file browser;
+:Select multiple files;
+:Choose new location or arrangement;
+if (Are files locked by background processing?) then (yes)
+  :Show warning message;
+else (no)
+  :Move and rearrange files;
+  :Update file browser view;
+endif
+stop
+@enduml

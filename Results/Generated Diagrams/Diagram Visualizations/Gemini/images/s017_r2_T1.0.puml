@@ -1,0 +1,18 @@
+@startuml
+start
+:Teacher views student questions;
+:Teacher submits answer to a question;
+if (Is answer valid?) then (yes)
+  :System saves the answer;
+  :System retrieves student details;
+  if (Student has notifications enabled?) then (yes)
+    :System generates notification message;
+    :System sends notification to student;
+  else (no)
+    :System skips notification;
+  endif
+else (no)
+  :System displays error message to Teacher;
+endif
+stop
+@enduml

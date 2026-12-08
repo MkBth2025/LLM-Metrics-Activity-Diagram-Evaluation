@@ -1,0 +1,11 @@
+# Versions used to produce the reported results (Python 3.13; tested on 3.12 and 3.13).
+# The spaCy model, WordNet data and PlantUML jar are vendored under vendor/ and are NOT installed from the network.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+openpyxl==3.1.5
+networkx==3.7
+statsmodels==0.15.0
+spacy==3.8.18
+nltk==3.10.4
+matplotlib==3.11.2   # figures of the full-dataset metric runs only

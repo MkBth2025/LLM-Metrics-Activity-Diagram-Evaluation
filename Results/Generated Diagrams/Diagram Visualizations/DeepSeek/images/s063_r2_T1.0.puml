@@ -1,0 +1,18 @@
+@startuml
+start
+:Enter applicant information;
+:Upload required documents;
+if (Information complete and documents valid?) then (yes)
+  :Submit application;
+  if (Application submitted successfully?) then (yes)
+    :Show confirmation;
+    stop
+  else (no)
+    :Show error message;
+    stop
+  endif
+else (no)
+  :Highlight missing/invalid fields;
+  stop
+endif
+@enduml

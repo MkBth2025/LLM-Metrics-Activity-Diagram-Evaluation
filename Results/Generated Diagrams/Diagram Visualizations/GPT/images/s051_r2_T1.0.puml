@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Open fitness app;
+:Navigate to weekly workout plan;
+
+if (User is authenticated?) then (yes)
+  :Retrieve weekly workout plan;
+  if (Workout plan available?) then (yes)
+    :Display weekly workout plan;
+    :Review workouts for each day;
+  else (no)
+    :Display message "No workout plan available";
+  endif
+else (no)
+  :Prompt user to log in;
+endif
+
+stop
+@enduml

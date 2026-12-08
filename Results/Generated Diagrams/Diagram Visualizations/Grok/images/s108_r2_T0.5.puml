@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Identify research materials\nand need for digital collection;
+:Access institutional repository;
+:Navigate to "Recommend Collection" feature;
+:Fill out recommendation form:\n- Collection title\n- Description\n- Materials list\n- Research justification;
+:Submit recommendation;
+if (Is submission valid?) then (yes)
+  :System records recommendation;
+  :Notify repository manager\nfor review and potential build;
+  :Receive submission confirmation;
+else (no)
+  :Display validation errors;
+  :Revise form details;
+  repeat while (More revisions needed?) is (yes)
+endif
+stop
+@enduml
+```

@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Initiate add new dataset;
+:Enter dataset details;
+:Set initial state to hidden;
+:Submit creation request;
+:System creates dataset in hidden state;
+:Work on dataset\n(edit metadata, upload data, etc.);
+if (Ready to publish?) then (yes)
+  :Update state to public;
+  :Make dataset discoverable;
+else (no)
+  :Continue working in hidden state;
+endif
+stop
+@enduml
+```

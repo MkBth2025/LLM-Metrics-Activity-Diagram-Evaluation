@@ -1,0 +1,10 @@
+@startuml
+start
+:Player performs task;
+if (Task completed?) then (yes)
+  :Unlock in-game item;
+  stop
+else (no)
+  stop
+endif
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Receive book request;
+:Check book availability;
+if (Book available?) then (yes)
+  :Lend book to patron;
+else (no)
+  :Add patron to waiting list;
+  :Record request date;
+  :Notify patron of position;
+endif
+:Update records;
+stop
+@enduml
+```

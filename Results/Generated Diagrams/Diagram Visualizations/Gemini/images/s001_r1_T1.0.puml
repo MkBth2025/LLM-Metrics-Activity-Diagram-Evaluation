@@ -1,0 +1,14 @@
+@startuml
+start
+:Player triggers reload;
+:System locates last safe checkpoint;
+if (Safe checkpoint exists?) then (yes)
+  :Load game state from checkpoint;
+  :Restore player position and inventory;
+else (no)
+  :Load default level start state;
+  :Spawn player at level start;
+endif
+:Resume gameplay;
+stop
+@enduml

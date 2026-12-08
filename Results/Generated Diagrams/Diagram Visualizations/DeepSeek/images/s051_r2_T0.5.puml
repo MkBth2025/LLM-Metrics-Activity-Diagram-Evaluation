@@ -1,0 +1,12 @@
+@startuml
+start
+:Open Workout App;
+:Navigate to Weekly Plan;
+:System retrieves workout plan;
+if (Plan exists?) then (yes)
+  :Display weekly workout plan;
+else (no)
+  :Display "No plan available" message;
+endif
+stop
+@enduml

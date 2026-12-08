@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Define specific research topic;
+:Access Cornell University website;
+:Navigate to faculty directory or research portal;
+:Perform keyword search for the topic;
+
+if (Matching researchers found?) then (yes)
+  :Review selected researcher profiles;
+  :Analyze publications, projects and expertise;
+  :Evaluate program fit and mentorship potential;
+  :Decide to pursue studies or research at Cornell;
+else (no)
+  :Record no active research in area;
+  :Consider alternative topics or institutions;
+endif
+
+stop
+@enduml
+```

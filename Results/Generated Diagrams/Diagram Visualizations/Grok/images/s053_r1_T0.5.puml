@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Library staff enters search query;
+:Query internal collection;
+if (Items found internally?) then (yes)
+  :Add internal items to results;
+else (no)
+  :Skip internal results;
+endif
+:Query external trusted systems;
+:Retrieve metadata and access links;
+:Merge internal and external results;
+:Display unified search results;
+:Staff selects item for access;
+if (Item from external system?) then (yes)
+  :Provide seamless access via integration;
+else (no)
+  :Provide direct local access;
+endif
+stop
+@enduml
+```

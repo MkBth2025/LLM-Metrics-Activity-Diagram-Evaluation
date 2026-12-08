@@ -1,0 +1,22 @@
+@startuml
+title Limit Simultaneous Cryptocurrency Purchases
+
+start
+:Admin configures maximum simultaneous cryptocurrency purchases limit;
+:Store limit in system configuration;
+
+:User initiates purchase of multiple cryptocurrencies;
+
+:Retrieve admin-defined limit (maxCount);
+:Count distinct cryptocurrencies in user's order (orderCount);
+
+if (orderCount > maxCount?) then (yes)
+  :Display error: "You can purchase up to {maxCount} cryptocurrencies at once.";
+  stop
+else (no)
+  :Process purchase transaction;
+  :Confirm purchase to user;
+  stop
+endif
+
+@enduml

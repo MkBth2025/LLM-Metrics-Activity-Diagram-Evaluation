@@ -1,0 +1,13 @@
+@startuml
+start
+:Load visualization data;
+:Determine available years in data;
+if (Multiple years exist?) then (yes)
+  :Identify most recent year;
+  :Set as default year;
+else (no)
+  :Use the single year as default;
+endif
+:Display visualization with default year's data;
+stop
+@enduml

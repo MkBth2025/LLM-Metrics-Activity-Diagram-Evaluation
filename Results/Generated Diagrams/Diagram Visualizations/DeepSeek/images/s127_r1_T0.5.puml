@@ -1,0 +1,16 @@
+@startuml
+start
+:Student enters desired number of credits;
+:Retrieve student's GPA;
+if (GPA < 2.0?) then (yes)
+  :Set maximum allowed credits to 12;
+else (no)
+  :Set maximum allowed credits to 18;
+endif
+while (desired credits > maximum allowed credits?) is (true)
+  :Display error: "Credit limit exceeded.\nPlease reduce credits.";
+  :Student re-enters desired credits;
+endwhile (false)
+:Enroll student in courses;
+stop
+@enduml

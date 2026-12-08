@@ -1,0 +1,16 @@
+@startuml
+start
+:User attempts login;
+if (Simultaneous login detected?) then (yes)
+  :Terminate existing session(s);
+else (no)
+endif
+:Proceed with authentication;
+if (Credentials valid?) then (yes)
+  :Create new session;
+  stop
+else (no)
+  :Display error;
+  stop
+endif
+@enduml

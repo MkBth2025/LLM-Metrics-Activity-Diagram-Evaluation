@@ -1,0 +1,18 @@
+@startuml
+start
+:Manager selects an item to manage financial responsibility;
+if (Financial responsibility assigned?) then (no)
+  :Enter contact details of responsible party;
+  :Assign financial responsibility;
+  stop
+else (yes)
+  :Display current responsible party and contact details;
+  if (Need to update?) then (yes)
+    :Edit contact details;
+    :Update responsibility record;
+  else (no)
+    :No changes;
+  endif
+  stop
+endif
+@enduml

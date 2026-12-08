@@ -1,0 +1,21 @@
+@startuml
+title Inform Researchers about Cornell's Repository System
+
+start
+:Retrieve latest funder open access requirements;
+:Obtain list of researchers
+(e.g., from grant management system);
+:Select first researcher;
+while (Researcher available?) is (yes)
+  if (Researcher has funder open access requirement?) then (yes)
+    :Inform researcher about specific
+repository compliance requirements;
+  else (no)
+    :Inform researcher about general
+repository benefits and options;
+  endif
+  :Log communication in tracking system;
+  :Select next researcher;
+endwhile (no)
+stop
+@enduml

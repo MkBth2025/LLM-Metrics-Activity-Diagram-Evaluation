@@ -1,0 +1,26 @@
+@startuml
+start
+:User selects "View Borrowing History";
+if (User authenticated?) then (No)
+  :System prompts login;
+  :User enters credentials and logs in;
+  :System validates credentials;
+  if (Valid?) then (Yes)
+    :Continue to history;
+  else (No)
+    :Show error message;
+    stop
+  endif
+else (Yes)
+endif
+:System retrieves all borrowing records;
+:Display default borrowing history (all time);
+:User chooses a time period filter;
+if (Apply filter?) then (Yes)
+  :Retrieve records within selected period;
+  :Update display with filtered results;
+else (No)
+  :Keep current display;
+endif
+stop
+@enduml

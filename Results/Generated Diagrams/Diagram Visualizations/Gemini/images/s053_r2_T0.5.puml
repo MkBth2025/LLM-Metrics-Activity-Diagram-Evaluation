@@ -1,0 +1,28 @@
+@startuml
+start
+:Initiate external system synchronization;
+:Connect to external trusted system;
+if (Connection successful?) then (yes)
+  :Fetch digital item metadata;
+  if (Items retrieved successfully?) then (yes)
+    :Parse and map metadata to local format;
+    if (Item already in local index?) then (yes)
+      :Update existing search record;
+    else (no)
+      :Create new search record;
+    endif
+    :Commit changes to local search index;
+    :Staff member enters search query;
+    :System queries unified search index;
+    :Display combined internal and external results;
+    :Provide seamless access to digital item;
+  else (no)
+    :Log data retrieval error;
+    :Notify library staff;
+  endif
+else (no)
+  :Log connection error;
+  :Notify library staff;
+endif
+stop
+@enduml

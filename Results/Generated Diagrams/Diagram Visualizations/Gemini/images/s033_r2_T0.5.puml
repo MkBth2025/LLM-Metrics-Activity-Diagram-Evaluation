@@ -1,0 +1,15 @@
+@startuml
+start
+:Developer initiates data update;
+:Data repository detects update;
+:Forward data to third-party validation service;
+:Validate data;
+if (Is data valid?) then (yes)
+  :Return validation success;
+  :Apply data update;
+else (no)
+  :Return validation failure;
+  :Abort data update;
+endif
+stop
+@enduml

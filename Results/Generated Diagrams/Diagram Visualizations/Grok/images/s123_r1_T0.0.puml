@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Log into enrollment system;
+:Browse available elective courses;
+:Select desired elective courses;
+:Submit enrollment request;
+if (Exceeds credit limit?) then (yes)
+  :Submit credit overload request;
+  if (Request approved?) then (yes)
+    :Enroll in selected courses;
+  else (no)
+    :Display denial notification;
+    :Suggest alternative options;
+    stop
+  endif
+else (no)
+  :Enroll in selected courses;
+endif
+:Display enrollment confirmation;
+stop
+@enduml
+```

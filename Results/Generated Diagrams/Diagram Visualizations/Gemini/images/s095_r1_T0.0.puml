@@ -1,0 +1,13 @@
+@startuml
+start
+:Select asset to store;
+:Choose target currency;
+if (Is currency supported?) then (yes)
+  :Deposit or convert asset;
+  :Store asset in selected currency balance;
+  :View flexible multi-currency portfolio;
+else (no)
+  :Show unsupported currency error;
+endif
+stop
+@enduml

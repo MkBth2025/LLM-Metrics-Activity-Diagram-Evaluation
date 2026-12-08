@@ -1,0 +1,25 @@
+@startuml
+start
+:Navigate to pending classes view;
+:View all classes in pending state;
+:Select a class to review;
+:Review class details;
+
+if (Approve class?) then (yes)
+    :Approve the class;
+    :Update class status to approved;
+    #palegreen:Notify instructor of approval;
+else (no)
+    :Reject the class;
+    :Provide rejection reason;
+    :Update class status to rejected;
+    #salmon:Notify instructor of rejection;
+endif
+
+if (More pending classes to review?) then (yes)
+    :Return to pending classes list;
+else (no)
+    stop
+endif
+
+@enduml

@@ -1,0 +1,16 @@
+model,temperature,n_pairs_total,n_pairs_included,n_pairs_excluded
+Claude,T 0.0,150,150,0
+Claude,T 0.5,150,150,0
+Claude,T 1.0,150,150,0
+DeepSeek,T 0.0,150,149,1
+DeepSeek,T 0.5,150,149,1
+DeepSeek,T 1.0,150,150,0
+GPT,T 0.0,150,150,0
+GPT,T 0.5,150,150,0
+GPT,T 1.0,150,150,0
+Gemini,T 0.0,150,150,0
+Gemini,T 0.5,150,150,0
+Gemini,T 1.0,150,150,0
+Grok,T 0.0,150,150,0
+Grok,T 0.5,150,150,0
+Grok,T 1.0,150,150,0

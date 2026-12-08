@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:Log into repository system;
+:Navigate to "Recommend Digital Collection" section;
+:Identify research need and collection scope;
+:Fill out recommendation form\n(title, description, justification,\nrelevant resources);
+:Submit recommendation;
+
+if (Is submission valid?) then (yes)
+  :System records recommendation;
+  :Notify collection development team;
+  :Send confirmation to faculty;
+else (no)
+  :Display validation errors;
+  :Return to form for corrections;
+endif
+
+stop
+@enduml
+```

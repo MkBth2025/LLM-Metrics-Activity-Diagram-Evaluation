@@ -1,0 +1,29 @@
+@startuml
+start
+
+:Open account registration page;
+:Enter personal details;
+:Choose notification preferences;
+:Submit registration form;
+
+if (Form valid?) then (yes)
+  :Create personal account;
+  :Store email notification preferences;
+  :Send account confirmation;
+  :Receive notifications when new report or dataset versions are available;
+else (no)
+  :Display validation errors;
+  :Correct entered information;
+  :Resubmit registration form;
+  if (Form valid?) then (yes)
+    :Create personal account;
+    :Store email notification preferences;
+    :Send account confirmation;
+    :Receive notifications when new report or dataset versions are available;
+  else (no)
+    :Cancel registration or retry later;
+  endif
+endif
+
+stop
+@enduml

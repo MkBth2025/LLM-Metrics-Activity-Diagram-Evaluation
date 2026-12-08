@@ -1,0 +1,24 @@
+@startuml
+start
+:Admin logs in;
+:Navigate to "Pending Classes";
+:System fetches classes in "pending" status;
+if ( Pending classes found? ) then ( yes )
+  :Display list of pending classes;
+  :Admin selects a class;
+  :System shows class details;
+  :Admin reviews class;
+  if ( Approve? ) then ( yes )
+    :Approve class;
+  else ( no )
+  endif
+  if ( Review another class? ) then ( yes )
+    -> :Admin selects a class;
+  else ( no )
+    stop
+  endif
+else ( no )
+  :Show "No pending classes" message;
+  stop
+endif
+@enduml

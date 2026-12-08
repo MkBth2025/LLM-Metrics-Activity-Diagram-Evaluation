@@ -1,0 +1,11 @@
+@startuml
+start
+:Player completes a level;
+if (Is network available?) then (yes)
+  :Retrieve leaderboard data;
+  :Display leaderboard with player progress;
+else (no)
+  :Display "Leaderboard unavailable offline" message;
+endif
+stop
+@enduml

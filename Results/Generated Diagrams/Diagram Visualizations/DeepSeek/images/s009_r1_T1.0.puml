@@ -1,0 +1,12 @@
+@startuml
+start
+:Schedule triggers weekly report;
+:Retrieve workouts for past week;
+if (Workouts found?) then (yes)
+  :Generate performance report;
+  :Send report to user;
+else (no)
+  :Log no workouts;
+endif
+stop
+@enduml

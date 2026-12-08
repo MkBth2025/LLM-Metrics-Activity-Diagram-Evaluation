@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:User navigates to Profile section;
+
+if (User is logged in?) then (yes)
+  :Load user profile data;
+  :Request account balance from server;
+  
+  if (Server responds successfully?) then (yes)
+    :Retrieve account balance data;
+    :Display account balance in profile;
+    :User views financial status;
+  else (no)
+    :Display error message;
+    :Prompt user to try again;
+    if (User retries?) then (yes)
+      :Request account balance from server;
+    else (no)
+      :Return to profile without balance;
+    endif
+  endif
+
+else (no)
+  :Redirect to login page;
+  :User enters credentials;
+  
+  if (Login successful?) then (yes)
+    :Load user profile data;
+    :Request account balance from server;
+    :Display account balance in profile;
+    :User views financial status;
+  else (no)
+    :Display login error message;
+    :Prompt user to re-enter credentials;
+  endif
+endif
+
+stop
+@enduml
+```

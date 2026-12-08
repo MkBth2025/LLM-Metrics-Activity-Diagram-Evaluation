@@ -1,0 +1,40 @@
+@startuml
+start
+
+:Open ALFRED;
+:Access cultural content section;
+:Choose "Art Exhibitions or Museums";
+
+if (Search by preference?) then (yes)
+  :Enter preferences\n(e.g., location, type, date);
+  :ALFRED searches matching content;
+else (no)
+  :Browse available exhibitions\nand museums;
+endif
+
+:Display list of cultural content;
+
+if (Content found?) then (yes)
+  :Select exhibition or museum;
+  :View details\n(description, location, schedule, accessibility info);
+
+  if (Want more information?) then (yes)
+    :Explore additional details\nand related recommendations;
+  else (no)
+  endif
+
+  :Decide whether to save or continue browsing;
+
+  if (Save content?) then (yes)
+    :Save to favorites or personal list;
+  else (no)
+  endif
+
+  :Continue exploring cultural content;
+else (no)
+  :Show message "No matching content found";
+  :Suggest adjusting preferences\nor browsing all content;
+endif
+
+stop
+@enduml

@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Player progresses through the game;
+
+while (Game is running?) is (yes)
+  if (Key moment reached?) then (yes)
+    :Capture current game state;
+    :Validate save data;
+    if (Save data valid?) then (yes)
+      :Write autosave file;
+      :Confirm autosave completed;
+    else (no)
+      :Log autosave failure;
+    endif
+  else (no)
+    :Continue gameplay;
+  endif
+endwhile (no)
+
+stop
+@enduml

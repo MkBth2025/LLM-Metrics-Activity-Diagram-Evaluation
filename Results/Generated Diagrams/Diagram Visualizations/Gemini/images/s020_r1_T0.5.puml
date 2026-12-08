@@ -1,0 +1,16 @@
+@startuml
+start
+:Access student records system;
+:Retrieve student roster;
+while (More students to review?) is (yes)
+  :Get student assignment data;
+  :Count missing assignments;
+  if (Missing assignments exceed threshold?) then (yes)
+    :Flag student for excessive missing assignments;
+  else (no)
+  endif
+endwhile (no)
+:Generate report of flagged students;
+:Take action to maintain academic standards;
+stop
+@enduml

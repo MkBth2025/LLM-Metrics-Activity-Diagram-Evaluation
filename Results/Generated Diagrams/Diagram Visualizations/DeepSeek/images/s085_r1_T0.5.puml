@@ -1,0 +1,23 @@
+@startuml
+start
+:Receive digital asset for storage;
+:Apply redundancy storage policy (e.g., replicate 3 copies);
+fork
+  :Store copy on primary server;
+fork again
+  :Store copy on secondary cloud;
+fork again
+  :Store copy on tape archive;
+end fork
+:Register copies in asset catalog;
+repeat
+  :Monitor copies integrity;
+  if (Is any copy lost or corrupted?) then (yes)
+    :Identify a healthy redundant copy;
+    :Recover data from the healthy copy;
+    :Restore the corrupted/lost copy;
+  endif
+repeat while (System is running?) is (yes)
+-> no;
+stop
+@enduml

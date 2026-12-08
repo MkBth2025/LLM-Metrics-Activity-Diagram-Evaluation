@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+:Access Archival Management System;
+:Select Operation;
+
+if (Operation) then (Create)
+  :Enter archival description details;
+  :Validate input;
+  if (Valid?) then (yes)
+    :Save to repository;
+    :Confirm creation;
+  else (no)
+    :Show validation error;
+    detach
+  endif
+elseif (Update) then
+  :Search and select description;
+  :Modify details;
+  :Validate changes;
+  if (Valid?) then (yes)
+    :Update repository record;
+    :Confirm update;
+  else (no)
+    :Show validation error;
+    detach
+  endif
+elseif (Delete) then
+  :Select description to delete;
+  :Confirm deletion;
+  if (Confirmed?) then (yes)
+    :Delete from repository;
+    :Confirm deletion;
+  else (no)
+    :Cancel operation;
+    detach
+  endif
+else (Cancel)
+  :Cancel operation;
+  stop
+endif
+
+:Maintain accurate repository records;
+stop
+@enduml
+```

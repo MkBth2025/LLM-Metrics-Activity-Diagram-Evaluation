@@ -1,0 +1,23 @@
+@startuml
+start
+:Access Admin System;
+:Navigate to Training Coordinator Dashboard;
+:Select Training Session;
+:Retrieve Attendee Registration List;
+if (Filter attendees by status?) then (yes)
+  :Open Status Filter Menu;
+  if (Monitor Attendance?) then (yes)
+    :View Present Attendees;
+  else (no)
+    if (Monitor Refunds?) then (yes)
+      :View Refunded Attendees;
+    else (no)
+      :View No-show Attendees;
+    endif
+  endif
+else (no)
+  :View Complete Registration Status List;
+endif
+:Update or Export Tracking Data;
+stop
+@enduml

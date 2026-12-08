@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Navigate to Scheduled Messages section;
+:Create new system-wide message;
+:Enter message content;
+:Set start time;
+:Set end time;
+if (Is time period valid?) then (yes)
+  :Select event type (e.g. downtime);
+  if (Schedule conflicts with existing?) then (yes)
+    :Review and resolve conflict;
+  else (no)
+  endif
+  :Save scheduled message;
+  :Confirm activation for display period;
+else (no)
+  :Display validation error;
+  :Edit time settings;
+endif
+stop
+@enduml
+```

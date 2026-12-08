@@ -1,0 +1,46 @@
+```plantuml
+@startuml
+start
+
+:User logs into profile;
+:Navigate to Book Request section;
+:Search for desired book;
+
+if (Book found in catalog?) then (yes)
+  if (Book already available in library?) then (yes)
+    :Notify user book is already available;
+    :User accesses book directly;
+  else (no)
+    :User submits book request;
+    :System records request details;
+    :Request sent to librarian/admin for review;
+    if (Request approved?) then (yes)
+      :Library acquires the book;
+      :User notified of book availability;
+      :User accesses desired book;
+    else (no)
+      :User notified of rejection;
+      :Reason for rejection provided;
+    endif
+  endif
+else (no)
+  :User enters book details manually;
+  :Title, Author, ISBN, etc.;
+  :User submits book request;
+  :System records request details;
+  :Request sent to librarian/admin for review;
+  if (Request approved?) then (yes)
+    :Library acquires the book;
+    :User notified of book availability;
+    :User accesses desired book;
+  else (no)
+    :User notified of rejection;
+    :Reason for rejection provided;
+  endif
+endif
+
+:Request process completed;
+
+stop
+@enduml
+```

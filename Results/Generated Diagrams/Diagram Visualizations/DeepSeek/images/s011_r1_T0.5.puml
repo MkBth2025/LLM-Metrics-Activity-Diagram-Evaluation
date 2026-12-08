@@ -1,0 +1,11 @@
+@startuml
+start
+:User selects a course and requests related recommendations;
+:System retrieves current course metadata (category, tags, etc.);
+if (Related courses exist?) then (yes)
+  :Display list of recommended related courses;
+else (no)
+  :Show "No related courses found" message;
+endif
+stop
+@enduml

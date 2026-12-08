@@ -1,0 +1,25 @@
+@startuml
+start
+:Student accesses academic portal;
+if (Authenticated?) then (no)
+  :Redirect to login;
+  :Enter credentials;
+  if (Valid credentials?) then (no)
+    :Show error message;
+    stop
+  else (yes)
+    :Proceed to dashboard;
+  endif
+else (yes)
+  :Proceed to dashboard;
+endif
+:Navigate to "My Grades" section;
+if (Select specific semester/course?) then (yes)
+  :Choose semester or course;
+else (no)
+  :Show all available grades;
+endif
+:System retrieves grade data;
+:Display grades to student;
+stop
+@enduml

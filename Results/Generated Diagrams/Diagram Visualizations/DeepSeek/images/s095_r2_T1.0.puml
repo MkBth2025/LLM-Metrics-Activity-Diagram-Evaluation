@@ -1,0 +1,16 @@
+@startuml
+start
+:Enter asset identifier;
+repeat
+  :Select currency;
+  :Enter amount;
+  if (Is data valid?) then (yes)
+    :Store asset record with currency and amount;
+  else (no)
+    :Display error message;
+    stop
+  endif
+repeatwhile (Add another currency for this asset?) is (yes)
+-> no;
+stop
+@enduml

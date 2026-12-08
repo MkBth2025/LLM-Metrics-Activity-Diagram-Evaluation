@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:User requests to view weekly workout plan;
+:Retrieve user's weekly plan from database;
+if (Plan exists for current week?) then (yes)
+  :Display weekly workout plan;
+  :User reviews and tracks routine;
+else (no)
+  :Display "No workout plan available this week";
+endif
+stop
+@enduml
+```

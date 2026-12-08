@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Log in to student portal;
+:Navigate to Grades section;
+:System queries previous grades;
+if (Grades found?) then (yes)
+  :Display grades and scores;
+  :Review grades to monitor performance;
+else (no)
+  :Show "No previous grades" message;
+endif
+stop
+@enduml
+```

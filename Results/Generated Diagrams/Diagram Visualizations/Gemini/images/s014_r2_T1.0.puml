@@ -1,0 +1,11 @@
+@startuml
+start
+:Analyze data reproduction efficiency;
+if (Can data be reproduced efficiently?) then (yes)
+  :Decide storage strategy for reproducible data;
+else (no)
+  :Decide storage strategy for non-reproducible data;
+endif
+:Implement chosen storage method;
+stop
+@enduml

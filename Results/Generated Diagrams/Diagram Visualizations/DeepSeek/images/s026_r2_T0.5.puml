@@ -1,0 +1,15 @@
+@startuml
+start
+:Admin identifies a reserved book is now available;
+:Admin checks reservation list for the book;
+if (Are there active reservations?) then (yes)
+  :Retrieve waiting users;
+  repeat
+    :Notify next user (e.g., email/SMS);
+  repeat while (More users in queue?) is (yes)
+  -> no;
+  stop
+else (no)
+  stop
+endif
+@enduml

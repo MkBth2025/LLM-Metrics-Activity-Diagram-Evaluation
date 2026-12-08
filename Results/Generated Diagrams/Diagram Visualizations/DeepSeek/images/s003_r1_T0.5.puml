@@ -1,0 +1,13 @@
+@startuml
+start
+:Enter PIN;
+:Validate PIN;
+if (PIN is valid?) then (yes)
+  :Show total balance;
+  stop
+else (no)
+  :Show error message;
+  :Retry? (optional);
+  stop
+endif
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+
+:Publisher selects deleted data package;
+:Request restore action;
+
+if (Restore successful?) then (yes)
+  :Mark data package as active;
+  :Make data package visible again;
+else (no)
+  :Show restore failure message;
+endif
+
+stop
+@enduml

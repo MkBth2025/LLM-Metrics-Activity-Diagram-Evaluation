@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Admin logs into the system;
+:Open admin dashboard;
+:Request access to academic data;
+
+if (Authorized as admin?) then (yes)
+  :View all courses;
+  :View all instructor information;
+  :Manage academic data;
+else (no)
+  :Display access denied message;
+endif
+
+stop
+@enduml

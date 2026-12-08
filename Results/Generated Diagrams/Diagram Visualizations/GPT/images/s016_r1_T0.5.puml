@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Site administrator wants to understand
+how similar organizations manage content;
+
+:Identify similar organizations;
+:Research their content management practices;
+:Collect examples of workflows,
+governance, and publishing approaches;
+
+if (Sufficient information gathered?) then (yes)
+  :Analyze and compare practices;
+  :Identify effective patterns
+  and relevant insights;
+  :Use findings to make informed decisions
+  about effective practices;
+else (no)
+  :Seek additional sources
+  and organizations;
+  :Continue gathering information;
+  :Analyze and compare practices;
+  :Identify effective patterns
+  and relevant insights;
+  :Use findings to make informed decisions
+  about effective practices;
+endif
+
+stop
+@enduml

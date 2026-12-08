@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Update shared dataset types;
+:Deploy application;
+:Retrieve dataset instances;
+if (Instance created by my app?) then (yes)
+  :Apply updated shared dataset type;
+  :Update instance reference;
+else (no)
+  :Leave instance unchanged;
+endif
+:Ensure external systems unaffected;
+stop
+@enduml
+```

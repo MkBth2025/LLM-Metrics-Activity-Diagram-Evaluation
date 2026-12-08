@@ -1,0 +1,15 @@
+@startuml
+start
+:Provide personal information;
+:Upload required documents;
+:Submit application;
+:System validates completeness;
+while (Application incomplete?) is (yes)
+  :Notify applicant of missing items;
+  :Applicant provides missing information/documents;
+  :Submit application;
+  :System validates completeness;
+endwhile (no)
+:Confirm submission (application initiated);
+stop
+@enduml

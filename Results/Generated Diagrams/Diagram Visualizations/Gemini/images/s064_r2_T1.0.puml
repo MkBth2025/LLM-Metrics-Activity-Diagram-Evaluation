@@ -1,0 +1,13 @@
+@startuml
+start
+:Player engages in task;
+:System tracks progress;
+if (Is task completed?) then (yes)
+  :Identify associated item reward;
+  :Unlock in-game item;
+  :Update player progression;
+else (no)
+  :Keep item locked;
+endif
+stop
+@enduml

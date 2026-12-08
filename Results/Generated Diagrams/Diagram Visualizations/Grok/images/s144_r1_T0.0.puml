@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Start game session;
+:Monitor player progress;
+if (Key moment reached?) then (yes)
+  :Autosave game state;
+  :Mark as critical checkpoint;
+else (no)
+  :Continue gameplay;
+endif
+:Player may quit or continue;
+if (Resume later?) then (yes)
+  :Load last critical save point;
+else (no)
+  :End session;
+endif
+stop
+@enduml
+```

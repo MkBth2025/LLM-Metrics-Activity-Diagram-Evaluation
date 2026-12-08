@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+
+:Collect all research outputs/publications;
+:Initialize attribution check;
+
+while (More outputs to process?) is (yes)
+  :Review current affiliation metadata;
+  if (Properly attributed to our affiliation?) then (yes)
+    :Mark as verified;
+  else (no)
+    :Update record with correct affiliation;
+    :Submit updated record to relevant systems\n(publisher, ORCID, Scopus, etc.);
+    :Confirm successful update;
+  endif
+endwhile (no)
+
+:Verify all records appear in citation indexes;
+if (All data contributes to our metrics?) then (yes)
+  :Generate compliance report;
+else (no)
+  :Flag remaining issues for manual correction;
+  :Repeat attribution process;
+endif
+
+stop
+@enduml
+```

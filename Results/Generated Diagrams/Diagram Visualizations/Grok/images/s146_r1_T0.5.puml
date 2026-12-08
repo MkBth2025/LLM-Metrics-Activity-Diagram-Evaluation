@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+title Managed Backup Protocol
+
+start
+
+:Initialize Backup Process;
+:Authenticate Administrator;
+:Load Backup Configuration;
+
+if (Configuration Valid?) then (yes)
+  :Identify Data Sources;
+  :Execute Backup (Full/Incremental);
+  :Encrypt Backup Data;
+  :Transfer to Secure Storage;
+  :Verify Backup Integrity;
+  
+  if (Integrity Valid?) then (yes)
+    :Update Backup Logs;
+    :Notify Admin of Success;
+    :Schedule Next Backup;
+  else (no)
+    :Log Verification Failure;
+    :Alert Administrator;
+    :Trigger Recovery Procedure;
+  endif
+else (no)
+  :Configure Backup Settings;
+  :Validate New Configuration;
+  :Notify Admin of Configuration Update;
+endif
+
+stop
+
+@enduml
+```

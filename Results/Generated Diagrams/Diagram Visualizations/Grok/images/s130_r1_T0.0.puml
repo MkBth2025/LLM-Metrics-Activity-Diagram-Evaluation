@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Receive request for unavailable book;
+:Check book status;
+if (Book available?) then (yes)
+  :Issue book to patron;
+else (no)
+  if (Waiting list exists?) then (yes)
+    :Append patron to waiting list;
+  else (no)
+    :Create new waiting list;
+    :Add patron to waiting list;
+  endif
+  :Record demand data;
+  :Notify patron of position;
+endif
+:Update demand metrics;
+stop
+@enduml
+```

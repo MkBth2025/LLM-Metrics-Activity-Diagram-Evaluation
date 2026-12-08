@@ -1,0 +1,18 @@
+@startuml
+start
+:Initiate planning activity;
+if (Activity Type?) then (Plan Amendment)
+  :Conduct Plan Amendment;
+else (Planning Study)
+  :Conduct Planning Study;
+endif
+:Record ongoing work;
+:Record location-based information;
+if (Is the activity complete?) then (yes)
+  :Record outcomes;
+else (no)
+  :Track as ongoing work;
+endif
+:Save plan records;
+stop
+@enduml

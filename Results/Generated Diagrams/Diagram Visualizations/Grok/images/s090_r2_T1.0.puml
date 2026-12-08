@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Access Property Search Module;
+:Enter search criteria\n(address, parcel ID, owner name, etc.);
+:Submit search;
+if (Records found?) then (yes)
+  :Retrieve current ownership;
+  :Retrieve historical ownership;
+  :Retrieve permits;
+  :Retrieve applications;
+  :Display property information;
+else (no)
+  :Show "No matching records found";
+endif
+stop
+@enduml
+```

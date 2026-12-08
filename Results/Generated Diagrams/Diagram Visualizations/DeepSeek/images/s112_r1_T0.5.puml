@@ -1,0 +1,21 @@
+@startuml
+start
+:User opens ALFRED;
+:ALFRED greets and asks "What would you like to learn about?";
+repeat
+  :User selects interest;
+  if (Interest type?) then (Art exhibitions)
+    :Display list of art exhibitions;
+    :User views an exhibition;
+    :Show exhibition details (dates, description, location);
+  elseif (Museums)
+    :Display list of museums;
+    :User views a museum;
+    :Show museum details (hours, exhibits, location);
+  else (Other)
+    :Show general cultural learning options;
+  endif
+repeat while (Explore more?) is (Yes)
+-> no
+stop
+@enduml

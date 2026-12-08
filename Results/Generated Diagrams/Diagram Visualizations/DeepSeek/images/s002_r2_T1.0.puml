@@ -1,0 +1,13 @@
+@startuml
+start
+:User visits book browsing page;
+:Display list of categories;
+:User selects a category;
+:Retrieve books for selected category;
+if (Books found?) then (yes)
+  :Display list of books;
+else (no)
+  :Display "No books found" message;
+endif
+stop
+@enduml

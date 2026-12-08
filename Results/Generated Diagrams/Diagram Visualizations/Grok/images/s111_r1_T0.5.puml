@@ -1,0 +1,14 @@
+```plantuml
+@startuml
+start
+:Player chooses to save (at any time);
+:Capture current game state;
+:Serialize state to save file;
+if (Save successful?) then (yes)
+  :Show "Game saved" confirmation;
+else (no)
+  :Show error message;
+endif
+stop
+@enduml
+```

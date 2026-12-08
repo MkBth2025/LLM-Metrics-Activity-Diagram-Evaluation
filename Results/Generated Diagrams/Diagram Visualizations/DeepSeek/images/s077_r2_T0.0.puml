@@ -1,0 +1,21 @@
+@startuml
+start
+repeat
+  :Patron enters email, password, and notification preferences;
+  :System validates form input;
+repeat while (Input invalid?) is (yes)
+-> [yes] :Display validation errors;
+-> [no] :Input is valid;
+if (Email already registered?) then (yes)
+  :Inform patron that email is already registered;
+  :Redirect to login page;
+  stop
+else (no)
+  :Create account with notification preferences;
+  :Send verification email;
+  :Patron opens email and clicks verification link;
+  :Verify email and activate account;
+  :Notifications enabled for new reports and datasets;
+  stop
+endif
+@enduml

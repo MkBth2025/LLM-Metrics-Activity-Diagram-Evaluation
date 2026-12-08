@@ -1,0 +1,28 @@
+@startuml
+start
+:Player performs an action;
+:Game event triggers;
+
+if (Is this a key moment?) then (yes)
+  :Initiate autosave process;
+  :Serialize game state;
+  :Write save file;
+
+  if (Save successful?) then (yes)
+    :Display "Game saved" briefly;
+  else (no)
+    :Retry save (up to 3 times);
+    if (Retry successful?) then (yes)
+      :Display "Game saved";
+    else (no)
+      :Log error and notify player
+      "Save failed. Check storage.";
+    endif
+  endif
+
+else (no)
+  :Continue without saving;
+endif
+
+stop
+@enduml

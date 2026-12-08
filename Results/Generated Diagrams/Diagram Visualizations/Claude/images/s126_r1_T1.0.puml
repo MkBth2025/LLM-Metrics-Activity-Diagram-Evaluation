@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:Archivist logs into the system;
+:Navigates to Archival Scans Management;
+
+if (Does scan already exist?) then (yes)
+  :Search for existing scan;
+  if (Scan found?) then (yes)
+    :View scan details;
+    if (Does scan need updating?) then (yes)
+      :Edit scan metadata;
+      :Update tags and categories;
+      :Save updated scan;
+    else (no)
+      :Review scan for reuse;
+    endif
+  else (no)
+    :Upload new scan of archival material;
+    :Enter scan metadata;
+    :Add tags and categories;
+    :Associate scan with educational visit;
+    :Save new scan to repository;
+  endif
+else (no)
+  :Upload new scan of archival material;
+  :Enter scan metadata;
+  :Add tags and categories;
+  :Associate scan with educational visit;
+  :Save new scan to repository;
+endif
+
+if (Mark scan for future reuse?) then (yes)
+  :Flag scan as reusable;
+  :Add descriptive keywords;
+  :Assign to relevant educational topic;
+else (no)
+  :Archive scan without reuse flag;
+endif
+
+if (Share scan with team?) then (yes)
+  :Set access permissions;
+  :Notify relevant staff members;
+else (no)
+  :Keep scan in personal archive;
+endif
+
+:Confirm scan is accessible and searchable;
+:Log activity in audit trail;
+
+stop
+@enduml
+```

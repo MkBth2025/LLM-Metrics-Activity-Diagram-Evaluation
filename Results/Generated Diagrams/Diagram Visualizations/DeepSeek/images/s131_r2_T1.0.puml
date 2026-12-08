@@ -1,0 +1,32 @@
+@startuml
+start
+repeat
+  :Choose Action;
+  if (Action?) then (Create)
+    :Enter description details;
+    :Validate details;
+    if (Valid?) then (yes)
+      :Save new description;
+    else (no)
+      :Show error;
+    endif
+  elseif (Action?) then (Update)
+    :Select existing description;
+    :Enter updated details;
+    :Validate details;
+    if (Valid?) then (yes)
+      :Save changes;
+    else (no)
+      :Show error;
+    endif
+  else (Delete)
+    :Select existing description;
+    if (Confirm deletion?) then (yes)
+      :Delete description;
+    else (no)
+      :Cancel;
+    endif
+  endif
+repeat while (Perform another operation?) is (yes)
+stop
+@enduml

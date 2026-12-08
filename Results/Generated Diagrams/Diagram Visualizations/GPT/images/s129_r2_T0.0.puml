@@ -1,0 +1,30 @@
+@startuml
+start
+
+:Identify dataset intended for reuse;
+:Determine reuse context and user needs;
+:Review required information for data reuse;
+
+if (Is metadata available?) then (yes)
+  :Check descriptive metadata;
+  :Check provenance and collection methods;
+  :Check data structure and format;
+  :Check licensing and access conditions;
+  :Check quality and completeness information;
+  :Check documentation and usage instructions;
+else (no)
+  :Request creation or completion of metadata;
+endif
+
+if (Are all necessary details available?) then (yes)
+  :Confirm dataset is sufficiently documented for reuse;
+else (no)
+  :Identify missing information;
+  :Request or gather missing details;
+  :Update documentation and metadata;
+endif
+
+:Ensure all necessary details are available for reuse;
+stop
+
+@enduml

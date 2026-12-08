@@ -1,0 +1,10 @@
+@startuml
+start
+:System detects BMI update;
+:Compare new BMI with previous BMI;
+if (Is change significant?) then (yes)
+  :Send notification to user;
+else (no)
+endif
+stop
+@enduml

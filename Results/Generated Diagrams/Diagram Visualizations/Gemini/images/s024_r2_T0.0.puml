@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin reviews returned item;
+:System calculates days overdue;
+if (Days overdue > 0?) then (yes)
+  :Calculate fine based on days overdue;
+  :Admin applies fine to user account;
+  :System updates user balance;
+else (no)
+  :No fine applied;
+endif
+stop
+@enduml

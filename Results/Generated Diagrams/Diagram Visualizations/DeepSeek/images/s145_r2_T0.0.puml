@@ -1,0 +1,22 @@
+@startuml
+start
+repeat
+  :User enters new password;
+  :System validates password complexity;
+  if (Meets complexity?) then (yes)
+    :Check against recent password history;
+    if (Recently used?) then (yes)
+      :Display error: "Password was used recently,
+      please choose a different one.";
+    else (no)
+      :Update password in system;
+      :Display success message;
+      break
+    endif
+  else (no)
+    :Display error: "Password does not meet
+    complexity requirements.";
+  endif
+repeat while (Update not successful?)
+stop
+@enduml

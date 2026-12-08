@@ -1,0 +1,11 @@
+@startuml
+start
+:Data Manager evaluates need to store data;
+:Assess data reproducibility;
+if (Can data be reproduced efficiently?) then (yes)
+  :Store using regeneration strategy\n(e.g., cache, derived dataset);
+else (no)
+  :Store data persistently\n(e.g., archive, materialized dataset);
+endif
+stop
+@enduml

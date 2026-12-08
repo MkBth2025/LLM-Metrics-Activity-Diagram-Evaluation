@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin logs in;
+:Select news video;
+repeat
+  :Define segment\n(start and end times);
+  :Annotate segment;
+  :Assign topics to segment;
+repeat while (More segments to annotate?)
+:Save all segments;
+stop
+@enduml

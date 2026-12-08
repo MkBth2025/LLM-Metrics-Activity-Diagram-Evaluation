@@ -1,0 +1,31 @@
+@startuml
+title Bond Management Lifecycle
+
+start
+
+:Enter bond details;
+
+:Validate details;
+
+if (Valid details?) then (yes)
+  :Activate bond;
+  repeat
+    :Monitor bond lifecycle
+    (e.g., court dates, compliance);
+    :Check for status change;
+    if (Event?) then (Forfeiture)
+      :Process forfeiture;
+      :Release bond;
+    elseif (Exoneration)
+      :Process exoneration;
+      :Release bond;
+    else (No event)
+    endif
+  repeat while (Bond released?) is (no)
+else (no)
+  :Edit bond details;
+  -> "Validate details";
+endif
+
+stop
+@enduml

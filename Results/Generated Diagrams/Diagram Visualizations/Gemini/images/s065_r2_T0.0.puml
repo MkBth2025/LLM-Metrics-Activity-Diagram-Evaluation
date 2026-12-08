@@ -1,0 +1,20 @@
+@startuml
+start
+:Trigger FABS go-live sequence;
+:Gather historical financial assistance data;
+if (Data gathered successfully?) then (yes)
+  :Load historical data into FABS;
+  if (Load verified and complete?) then (yes)
+    :System goes live;
+    :Agency user logs into FABS;
+    :Agency user accesses complete historical records;
+  else (no)
+    :Flag missing or corrupted records;
+    :Halt go-live until resolved;
+  endif
+else (no)
+  :Alert system administrators;
+  :Halt go-live sequence;
+endif
+stop
+@enduml

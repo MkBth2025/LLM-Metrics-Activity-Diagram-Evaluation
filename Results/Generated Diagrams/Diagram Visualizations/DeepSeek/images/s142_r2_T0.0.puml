@@ -1,0 +1,14 @@
+@startuml
+start
+:User visits the website;
+:Navigate to "Upcoming Courses" page;
+:System retrieves and displays list of upcoming courses;
+repeat
+  :User may apply filters\n(category, date, search);
+  :User browses filtered list\n(scroll, paginate);
+  :User reviews course summaries;
+repeat while (Suitable course not found?)
+:User selects a suitable course;
+:System displays course details;
+stop
+@enduml

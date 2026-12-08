@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Player completes task;
+:Mark task as completed;
+if (Task has associated unlocks?) then (yes)
+  :Unlock linked items;
+  :Add items to player inventory;
+  :Notify player of unlocks;
+else (no)
+  :No new items unlocked;
+endif
+:Update progression status;
+:Provide rewarding feedback;
+stop
+@enduml
+```

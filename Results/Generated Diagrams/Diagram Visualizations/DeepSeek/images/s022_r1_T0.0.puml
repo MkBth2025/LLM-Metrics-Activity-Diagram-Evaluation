@@ -1,0 +1,14 @@
+@startuml
+|Moderator|
+start
+:Click "Forgot Password";
+:Enter email address;
+|System|
+:Check if email is registered;
+if (Email registered?) then (yes)
+  :Send password reminder email;
+else (no)
+  :Show error message;
+endif
+stop
+@enduml

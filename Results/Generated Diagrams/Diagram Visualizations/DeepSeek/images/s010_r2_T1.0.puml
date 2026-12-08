@@ -1,0 +1,14 @@
+@startuml
+|Player|
+start
+:Complete Level;
+|System|
+:Calculate Score;
+:Update Leaderboard;
+if (New personal best?) then (yes)
+  :Display "New High Score!";
+else (no)
+endif
+:Display Leaderboard;
+stop
+@enduml

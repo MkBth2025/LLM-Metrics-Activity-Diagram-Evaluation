@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Navigate to My Progress/Dashboard;
+:Retrieve list of enrolled courses;
+if (Has enrolled courses?) then (yes)
+  repeat
+    :Calculate progress for course\n(completed/total modules);
+    :Display course with progress bar\nand completion percentage;
+  repeat while (More courses?) is (yes)
+  :User reviews overall progress;
+  :Optionally select a course;
+  :Display detailed progress breakdown\n(modules, scores, milestones);
+else (no)
+  :Display message "No courses enrolled yet";
+endif
+stop
+@enduml
+```

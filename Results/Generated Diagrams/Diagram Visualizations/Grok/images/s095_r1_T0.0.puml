@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:Access Asset Management;
+:Select "Add Asset";
+
+:Choose Currency;
+
+if (Currency Supported?) then (yes)
+  :Select from Available Currencies;
+else (no)
+  :Add New Currency;
+  :Configure Exchange Rate;
+endif
+
+:Enter Amount;
+:Enter Asset Details;
+
+if (Input Valid?) then (yes)
+  :Store Asset in Currency;
+  :Update Portfolio Balances;
+else (no)
+  :Display Validation Error;
+  :Return to Enter Details;
+endif
+
+if (Add Another Asset in Different Currency?) then (yes)
+  :Choose Another Currency;
+  repeat while (More Assets to Add?) is (yes)
+else (no)
+endif
+
+:Display Updated Multi-Currency Portfolio;
+stop
+@enduml
+```

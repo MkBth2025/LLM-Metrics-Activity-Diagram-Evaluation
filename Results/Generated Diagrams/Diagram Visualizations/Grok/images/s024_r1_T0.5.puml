@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Check for late returns;
+if (Late returns found?) then (yes)
+  :Calculate fine amount\n(based on days overdue);
+  :Apply fine to borrower's account;
+  :Update borrowing record;
+  :Notify borrower of fine;
+else (no)
+  :No fines to apply;
+endif
+:Log fine enforcement activity;
+stop
+@enduml
+```

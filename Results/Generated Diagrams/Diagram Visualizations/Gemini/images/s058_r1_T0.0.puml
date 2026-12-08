@@ -1,0 +1,14 @@
+@startuml
+start
+:User initiates simultaneous cryptocurrency purchase;
+:System retrieves admin-defined maximum purchase limit;
+:System calculates number of cryptocurrencies in request;
+if (Number of cryptocurrencies <= maximum limit?) then (yes)
+  :Process purchase transaction;
+  :Display success message;
+else (no)
+  :Block purchase to control risk exposure;
+  :Display limit exceeded error message;
+endif
+stop
+@enduml

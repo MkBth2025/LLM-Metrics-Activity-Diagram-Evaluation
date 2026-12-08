@@ -1,0 +1,77 @@
+```plantuml
+@startuml
+start
+
+:Staff Member Logs In;
+:Navigate to Bond Management System;
+
+:Select Bond Action;
+
+if (Action Type?) then (Create New Bond)
+  :Enter Bond Details;
+  :Specify Bond Amount;
+  :Assign Bond to Case/Individual;
+  :Set Bond Conditions;
+  if (Bond Information Valid?) then (Yes)
+    :Save Bond Record;
+    :Generate Bond ID;
+    :Set Bond Status to Active;
+  else (No)
+    :Display Validation Errors;
+    :Return to Bond Entry Form;
+  endif
+else if (Update Existing Bond) then (Yes)
+  :Search for Bond Record;
+  if (Bond Found?) then (Yes)
+    :Display Bond Details;
+    :Modify Bond Information;
+    if (Changes Valid?) then (Yes)
+      :Save Updated Bond Record;
+      :Log Change History;
+    else (No)
+      :Display Error Message;
+      :Revert Changes;
+    endif
+  else (No)
+    :Display Not Found Message;
+  endif
+else if (Track Bond Status) then (Yes)
+  :Search Bond by ID or Case;
+  if (Bond Found?) then (Yes)
+    :Display Bond Lifecycle Status;
+    :Review Bond Conditions;
+    :Check Compliance Status;
+    if (Conditions Met?) then (Yes)
+      :Mark Conditions as Fulfilled;
+    else (No)
+      :Flag Bond for Review;
+      :Notify Relevant Parties;
+    endif
+  else (No)
+    :Display Not Found Message;
+  endif
+else (Release Bond)
+  :Search for Bond Record;
+  if (Bond Found?) then (Yes)
+    :Verify Release Eligibility;
+    if (Eligible for Release?) then (Yes)
+      :Process Bond Release;
+      :Update Bond Status to Released;
+      :Record Release Date and Details;
+      :Notify Relevant Parties;
+      :Archive Bond Record;
+    else (No)
+      :Display Ineligibility Reason;
+      :Flag for Further Review;
+    endif
+  else (No)
+    :Display Not Found Message;
+  endif
+endif
+
+:Generate Bond Report;
+:Logout of System;
+
+stop
+@enduml
+```

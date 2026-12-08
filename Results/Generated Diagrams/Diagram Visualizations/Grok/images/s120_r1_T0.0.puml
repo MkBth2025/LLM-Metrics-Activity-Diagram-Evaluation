@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Authenticate with API;
+:Select datasets to access;
+:Request data from Dataset 1;
+:Request data from Dataset 2;
+
+if (All data retrieved successfully?) then (yes)
+  :Combine data from multiple datasets;
+  :Build richer user experiences;
+else (no)
+  :Handle retrieval error;
+  :Retry or abort;
+endif
+
+stop
+@enduml
+```

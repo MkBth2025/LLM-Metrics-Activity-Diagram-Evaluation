@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Authenticate as Admin;
+if (Authentication successful?) then (yes)
+  :Access Academic Management;
+  :Retrieve all courses;
+  :Retrieve all instructor information;
+  :Display courses and instructors;
+  if (Manage academic data?) then (yes)
+    :Perform CRUD operations\n(add/edit/delete);
+  else (no)
+    :View information only;
+  endif
+else (no)
+  :Show access denied;
+endif
+stop
+@enduml
+```

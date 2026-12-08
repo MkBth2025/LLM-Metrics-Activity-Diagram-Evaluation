@@ -1,0 +1,20 @@
+@startuml
+start
+:Admin initiates student performance evaluation;
+:Retrieve list of all courses;
+while (Are there more courses to evaluate?) is (yes)
+  :Select next course;
+  :Retrieve student records for course;
+  if (Are student grades available?) then (yes)
+    :Calculate average scores;
+    :Rank students by performance;
+    :Identify top-performing students;
+    :Send list of top students to Instructor;
+    :Instructor recognizes student achievement;
+  else (no)
+    :Log course as lacking performance data;
+  endif
+endwhile (no)
+:Evaluation complete;
+stop
+@enduml

@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:User enters personal data\n(age, weight, height, goals,\ndietary restrictions, preferences);
+:Submit data to system;
+if (Is data valid and complete?) then (yes)
+  :Analyze health profile\nand nutritional needs;
+  :Generate personalized\ndiet plan;
+  :Deliver diet plan to user;
+else (no)
+  :Display validation errors;
+  :Prompt user to correct data;
+  stop
+endif
+:User receives and reviews\npersonalized diet plan;
+stop
+@enduml
+```

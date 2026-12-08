@@ -1,0 +1,12 @@
+@startuml
+start
+:Admin updates book status to available;
+if (Are there pending reservations for the book?) then (yes)
+  :Retrieve next user from reservation queue;
+  :Send availability notification to user;
+  :Mark book as held for user;
+else (no)
+  :Mark book as available on shelf;
+endif
+stop
+@enduml

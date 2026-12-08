@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin registers book as returned or newly available;
+:System checks if the book has active reservations;
+if (Is the book reserved?) then (yes)
+  :Retrieve next user from reservation queue;
+  :Send availability notification to user;
+  :Hold book for user to borrow;
+else (no)
+  :Mark book as available for general borrowing;
+endif
+stop
+@enduml

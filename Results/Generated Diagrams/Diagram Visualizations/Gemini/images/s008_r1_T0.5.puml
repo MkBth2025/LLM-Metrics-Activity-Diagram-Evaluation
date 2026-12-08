@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to Weight Tracking section;
+:Request weight history data;
+if (Is weight data available?) then (yes)
+  :Generate weight progress chart;
+  :Display weight changes over time;
+else (no)
+  :Display "No weight data available" message;
+  :Prompt user to log current weight;
+endif
+stop
+@enduml

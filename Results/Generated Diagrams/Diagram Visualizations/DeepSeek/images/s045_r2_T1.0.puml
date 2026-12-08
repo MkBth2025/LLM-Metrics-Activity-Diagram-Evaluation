@@ -1,0 +1,19 @@
+@startuml
+start
+:User views instructor's answer;
+if (User logged in?) then (yes)
+else (no)
+  :Redirect to login page;
+  :User logs in;
+endif
+:Display rating options (stars, thumbs);
+:User selects a rating;
+:System validates rating;
+if (Valid rating?) then (yes)
+  :Record rating in database;
+  :Show confirmation message;
+  stop
+else (no)
+  :Show error message (e.g., "Invalid rating");
+  stop
+@enduml

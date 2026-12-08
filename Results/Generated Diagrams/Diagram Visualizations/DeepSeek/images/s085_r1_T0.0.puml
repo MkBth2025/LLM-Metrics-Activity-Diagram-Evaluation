@@ -1,0 +1,37 @@
+@startuml
+title Redundant Storage and Recovery of Digital Copies
+
+start
+:Receive Digital Asset;
+:Determine Redundancy Level;
+if (Asset is Critical?) then (yes)
+  :Create 3 Redundant Copies;
+  fork
+    :Store Copy #1\n(Location A);
+  fork again
+    :Store Copy #2\n(Location B);
+  fork again
+    :Store Copy #3\n(Location C);
+  end fork
+else (no)
+  :Create 2 Redundant Copies;
+  fork
+    :Store Copy #1\n(Location A);
+  fork again
+    :Store Copy #2\n(Location B);
+  end fork
+endif
+:Confirm Redundant Storage;
+stop
+
+start
+:Corruption or Loss Detected;
+:Locate Available Redundant Copy;
+if (Valid Copy Found?) then (yes)
+  :Recover Data from Copy;
+  :Recreate Lost Copies\nto Restore Redundancy;
+else (no)
+  :Alert: Data Unrecoverable;
+endif
+stop
+@enduml

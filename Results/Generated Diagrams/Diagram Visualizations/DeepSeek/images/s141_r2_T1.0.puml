@@ -1,0 +1,25 @@
+@startuml
+start
+:Log into admin dashboard;
+:Navigate to attendee registration tracking view;
+:Retrieve list of registered attendees;
+while (Has more attendees?) is (yes)
+  :Select next attendee;
+  if (Has attendee attended?) then (yes)
+    :Record attendance details;
+  else (no)
+    if (Is attendee a no-show?) then (yes)
+      :Mark attendee as "No-show";
+      if (Is refund applicable?) then (yes)
+        :Process refund;
+      else (no)
+        :No refund action;
+      endif
+    else (no)
+      :Status remains "Registered" (pending);
+    endif
+  endif
+endwhile (no)
+:Review summary (attendance, refunds, no-shows);
+stop
+@enduml

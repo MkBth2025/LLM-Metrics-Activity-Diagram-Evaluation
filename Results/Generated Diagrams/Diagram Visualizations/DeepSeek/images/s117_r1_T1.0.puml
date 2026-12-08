@@ -1,0 +1,18 @@
+@startuml
+start
+:Staff clicks "Upload Supplementary File";
+:Select file from local storage;
+:Specify file type (Dataset, Slideshow, etc.);
+if (Does file already have a DOI?) then (yes)
+  repeat
+    :Enter existing DOI;
+  repeat while (DOI is invalid?)
+else (no)
+  :Request new DOI from DOI service;
+  :Assign new DOI to file;
+endif
+:Upload file to repository;
+:Associate file with work and DOI;
+:Confirm upload complete;
+stop
+@enduml

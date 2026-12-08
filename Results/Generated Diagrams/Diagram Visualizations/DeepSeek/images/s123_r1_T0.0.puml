@@ -1,0 +1,18 @@
+@startuml
+start
+:Student selects an elective course;
+:Check current credits and credit limit;
+if (Will total credits exceed limit?) then (no)
+  :Enroll in the elective;
+  stop
+else (yes)
+  :Submit override request to advisor;
+  if (Override approved?) then (yes)
+    :Enroll in the elective;
+    stop
+  else (no)
+    :Show denial message;
+    stop
+  endif
+endif
+@enduml

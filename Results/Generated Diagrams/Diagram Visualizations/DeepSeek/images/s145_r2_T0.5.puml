@@ -1,0 +1,29 @@
+@startuml
+start
+:User initiates password update;
+:System prompts for current password;
+:User enters current password;
+if (Current password correct?) then (no)
+    :Show error message;
+    stop
+else (yes)
+    :System prompts for new password;
+    :User enters new password;
+    if (New password matches a recent password?) then (yes)
+        :Show error: cannot reuse recent password;
+        :Return to new password prompt;
+        note right: Loop back
+    else (no)
+        :System prompts to confirm new password;
+        :User confirms new password;
+        if (Passwords match?) then (no)
+            :Show error: passwords do not match;
+            :Return to new password prompt;
+        else (yes)
+            :Update password and add to password history;
+            :Display success message;
+            stop
+        endif
+    endif
+endif
+@enduml

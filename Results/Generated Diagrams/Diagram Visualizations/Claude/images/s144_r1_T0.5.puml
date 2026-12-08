@@ -1,0 +1,69 @@
+```plantuml
+@startuml
+start
+
+:Player is in game session;
+
+:Game monitors player activity;
+
+repeat
+  :Check for key moment trigger;
+  
+  if (Key moment reached?) then (yes)
+    :Identify autosave trigger type;
+    
+    if (Trigger type?) then (checkpoint)
+      :Reached checkpoint location;
+    else (mission complete)
+      :Completed mission or objective;
+    else (level transition)
+      :Transitioning to new level;
+    else (boss encounter)
+      :Entering boss fight area;
+    endif
+    
+    :Collect current game state data;
+    :Serialize player progress;
+    :Serialize inventory and stats;
+    :Serialize world state;
+    
+    if (Storage space available?) then (yes)
+      :Write autosave to storage;
+      
+      if (Save successful?) then (yes)
+        :Display autosave notification to player;
+        :Update last autosave timestamp;
+      else (no)
+        :Log save error;
+        :Display save failure warning;
+      endif
+    else (no)
+      :Display storage full warning;
+      :Prompt player to free up space;
+    endif
+    
+  else (no)
+    :Continue monitoring;
+  endif
+
+repeat while (Player still in game?) is (yes)
+->no;
+
+:Player exits game session;
+
+if (Player resumes game?) then (yes)
+  :Load autosave data;
+  
+  if (Autosave found?) then (yes)
+    :Restore game state from autosave;
+    :Player resumes from critical point;
+  else (no)
+    :Start from last manual save or beginning;
+  endif
+else (no)
+  :Session ends;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,27 @@
+@startuml
+start
+:Receive digital asset from asset manager;
+:Validate digital asset;
+if (Asset valid?) then (yes)
+  :Store primary copy;
+  :Initiate replication to secondary location 1;
+  if (Replication to secondary 1 succeeded?) then (yes)
+    :Initiate replication to secondary location 2;
+    if (Replication to secondary 2 succeeded?) then (yes)
+      :Confirm all copies stored redundantly;
+      stop
+    else (no)
+      :Log warning: only one redundant copy stored;
+      stop
+    endif
+  else (no)
+    :Log error: primary copy stored but no redundancy achieved;
+    :Notify asset manager;
+    stop
+  endif
+else (no)
+  :Reject invalid asset;
+  :Notify asset manager;
+  stop
+endif
+@enduml

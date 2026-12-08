@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Agency user needs access to complete records from the start;
+:Prepare historical financial assistance data for FABS go-live;
+:Load historical financial assistance data into FABS;
+
+if (Is FABS go-live reached?) then (yes)
+  :Make loaded historical data available in FABS;
+  :Agency user accesses complete historical financial assistance records;
+else (no)
+  :Wait until FABS go-live;
+  :Load historical financial assistance data into FABS;
+  :Make loaded historical data available in FABS;
+  :Agency user accesses complete historical financial assistance records;
+endif
+
+stop
+@enduml

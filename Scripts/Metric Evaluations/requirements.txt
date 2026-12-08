@@ -1,0 +1,13 @@
+# Versions used for the published results (see run_metadata.json in each results folder).
+# Python 3.13 was used; the pinned numpy, scipy and networkx versions need Python 3.12 or newer.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+networkx==3.7
+openpyxl==3.1.5
+matplotlib==3.11.2
+spacy==3.8.18
+nltk==3.10.4
+# Also needed once, for rac_analysis.py and ccov_analysis.py (see README.md):
+#   spaCy model en_core_web_sm 3.8.0 and the NLTK WordNet 3.0 data.

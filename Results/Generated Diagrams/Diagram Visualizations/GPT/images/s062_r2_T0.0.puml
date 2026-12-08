@@ -1,0 +1,21 @@
+@startuml
+start
+
+:Open application or website;
+:Log in to account;
+
+if (Login successful?) then (yes)
+  :Navigate to profile;
+  :Request account balance;
+  if (Balance data available?) then (yes)
+    :Display account balance in profile;
+    :Review financial status;
+  else (no)
+    :Show error message;
+  endif
+else (no)
+  :Show login error message;
+endif
+
+stop
+@enduml

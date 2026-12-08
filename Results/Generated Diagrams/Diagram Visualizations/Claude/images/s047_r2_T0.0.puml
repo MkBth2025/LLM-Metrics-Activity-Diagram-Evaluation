@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:User enrolls in course;
+:User completes course modules;
+
+if (All modules completed?) then (yes)
+  :System checks assessment results;
+  if (Assessments passed?) then (yes)
+    :System generates certificate;
+    :System sends certificate to user;
+    :User receives certificate;
+    :User can download/share certificate;
+  else (no)
+    :System notifies user of failed assessments;
+    :User retakes failed assessments;
+    if (Assessments passed on retry?) then (yes)
+      :System generates certificate;
+      :System sends certificate to user;
+      :User receives certificate;
+      :User can download/share certificate;
+    else (no)
+      :System notifies user of ineligibility;
+      stop
+    endif
+  endif
+else (no)
+  :System notifies user of incomplete modules;
+  :User completes remaining modules;
+  :System checks assessment results;
+  if (Assessments passed?) then (yes)
+    :System generates certificate;
+    :System sends certificate to user;
+    :User receives certificate;
+    :User can download/share certificate;
+  else (no)
+    :System notifies user of failed assessments;
+    stop
+  endif
+endif
+
+:User validates achievement with certificate;
+
+stop
+@enduml
+```

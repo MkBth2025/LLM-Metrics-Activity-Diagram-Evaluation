@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Log in to online system;
+:Search for book;
+:Select desired book;
+if (Book available for reservation?) then (yes)
+  :Submit reservation request;
+  :System holds book;
+  :Receive confirmation;
+else (no)
+  :Display unavailability message;
+  :Offer to join waitlist;
+endif
+stop
+@enduml
+```

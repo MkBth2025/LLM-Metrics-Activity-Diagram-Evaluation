@@ -1,0 +1,22 @@
+@startuml
+start
+
+:Admin opens admin panel;
+:Navigate to "User Error Logs";
+
+if (Authenticated as admin?) then (yes)
+  :System retrieves user error logs;
+  if (Logs available?) then (yes)
+    :Display list of user error logs;
+    :Admin reviews log details;
+    :Identify affected users and issues;
+    :Take or plan corrective action;
+  else (no)
+    :Display "No error logs found";
+  endif
+else (no)
+  :Display access denied;
+endif
+
+stop
+@enduml

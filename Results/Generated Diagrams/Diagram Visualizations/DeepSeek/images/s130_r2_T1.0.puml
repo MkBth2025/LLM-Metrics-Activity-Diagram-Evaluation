@@ -1,0 +1,29 @@
+@startuml
+start
+:Receive request;
+if (Request type?) then (Borrow request)
+  :Check book availability;
+  if (Book available?) then (yes)
+    :No waiting list action needed;
+    stop
+  else (no)
+    if (Has waiting list?) then (yes)
+      :Add patron to waiting list;
+      stop
+    else (no)
+      :Create waiting list for book;
+      :Add patron to waiting list;
+      stop
+    endif
+  endif
+else (Book return)
+  if (Has waiting list?) then (yes)
+    :Notify next patron;
+    :Remove patron from waiting list;
+    stop
+  else (no)
+    :No action needed;
+    stop
+  endif
+endif
+@enduml

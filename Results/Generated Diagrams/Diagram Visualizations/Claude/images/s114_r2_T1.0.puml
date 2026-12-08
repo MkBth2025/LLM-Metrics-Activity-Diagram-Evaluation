@@ -1,0 +1,72 @@
+```plantuml
+@startuml
+start
+
+:Receive hearing schedule and details;
+:Review hearing requirements;
+
+if (All required documents available?) then (yes)
+  :Organize and prepare documents;
+else (no)
+  :Request missing documents;
+  :Wait for documents to be submitted;
+  :Organize and prepare documents;
+endif
+
+:Prepare hearing room/virtual environment;
+
+if (Physical hearing?) then (yes)
+  :Set up physical hearing room;
+  :Arrange seating and equipment;
+else (no)
+  :Configure virtual meeting platform;
+  :Test audio and video connections;
+endif
+
+:Notify all participants of hearing details;
+
+if (All participants confirmed?) then (yes)
+  :Proceed with final preparations;
+else (no)
+  :Follow up with unconfirmed participants;
+  if (Participants respond?) then (yes)
+    :Proceed with final preparations;
+  else (no)
+    :Escalate to supervisor;
+    :Determine how to proceed;
+  endif
+endif
+
+:Conduct pre-hearing checklist review;
+
+if (All requirements met?) then (yes)
+  :Begin hearing support;
+else (no)
+  :Address outstanding issues;
+  :Begin hearing support;
+endif
+
+:Welcome participants;
+:Provide administrative support during hearing;
+:Record proceedings and take notes;
+
+if (Technical issues arise?) then (yes)
+  :Troubleshoot technical issues;
+  if (Issue resolved?) then (yes)
+    :Resume hearing support;
+  else (no)
+    :Notify presiding officer;
+    :Implement contingency plan;
+  endif
+else (no)
+  :Continue hearing support;
+endif
+
+:Confirm all participants have been heard;
+:Close hearing session;
+:Compile and save hearing records;
+:Distribute post-hearing documentation to relevant parties;
+
+stop
+@enduml
+```

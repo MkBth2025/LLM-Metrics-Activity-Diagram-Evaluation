@@ -1,0 +1,51 @@
+```plantuml
+@startuml
+start
+
+:Camp Administrator logs into system;
+:Navigate to Schedule Management;
+:View current scheduled tasks and events;
+
+:Select task or event to modify;
+
+if (Task/Event exists?) then (yes)
+  :Open task/event details;
+  :Make desired modifications;
+  
+  if (What type of modification?) then (update details)
+    :Update title, description, or location;
+  else if (reschedule)
+    :Change date and/or time;
+    if (New time slot available?) then (yes)
+      :Assign new date/time;
+    else (no)
+      :Display conflict warning;
+      :Choose different time slot;
+    endif
+  else (cancel/delete)
+    :Mark task/event for deletion;
+    if (Confirm deletion?) then (yes)
+      :Delete task/event from schedule;
+    else (no)
+      :Cancel deletion;
+    endif
+  endif
+  
+  if (All required fields valid?) then (yes)
+    :Save changes to schedule;
+    :Notify affected participants;
+    :Display success confirmation;
+  else (no)
+    :Display validation errors;
+    :Return to edit form;
+  endif
+
+else (no)
+  :Display error message - Task/Event not found;
+endif
+
+:Return to Schedule Management;
+
+stop
+@enduml
+```

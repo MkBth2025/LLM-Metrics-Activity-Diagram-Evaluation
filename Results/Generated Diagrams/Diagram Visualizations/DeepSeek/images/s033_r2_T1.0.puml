@@ -1,0 +1,13 @@
+@startuml
+start
+:Receive data update request;
+:Validate data;
+if (Data valid?) then (yes)
+  :Update data repository;
+  :Return success response;
+  stop
+else (no)
+  :Return validation error response;
+  stop
+endif
+@enduml

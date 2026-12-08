@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open online library system;
+:Search for desired book;
+:View book details and availability;
+
+if (Book available?) then (yes)
+  :Select "Reserve Book";
+  :Log in or create account;
+  if (Account authenticated?) then (yes)
+    :Confirm reservation request;
+    :System reserves the book;
+    :Display reservation confirmation;
+  else (no)
+    :Display authentication error;
+  endif
+else (no)
+  :Display unavailable message;
+endif
+
+stop
+@enduml

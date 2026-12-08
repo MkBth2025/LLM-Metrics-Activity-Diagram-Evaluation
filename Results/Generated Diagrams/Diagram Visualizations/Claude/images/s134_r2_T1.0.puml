@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+start
+
+:User opens application;
+:System checks notification preferences;
+
+if (Notifications enabled?) then (yes)
+  :System scans available courses;
+  :System identifies discounted courses;
+  if (Discounted courses found?) then (yes)
+    :System generates notification with discount details;
+    :System sends notification to user;
+    :User receives notification;
+    if (User opens notification?) then (yes)
+      :System displays discounted course details;
+      if (User interested in course?) then (yes)
+        :User views course details;
+        if (User wants to enroll?) then (yes)
+          :User enrolls in discounted course;
+          :System confirms enrollment;
+          :System processes discounted payment;
+        else (no)
+          :User saves course for later;
+        endif
+      else (no)
+        :User dismisses notification;
+      endif
+    else (no)
+      :Notification remains in notification center;
+    endif
+  else (no)
+    :No notification sent;
+  endif
+else (no)
+  :System skips notification;
+  :User misses discount offers;
+endif
+
+stop
+@enduml
+```

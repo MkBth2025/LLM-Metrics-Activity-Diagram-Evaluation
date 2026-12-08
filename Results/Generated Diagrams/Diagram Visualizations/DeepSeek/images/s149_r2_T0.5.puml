@@ -1,0 +1,22 @@
+@startuml
+start
+partition Admin {
+    :Select news video;
+    if (Video loaded?) then (yes)
+        :Play video;
+        :Mark segment start and end times;
+        :Enter annotation text;
+        :Assign topic from predefined list;
+        :Add annotated segment;
+        if (More segments to annotate?) then (yes)
+            -> :Mark segment start and end times;
+        else (no)
+            :Save annotated segments with assigned topics;
+            stop
+        endif
+    else (no)
+        :Display error and exit;
+        stop
+    endif
+}
+@enduml

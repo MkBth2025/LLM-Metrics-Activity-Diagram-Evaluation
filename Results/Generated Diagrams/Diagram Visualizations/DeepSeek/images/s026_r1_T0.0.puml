@@ -1,0 +1,14 @@
+@startuml
+start
+:Book becomes available (e.g., returned);
+if (Are there active reservations for this book?) then (yes)
+  :Notify all users who reserved the book;
+  note right
+    Users can now proceed
+    to borrow the book.
+  end note
+else (no)
+  :No notification needed;
+endif
+stop
+@enduml

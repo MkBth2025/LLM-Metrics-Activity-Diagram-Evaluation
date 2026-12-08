@@ -1,0 +1,14 @@
+@startuml
+start
+:Weekly scheduler triggers report generation;
+if (Are there workouts logged this week?) then (yes)
+  :Retrieve workout data (type, duration, etc.);
+  :Calculate performance metrics;
+  :Generate detailed report with charts;
+else (no)
+  :Generate summary indicating no workouts;
+endif
+:Format report (PDF/HTML);
+:Deliver report to user via email/in-app notification;
+stop
+@enduml

@@ -1,0 +1,59 @@
+```plantuml
+@startuml
+start
+
+:Library staff member initiates upload process;
+:Select work/publication to associate files with;
+
+if (Work exists in system?) then (yes)
+  :Navigate to supplementary files section;
+  :Select file(s) to upload (datasets, slideshows, etc.);
+  
+  if (File format is supported?) then (yes)
+    :Upload supplementary file(s);
+    
+    if (DOI already exists for file?) then (yes)
+      :Enter existing DOI for the file;
+    else (no)
+      :Generate or request new DOI for the file;
+      
+      if (DOI generation successful?) then (yes)
+        :Assign new DOI to the file;
+      else (no)
+        :Display DOI generation error;
+        :Manually enter DOI or skip;
+      endif
+    endif
+    
+    :Associate DOI with uploaded file;
+    :Add metadata for supplementary file;
+    
+    if (All required metadata provided?) then (yes)
+      :Save supplementary file with DOI to the work;
+      
+      if (More files to upload?) then (yes)
+        :Return to file selection;
+      else (no)
+        :Review complete list of supplementary files;
+        :Confirm complete representation of work;
+        :Publish/update work record with supplementary files;
+        :Display success confirmation;
+      endif
+    else (no)
+      :Display missing metadata warning;
+      :Prompt staff to complete required fields;
+    endif
+    
+  else (no)
+    :Display unsupported format error;
+    :Prompt to convert or select different file;
+  endif
+  
+else (no)
+  :Display work not found error;
+  :Prompt to create new work record or search again;
+endif
+
+stop
+@enduml
+```

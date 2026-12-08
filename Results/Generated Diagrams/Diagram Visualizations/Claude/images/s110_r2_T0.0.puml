@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+start
+
+:User enters username and password;
+
+:System validates credentials;
+
+if (Credentials correct?) then (yes)
+  :Reset failed attempt counter;
+  :Grant access to account;
+  stop
+else (no)
+  :Increment failed attempt counter;
+  if (Failed attempts >= maximum allowed?) then (yes)
+    :Lock account temporarily;
+    :Send account lockout notification to user;
+    :Start lockout timer;
+    if (Lockout period expired?) then (yes)
+      :Unlock account automatically;
+      :Reset failed attempt counter;
+      :Prompt user to try again;
+    else (no)
+      :Deny access;
+      :Inform user account is locked;
+      stop
+    endif
+  else (no)
+    :Inform user of invalid credentials;
+    :Display remaining attempts allowed;
+    :Prompt user to try again;
+  endif
+endif
+
+:User retries login;
+
+stop
+@enduml
+```

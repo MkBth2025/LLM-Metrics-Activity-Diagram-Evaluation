@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:User views or completes a course;
+:System identifies course topic/area;
+:System queries for related courses;
+if (Related courses found?) then (yes)
+  :Rank by relevance, level and ratings;
+  :Generate personalized list;
+else (no)
+  :Select popular courses in similar areas;
+endif
+:Display recommendations to user;
+:User receives and reviews suggestions;
+stop
+@enduml
+```

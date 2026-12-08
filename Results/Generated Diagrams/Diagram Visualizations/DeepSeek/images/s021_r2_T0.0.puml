@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin logs in;
+if (Admin authenticated?) then (yes)
+  :Retrieve all courses and instructors;
+  :Display information;
+  :Manage academic data;
+  stop
+else (no)
+  :Show error message;
+  stop
+endif
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+start
+:User initiates milestone setting;
+
+if (Set daily milestones?) then (yes)
+  :Enter daily milestone details;
+else (no)
+endif
+
+if (Set weekly milestones?) then (yes)
+  :Enter weekly milestone details;
+else (no)
+endif
+
+:Save milestones;
+stop
+@enduml

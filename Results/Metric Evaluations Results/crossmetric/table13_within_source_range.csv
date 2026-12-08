@@ -1,0 +1,46 @@
+a,b,min,median,max
+CCov,FR/BR defect,-0.245,-0.245,-0.245
+CCov,Nodes,-0.361,-0.26,-0.083
+CCov,Unsound,-0.245,-0.245,-0.245
+FR/BR defect,Nodes,0.132,0.132,0.132
+FR/BR defect,Unsound,1.0,1.0,1.0
+GEDfull,CCov,-0.097,0.122,0.325
+GEDfull,FR/BR defect,-0.138,-0.138,-0.138
+GEDfull,Nodes,-0.416,-0.393,-0.193
+GEDfull,RAC,0.04,0.144,0.232
+GEDfull,Soft TJS,0.677,0.817,0.871
+GEDfull,Strict TJS,0.037,0.48,0.626
+GEDfull,Unsound,-0.138,-0.138,-0.138
+GEDstruct,CCov,-0.124,0.141,0.336
+GEDstruct,FR/BR defect,-0.126,-0.126,-0.126
+GEDstruct,GEDfull,0.927,0.939,0.951
+GEDstruct,Nodes,-0.369,-0.304,-0.119
+GEDstruct,RAC,-0.007,0.1,0.204
+GEDstruct,Soft TJS,0.502,0.663,0.717
+GEDstruct,Strict TJS,0.01,0.365,0.533
+GEDstruct,Unsound,-0.126,-0.126,-0.126
+RAC,CCov,0.3,0.359,0.404
+RAC,FR/BR defect,-0.065,-0.065,-0.065
+RAC,Nodes,-0.194,-0.119,-0.076
+RAC,Unsound,-0.065,-0.065,-0.065
+Skeleton sim.,CCov,-0.113,0.061,0.273
+Skeleton sim.,FR/BR defect,-0.108,-0.108,-0.108
+Skeleton sim.,GEDfull,0.518,0.655,0.784
+Skeleton sim.,GEDstruct,0.506,0.661,0.774
+Skeleton sim.,Nodes,-0.475,-0.373,-0.173
+Skeleton sim.,RAC,-0.008,0.092,0.117
+Skeleton sim.,Soft TJS,0.293,0.444,0.627
+Skeleton sim.,Strict TJS,0.013,0.239,0.353
+Skeleton sim.,Unsound,-0.108,-0.108,-0.108
+Soft TJS,CCov,-0.111,0.217,0.347
+Soft TJS,FR/BR defect,-0.155,-0.155,-0.155
+Soft TJS,Nodes,-0.419,-0.331,-0.215
+Soft TJS,RAC,0.132,0.217,0.246
+Soft TJS,Strict TJS,0.141,0.546,0.647
+Soft TJS,Unsound,-0.155,-0.155,-0.155
+Strict TJS,CCov,0.032,0.123,0.168
+Strict TJS,FR/BR defect,-0.015,-0.015,-0.015
+Strict TJS,Nodes,-0.179,-0.102,0.032
+Strict TJS,RAC,-0.015,0.08,0.1
+Strict TJS,Unsound,-0.015,-0.015,-0.015
+Unsound,Nodes,0.132,0.132,0.132

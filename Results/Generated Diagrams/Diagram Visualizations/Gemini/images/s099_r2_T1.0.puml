@@ -1,0 +1,15 @@
+@startuml
+start
+:App developer initiates deployment;
+:System identifies updated shared dataset types;
+while (Unprocessed dataset instances exist?) is (yes)
+  :Evaluate next dataset instance;
+  if (Instance created by deployed app?) then (yes)
+    :Update instance to use updated shared dataset type;
+  else (no)
+    :Leave instance unchanged;
+  endif
+endwhile (no)
+:Complete deployment;
+stop
+@enduml

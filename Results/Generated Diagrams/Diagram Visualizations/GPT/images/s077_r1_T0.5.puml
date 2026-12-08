@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Open registration page;
+:Enter personal account details;
+:Submit registration form;
+
+if (Details valid?) then (yes)
+  :Create personal account;
+  :Set email notification preferences\nfor reports and datasets;
+  :Save account settings;
+  :Send account confirmation;
+  :Patron can receive email notifications\nfor new report or dataset versions;
+else (no)
+  :Display validation errors;
+  :Prompt patron to correct details;
+endif
+
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+start
+:Select work;
+:Choose "Upload supplementary files";
+repeat
+  repeat
+    :Provide file;
+    :Enter DOI;
+    :Validate file and DOI;
+    if (Valid?) then (no)
+      :Display error;
+    endif
+  repeat while (Valid?) is (no)
+  :Add file to upload list;
+repeat while (Add another file?) is (yes)
+:Submit all files;
+:System stores files, associates DOIs with work;
+:Show confirmation;
+stop
+@enduml

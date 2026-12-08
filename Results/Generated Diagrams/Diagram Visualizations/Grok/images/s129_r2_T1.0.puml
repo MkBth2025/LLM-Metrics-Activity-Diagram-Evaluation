@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+
+:As Data Manager, select data asset;
+:Request required information for reuse;
+:Retrieve metadata requirements\n(provenance, license, format, context);
+:Display required information fields;
+
+if (All required details available?) then (yes)
+  :Confirm data is ready for reuse;
+else (no)
+  :Identify missing information;
+  :Collect and add missing details;
+  :Update data record;
+  :Re-verify completeness;
+endif
+
+:Mark data as reusable;
+stop
+@enduml
+```

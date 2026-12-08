@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :Patron enters search keywords or title;
+  :System searches for reports and datasets;
+  if (Results found?) then (yes)
+    :Display matching results;
+    :Patron selects desired report/dataset;
+    break
+  else (no)
+    :Display "No results found" message;
+  endif
+repeat while (Patron wants to search again?)
+stop
+@enduml

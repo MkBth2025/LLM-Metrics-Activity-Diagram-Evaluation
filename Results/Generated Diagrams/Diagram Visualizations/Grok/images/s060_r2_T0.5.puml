@@ -1,0 +1,28 @@
+```plantuml
+@startuml
+start
+
+:Admin navigates to Error Logs section;
+:System validates admin privileges;
+
+if (Access granted?) then (yes)
+  :System retrieves user error logs;
+  :Display logs in dashboard;
+  :Admin reviews and analyzes logs;
+  
+  if (Issues detected?) then (yes)
+    :Identify root causes;
+    :Resolve issues;
+    :Log resolution actions;
+  else (no)
+    :Log review completion;
+  endif
+  
+else (no)
+  :Access denied;
+  :Show error message;
+endif
+
+stop
+@enduml
+```

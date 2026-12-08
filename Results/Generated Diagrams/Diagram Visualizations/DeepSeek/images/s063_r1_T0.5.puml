@@ -1,0 +1,17 @@
+@startuml
+start
+:Applicant accesses the application portal;
+repeat
+  :Fill in application form with personal and property details;
+  :Upload required documents;
+  :Submit application;
+  if (System validates all required fields and documents?) then (valid)
+    :Save application to database;
+    :Display confirmation and reference number;
+    stop
+  else (invalid)
+    :Display validation errors (missing fields, invalid file types);
+    :Applicant reviews and corrects issues;
+  endif
+repeat while (Application is invalid?) is (yes)
+@enduml

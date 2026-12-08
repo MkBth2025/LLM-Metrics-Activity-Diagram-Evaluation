@@ -1,0 +1,15 @@
+@startuml
+start
+:Initiate personal account creation;
+:Submit account details;
+if (Are details valid?) then (yes)
+  :Create personal account;
+  :Access notification settings;
+  :Select reports or datasets to monitor;
+  :Enable email notifications for new versions;
+  :Save preferences;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml

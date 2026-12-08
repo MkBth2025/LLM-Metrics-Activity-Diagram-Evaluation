@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Repository manager selects a component;
+
+:System displays component details;
+
+:Repository manager initiates statute association;
+
+:System presents list of available statutes;
+
+:Repository manager selects a statute;
+
+if (Statute already applied to component?) then (yes)
+  :System displays warning message;
+  if (Repository manager wants to override?) then (yes)
+    :Update statute association for component;
+  else (no)
+    :Cancel operation;
+    stop
+  endif
+else (no)
+  :Apply statute to specific component;
+endif
+
+:System distinguishes component statute from object-level statute;
+
+:System saves statute association for the component;
+
+:System confirms statute has been applied to the component;
+
+:Repository manager reviews component with applied statute;
+
+if (Statute correctly applied to component only?) then (yes)
+  :Operation complete;
+else (no)
+  :Repository manager modifies or removes statute;
+  :System updates statute association;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Identify doubt/question;
+:Formulate clear question;
+:Access course platform;
+:Submit question to instructor;
+:Instructor receives question;
+:Instructor prepares response;
+:Instructor sends answer;
+:User receives answer;
+if (Doubt clarified?) then (yes)
+  :Mark doubt as resolved;
+else (no)
+  :Formulate follow-up question;
+  -> back to submit;
+endif
+stop
+@enduml
+```

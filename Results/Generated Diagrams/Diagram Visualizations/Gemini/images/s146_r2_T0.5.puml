@@ -1,0 +1,16 @@
+@startuml
+start
+:Initiate managed backup protocol;
+:Check system status;
+:Prepare data for backup;
+:Execute backup process;
+if (Backup successful?) then (yes)
+  :Verify data integrity;
+  :Log backup success;
+  :Update recovery point registry;
+else (no)
+  :Log backup failure;
+  :Send alert to system administrator;
+endif
+stop
+@enduml

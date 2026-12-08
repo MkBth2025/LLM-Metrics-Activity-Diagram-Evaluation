@@ -1,0 +1,18 @@
+@startuml
+start
+:Create new Plan Amendment or Planning Study;
+if (Is it a Plan Amendment?) then (yes)
+  :Classify as Plan Amendment;
+else (no)
+  :Classify as Planning Study;
+endif
+:Record location-based information\n(e.g., GIS data, boundaries);
+repeat
+  :Perform work on plan;
+  :Record ongoing work updates\n(progress, notes);
+repeat while (Work completed?) is (no)
+->yes;
+:Record final outcomes\n(results, impacts);
+:Update status to Completed;
+stop
+@enduml

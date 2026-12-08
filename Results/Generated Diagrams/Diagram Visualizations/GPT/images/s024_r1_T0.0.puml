@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Admin reviews returned borrowings;
+:Check due date against return date;
+
+if (Returned late?) then (yes)
+  :Calculate fine based on overdue period;
+  :Apply fine to borrower account;
+  :Record fine transaction;
+  :Notify borrower about fine;
+else (no)
+  :No fine applied;
+endif
+
+stop
+@enduml

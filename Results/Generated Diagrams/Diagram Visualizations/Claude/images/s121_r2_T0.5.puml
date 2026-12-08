@@ -1,0 +1,78 @@
+```plantuml
+@startuml
+start
+
+:Pipeline Designer initiates pipeline creation;
+:System validates pipeline configuration;
+
+if (Configuration syntax valid?) then (yes)
+  :Load dataset metadata;
+  if (Datasets found?) then (yes)
+    :Check schema compatibility between datasets;
+    if (Schemas are compatible?) then (yes)
+      :Validate data types and formats;
+      if (Data types and formats valid?) then (yes)
+        :Check column mappings and references;
+        if (Column mappings valid?) then (yes)
+          :Validate pipeline execution parameters;
+          if (Execution parameters valid?) then (yes)
+            :Create pipeline successfully;
+            :Display success confirmation to designer;
+          else (no)
+            :Generate error message for invalid execution parameters;
+            :Highlight problematic parameter fields;
+            :Suggest valid parameter options;
+            :Display detailed error report to designer;
+            :Designer reviews and corrects execution parameters;
+          endif
+        else (no)
+          :Generate error message for invalid column mappings;
+          :Identify mismatched or missing columns;
+          :Display column mapping error details;
+          :Suggest correct column references;
+          :Designer reviews and fixes column mappings;
+        endif
+      else (no)
+        :Generate error message for data type mismatch;
+        :Identify incompatible data type fields;
+        :Display expected vs actual data types;
+        :Provide guidance on type conversion options;
+        :Designer reviews and resolves data type issues;
+      endif
+    else (no)
+      :Generate schema incompatibility error message;
+      :Identify conflicting schema elements;
+      :Display schema differences between datasets;
+      :Suggest schema alignment options;
+      :Designer reviews schema incompatibility details;
+      if (Designer wants to adjust schema?) then (yes)
+        :Designer modifies dataset schema or configuration;
+        :Re-validate schema compatibility;
+      else (no)
+        :Designer cancels pipeline creation;
+        stop
+      endif
+    endif
+  else (no)
+    :Generate error message for missing datasets;
+    :List datasets that could not be found;
+    :Provide dataset location guidance;
+    :Designer reviews missing dataset errors;
+  endif
+else (no)
+  :Generate configuration syntax error message;
+  :Highlight invalid configuration sections;
+  :Display line numbers and error descriptions;
+  :Designer reviews and corrects configuration syntax;
+endif
+
+:Designer decides next action;
+if (Retry pipeline creation?) then (yes)
+  :Return to pipeline creation initiation;
+else (no)
+  :Exit pipeline creation process;
+endif
+
+stop
+@enduml
+```

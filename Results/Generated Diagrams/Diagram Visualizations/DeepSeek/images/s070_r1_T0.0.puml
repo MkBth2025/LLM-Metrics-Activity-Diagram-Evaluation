@@ -1,0 +1,21 @@
+@startuml
+start
+:Navigate to Profile;
+:Select "Change Account Type";
+:Display current account type and available options;
+:Choose new account type;
+if (Is change allowed?) then (yes)
+  :Request confirmation;
+  if (User confirms?) then (yes)
+    :Update account type;
+    :Show success message;
+    stop
+  else (no)
+    :Cancel change;
+    stop
+  endif
+else (no)
+  :Show error message (e.g., "Change not allowed");
+  stop
+endif
+@enduml

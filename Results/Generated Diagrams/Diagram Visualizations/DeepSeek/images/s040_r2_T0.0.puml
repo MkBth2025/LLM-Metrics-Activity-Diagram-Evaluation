@@ -1,0 +1,25 @@
+@startuml
+start
+:Owner accesses UI SME interface;
+if (Authenticated?) then (yes)
+  :Proceed to schedule design;
+else (no)
+  :Authenticate;
+endif
+:Initiate new schedule design;
+:Enter UI improvement tasks,
+durations, and dependencies;
+:System calculates timeline
+and displays schedule;
+repeat
+  :Review proposed timeline;
+  if (Satisfied with timeline?) then (yes)
+    :Finalize schedule;
+  else (no)
+    :Modify tasks, durations,
+    or dependencies;
+    :System recalculates timeline;
+  endif
+repeat while (Not finalized?) is (no) -> yes;
+stop
+@enduml

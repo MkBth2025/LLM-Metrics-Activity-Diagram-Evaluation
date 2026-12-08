@@ -1,0 +1,31 @@
+@startuml
+start
+:Student logs into the system;
+:Select “Drop Course” option;
+:System displays currently enrolled courses;
+:Student selects the course to drop;
+if (Is drop deadline passed?) then (yes)
+  :Display error: Drop deadline has passed;
+  stop
+else (no)
+  if (Is course required for graduation?) then (yes)
+    :Display error: Cannot drop a required course;
+    stop
+  else (no)
+    if (Will credit hours fall below minimum?) then (yes)
+      :Display error: Cannot drop below minimum credits;
+      stop
+    else (no)
+      :System asks for confirmation;
+      if (Student confirms drop?) then (yes)
+        :System removes course from enrollment;
+        :Update student records and credit hours;
+        :Display success message;
+      else (no)
+        :Display cancellation message;
+      endif
+    endif
+  endif
+endif
+stop
+@enduml

@@ -1,0 +1,68 @@
+```plantuml
+@startuml
+start
+
+:Player is playing the game;
+
+repeat
+  :Game monitors player activity;
+  
+  if (Key moment reached?) then (yes)
+    :Identify key moment type;
+    
+    if (Key moment type?) then (checkpoint)
+      :Trigger autosave at checkpoint;
+    else if (level completion) then (level complete)
+      :Trigger autosave at level end;
+    else (boss defeated)
+      :Trigger autosave after boss defeat;
+    endif
+    
+    :Collect current game state data;
+    :Serialize player progress, inventory, and position;
+    
+    if (Save slot available?) then (yes)
+      :Write autosave data to storage;
+      
+      if (Save successful?) then (yes)
+        :Display autosave confirmation to player;
+        :Update autosave timestamp;
+      else (no)
+        :Display save error notification;
+        :Retry save operation;
+        
+        if (Retry successful?) then (yes)
+          :Display autosave confirmation to player;
+        else (no)
+          :Log save failure;
+          :Notify player of failed autosave;
+        endif
+      endif
+    else (no)
+      :Overwrite oldest autosave slot;
+      :Write autosave data to storage;
+      :Display autosave confirmation to player;
+    endif
+    
+  else (no)
+    :Continue monitoring gameplay;
+  endif
+
+repeat while (Player continues playing?) is (yes)
+->no;
+
+:Player exits or resumes game;
+
+if (Player resumes game?) then (yes)
+  :Display available autosave points;
+  :Player selects autosave to load;
+  :Load selected autosave data;
+  :Restore game state from autosave;
+  :Player resumes from critical point;
+else (no)
+  :Game session ends;
+endif
+
+stop
+@enduml
+```

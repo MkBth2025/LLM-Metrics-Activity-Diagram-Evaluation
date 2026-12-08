@@ -1,0 +1,33 @@
+@startuml
+start
+:Receive digital asset;
+fork
+  :Store copy in primary storage;
+fork again
+  :Store copy in secondary storage;
+fork again
+  :Store copy in tertiary storage;
+end fork
+stop
+
+start
+:Copy lost or corrupted reported;
+:Initiate recovery;
+if (Valid copy in primary?) then (yes)
+  :Restore from primary;
+  stop
+else (no)
+  if (Valid copy in secondary?) then (yes)
+    :Restore from secondary;
+    stop
+  else (no)
+    if (Valid copy in tertiary?) then (yes)
+      :Restore from tertiary;
+      stop
+    else (no)
+      :Recovery failed (no valid copies);
+      stop
+    endif
+  endif
+endif
+@enduml

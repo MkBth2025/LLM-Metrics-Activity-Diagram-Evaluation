@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Decide to travel to a destination;
+:Request support for booking a taxi;
+:Provide current location with assistance;
+:Specify destination with assistance;
+:Specify desired pickup time with assistance;
+:Review booking summary;
+if (Details correct?) then (yes)
+  :Confirm booking;
+else (no)
+  :Update details with support;
+  :Confirm booking;
+endif
+:Support books taxi for selected time;
+:Receive booking confirmation;
+:Taxi arrives on time;
+:Travel reliably to destination;
+stop
+@enduml
+```

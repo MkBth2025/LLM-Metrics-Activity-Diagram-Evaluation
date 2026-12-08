@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Collect research output data;
+:Review affiliation information for each record;
+
+if (Affiliation correctly attributed?) then (yes)
+  :Include record in citation metrics;
+else (no)
+  :Identify missing or incorrect affiliation;
+  :Correct or request affiliation update;
+  
+  if (Affiliation updated successfully?) then (yes)
+    :Include record in citation metrics;
+  else (no)
+    :Flag record for follow-up;
+    :Exclude record from current citation metrics;
+  endif
+endif
+
+:Aggregate attributed records into citation metrics;
+stop
+@enduml

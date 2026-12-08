@@ -1,0 +1,15 @@
+@startuml
+start
+:View instructor's answer;
+:Select rating option;
+:Submit rating;
+if (Is rating valid?) then (yes)
+  :Save rating to database;
+  :Update instructor's feedback score;
+  :Display success message;
+else (no)
+  :Display error message;
+  :Prompt user to try again;
+endif
+stop
+@enduml

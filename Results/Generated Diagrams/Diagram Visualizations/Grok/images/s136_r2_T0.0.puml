@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Initiate remote connection\n(e.g. VPN);
+:Enter credentials;
+if (Authentication successful?) then (yes)
+  :Grant secure access to data;
+  :Retrieve and work on data;
+  :Synchronize changes (if needed);
+else (no)
+  :Deny access;
+  :Show error to researcher;
+endif
+stop
+@enduml
+```

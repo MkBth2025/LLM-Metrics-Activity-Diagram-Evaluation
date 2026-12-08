@@ -1,0 +1,15 @@
+@startuml
+start
+:Researcher selects a specific file;
+if (Is the file valid and readable?) then (yes)
+  :System loads and indexes the file content;
+  while (Researcher wants to ask a question?) is (yes)
+    :Researcher enters a question;
+    :System processes the question to find relevant content;
+    :System displays the answer;
+  endwhile (no)
+else (no)
+  :System shows error message (file is invalid);
+endif
+stop
+@enduml

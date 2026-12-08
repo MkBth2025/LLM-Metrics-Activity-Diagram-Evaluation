@@ -1,0 +1,20 @@
+@startuml
+start
+:User initiates heart rate monitoring;
+repeat
+  :System reads heart rate sensor;
+  :System captures current heart rate value;
+  if (Heart rate within normal range?) then (yes)
+    :Store reading in health log;
+    :Display current heart rate on interface;
+  else (no)
+    :Store reading flagged as abnormal;
+    :Trigger alert notification;
+    :Provide guidance (e.g., rest, call emergency);
+  endif
+  :Wait for next monitoring interval;
+repeat while (Monitoring active?) is (yes)
+->no;
+:User stops monitoring;
+stop
+@enduml

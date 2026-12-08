@@ -1,0 +1,33 @@
+```plantuml
+@startuml
+start
+
+:Data Manager initiates data review;
+:Analyze data characteristics;
+:Assess data reproduction process;
+
+if (Can data be reproduced efficiently?) then (yes)
+  :Mark data as reproducible;
+  if (Reproduction cost is low?) then (yes)
+    :Consider not storing permanently;
+    :Store temporarily or on-demand;
+  else (no)
+    :Evaluate storage vs reproduction cost;
+    if (Storage cost is lower than reproduction cost?) then (yes)
+      :Store data permanently;
+    else (no)
+      :Store data temporarily;
+    endif
+  endif
+else (no)
+  :Mark data as non-reproducible;
+  :Prioritize permanent storage;
+  :Apply backup and redundancy policies;
+endif
+
+:Document storage decision;
+:Implement storage strategy;
+
+stop
+@enduml
+```

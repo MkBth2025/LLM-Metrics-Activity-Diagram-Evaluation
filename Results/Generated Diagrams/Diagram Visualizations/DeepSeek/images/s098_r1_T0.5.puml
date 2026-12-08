@@ -1,0 +1,14 @@
+@startuml
+start
+:Researcher initiates new research entry;
+if (Use pre-populated template?) then (YES)
+  :Select template from list;
+  :System loads template with common metadata;
+  :Researcher reviews and modifies metadata if necessary;
+else (NO)
+  :Researcher manually enters all metadata;
+endif
+:Proceed with adding research-specific content;
+:Save / Submit entry;
+stop
+@enduml

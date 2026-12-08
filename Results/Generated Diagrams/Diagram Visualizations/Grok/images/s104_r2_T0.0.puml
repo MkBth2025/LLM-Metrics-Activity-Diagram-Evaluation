@@ -1,0 +1,30 @@
+```plantuml
+@startuml
+start
+
+:Identify need for plan amendment\nor planning study;
+:Create new record in tracking system;
+
+if (Type?) then (Amendment)
+  :Conduct plan amendment process;
+else (Study)
+  :Conduct planning study;
+endif
+
+:Perform research and analysis;
+:Record ongoing work and progress notes;
+
+while (Work still in progress?) is (yes)
+  :Update status and logs;
+endwhile (no)
+
+:Finalize outcomes and recommendations;
+:Record outcomes;
+:Capture and link location-based information\n(GIS/spatial data);
+
+:Update overall tracking status\nto completed;
+:Archive all related documentation;
+
+stop
+@enduml
+```

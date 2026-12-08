@@ -1,0 +1,19 @@
+@startuml
+start
+:Player is playing the game;
+
+if (Player chooses to save?) then (yes)
+  :Open save menu;
+  :Select save slot or create new save;
+  :Write current game progress to storage;
+  if (Save successful?) then (yes)
+    :Display save confirmation;
+  else (no)
+    :Display save error message;
+  endif
+else (no)
+  :Continue playing;
+endif
+
+stop
+@enduml

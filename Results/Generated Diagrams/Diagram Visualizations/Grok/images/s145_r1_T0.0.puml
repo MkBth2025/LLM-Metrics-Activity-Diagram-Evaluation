@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+:Navigate to change password;
+:Enter current password;
+:Enter new password;
+:Confirm new password;
+if (Current password correct\nand confirmations match?) then (yes)
+  if (New password used recently?) then (yes)
+    :Show error - Cannot reuse recent passwords;
+    :Prompt to choose another;
+  else (no)
+    :Update password;
+    :Add to password history;
+    :Show success message;
+  endif
+else (no)
+  :Show error - Invalid input;
+  :Prompt to correct;
+endif
+stop
+@enduml
+```

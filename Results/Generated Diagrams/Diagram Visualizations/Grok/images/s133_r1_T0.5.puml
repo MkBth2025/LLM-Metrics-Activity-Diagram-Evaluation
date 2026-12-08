@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Power on ALFRED device;
+:Open accessibility menu;
+if (Visual impairment adaptation needed?) then (yes)
+  :Increase font/icon sizes;
+  :Enable high-contrast mode;
+  :Activate voice output & guidance;
+  :Simplify user interface;
+  :Apply user profile;
+else (no)
+  :Load default settings;
+endif
+:Test adapted interface;
+if (Comfortable for user?) then (yes)
+  :Save configuration;
+  :Use device comfortably;
+else (no)
+  :Return to accessibility menu;
+endif
+stop
+@enduml
+```

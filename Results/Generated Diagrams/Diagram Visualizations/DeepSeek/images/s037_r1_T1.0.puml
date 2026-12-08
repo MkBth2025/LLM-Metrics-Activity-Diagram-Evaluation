@@ -1,0 +1,18 @@
+@startuml
+start
+:Login to DAMS;
+:Select master file;
+if (File exists and accessible?) then (no)
+  :Display error message;
+  stop
+else (yes)
+  :Select checksum method
+  (e.g., MD5, SHA-256, SHA-512);
+  :Compute checksum;
+  :Record checksum value and method;
+  :Save to metadata repository;
+  :Notify preservation manager
+  (data available for integrity verification);
+  stop
+endif
+@enduml

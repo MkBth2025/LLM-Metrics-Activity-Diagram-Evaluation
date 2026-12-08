@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin selects "View Performance Results";
+if (Report Type?) then (Trainer Performance)
+  :System retrieves each trainer's performance data;
+  :Calculate individual metrics (e.g., completion rate, feedback score);
+  :Flag trainers with metrics below/above thresholds;
+else (Class Averages)
+  :System retrieves class average data for all sessions;
+  :Calculate overall and per‑module averages;
+  :Flag classes with average metrics outside normal range;
+endif
+:Display results table with outlier indicators;
+:Admin reviews flagged items for potential issues;
+stop
+@enduml

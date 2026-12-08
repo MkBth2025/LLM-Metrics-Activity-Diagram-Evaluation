@@ -1,0 +1,13 @@
+@startuml
+start
+if (Choose image input method) then (Take a picture)
+  :Take a picture using camera;
+else (Upload an image)
+  :Upload an existing image;
+endif
+:Submit image to system;
+:Analyze image content;
+:Retrieve related video recommendations;
+:Display video recommendations to user;
+stop
+@enduml

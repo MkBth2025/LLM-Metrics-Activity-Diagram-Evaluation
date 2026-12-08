@@ -1,0 +1,13 @@
+@startuml
+start
+:Admin logs in;
+if (Login successful?) then (yes)
+  :Navigate to error logs page;
+  :System retrieves error logs;
+  :Admin views error logs;
+  stop
+else (no)
+  :Display error message;
+  stop
+endif
+@enduml

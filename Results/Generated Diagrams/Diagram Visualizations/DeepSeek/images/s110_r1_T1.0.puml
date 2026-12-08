@@ -1,0 +1,19 @@
+@startuml
+start
+:Enter credentials;
+:System validates credentials;
+if (Valid?) then (yes)
+  :Login successful;
+  stop
+else (no)
+  :Increment failed attempt counter;
+  if (Failed attempts >= max?) then (yes)
+    :Temporarily lock account;
+    :Display lockout message;
+    stop
+  else (no)
+    :Display error message;
+    :Enter credentials;
+  endif
+endif
+@enduml

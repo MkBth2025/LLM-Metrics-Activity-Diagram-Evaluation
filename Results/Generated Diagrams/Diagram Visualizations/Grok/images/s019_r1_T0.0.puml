@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Trigger monthly report generation;
+:Collect data on all borrowed books for the period;
+if (Data found?) then (yes)
+  :Calculate usage statistics;
+  :Generate detailed report;
+else (no)
+  :Generate report with no activity note;
+endif
+:Deliver report to admin;
+:Admin receives monthly report;
+:Admin reviews and monitors library usage;
+stop
+@enduml
+```

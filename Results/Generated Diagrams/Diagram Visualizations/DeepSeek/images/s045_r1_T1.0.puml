@@ -1,0 +1,16 @@
+@startuml
+start
+:View instructor's answer;
+:Click "Rate";
+:System displays rating form;
+:User selects rating> as selectRating;
+:User submits rating;
+if (Rating selected?) then (yes)
+  :System saves rating;
+  :System shows confirmation message;
+  stop
+else (no)
+  :Display error "Please select a rating";
+  -> selectRating;
+endif
+@enduml

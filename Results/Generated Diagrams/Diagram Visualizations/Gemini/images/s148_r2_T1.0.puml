@@ -1,0 +1,24 @@
+@startuml
+start
+:User opens taxi booking application;
+:User inputs destination;
+:User inputs desired arrival time;
+:System calculates estimated travel time;
+:System suggests required departure time;
+if (Accept suggested departure time?) then (yes)
+  :User confirms booking;
+  :System schedules the taxi;
+  :System schedules departure reminder;
+  :User receives reminder before departure;
+  :User travels reliably to destination;
+else (no)
+  if (Change destination or time?) then (yes)
+    :User modifies booking details;
+    :System updates departure time;
+    :User confirms updated booking;
+  else (no)
+    :User cancels booking;
+  endif
+endif
+stop
+@enduml

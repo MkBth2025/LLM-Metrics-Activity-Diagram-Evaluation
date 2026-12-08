@@ -1,0 +1,21 @@
+@startuml
+start
+:Enter search criteria; as EnterCriteria
+:Submit search;
+:System searches archive;
+if (Results found?) then (yes)
+  :Display search results;
+  :User reviews results;
+  if (Relevant data found?) then (yes)
+    :User selects data;
+    stop
+  else (no)
+    :Refine search criteria;
+    ->EnterCriteria;
+  endif
+else (no)
+  :Inform user no results;
+  :Refine search criteria;
+  ->EnterCriteria;
+endif
+@enduml

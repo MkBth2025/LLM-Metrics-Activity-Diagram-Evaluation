@@ -1,0 +1,17 @@
+@startuml
+start
+:Staff member initiates search;
+if (External trusted systems configured and available?) then (yes)
+  fork
+    :Search local digital collection;
+  fork again
+    :Send query to external trusted systems;
+    :Retrieve results from external systems;
+  end fork
+else (no)
+  :Search local digital collection;
+endif
+:Aggregate results, remove duplicates;
+:Display unified search results;
+stop
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+start
+:Student logs into system;
+:Student browses elective courses;
+:Student selects desired elective course;
+:System checks total credits after adding course;
+if (Credit limit exceeded?) then (yes)
+  :Submit override request with justification;
+  :Request sent to academic advisor;
+  if (Advisor approves?) then (no)
+    :Notify student of rejection;
+    stop
+  else (yes)
+    :Request sent to department head;
+    if (Department head approves?) then (no)
+      :Notify student of rejection;
+      stop
+    else (yes)
+      :Override granted;
+    endif
+  endif
+else (no)
+  :Override not required;
+endif
+:Enroll student in the course;
+:System updates student schedule;
+:Notify student of successful enrollment;
+stop
+@enduml

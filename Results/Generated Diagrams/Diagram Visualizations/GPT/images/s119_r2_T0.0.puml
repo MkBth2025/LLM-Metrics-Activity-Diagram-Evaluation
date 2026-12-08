@@ -1,0 +1,28 @@
+@startuml
+start
+
+:Open schedule management;
+:View scheduled tasks and events;
+:Select task or event to modify;
+:Review current details;
+:Enter updated schedule information;
+
+if (Are changes valid?) then (yes)
+  :Save modifications;
+  :Update schedule;
+  :Notify affected participants/staff;
+else (no)
+  :Display validation errors;
+  :Revise changes;
+  if (Resubmit changes?) then (yes)
+    :Enter updated schedule information;
+    :Save modifications;
+    :Update schedule;
+    :Notify affected participants/staff;
+  else (no)
+    :Cancel modification;
+  endif
+endif
+
+stop
+@enduml

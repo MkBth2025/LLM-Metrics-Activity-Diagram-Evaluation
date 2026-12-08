@@ -1,0 +1,49 @@
+```plantuml
+@startuml
+start
+
+:Teacher logs into the system;
+:Teacher navigates to course management;
+:Teacher selects a course;
+:Teacher chooses to create an assignment;
+:Teacher selects exercise(s) to assign;
+:Teacher enters assignment details (title, description);
+:Teacher sets a deadline date and time;
+
+if (Is deadline valid?) then (yes)
+  :System saves the assignment;
+  if (Send notifications to students?) then (yes)
+    :System sends deadline notifications to enrolled students;
+  else (no)
+    :No notifications sent;
+  endif
+  :Assignment is published to the course;
+  if (Preview assignment before publishing?) then (yes)
+    :Teacher reviews the assignment preview;
+    if (Make changes?) then (yes)
+      :Teacher edits assignment details;
+      :System updates assignment;
+    else (no)
+      :Assignment remains as is;
+    endif
+  else (no)
+    :Assignment is immediately available;
+  endif
+  :System confirms assignment creation;
+  :Teacher monitors student submissions;
+  if (Deadline reached?) then (yes)
+    :System closes submission window;
+    :Teacher reviews submitted exercises;
+    :Teacher provides grades and feedback;
+  else (no)
+    :Assignment remains open for submission;
+  endif
+else (no)
+  :System displays error message;
+  :Teacher corrects the deadline;
+  :Teacher resubmits the assignment;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Admin accesses transaction control settings;
+:View current per-user transaction limits;
+:Define or update uncontrolled transaction limit rules;
+:Select target users or user groups;
+:Set maximum uncontrolled transactions allowed;
+:Save limit configuration;
+
+if (Configuration valid?) then (yes)
+  :Apply limits to selected users;
+  :System enforces limit during transaction processing;
+  if (User exceeds uncontrolled transaction limit?) then (yes)
+    :Block or flag further uncontrolled transactions;
+    :Notify admin or relevant stakeholders;
+  else (no)
+    :Allow transaction to proceed;
+  endif
+else (no)
+  :Show validation errors;
+  :Admin revises limit configuration;
+endif
+
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+:Send API request for multiple datasets;
+if (Are datasets accessible?) then (yes)
+  fork
+    :Retrieve data from Dataset 1;
+  fork again
+    :Retrieve data from Dataset 2;
+  end fork
+  :Combine data from multiple datasets;
+  :Build richer user experience;
+else (no)
+  :Return access error message;
+endif
+stop
+@enduml

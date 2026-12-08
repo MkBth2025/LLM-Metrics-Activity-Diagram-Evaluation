@@ -1,0 +1,15 @@
+@startuml
+start
+:Administrator logs in;
+if (Login successful?) then (yes)
+  :System displays main menu;
+else (no)
+  :Display error message;
+  stop
+endif
+:Select "View Camp Groups and Events";
+:System retrieves all camp groups and their scheduled events;
+:System displays the list;
+:Administrator reviews information and informs counselors about daily activities;
+stop
+@enduml

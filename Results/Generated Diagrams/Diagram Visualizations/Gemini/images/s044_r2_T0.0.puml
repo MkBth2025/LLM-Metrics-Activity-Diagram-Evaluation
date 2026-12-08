@@ -1,0 +1,13 @@
+@startuml
+start
+:Track user activity;
+:Calculate progress towards milestones;
+if (Milestone achieved?) then (yes)
+  :Create badge for milestone;
+  :Award badge to user profile;
+  :Display reward notification to user;
+else (no)
+  :Continue tracking progress;
+endif
+stop
+@enduml

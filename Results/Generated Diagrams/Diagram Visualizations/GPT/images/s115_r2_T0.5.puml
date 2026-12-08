@@ -1,0 +1,32 @@
+@startuml
+start
+
+:Open Cornell researcher search portal;
+:Enter specific topic of interest;
+:Submit search;
+
+if (Search results found?) then (yes)
+  :View list of researchers working on the topic;
+  :Review researcher profiles, departments,\nand research areas;
+  if (Relevant researchers identified?) then (yes)
+    :Evaluate Cornell as a place for\nstudy or research;
+  else (no)
+    :Refine topic or search terms;
+    :Submit updated search;
+    :Review updated results;
+    :Evaluate Cornell as a place for\nstudy or research;
+  endif
+else (no)
+  :Refine topic or search terms;
+  :Submit updated search;
+  if (Results found after refinement?) then (yes)
+    :View list of researchers;
+    :Review researcher profiles;
+    :Evaluate Cornell as a place for\nstudy or research;
+  else (no)
+    :Conclude insufficient match for interests;
+  endif
+endif
+
+stop
+@enduml

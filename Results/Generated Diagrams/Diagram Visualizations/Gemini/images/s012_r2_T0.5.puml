@@ -1,0 +1,12 @@
+@startuml
+start
+:System checks shop inventory;
+if (Are new shop items available?) then (yes)
+  :Generate new items notification;
+  :Send notification to Player;
+  :Player receives notification;
+  :Player stays updated;
+else (no)
+endif
+stop
+@enduml

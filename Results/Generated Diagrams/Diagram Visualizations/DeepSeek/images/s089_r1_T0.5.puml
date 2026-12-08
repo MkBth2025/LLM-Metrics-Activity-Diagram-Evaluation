@@ -1,0 +1,23 @@
+@startuml
+|User|
+start
+repeat
+  :输入搜索关键词或标题;
+|System|
+  :验证输入;
+repeat while (输入为空?)
+:执行搜索;
+if (找到匹配的结果?) then (是)
+  :显示结果列表;
+  |User|
+  if (选择一个结果查看?) then (是)
+    :查看报告/数据集详情;
+    stop
+  else (否)
+    stop
+  endif
+else (否)
+  :显示“未找到结果”消息;
+  stop
+endif
+@enduml

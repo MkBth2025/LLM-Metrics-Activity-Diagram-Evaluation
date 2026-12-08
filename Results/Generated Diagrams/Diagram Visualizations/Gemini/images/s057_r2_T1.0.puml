@@ -1,0 +1,15 @@
+@startuml
+start
+:Identify technical issue;
+:Log into Admin Portal;
+:Navigate to Notifications Module;
+:Draft technical issue alert;
+:Select "All Users" as recipients;
+if (Confirm send notification?) then (yes)
+  :System dispatches notification;
+  :Users are informed promptly;
+else (no)
+  :Save alert as draft;
+endif
+stop
+@enduml

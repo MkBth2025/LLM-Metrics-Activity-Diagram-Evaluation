@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Monitor player performance metrics;
+:Calculate player skill level;
+if (Skill level too high?) then (yes)
+  :Increase difficulty level;
+else (no)
+  if (Skill level too low?) then (yes)
+    :Decrease difficulty level;
+  else (balanced)
+    :Maintain current difficulty;
+  endif
+endif
+:Apply adjustments to game parameters;
+:Update gameplay elements;
+stop
+@enduml
+```

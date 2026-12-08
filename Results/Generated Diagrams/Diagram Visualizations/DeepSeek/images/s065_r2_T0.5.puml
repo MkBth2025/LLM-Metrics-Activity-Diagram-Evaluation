@@ -1,0 +1,11 @@
+@startuml
+start
+:Initialize FABS Go-Live process;
+if (Historical financial assistance data exists?) then (yes)
+  :Load all historical financial assistance data;
+else (no)
+  :No historical data to load;
+endif
+:Publish FABS live with complete records;
+stop
+@enduml

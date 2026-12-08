@@ -1,0 +1,13 @@
+@startuml
+start
+:User navigates to Workout Plan page;
+:System fetches current weekly workout plan;
+if (Does weekly plan exist?) then (yes)
+  :System displays weekly workout routine;
+  :User views plan to track routine;
+else (no)
+  :System displays "No plan found" message;
+  :System prompts User to create a new weekly plan;
+endif
+stop
+@enduml

@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Researcher requests data;
+:System retrieves data;
+:System checks for existing metadata;
+
+if (Metadata exists?) then (yes)
+  :Load existing metadata;
+else (no)
+  :Generate new metadata;
+endif
+
+:Apply standardized metadata schema;
+
+if (Metadata meets standard format?) then (yes)
+  :Validate metadata fields;
+  if (All required fields present?) then (yes)
+    :Attach standardized metadata to data;
+    :Make metadata accessible to researcher;
+    :Researcher views standardized metadata;
+    if (Researcher wants to share data?) then (yes)
+      :Package data with metadata;
+      :Share data with standardized metadata;
+      :Confirm successful sharing;
+    else (no)
+      :Researcher uses data locally;
+    endif
+  else (no)
+    :Flag missing required fields;
+    :Prompt system to fill missing fields;
+    :Update metadata with missing information;
+    :Attach standardized metadata to data;
+    :Make metadata accessible to researcher;
+  endif
+else (no)
+  :Convert metadata to standard format;
+  :Validate converted metadata;
+  :Attach standardized metadata to data;
+  :Make metadata accessible to researcher;
+endif
+
+:Log metadata activity;
+stop
+@enduml
+```

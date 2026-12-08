@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into the system;
+:Admin navigates to Teacher Performance section;
+:System retrieves all teacher data;
+
+if (Teacher data available?) then (yes)
+  :System collects student ratings for each teacher;
+  if (Ratings data available?) then (yes)
+    :System calculates average rating per teacher;
+    :System ranks teachers based on average ratings;
+    :System generates ranked list of teachers;
+    :Admin views ranked list with ratings;
+    if (Admin wants to filter/sort?) then (yes)
+      :Admin applies filter or sort criteria;
+      :System updates ranked list accordingly;
+      :Admin views updated ranked list;
+    else (no)
+    endif
+    if (Admin wants to view individual teacher details?) then (yes)
+      :Admin selects a teacher from the list;
+      :System displays detailed performance report;
+      :Admin evaluates teacher performance;
+    else (no)
+    endif
+    :Admin completes performance evaluation;
+  else (no)
+    :System displays message - No ratings available;
+    :Admin is prompted to ensure students submit ratings;
+  endif
+else (no)
+  :System displays message - No teacher data found;
+  :Admin is prompted to add teacher records;
+endif
+
+stop
+@enduml
+```

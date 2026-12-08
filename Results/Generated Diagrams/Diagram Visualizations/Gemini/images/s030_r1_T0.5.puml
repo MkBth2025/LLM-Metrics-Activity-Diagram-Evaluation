@@ -1,0 +1,12 @@
+@startuml
+start
+:User inputs calorie intake;
+:System calculates total calories;
+if (Total calories > Calorie limit?) then (yes)
+  :System sends notification;
+  :User receives notification;
+  :User adjusts behavior;
+else (no)
+endif
+stop
+@enduml

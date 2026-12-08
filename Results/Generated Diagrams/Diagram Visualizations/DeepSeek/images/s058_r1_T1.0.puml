@@ -1,0 +1,21 @@
+@startuml
+|Admin|
+start
+:Set maximum simultaneous cryptocurrencies limit;
+:Submit limit;
+|System|
+:Save limit configuration;
+|User|
+:Request purchase of cryptocurrency;
+|System|
+:Retrieve user's current simultaneous purchase count;
+if (Current open purchases >= max limit?) then (yes)
+  :Reject purchase request;
+  :Display error message;
+  stop
+else (no)
+  :Process purchase;
+  :Increment simultaneous purchase count;
+  stop
+endif
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+start
+:Select the object in the repository;
+:Select the specific component of the object;
+:Select the statute to evaluate;
+if (Does the statute apply to the selected component?) then (yes)
+    :Set statute applicability to "Component Only";
+    :Mark component as distinct from the object as a whole;
+else (no)
+    :Leave statute applicability as "Whole Object" or unset;
+endif
+stop
+@enduml

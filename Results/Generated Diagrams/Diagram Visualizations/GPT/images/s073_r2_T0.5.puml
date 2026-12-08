@@ -1,0 +1,24 @@
+@startuml
+start
+
+:Teacher logs into the system;
+:Open course management;
+:Select class or course;
+:Choose exercises to assign;
+:Set assignment details;
+:Set deadline;
+
+if (Deadline valid?) then (yes)
+  :Review assignment;
+  :Publish assignment to students;
+  :System notifies students;
+else (no)
+  :Display deadline error;
+  :Teacher updates deadline;
+  :Review assignment;
+  :Publish assignment to students;
+  :System notifies students;
+endif
+
+stop
+@enduml

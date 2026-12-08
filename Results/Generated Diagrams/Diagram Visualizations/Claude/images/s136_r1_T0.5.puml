@@ -1,0 +1,38 @@
+```plantuml
+@startuml
+start
+
+:Researcher attempts remote access to data;
+
+if (Has valid credentials?) then (yes)
+  :Authenticate researcher;
+  if (Authentication successful?) then (yes)
+    :Establish secure remote connection;
+    if (Data available and accessible?) then (yes)
+      :Load researcher's data;
+      :Display data to researcher;
+      :Researcher works with data remotely;
+      if (Researcher makes changes?) then (yes)
+        :Save changes to data;
+        :Confirm changes saved successfully;
+      else (no)
+        :Continue viewing data;
+      endif
+      :Researcher completes remote work session;
+      :Log out and terminate remote connection;
+    else (no)
+      :Display data unavailable error;
+      :Notify researcher of issue;
+    endif
+  else (no)
+    :Display authentication failure message;
+    :Prompt researcher to retry or reset credentials;
+  endif
+else (no)
+  :Prompt researcher to enter credentials;
+  :Redirect to login page;
+endif
+
+stop
+@enduml
+```

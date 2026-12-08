@@ -1,0 +1,17 @@
+@startuml
+|Student|
+start
+:Select "View Current Semester Courses";
+|System|
+:Retrieve current semester courses;
+if (Courses exist?) then (yes)
+  :Format and display course list;
+  |Student|
+  :View course schedule;
+else (no)
+  :Display "No courses this semester" message;
+  |Student|
+  :Acknowledge message;
+endif
+stop
+@enduml

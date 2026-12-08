@@ -1,0 +1,19 @@
+@startuml
+start
+:User opts in to receive promotional notifications;
+:System monitors course prices;
+if (Is a course discounted?) then (yes)
+  :System generates discount notification;
+  :System sends notification to User;
+  :User receives notification;
+  :User views the discounted course offer;
+  if (Does User want to take advantage of the offer?) then (yes)
+    :User purchases the discounted course;
+  else (no)
+    :User dismisses the notification;
+  endif
+else (no)
+  :System continues monitoring;
+endif
+stop
+@enduml

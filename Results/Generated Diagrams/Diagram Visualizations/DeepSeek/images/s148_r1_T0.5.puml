@@ -1,0 +1,112 @@
+@startuml
+skinparam ActivityBackgroundColor #F0F8FF
+skinparam ActivityBorderColor #4682B4
+skinparam ActivityFontSize 14
+skinparam DecisionBackgroundColor #FFFACD
+skinparam DecisionBorderColor #DAA520
+
+start
+
+:Sit down comfortably
+and open Taxi App;
+
+:Tap large **"Book a Ride"** button;
+
+:Select destination method;
+
+if (Know exact address?) then (Yes)
+  :Type destination
+  (large text, auto-suggest);
+else (No - Use saved place)
+  :Choose from **Favorites**
+  (Home, Doctor, Family, etc.);
+endif
+
+:Confirm destination on map;
+note right: App shows a clear map
+with large pin marker
+
+:Select pickup date and time;
+
+if (Pickup is **Now**?) then (Yes)
+  :Set to "ASAP"
+  (immediate pickup);
+else (No - Schedule later)
+  :Choose date from
+  large calendar;
+  :Choose time with
+  easy hour/minute sliders;
+endif
+
+:Select vehicle preferences;
+
+if (Need accessibility?) then (Yes)
+  :Choose wheelchair-accessible
+  or extra-assistance vehicle;
+  note right: Vehicle with ramp
+  and trained driver
+else (No)
+  :Select standard sedan
+  or preferred vehicle type;
+endif
+
+:Review booking summary
+(Date, Time, Destination, Vehicle);
+
+if (Everything correct?) then (Yes)
+  :Tap **"Confirm Booking"**;
+else (No)
+  :Edit necessary details;
+  :Return to review;
+endif
+
+:App searches for
+available drivers nearby;
+
+if (Driver found?) then (Yes)
+  :Driver assigned;
+  :Show driver details
+  (Name, Photo, Vehicle, ETA);
+  
+  :**Large confirmation screen**
+  with pickup reminder;
+  
+  fork
+    :Send SMS reminder
+    30 min before pickup;
+  fork again
+    :Send in-app notification;
+  fork again
+    :Option: Call driver
+    with one tap;
+  end fork
+  
+  :Booking confirmed!
+  Relax and wait;
+else (No driver found)
+  :Notify user:
+  "No drivers available";
+  
+  if (Retry search?) then (Yes)
+    :Widen search area
+    or adjust time;
+    note right: App offers to
+    retry automatically
+    or let user adjust
+  else (No - Try later)
+    :Save booking draft
+    for easy reuse;
+    :Notify user when
+    drivers become available;
+  endif
+endif
+
+:Arrive at destination
+safely;
+
+:Rate driver with
+simple star system;
+
+stop
+
+@enduml

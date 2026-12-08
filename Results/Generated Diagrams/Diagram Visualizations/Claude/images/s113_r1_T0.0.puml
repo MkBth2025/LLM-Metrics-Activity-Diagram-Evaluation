@@ -1,0 +1,43 @@
+```plantuml
+@startuml
+start
+
+:Student logs into the system;
+
+if (Authentication successful?) then (yes)
+  :Navigate to grades section;
+  :System retrieves academic records;
+  if (Records found?) then (yes)
+    :Display list of courses and grades;
+    if (Student selects a specific course?) then (yes)
+      :Display detailed grade breakdown;
+      :Show assignments, exams, and scores;
+    else (no)
+      :Display overall grade summary;
+    endif
+    :Student reviews academic performance;
+    if (Student wants to filter by semester?) then (yes)
+      :Apply semester filter;
+      :Display filtered grades;
+    else (no)
+      :Keep current view;
+    endif
+    if (Student wants to download report?) then (yes)
+      :Generate grade report;
+      :Download report as PDF;
+    else (no)
+      :Continue viewing grades;
+    endif
+  else (no)
+    :Display message - No records available;
+  endif
+else (no)
+  :Display authentication error;
+  :Prompt to re-enter credentials;
+endif
+
+:Student exits grades section;
+
+stop
+@enduml
+```

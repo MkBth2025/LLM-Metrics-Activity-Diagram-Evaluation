@@ -1,0 +1,14 @@
+@startuml
+start
+:Initiate remote connection;
+:Provide authentication credentials;
+if (Is authentication successful?) then (yes)
+  :Grant remote access to research data;
+  :Work effectively off-site;
+  :Terminate remote session;
+else (no)
+  :Deny access;
+  :Display error message;
+endif
+stop
+@enduml

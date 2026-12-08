@@ -1,0 +1,20 @@
+@startuml
+start
+:Data manager needs to decide data storage;
+:Collect information about data origin and regeneration process;
+:Evaluate reproducibility efficiency;
+note right
+Consider source availability,
+computation time, cost
+end note
+if (Is data reproducible efficiently?) then (yes)
+  :Store minimal data (e.g., scripts, parameters, metadata);
+else (no)
+  if (Can partial raw data improve reproduction?) then (yes)
+    :Store intermediate results;
+  else (no)
+    :Store full raw data;
+  endif
+endif
+stop
+@enduml

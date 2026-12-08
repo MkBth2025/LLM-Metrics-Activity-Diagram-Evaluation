@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Retrieve list of borrowed books;
+:Check return deadlines;
+
+if (Are there books nearing return deadline?) then (yes)
+  :Identify users with upcoming deadlines;
+  :Prepare notification message;
+  
+  if (Notification preference set?) then (email)
+    :Send email notification to user;
+  else (in-app)
+    :Send in-app notification to user;
+  endif
+  
+  :Log notification sent;
+  
+  if (User acknowledges notification?) then (yes)
+    :Mark notification as acknowledged;
+  else (no response)
+    :Schedule reminder notification;
+    :Send reminder before deadline;
+  endif
+  
+  if (User returns book on time?) then (yes)
+    :Update book status to returned;
+    :Close notification task;
+  else (no)
+    :Mark book as overdue;
+    :Send overdue notification to user;
+    :Apply overdue penalty if applicable;
+  endif
+
+else (no)
+  :No action required;
+endif
+
+:Update notification log;
+
+stop
+@enduml
+```

@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Open application;
+:Navigate to book categories;
+:System displays list of categories;
+:Select a category;
+
+if (Category has books?) then (yes)
+  :System retrieves books in selected category;
+  :Display books by category;
+else (no)
+  :Display "No books available in this category";
+endif
+
+stop
+@enduml

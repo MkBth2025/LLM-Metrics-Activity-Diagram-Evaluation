@@ -1,0 +1,47 @@
+```plantuml
+@startuml
+start
+
+:Identify potential workflows for testing;
+:Gather data on existing workflows;
+:Define prioritization criteria
+(e.g., frequency, complexity, impact);
+
+:Evaluate each workflow against criteria;
+
+:Assign priority scores to workflows;
+
+:Sort workflows by priority score;
+
+if (Are there enough workflows identified?) then (yes)
+  :Create prioritized list of workflow candidates;
+  if (Does the list meet research goals?) then (yes)
+    :Finalize prioritized workflow list;
+    :Share list with research team;
+    :Schedule usability testing sessions
+    for top priority workflows;
+    :Begin testing with highest priority workflow;
+  else (no)
+    :Revisit and refine prioritization criteria;
+    :Re-evaluate workflows;
+    :Update priority scores;
+    :Recreate prioritized list;
+    :Finalize prioritized workflow list;
+    :Share list with research team;
+  endif
+else (no)
+  :Conduct stakeholder interviews
+  to identify more workflows;
+  :Add newly identified workflows to list;
+  :Evaluate and score new workflows;
+  :Create prioritized list of workflow candidates;
+  :Finalize prioritized workflow list;
+  :Share list with research team;
+endif
+
+:Focus testing efforts on
+most important workflow areas;
+
+stop
+@enduml
+```

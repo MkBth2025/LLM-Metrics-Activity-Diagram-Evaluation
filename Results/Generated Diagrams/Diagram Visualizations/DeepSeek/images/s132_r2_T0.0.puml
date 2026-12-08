@@ -1,0 +1,13 @@
+@startuml
+start
+:Player is active in game;
+:Initialize inactivity timer;
+while (Has inactivity timeout passed?) is (no)
+  if (Player input detected?) then (yes)
+    :Reset inactivity timer;
+  else (no)
+  endif
+endwhile (yes)
+:Return player to Main Menu;
+stop
+@enduml

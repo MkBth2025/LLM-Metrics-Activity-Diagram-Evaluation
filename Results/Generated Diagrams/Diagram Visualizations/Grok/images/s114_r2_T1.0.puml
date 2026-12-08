@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Review hearing requirements;
+:Prepare documents and materials;
+:Notify and brief participants;
+:Setup hearing environment;
+:Verify participant availability;
+
+if (All requirements met\nand participants ready?) then (yes)
+  :Initiate hearing session;
+  :Provide real-time support;
+  :Manage evidence and records;
+  :Document proceedings and outcomes;
+else (no)
+  :Address deficiencies;
+  :Re-notify or re-prepare as needed;
+endif
+
+stop
+@enduml
+```

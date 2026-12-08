@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Admin navigates to Error Logs section;
+:Request user error logs from system;
+:System retrieves logs from database;
+if (Retrieval successful?) then (yes)
+  :Display error logs list;
+  :Admin reviews logs;
+  if (Issues found?) then (yes)
+    :Identify root causes;
+    :Resolve issues;
+  else (no)
+    :Log "No issues detected";
+  endif
+else (no)
+  :Display error: Unable to retrieve logs;
+endif
+stop
+@enduml
+```

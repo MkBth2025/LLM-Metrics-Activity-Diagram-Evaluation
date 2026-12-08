@@ -1,0 +1,12 @@
+@startuml
+start
+:User navigates to Profile;
+:System retrieves account balance;
+if (Is retrieval successful?) then (yes)
+  :System displays account balance;
+  :User views financial status;
+else (no)
+  :System displays error message;
+endif
+stop
+@enduml

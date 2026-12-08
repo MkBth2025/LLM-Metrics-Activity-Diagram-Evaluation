@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Open cryptocurrency application;
+:Navigate to market trends section;
+:Select specific cryptocurrency;
+:Choose time period for analysis;
+
+:System retrieves historical price data;
+
+if (Data retrieval successful?) then (yes)
+  :Calculate growth metrics (percentage change, trends);
+  :Render interactive growth chart;
+  :Display supporting statistics;
+  :User reviews trends;
+  :Make informed investment decision;
+else (no)
+  :Display error message;
+  :Offer to select different cryptocurrency or retry;
+endif
+
+stop
+@enduml
+```

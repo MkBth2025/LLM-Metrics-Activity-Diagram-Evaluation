@@ -1,0 +1,17 @@
+@startuml
+start
+:User tries to access account;
+if (Is profile blocked?) then (yes)
+  :User selects “Request reactivation”;
+  :Fill out reactivation request;
+  :Submit reactivation request;
+  :System processes request;
+  :Account reactivated;
+  :User regains access;
+  stop
+else (no)
+  :Profile not blocked;
+  :Access granted normally;
+  stop
+endif
+@enduml

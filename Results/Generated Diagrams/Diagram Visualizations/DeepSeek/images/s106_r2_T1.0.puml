@@ -1,0 +1,19 @@
+@startuml
+start
+repeat
+  :Browse or search for a book;
+  if (Book available for reservation?) then (yes)
+    if (User authenticated?) then (no)
+      :Log in or create account;
+    endif
+    :Choose reservation period;
+    :Confirm reservation request;
+    :System reserves the book;
+    :Send confirmation notification;
+    break
+  else (no)
+    :Display unavailability notice;
+  endif
+repeat while (Search another book?)
+stop
+@enduml

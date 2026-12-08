@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin requests pending classes;
+:System displays list of pending classes;
+:Admin selects a class to review;
+:System shows class details;
+if (Approve class?) then (yes)
+  :Admin approves class;
+  :System updates class status to approved;
+  :System confirms approval;
+else (no)
+  :Admin cancels review;
+  :Class remains pending;
+endif
+stop
+@enduml

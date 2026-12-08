@@ -1,0 +1,15 @@
+```plantuml
+@startuml
+start
+:Detect player death or stuck state;
+:Retrieve last safe checkpoint;
+if (Checkpoint exists?) then (yes)
+  :Load checkpoint data;
+  :Restore player position, inventory and state;
+else (no)
+  :Load initial game state;
+endif
+:Resume gameplay from restored point;
+stop
+@enduml
+```

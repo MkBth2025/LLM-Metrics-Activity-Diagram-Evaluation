@@ -1,0 +1,55 @@
+```plantuml
+@startuml
+start
+
+:User attempts to login;
+
+:Validate credentials;
+
+if (Credentials valid?) then (yes)
+  :Check active sessions for account;
+  if (Existing active session found?) then (yes)
+    :Flag simultaneous login detected;
+    :Notify user of simultaneous login attempt;
+    if (Terminate existing session?) then (yes)
+      :Invalidate existing session token;
+      :Log session termination event;
+      :Create new session for current login;
+      :Grant access to account;
+    else (no)
+      :Reject new login attempt;
+      :Log rejected simultaneous login;
+      :Notify user of blocked login;
+      stop
+    endif
+  else (no)
+    :Create new session for user;
+    :Grant access to account;
+  endif
+  :Monitor session activity;
+  if (Another login detected during session?) then (yes)
+    :Flag concurrent session violation;
+    :Terminate all active sessions;
+    :Force re-authentication;
+    :Send security alert to user;
+    stop
+  else (no)
+    :Continue active session;
+  endif
+  :User logs out or session expires;
+  :Invalidate session token;
+  :Log session end event;
+else (no)
+  :Return authentication error;
+  :Log failed login attempt;
+  if (Max failed attempts reached?) then (yes)
+    :Lock account temporarily;
+    :Notify user of account lock;
+  else (no)
+    :Prompt user to retry;
+  endif
+endif
+
+stop
+@enduml
+```

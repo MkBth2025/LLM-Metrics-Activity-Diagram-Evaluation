@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Access completed course;
+if (Course completed?) then (yes)
+  :Verify completion requirements;
+  if (Requirements satisfied?) then (yes)
+    :Generate certificate;
+    :Notify user that certificate is available;
+    :User downloads or views certificate;
+  else (no)
+    :Inform user that certificate cannot be issued;
+  endif
+else (no)
+  :Inform user that course is not yet completed;
+endif
+
+stop
+@enduml

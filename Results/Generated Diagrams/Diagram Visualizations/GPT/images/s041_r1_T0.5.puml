@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Review current acquisitions roadmap;
+:Check for new acquisition updates;
+
+if (Are there new updates?) then (yes)
+  :Collect acquisition details;
+  :Validate and prioritize updates;
+  :Update acquisitions roadmap;
+  :Publish updated roadmap;
+else (no)
+  :Keep existing roadmap;
+endif
+
+:Access updated acquisitions roadmap;
+:Plan work effectively based on roadmap;
+
+stop
+@enduml

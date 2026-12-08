@@ -1,0 +1,14 @@
+@startuml
+start
+:User attempts to access account;
+:System evaluates profile status;
+if (Profile blocked?) then (yes)
+    :System offers reactivation option;
+    :User submits reactivation request;
+    :System reactivates account;
+    :User regains access;
+else (no)
+    :Access granted;
+endif
+stop
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+title Video Recommendations from Image
+
+|User|
+start
+:Choose to take a photo or upload an image;
+|System|
+if (Image source?) then (Take photo)
+  :Activate camera and capture photo;
+else (Upload)
+  :Present file picker and select image;
+endif
+:Image acquired;
+if (Is image valid?) then (Yes)
+  :Analyze image content\n(object/scene recognition);
+  :Query video recommendation engine;
+  |User|
+  :Receive video recommendations;
+  stop
+else (No)
+  :Show error message;
+  |User|
+  :Retry?
+  if (Retry?) then (Yes)
+    |System|
+    detach
+  else (No)
+    stop
+  endif
+endif
+@enduml

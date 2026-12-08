@@ -1,0 +1,17 @@
+@startuml
+start
+:Open Course Dashboard;
+:Select Course;
+:View Course Progress;
+:Click "Share Progress" Button;
+if (Choose Sharing Method?) then (Social Media)
+  :Select Social Media Platform;
+  :Review Auto-generated Post;
+else (Copy Link)
+  :Generate Sharable Link;
+  :Copy Link to Clipboard;
+endif
+:Share Progress;
+:Receive Success Confirmation;
+stop
+@enduml

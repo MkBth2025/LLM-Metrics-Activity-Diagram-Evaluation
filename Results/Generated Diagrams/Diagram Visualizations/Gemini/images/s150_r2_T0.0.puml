@@ -1,0 +1,16 @@
+@startuml
+start
+:Access Bond Management Module;
+:Select Bond Record;
+:Review Current Lifecycle Stage;
+if (Are release criteria met?) then (yes)
+  :Initiate Bond Release;
+  :Process Release Documentation;
+  :Update Status to Released;
+else (no)
+  :Update Tracking Information;
+  :Record Lifecycle Event;
+  :Maintain Active Status;
+endif
+stop
+@enduml

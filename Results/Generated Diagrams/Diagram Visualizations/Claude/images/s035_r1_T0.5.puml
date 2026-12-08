@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+start
+
+:Teacher accesses the system;
+:System checks assignment deadlines;
+
+if (Are there missed deadlines?) then (yes)
+  :Identify students who missed deadlines;
+  :Retrieve student contact information;
+  
+  while (More students to notify?) is (yes)
+    :Prepare notification message;
+    :Send notification to student;
+    
+    if (Notification sent successfully?) then (yes)
+      :Log notification as sent;
+      :Update student status to "Deadline Missed";
+    else (no)
+      :Log notification failure;
+      :Flag for manual follow-up;
+    endif
+  endwhile (no)
+  
+  :Generate summary report of notified students;
+  :Teacher reviews notification report;
+  
+  if (Does teacher want to add personal message?) then (yes)
+    :Teacher composes additional message;
+    :Send personalized follow-up to students;
+  else (no)
+    :Skip personalized message;
+  endif
+
+else (no)
+  :No action required;
+  :Display "All students are on track" message;
+endif
+
+:Process complete;
+
+stop
+@enduml
+```

@@ -1,0 +1,13 @@
+@startuml
+start
+:Deploy application;
+repeat
+  :Get next dataset instance;
+  if (Instance created by this app?) then (yes)
+    :Use updated shared dataset type;
+  else (no)
+    :Leave unchanged;
+  endif
+repeat while (More instances?) -> no
+stop
+@enduml

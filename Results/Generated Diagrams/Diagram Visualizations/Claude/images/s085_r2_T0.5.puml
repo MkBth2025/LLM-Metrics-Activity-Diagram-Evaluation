@@ -1,0 +1,48 @@
+```plantuml
+@startuml
+start
+
+:Receive digital asset for storage;
+:Validate digital asset integrity;
+
+if (Asset is valid?) then (yes)
+  :Create primary copy of digital asset;
+  :Store primary copy in primary location;
+  :Create redundant copy 1;
+  :Store redundant copy 1 in secondary location;
+  :Create redundant copy 2;
+  :Store redundant copy 2 in tertiary location;
+  :Verify all copies are stored successfully;
+
+  if (All copies verified?) then (yes)
+    :Log successful redundant storage;
+    :Monitor copies for integrity periodically;
+
+    if (Copy loss or corruption detected?) then (yes)
+      :Identify affected copy;
+      :Retrieve intact copy from available location;
+      :Restore lost or corrupted copy;
+      :Verify restored copy integrity;
+
+      if (Restoration successful?) then (yes)
+        :Log successful data recovery;
+        :Resume monitoring;
+      else (no)
+        :Alert asset manager of recovery failure;
+        :Initiate manual recovery process;
+      endif
+    else (no)
+      :Continue monitoring;
+    endif
+  else (no)
+    :Alert asset manager of storage failure;
+    :Retry storing failed copies;
+  endif
+else (no)
+  :Reject invalid asset;
+  :Notify asset manager of validation failure;
+endif
+
+stop
+@enduml
+```

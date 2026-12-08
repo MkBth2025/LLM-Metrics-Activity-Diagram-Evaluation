@@ -1,0 +1,14 @@
+@startuml
+|Library Staff|
+start
+:Identify researchers needing funder compliance;
+if (Researcher already aware of repository?) then (yes)
+  detach
+else (no)
+  :Inform researcher about Cornell’s repository\n(walkthrough, email, workshop);
+endif
+|Researcher|
+:Receive and understand repository information;
+:Archive and share research in repository\n(in compliance with funder requirements);
+stop
+@enduml

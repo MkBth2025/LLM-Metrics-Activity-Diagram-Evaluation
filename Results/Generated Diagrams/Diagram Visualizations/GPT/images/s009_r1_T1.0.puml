@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Week ends;
+:System gathers user's workout data;
+:System generates weekly workout report;
+
+if (Report generation successful?) then (yes)
+  :Send weekly report to user;
+  :User receives and reviews report;
+else (no)
+  :Log report generation failure;
+  :Notify user of report delivery issue;
+endif
+
+stop
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Monitor gameplay and player behavior;
+:Detect potential cheating;
+
+if (Cheating detected?) then (yes)
+  :Collect evidence of cheating;
+  :Notify offender;
+  
+  if (Offense confirmed?) then (yes)
+    :Suspend account;
+    :Record suspension and enforcement action;
+  else (no)
+    :Log incident for review;
+  endif
+
+else (no)
+  :Continue normal monitoring;
+endif
+
+stop
+@enduml

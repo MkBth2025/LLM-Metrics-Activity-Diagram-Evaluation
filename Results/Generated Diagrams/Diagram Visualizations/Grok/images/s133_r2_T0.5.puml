@@ -1,0 +1,23 @@
+```plantuml
+@startuml
+start
+
+:Power on ALFRED device;
+:Load user profile/preferences;
+
+if (Visual impairment adaptation needed?) then (yes)
+  :Activate accessibility mode;
+  :Apply high-contrast theme;
+  :Enlarge fonts and icons;
+  :Enable voice feedback and guidance;
+  :Simplify navigation controls;
+else (no)
+  :Load standard interface;
+endif
+
+:Present main interface;
+:User performs tasks comfortably;
+stop
+
+@enduml
+```

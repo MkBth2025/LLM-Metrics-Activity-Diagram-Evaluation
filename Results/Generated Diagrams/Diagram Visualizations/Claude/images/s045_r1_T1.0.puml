@@ -1,0 +1,36 @@
+```plantuml
+@startuml
+start
+
+:User views instructor's answer;
+
+if (Is user logged in?) then (yes)
+  :User selects a rating for the answer;
+  if (Has user already rated this answer?) then (yes)
+    :Display message "You have already rated this answer";
+  else (no)
+    :User submits rating;
+    if (Is rating valid?) then (yes)
+      :Save rating to the system;
+      :Update average rating for the answer;
+      :Display success message "Rating submitted successfully";
+    else (no)
+      :Display error message "Invalid rating";
+    endif
+  endif
+else (no)
+  :Prompt user to log in;
+  if (User logs in successfully?) then (yes)
+    :User selects a rating for the answer;
+    :User submits rating;
+    :Save rating to the system;
+    :Update average rating for the answer;
+    :Display success message "Rating submitted successfully";
+  else (no)
+    :Display message "You must be logged in to rate answers";
+  endif
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,64 @@
+```plantuml
+@startuml
+start
+
+:Pipeline Designer initiates pipeline creation;
+:System validates pipeline configuration;
+
+if (Configuration syntax valid?) then (yes)
+  :Load selected datasets;
+  :Check dataset schema compatibility;
+  if (Schemas are compatible?) then (yes)
+    :Validate data types across datasets;
+    if (Data types match?) then (yes)
+      :Check dataset connection settings;
+      if (Connection settings valid?) then (yes)
+        :Verify dataset access permissions;
+        if (Permissions granted?) then (yes)
+          :Create pipeline successfully;
+          :Display success confirmation to designer;
+        else (no)
+          :Generate error message: "Access denied - insufficient permissions for dataset(s)";
+          :Highlight affected datasets;
+          :Suggest permission fix steps;
+          :Display error to pipeline designer;
+        endif
+      else (no)
+        :Generate error message: "Invalid connection configuration for dataset(s)";
+        :Identify misconfigured connection parameters;
+        :Provide configuration correction guidance;
+        :Display error to pipeline designer;
+      endif
+    else (no)
+      :Generate error message: "Data type mismatch detected between datasets";
+      :Identify conflicting fields and data types;
+      :Suggest type casting or transformation options;
+      :Display error to pipeline designer;
+    endif
+  else (no)
+    :Generate error message: "Schema incompatibility detected";
+    :Identify mismatched fields and structures;
+    :Highlight incompatible dataset schemas;
+    :Suggest schema alignment or transformation steps;
+    :Display detailed error to pipeline designer;
+  endif
+else (no)
+  :Generate error message: "Invalid pipeline configuration syntax";
+  :Identify configuration errors and line numbers;
+  :Provide syntax correction suggestions;
+  :Display error to pipeline designer;
+endif
+
+:Pipeline Designer reviews error message;
+
+if (Designer wants to fix the issue?) then (yes)
+  :Designer corrects schema or configuration issues;
+  :Resubmit pipeline creation request;
+  stop
+else (no)
+  :Designer cancels pipeline creation;
+  stop
+endif
+
+@enduml
+```

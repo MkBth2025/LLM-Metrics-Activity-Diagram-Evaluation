@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Receive master file;
+:Identify checksum method;
+:Calculate checksum for master file;
+:Record checksum method;
+:Record checksum value;
+
+if (Checksum recorded successfully?) then (yes)
+  :Store metadata with master file record;
+  :Preservation managers can verify data integrity;
+else (no)
+  :Log recording error;
+  :Notify DAMS manager;
+endif
+
+stop
+@enduml

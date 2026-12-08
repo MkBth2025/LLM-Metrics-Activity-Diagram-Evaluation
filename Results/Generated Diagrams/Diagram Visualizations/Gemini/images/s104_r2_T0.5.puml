@@ -1,0 +1,14 @@
+@startuml
+start
+if (Task Type?) then (Plan Amendment)
+  :Conduct Plan Amendment;
+  :Track Plan Amendment;
+else (Planning Study)
+  :Conduct Planning Study;
+  :Track Planning Study;
+endif
+:Record Ongoing Work;
+:Record Outcomes;
+:Record Location-Based Information;
+stop
+@enduml

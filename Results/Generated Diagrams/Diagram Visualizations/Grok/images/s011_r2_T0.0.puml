@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:User completes a course;
+:System determines the subject area;
+:System retrieves user's learning history;
+:System queries for untaken courses in same area;
+if (Related courses found?) then (yes)
+:System ranks recommendations by relevance;
+:Display recommended courses to user;
+:User receives and views recommendations;
+else (no)
+:System suggests browsing other categories;
+endif
+stop
+@enduml
+```

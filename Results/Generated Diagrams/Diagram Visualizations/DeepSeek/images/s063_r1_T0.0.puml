@@ -1,0 +1,16 @@
+@startuml
+|Applicant|
+start
+:Fill in information; as FillInfo
+:Upload required documents;
+|System|
+:Check completeness;
+if (All required information and documents provided?) then (yes)
+  :Submit application;
+  :Initiate transaction;
+  stop
+else (no)
+  :Show error message;
+  -up-> FillInfo
+endif
+@enduml

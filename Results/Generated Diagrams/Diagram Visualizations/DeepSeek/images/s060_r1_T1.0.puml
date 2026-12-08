@@ -1,0 +1,16 @@
+@startuml
+start
+:Admin requests to view user error logs;
+:System fetches error logs;
+if (Logs exist?) then (yes)
+  :Display error log entries;
+  :Admin examines logs to identify issues;
+  if (Issues found?) then (yes)
+    :Admin takes action to resolve the issues;
+  else (no)
+  endif
+else (no)
+  :Display "No error logs available" message;
+endif
+stop
+@enduml

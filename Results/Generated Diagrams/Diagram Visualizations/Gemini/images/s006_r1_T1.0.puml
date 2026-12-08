@@ -1,0 +1,17 @@
+@startuml
+start
+:Log in as Donor Representative;
+:Navigate to My Collection;
+:Browse or search collection;
+if (Scanned images found?) then (yes)
+  :View scanned images;
+  if (Need images for exhibit or report?) then (yes)
+    :Download or export scanned images;
+  else (no)
+    :Return to collection view;
+  endif
+else (no)
+  :Display "No scanned images available";
+endif
+stop
+@enduml

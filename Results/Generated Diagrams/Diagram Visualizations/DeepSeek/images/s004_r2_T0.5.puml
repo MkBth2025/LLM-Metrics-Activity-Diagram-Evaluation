@@ -1,0 +1,22 @@
+@startuml
+|User|
+start
+:Click "Ask a Question";
+if (Authenticated?) then (no)
+  :Login;
+endif
+:Write Question;
+:Submit Question;
+|Instructor|
+:Review Question;
+:Provide Answer;
+|User|
+:Read Answer;
+if (Doubt Clarified?) then (yes)
+  stop
+else (no)
+  :Write Follow-up Question;
+  :Submit Follow-up Question;
+  -> "Review Question";
+endif
+@enduml

@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+start
+:Log into the system;
+:Navigate to Leaderboard;
+if (Select leaderboard view?) then (Global)
+  :Load global rankings;
+else (Friends)
+  :Load friends rankings;
+endif
+:System retrieves progress data;
+:System ranks all users;
+:Display leaderboard;
+:Highlight user's position;
+:Review comparisons;
+:Evaluate personal performance;
+stop
+@enduml
+```

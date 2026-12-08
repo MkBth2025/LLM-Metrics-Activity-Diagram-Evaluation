@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+:Start continuous monitoring\nof redundant copies;
+repeat
+  :Monitor for changes;
+  if (Change detected?) then (yes)
+    if (Issue detected?) then (yes)
+      :Restore original data;
+      :Notify asset manager;
+    else (no)
+      :Log observed change;
+    endif
+  endif
+repeat while (Monitoring continues?) is (yes)
+-> no;
+:End monitoring;
+stop
+@enduml
+```

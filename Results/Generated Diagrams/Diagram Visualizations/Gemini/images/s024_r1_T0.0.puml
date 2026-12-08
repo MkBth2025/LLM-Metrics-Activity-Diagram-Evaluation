@@ -1,0 +1,14 @@
+@startuml
+start
+:Admin initiates return process for an item;
+:System retrieves item due date and return date;
+if (Is the return late?) then (yes)
+  :Calculate fine based on days late;
+  :Apply fine to user account;
+  :Update user balance;
+else (no)
+  :No fine applied;
+endif
+:Complete return process;
+stop
+@enduml

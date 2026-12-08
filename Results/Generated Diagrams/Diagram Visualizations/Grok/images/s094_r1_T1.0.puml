@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Access fitness goals settings;
+:Set daily milestone target;
+:Set weekly milestone target;
+if (Milestones valid?) then (yes)
+  :Save milestones;
+  :Show success confirmation;
+else (no)
+  :Display validation error;
+  :Prompt to revise values;
+endif
+stop
+@enduml
+```

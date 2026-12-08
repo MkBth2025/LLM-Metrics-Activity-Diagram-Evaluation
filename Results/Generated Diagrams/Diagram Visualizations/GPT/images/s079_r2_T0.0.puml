@@ -1,0 +1,26 @@
+@startuml
+start
+
+:Open archive web interface;
+:Enter search criteria;
+:Submit search request;
+:System searches archive;
+
+if (Matching data found?) then (yes)
+  :Display search results;
+  :Review relevant data;
+else (no)
+  :Display no results message;
+  :Refine search criteria;
+  :Submit search request again;
+  :System searches archive;
+  if (Matching data found?) then (yes)
+    :Display search results;
+    :Review relevant data;
+  else (no)
+    :Display no results message;
+  endif
+endif
+
+stop
+@enduml

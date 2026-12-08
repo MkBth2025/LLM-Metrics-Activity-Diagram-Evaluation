@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+:Open Neurohub file browser;
+:Navigate to target folder;
+:Select multiple files;
+if (Action to perform?) then (move)
+  :Specify destination folder;
+  :Execute move during processing;
+else (rearrange)
+  :Drag files to new positions;
+  :Apply new arrangement during processing;
+endif
+:Verify organization;
+stop
+@enduml
+```

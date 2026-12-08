@@ -1,0 +1,14 @@
+@startuml
+start
+repeat
+  :Receive student question;
+  :Analyze question;
+  while (Question clear?) is (no)
+    :Request clarification;
+    :Receive clarification;
+    :Analyze question;
+  endwhile (yes)
+  :Provide answer;
+repeat while (Follow-up question?) is (yes)
+stop
+@enduml

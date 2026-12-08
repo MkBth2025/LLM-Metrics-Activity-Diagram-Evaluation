@@ -1,0 +1,27 @@
+@startuml
+start
+:System receives backup request;
+if (Preconditions met?) then (yes)
+  :Determine backup type;
+  if (Full backup scheduled?) then (yes)
+    :Perform full backup;
+  else (no)
+    :Perform incremental backup;
+  endif
+  :Verify backup integrity;
+  if (Verification successful?) then (yes)
+    :Update backup catalog;
+    :Log success;
+    :Notify administrator;
+    stop
+  else (no)
+    :Log verification failure;
+    :Notify administrator of failure;
+    stop
+  endif
+else (no)
+  :Log precondition failure;
+  :Notify administrator;
+  stop
+endif
+@enduml

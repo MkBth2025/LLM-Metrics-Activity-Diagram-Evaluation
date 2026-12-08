@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Student accesses academic portal;
+:Selects "View Previous Grades";
+:System verifies authentication;
+if (Authenticated?) then (yes)
+  :System queries grade database;
+  if (Previous grades exist?) then (yes)
+    :Retrieve grade history;
+    :Display grades with details;
+    :Student reviews performance;
+  else (no)
+    :Display "No previous grades found";
+  endif
+else (no)
+  :Redirect to login;
+endif
+stop
+@enduml
+```

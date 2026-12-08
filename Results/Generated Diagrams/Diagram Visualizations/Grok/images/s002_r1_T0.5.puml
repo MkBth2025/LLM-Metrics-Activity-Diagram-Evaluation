@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+start
+
+:Display available categories;
+:User selects a category;
+:Retrieve books for selected category;
+
+if (Books found?) then (yes)
+  :Display list of books;
+else (no)
+  :Show "No books available in this category";
+endif
+
+stop
+@enduml
+```

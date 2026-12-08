@@ -1,0 +1,21 @@
+@startuml
+|User|
+start
+:Request related course recommendations;
+
+|System|
+:Retrieve current course context\n(e.g., current course page or completed course);
+if (User has completed a course in this area?) then (yes)
+  :Retrieve user's completed courses and topics;
+  :Identify related courses based on topic overlap;
+else (no)
+  :Use current course's topic area;
+endif
+:Search for courses in related topic areas;
+if (Related courses found?) then (yes)
+  :Display list of related courses;
+else (no)
+  :Display message "No recommendations available";
+endif
+stop
+@enduml

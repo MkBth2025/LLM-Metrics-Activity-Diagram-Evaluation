@@ -1,0 +1,24 @@
+```plantuml
+@startuml
+start
+:Authenticate as IT Service Provider;
+:Initiate Export All Data;
+:Select Target System;
+:Collect All University Data;
+if (Collection successful?) then (yes)
+  :Transform data to standard format;
+  :Transfer data to target system;
+  if (Transfer successful?) then (yes)
+    :Verify data integrity;
+    :Generate export report;
+  else (no)
+    :Log transfer error;
+    :Notify administrator;
+  endif
+else (no)
+  :Log collection error;
+  :Notify administrator;
+endif
+stop
+@enduml
+```

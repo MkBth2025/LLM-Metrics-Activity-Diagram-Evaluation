@@ -1,0 +1,29 @@
+```plantuml
+@startuml
+start
+:Identify datasets in project;
+:Create initial descriptions\n(metadata, purpose, structure);
+repeat
+  :Monitor project lifecycle\nfor changes or events;
+  if (Changes to dataset or requirements?) then (yes)
+    :Update dataset description;
+    :Review for accuracy;
+    if (Accurate?) then (yes)
+    else (no)
+      :Revise description;
+    endif
+    :Review for completeness;
+    if (Complete?) then (yes)
+    else (no)
+      :Revise description;
+    endif
+  else (no)
+    :No update required;
+  endif
+repeat while (Project ongoing?) is (yes)
+-> no;
+:Perform final validation;
+:Archive final descriptions;
+stop
+@enduml
+```

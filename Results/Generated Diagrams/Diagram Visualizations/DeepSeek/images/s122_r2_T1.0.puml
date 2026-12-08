@@ -1,0 +1,18 @@
+@startuml
+start
+:View Health Progress;
+if (Want to share?) then (yes)
+  :Select sharing method;
+  if (Is it social media?) then (yes)
+    :Post to social feed;
+  else (no)
+    :Send via private message;
+  endif
+  :Compose optional caption;
+  :Confirm sharing;
+  :System posts update;
+  stop
+else (no)
+  stop
+endif
+@enduml

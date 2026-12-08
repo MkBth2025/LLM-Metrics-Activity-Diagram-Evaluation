@@ -1,0 +1,17 @@
+@startuml
+|Teacher|
+start
+:Select question to answer;
+:Write answer; [[writeAction]]
+:Submit answer;
+|System|
+:Validate answer;
+if (Valid?) then (yes)
+  :Post answer;
+  :Notify student;
+  stop
+else (no)
+  :Display error message;
+  -> writeAction;
+endif
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+start
+:Fill in personal information;
+:Upload required documents;
+:Review application;
+if (All required fields complete and documents attached?) then (yes)
+  :Submit application;
+  :Receive submission confirmation;
+  stop
+else (no)
+  :Correct missing or invalid entries;
+  -> Review application;
+endif
+@enduml

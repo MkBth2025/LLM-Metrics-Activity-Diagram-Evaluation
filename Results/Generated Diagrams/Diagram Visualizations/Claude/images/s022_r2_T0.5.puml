@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+start
+
+:Moderator visits login page;
+:Moderator clicks "Forgot Password";
+:System displays password reminder request form;
+:Moderator enters registered email address;
+:Moderator submits the form;
+
+if (Email address exists in system?) then (yes)
+  :System generates password reminder/reset link;
+  :System sends email to moderator;
+  :Moderator receives email;
+  if (Moderator opens email and clicks link?) then (yes)
+    if (Link is valid and not expired?) then (yes)
+      :System allows moderator to reset password;
+      :Moderator enters new password;
+      :System updates password;
+      :System confirms password reset;
+      :Moderator logs in with new password;
+      :Moderator regains access;
+    else (no)
+      :System displays link expired message;
+      :Moderator requests a new reminder email;
+    endif
+  else (no)
+    :Process ends without action;
+  endif
+else (no)
+  :System displays error message (email not found);
+  :Moderator re-enters correct email or contacts support;
+endif
+
+stop
+@enduml
+```

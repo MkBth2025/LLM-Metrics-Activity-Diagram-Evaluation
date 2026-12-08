@@ -1,0 +1,13 @@
+@startuml
+start
+:User selects "View Leaderboard";
+if (User has progress data?) then (yes)
+  :System retrieves user's progress;
+  :System retrieves leaderboard data;
+  :System calculates user rank;
+  :Display leaderboard with user's position highlighted;
+else (no)
+  :Display message "No progress data to compare";
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+```plantuml
+@startuml
+start
+:Select dataset;
+:Analyze reproduction process;
+:Evaluate efficiency\n(time, cost, resources);
+if (Can data be reproduced\nefficiently?) then (yes)
+  :Decide to store reproduction\ninstructions/code;
+else (no)
+  :Decide to store full dataset;
+endif
+:Apply chosen storage method;
+:Update data catalog;
+stop
+@enduml
+```

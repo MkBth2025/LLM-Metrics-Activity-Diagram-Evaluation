@@ -1,0 +1,19 @@
+@startuml
+start
+:Request access to paid content;
+if (Payment completed?) then (yes)
+  :Grant access to content;
+  stop
+else (no)
+  :Prompt for payment;
+  :User initiates payment;
+  :Process payment;
+  if (Payment successful?) then (yes)
+    :Grant access to content;
+    stop
+  else (no)
+    :Display error;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+start
+:Initiate Backup;
+:Check storage availability;
+if (Sufficient space?) then (yes)
+  :attempts = 0;
+  :backupVerified = false;
+  repeat
+    :Perform backup;
+    :Verify backup integrity;
+    if (Integrity valid?) then (yes)
+      :backupVerified = true;
+    else (no)
+      :Increment attempts;
+    endif
+  repeat while (backupVerified == false and attempts < 3) is (yes)
+  -> no;
+  if (backupVerified == true) then (yes)
+    :Archive backup;
+    :Notify admin "Backup successful";
+    stop
+  else (no)
+    :Alert admin "Backup failed after retries";
+    stop
+  endif
+else (no)
+  :Alert admin "Insufficient storage space";
+  stop
+endif
+@enduml

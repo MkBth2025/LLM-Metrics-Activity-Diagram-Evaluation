@@ -1,0 +1,34 @@
+@startuml
+|User|
+start
+:Initiate share health progress;
+|System|
+if (User authenticated?) then (No)
+  :Show login screen;
+  |User|
+  :Enter credentials;
+  |System|
+  if (Valid credentials?) then (Yes)
+    :Authenticated;
+  else (No)
+    :Show error;
+    stop
+  endif
+else (Yes)
+endif
+|User|
+:Select health data type;
+|System|
+:Generate progress preview;
+|User|
+if (Add custom message?) then (Yes)
+  :Type custom message;
+else (No)
+endif
+|User|
+:Tap Share;
+|System|
+:Post to selected social networks/contacts;
+:Display success message;
+stop
+@enduml

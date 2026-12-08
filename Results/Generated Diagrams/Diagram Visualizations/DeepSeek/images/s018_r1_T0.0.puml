@@ -1,0 +1,13 @@
+@startuml
+start
+:Schedule periodic milestone progress check;
+:Retrieve user's current progress\nand expected baseline data;
+if (Is progress behind schedule?) then (yes)
+  :Compose reminder message;
+  :Send reminder to user;
+  :Log reminder sent;
+else (no)
+  :No action required;
+endif
+stop
+@enduml

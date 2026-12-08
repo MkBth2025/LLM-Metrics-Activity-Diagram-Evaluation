@@ -1,0 +1,10 @@
+@startuml
+start
+:Check student deadlines;
+if (Did student miss deadline?) then (yes)
+  :Notify student;
+  :Student is aware of status;
+else (no)
+endif
+stop
+@enduml

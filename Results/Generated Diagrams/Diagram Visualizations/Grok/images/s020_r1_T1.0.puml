@@ -1,0 +1,22 @@
+```plantuml
+@startuml
+start
+:Select course;
+:Load students data;
+:Load assignments data;
+:Define excessive missing threshold;
+:Initialize flagged students list;
+
+while (More students?) is (yes)
+  :Select next student;
+  :Count missing assignments;
+  if (Missing > threshold?) then (yes)
+    :Add student to flagged list;
+  else (no)
+  endif
+endwhile (no)
+
+:Generate and display report of flagged students;
+stop
+@enduml
+```

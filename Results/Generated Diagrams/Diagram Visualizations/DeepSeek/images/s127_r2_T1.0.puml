@@ -1,0 +1,19 @@
+@startuml
+start
+:Student logs in and accesses enrollment;
+:System retrieves student's current GPA;
+if (GPA < threshold?) then (yes)
+    :Apply low credit cap\n(e.g., max 12 credits);
+    :Display notice: "Low GPA - credit limit restricted";
+else (no)
+    :Apply standard credit cap\n(e.g., max 18 credits);
+endif
+:Student submits course selections;
+:System calculates total credits;
+if (Total credits ≤ allowed cap?) then (yes)
+    :Enroll student in courses;
+    stop
+else (no)
+    :Display error: "Exceeds maximum allowed credits";
+    stop
+@enduml

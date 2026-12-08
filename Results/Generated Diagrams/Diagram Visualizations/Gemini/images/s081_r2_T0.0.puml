@@ -1,0 +1,11 @@
+@startuml
+start
+:Calculate current BMI;
+:Retrieve previous BMI;
+:Calculate BMI change;
+if (Is BMI change significant?) then (yes)
+  :Notify user of significant BMI change;
+else (no)
+endif
+stop
+@enduml

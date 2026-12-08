@@ -1,0 +1,56 @@
+```plantuml
+@startuml
+start
+
+:Admin accesses transaction limit settings;
+:Admin selects user or user group;
+
+if (User/Group exists?) then (yes)
+  :Admin sets maximum transaction limit per user;
+  :Admin sets transaction time period (daily/weekly/monthly);
+  
+  if (Limit values are valid?) then (yes)
+    :System saves transaction limit configuration;
+    :System applies limits to selected user/group;
+    
+    :User initiates a transaction;
+    :System checks current user transaction count;
+    
+    if (Transaction count within limit?) then (yes)
+      :System processes the transaction;
+      :System updates user transaction count;
+      :Transaction completed successfully;
+    else (no)
+      :System blocks the transaction;
+      :System notifies user of limit exceeded;
+      :System logs blocked transaction attempt;
+      
+      if (Admin override requested?) then (yes)
+        :Admin reviews transaction request;
+        
+        if (Admin approves override?) then (yes)
+          :System processes transaction with override;
+          :System logs admin override action;
+          :Transaction completed with override;
+        else (no)
+          :Transaction remains blocked;
+          :User notified of rejection;
+        endif
+      else (no)
+        :Transaction remains blocked;
+      endif
+    endif
+    
+  else (no)
+    :System displays validation error;
+    :Admin corrects limit values;
+  endif
+
+else (no)
+  :System displays user not found error;
+  :Admin searches for correct user/group;
+endif
+
+stop
+@enduml
+```

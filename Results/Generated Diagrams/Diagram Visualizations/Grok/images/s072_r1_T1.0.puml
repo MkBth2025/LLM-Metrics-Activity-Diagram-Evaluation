@@ -1,0 +1,21 @@
+```plantuml
+@startuml
+start
+:Collect research outputs and publications;
+:Select next output;
+while (More outputs to process?) is (yes)
+  :Review affiliation details;
+  if (Properly attributed to our affiliation?) then (yes)
+    :Mark as verified;
+  else (no)
+    :Update affiliation attribution;
+    :Submit corrections to source databases;
+  endif
+  :Select next output;
+endwhile (no)
+:Update institutional repository;
+:Verify tracking in citation indices;
+:Confirm contribution to citation metrics;
+stop
+@enduml
+```

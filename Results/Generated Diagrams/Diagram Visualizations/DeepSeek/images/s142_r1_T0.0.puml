@@ -1,0 +1,25 @@
+@startuml
+start
+:System displays list of upcoming courses;
+repeat
+  :Site visitor browses the list (scrolls, reads titles/descriptions);
+  if (Wants to filter/sort?) then (yes)
+    :Apply filter/sort criteria;
+    :System refreshes list with filtered/sorted results;
+  else (no)
+  endif
+  if (Clicks on a specific course?) then (yes)
+    :View detailed course information;
+    if (Is this course suitable?) then (yes)
+      :Visitor selects the course (registers/enrolls);
+      stop
+    else (no)
+      :Return to course list;
+    endif
+  else (no)
+  endif
+repeat while (Still browsing?) is (yes)
+->no;
+:Visitor leaves the page;
+stop
+@enduml

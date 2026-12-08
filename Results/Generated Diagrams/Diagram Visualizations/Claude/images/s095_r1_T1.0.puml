@@ -1,0 +1,67 @@
+```plantuml
+@startuml
+start
+
+:User accesses asset management system;
+:User navigates to wallet/account section;
+:User selects "Add or Manage Assets";
+
+if (Does user have an existing account?) then (yes)
+  :User logs into existing account;
+else (no)
+  :User creates a new account;
+  :System sets up default currency;
+endif
+
+:System displays current asset portfolio;
+:User selects option to add or convert assets;
+
+if (User wants to add assets in a new currency?) then (yes)
+  :User selects target currency from available list;
+  if (Currency is supported by system?) then (yes)
+    :System creates wallet/account for selected currency;
+    :User enters amount to store in selected currency;
+    :System validates the entered amount;
+    if (Amount is valid?) then (yes)
+      :System stores assets in selected currency;
+      :System updates portfolio balance;
+    else (no)
+      :System displays error message;
+      :User re-enters valid amount;
+    endif
+  else (no)
+    :System notifies user that currency is not supported;
+    :User selects a different currency;
+  endif
+else (no)
+  :User selects existing currency wallet;
+endif
+
+if (User wants to convert assets between currencies?) then (yes)
+  :User selects source currency wallet;
+  :User selects target currency wallet;
+  :System fetches current exchange rate;
+  :System displays conversion preview;
+  if (User confirms conversion?) then (yes)
+    :System processes currency conversion;
+    :System updates balances in both wallets;
+    :System records transaction history;
+  else (no)
+    :User cancels conversion;
+  endif
+else (no)
+  :System skips conversion step;
+endif
+
+:System displays updated multi-currency portfolio;
+:User reviews asset balances across all currencies;
+
+if (User wants to manage more currencies?) then (yes)
+  :Return to asset management options;
+else (no)
+  :User exits asset management section;
+endif
+
+stop
+@enduml
+```

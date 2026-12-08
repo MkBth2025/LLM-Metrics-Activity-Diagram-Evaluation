@@ -1,0 +1,20 @@
+@startuml
+start
+repeat
+  : User enters search query;
+  if (Search type?) then (keyword)
+    : Search by keywords;
+  else (title)
+    : Search by title;
+  endif
+  : Perform search on reports\nand datasets;
+  if (Results found?) then (yes)
+    : Display results list;
+    break
+  else (no)
+    : Display "No results found";
+  endif
+repeat while (Try again?) is (yes)
+-> no;
+stop
+@enduml

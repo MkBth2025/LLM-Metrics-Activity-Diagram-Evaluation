@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to Borrowing History page;
+:System fetches user's borrowing records;
+if (Borrowing history exists?) then (yes)
+  :System formats history over time;
+  :Display borrowing history list;
+  :Review past activity;
+else (no)
+  :Display "No past activity found" message;
+endif
+stop
+@enduml

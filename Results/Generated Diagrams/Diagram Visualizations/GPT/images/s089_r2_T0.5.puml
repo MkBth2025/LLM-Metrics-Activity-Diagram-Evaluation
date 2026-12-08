@@ -1,0 +1,20 @@
+@startuml
+start
+
+:Open search interface;
+:Enter keywords or title;
+:Submit search request;
+:System searches reports and datasets;
+
+if (Matching results found?) then (yes)
+  :Display list of matching reports/datasets;
+  :Patron reviews results;
+  :Select desired report or dataset;
+  :Open selected item;
+else (no)
+  :Display "No results found";
+  :Patron refines keywords or title;
+endif
+
+stop
+@enduml

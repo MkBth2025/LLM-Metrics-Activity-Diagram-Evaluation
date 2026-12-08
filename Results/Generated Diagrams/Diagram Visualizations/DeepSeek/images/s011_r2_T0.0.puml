@@ -1,0 +1,12 @@
+@startuml
+start
+:User views a course or requests recommendations;
+:Determine course topic or area;
+:Search for related courses in same area;
+if (Related courses found?) then (yes)
+  :Display list of recommended courses;
+else (no)
+  :Display message "No related courses available";
+endif
+stop
+@enduml

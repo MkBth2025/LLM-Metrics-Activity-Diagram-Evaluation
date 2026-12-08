@@ -1,0 +1,20 @@
+```plantuml
+@startuml
+start
+
+:Admin logs into dashboard;
+:Navigate to risk management settings;
+:Enter maximum number of simultaneous cryptocurrencies;
+
+if (Is input valid\n(e.g. positive integer\nwithin bounds)?) then (yes)
+  :Save limit to system configuration;
+  :Apply limit to all user accounts;
+  :Log configuration change;
+else (no)
+  :Display validation error;
+  :Prompt admin to correct value;
+endif
+
+stop
+@enduml
+```

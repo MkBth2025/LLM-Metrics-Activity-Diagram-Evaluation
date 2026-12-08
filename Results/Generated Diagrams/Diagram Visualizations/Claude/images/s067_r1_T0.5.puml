@@ -1,0 +1,35 @@
+```plantuml
+@startuml
+start
+
+:User attempts to log in;
+
+if (Is account blocked?) then (yes)
+  :Display account blocked message;
+  :User requests account reactivation;
+  :System receives reactivation request;
+  :System validates user identity;
+  if (Identity verified?) then (yes)
+    :System sends reactivation request to admin;
+    :Admin reviews reactivation request;
+    if (Admin approves request?) then (yes)
+      :System reactivates user account;
+      :System notifies user of successful reactivation;
+      :User logs in successfully;
+      :User gains access to profile;
+    else (no)
+      :System notifies user of rejected reactivation;
+      :User contacts support for further assistance;
+    endif
+  else (no)
+    :System displays identity verification failure;
+    :User retries identity verification;
+  endif
+else (no)
+  :User logs in successfully;
+  :User accesses profile;
+endif
+
+stop
+@enduml
+```

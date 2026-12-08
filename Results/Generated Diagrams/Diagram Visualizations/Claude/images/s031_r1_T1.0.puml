@@ -1,0 +1,54 @@
+```plantuml
+@startuml
+start
+
+:System checks for upcoming return deadlines;
+
+:Query database for borrowed books;
+
+if (Are there books with upcoming deadlines?) then (yes)
+  :Retrieve list of users with books due soon;
+  
+  repeat
+    :Select next user with upcoming deadline;
+    
+    :Retrieve user contact information;
+    
+    if (Is user contact information available?) then (yes)
+      :Prepare notification message with book title and due date;
+      
+      if (Notification method?) then (email)
+        :Send email notification to user;
+      else (SMS)
+        :Send SMS notification to user;
+      else (in-app)
+        :Send in-app notification to user;
+      endif
+      
+      if (Notification sent successfully?) then (yes)
+        :Log notification as sent;
+        :Update notification status in database;
+      else (no)
+        :Log notification failure;
+        :Flag user for manual follow-up;
+      endif
+      
+    else (no)
+      :Log missing contact information;
+      :Flag user for manual follow-up;
+    endif
+    
+  repeat while (More users with upcoming deadlines?) is (yes)
+  -> no;
+  
+  :Generate notification summary report;
+  :Display summary to admin;
+  
+else (no)
+  :Log that no upcoming deadlines found;
+  :Notify admin that no action is required;
+endif
+
+stop
+@enduml
+```

@@ -1,0 +1,15 @@
+@startuml
+start
+:Log into student portal;
+:Navigate to Schedule or Courses section;
+:Request to view current semester courses;
+:System searches for registered courses for the current semester;
+if (Are courses found?) then (yes)
+  :Retrieve course details and times;
+  :Display current semester courses;
+  :Track schedule;
+else (no)
+  :Display "No courses registered for current semester";
+endif
+stop
+@enduml

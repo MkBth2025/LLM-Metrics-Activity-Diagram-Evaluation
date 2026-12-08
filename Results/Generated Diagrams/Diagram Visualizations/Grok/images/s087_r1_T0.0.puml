@@ -1,0 +1,25 @@
+```plantuml
+@startuml
+start
+
+:Open cryptocurrency platform;
+:Navigate to growth trends section;
+:Select cryptocurrency;
+:Choose time period (e.g. 7d/30d/90d);
+
+:Request trend data from API;
+
+if (Data retrieval successful?) then (yes)
+  :Process historical price data;
+  :Calculate growth metrics;
+  :Render visualization (chart/graph);
+  :Display growth trends to user;
+  :User reviews for investment decisions;
+else (no)
+  :Show error notification;
+  :Log failure for monitoring;
+endif
+
+stop
+@enduml
+```

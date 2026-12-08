@@ -1,0 +1,17 @@
+@startuml
+start
+:View student questions dashboard;
+if (Are there unanswered questions?) then (yes)
+  :Select a student question;
+  :Review the question content;
+  if (Is the question clear?) then (yes)
+    :Draft answer to support learning;
+  else (no)
+    :Draft request for clarification;
+  endif
+  :Submit response;
+else (no)
+  :Check back later;
+endif
+stop
+@enduml

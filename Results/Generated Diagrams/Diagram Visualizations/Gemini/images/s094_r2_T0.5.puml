@@ -1,0 +1,13 @@
+@startuml
+start
+:Navigate to Fitness Goals;
+:Select "Set Milestone";
+if (Milestone Type?) then (Daily)
+  :Set Daily Milestone;
+else (Weekly)
+  :Set Weekly Milestone;
+endif
+:Save Milestone;
+:Fitness Goals Defined;
+stop
+@enduml

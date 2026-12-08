@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open profile;
+:Select "Change Account Type";
+:View available account types;
+:Choose new account type;
+
+if (Is selected account type different\nfrom current type?) then (yes)
+  :Confirm account type change;
+  :System validates request;
+  if (Is request valid?) then (yes)
+    :System updates account type;
+    :Show success message;
+  else (no)
+    :Show validation error message;
+  endif
+else (no)
+  :Show message "Selected account type is already active";
+endif
+
+stop
+@enduml

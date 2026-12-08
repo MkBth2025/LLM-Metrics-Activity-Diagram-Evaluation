@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+start
+:Identify dataset for reuse;
+:Retrieve required information\nfor data reuse;
+:Review required details\n(metadata, provenance, license, etc.);
+if (All necessary information\navailable?) then (yes)
+  :Confirm data is ready for reuse;
+else (no)
+  :Identify missing information;
+  :Collect and document\nmissing details;
+  :Update dataset with\nadditional information;
+  :Re-validate completeness;
+endif
+:Ensure all details available\nfor reuse;
+stop
+@enduml
+```

@@ -1,0 +1,28 @@
+@startuml
+start
+:User selects "Add Dataset";
+:System displays dataset creation form;
+:User fills in metadata and uploads files;
+if (Publish immediately?) then (yes)
+  :Set visibility to public;
+else (no)
+  :Set visibility to hidden (default);
+endif
+:System validates input;
+if (Validation passed?) then (yes)
+  :Save dataset with chosen visibility;
+  if (Visibility is hidden?) then (yes)
+    :Dataset saved in hidden state;
+    note right: Not discoverable by public
+  else (no)
+    :Dataset published immediately;
+  endif
+  :Notify user of success;
+  stop
+else (no)
+  :Display validation errors;
+  :User corrects errors;
+  repeat while (more errors?) is (yes) not (no)
+  -> [no] :Re-validate;
+endif
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Select work record;
+:Initiate supplementary file upload;
+:Select supplementary file (e.g., dataset, slideshow);
+:Input DOI for supplementary file;
+if (Are file and DOI valid?) then (yes)
+  :Attach supplementary file and DOI to work;
+  :Save updated work record;
+  :System updates complete representation of the work;
+else (no)
+  :Display validation error;
+endif
+stop
+@enduml
